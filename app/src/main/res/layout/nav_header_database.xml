@@ -47,7 +47,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:contentDescription="@string/save"
-            android:src="@drawable/ic_modified_white_12dp"
+            app:srcCompat="@drawable/ic_modified_white_12dp"
             android:visibility="gone"
             app:layout_constraintBottom_toBottomOf="@+id/nav_database_icon"
             app:layout_constraintStart_toEndOf="@+id/nav_database_icon"

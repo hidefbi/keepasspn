@@ -51,7 +51,7 @@
                 android:padding="8dp"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintTop_toTopOf="parent"
-                android:src="@drawable/ic_qr_scan_white_24dp"
+                app:srcCompat="@drawable/ic_qr_scan_white_24dp"
                 style="@style/KeePassPNStyle.ImageButton.Simple"
                 android:contentDescription="@string/import_otp_scan_menu"/>
         </androidx.constraintlayout.widget.ConstraintLayout>

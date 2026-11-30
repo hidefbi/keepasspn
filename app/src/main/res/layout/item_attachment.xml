@@ -52,7 +52,7 @@
             android:layout_width="wrap_content"
             android:layout_height="match_parent"
             android:contentDescription="@string/entry_attachments"
-            android:src="@drawable/ic_attach_file_broken_white_24dp" />
+            app:srcCompat="@drawable/ic_attach_file_broken_white_24dp" />
 
         <androidx.appcompat.widget.AppCompatTextView
             android:id="@+id/item_attachment_title"
@@ -114,7 +114,7 @@
                 android:layout_gravity="center"
                 android:contentDescription="@string/content_description_remove_field"
                 android:focusable="true"
-                android:src="@drawable/ic_content_delete_white_24dp"
+                app:srcCompat="@drawable/ic_content_delete_white_24dp"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintTop_toTopOf="parent" />
 

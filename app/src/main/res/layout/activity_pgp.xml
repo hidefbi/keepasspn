@@ -297,7 +297,6 @@
                             android:textAppearance="?attr/textAppearanceLabelLarge" />
 
                     </LinearLayout>
-app:tabMode="fixed" />
 
                     <com.google.android.material.textfield.TextInputLayout
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox"

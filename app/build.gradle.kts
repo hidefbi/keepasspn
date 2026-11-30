@@ -22,13 +22,16 @@ android {
         // applicationId is what actually gets installed on the device /
         // listed on stores; it is independent from "namespace" above.
         applicationId = "io.github.hidefbi.keepasspn"
-        minSdk = 19
+        minSdk = 26
         targetSdk = 36
         // TODO: bump this version scheme with every release you make;
         // it must always increase for Play Store / F-Droid updates to install.
         versionCode = 7
         versionName = "2.0.1"
         multiDexEnabled = true
+        vectorDrawables {
+            useSupportLibrary = true
+        }
 
         testApplicationId = "io.github.hidefbi.keepasspn.tests"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -61,6 +64,7 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
+        isCoreLibraryDesugaringEnabled = true
     }
 
     kotlinOptions {
@@ -82,6 +86,9 @@ android {
 }
 
 dependencies {
+    // java.time on Android 7 and older
+    coreLibraryDesugaring(libs.desugar.jdk.libs)
+
     implementation(libs.kotlin.stdlib)
     implementation(libs.kotlinx.coroutines.core)
     implementation(libs.kotlinx.coroutines.android)

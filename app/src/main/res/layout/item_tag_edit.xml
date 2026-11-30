@@ -44,7 +44,7 @@
         android:layout_width="24dp"
         android:layout_height="24dp"
         android:padding="4dp"
-        android:src="@drawable/ic_close_white_24dp"
+        app:srcCompat="@drawable/ic_close_white_24dp"
         app:tint="?attr/colorSecondary"
         android:layout_gravity="end|center_vertical"
         android:contentDescription="@string/menu_delete" />

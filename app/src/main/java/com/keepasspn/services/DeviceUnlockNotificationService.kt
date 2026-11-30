@@ -100,7 +100,7 @@ class DeviceUnlockNotificationService : NotificationService() {
                 timeoutMilliseconds = notificationTimeoutMilliSecs,
                 actionAfterASecond = null
             ) {
-                sendBroadcast(Intent(REMOVE_DEVICE_UNLOCK_KEY_ACTION))
+                sendBroadcast(Intent(REMOVE_DEVICE_UNLOCK_KEY_ACTION).setPackage(packageName))
             }
         } else {
             startForegroundCompat(

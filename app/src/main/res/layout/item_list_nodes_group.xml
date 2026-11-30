@@ -131,7 +131,7 @@
             android:layout_marginRight="44dp"
             android:background="?attr/selectableItemBackgroundBorderless"
             android:contentDescription="@string/group_drag_handle"
-            android:src="@drawable/ic_drag_handle_24dp"
+            app:srcCompat="@drawable/ic_drag_handle_24dp"
             android:visibility="gone"
             app:tint="?attr/colorControlNormal" />
     </RelativeLayout>

@@ -1,4 +1,6 @@
 KeePassPN
+ * Change: minimum Android version is now 8.0
+ * Change: lint fixes and vector icons through the support library, nothing changes for users
  * Fix: TOTP Summary icon was black in the top bar, and the folder now shows its path like the others
  * Change: TOTP Summary icon is darker
  * Security: passkeys are refused for allow-listed apps that report no web origin

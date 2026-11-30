@@ -9,7 +9,8 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        minSdk = 19
+        minSdk = 26
+        multiDexEnabled = true
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -23,6 +24,7 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
+        isCoreLibraryDesugaringEnabled = true
     }
 
     kotlinOptions {
@@ -44,6 +46,9 @@ android {
 }
 
 dependencies {
+    // java.time on Android 7 and older
+    coreLibraryDesugaring(libs.desugar.jdk.libs)
+
     // Time
     implementation(libs.joda.time)
     // Apache Commons

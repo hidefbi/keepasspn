@@ -91,7 +91,7 @@ class SearchFragment: DatabaseFragment() {
         if (!mSearchViewModel.autoSearch && view.hasFocus()) {
             if (PreferencesUtil.isKeyboardPreviousSearchEnable(requireContext())) {
                 // Change to the previous keyboard and show it
-                context?.sendBroadcast(Intent(BACK_PREVIOUS_KEYBOARD_ACTION))
+                context?.sendBroadcast(Intent(BACK_PREVIOUS_KEYBOARD_ACTION).setPackage(context?.packageName))
             }
             val innerEditText = view.findViewById<View>(androidx.appcompat.R.id.search_src_text)
             (innerEditText ?: view).post {

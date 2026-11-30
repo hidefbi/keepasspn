@@ -52,7 +52,7 @@ stored set does not show the sites. It is rebuilt after each load and save, recy
 are not counted. Sign up and change password forms get no suggestion, the save prompt stays.
 
 ### Legacy device-credential window (item 6)
-On Android 6.0 to 10 (API 23–29), the keyguard-based flow only offers time-based
+On Android 8.0 to 10 (API 26–29), the keyguard-based flow only offers time-based
 authorization for device credentials. The key therefore remains usable for 5 seconds after
 a successful PIN, pattern or password unlock. Per-use authorization needs the BiometricPrompt
 crypto flow, which is not available for device credentials on these API levels. The key is

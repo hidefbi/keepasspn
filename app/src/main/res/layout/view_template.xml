@@ -19,6 +19,7 @@
   along with KeePassPN.  If not, see <http://www.gnu.org/licenses/>.
 -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
 	tools:targetApi="o"
 	android:layout_width="match_parent"
@@ -57,7 +58,7 @@
 				android:layout_height="wrap_content"
 				android:layout_gravity="top|end"
 				android:layout_margin="3dp"
-				android:src="@drawable/ic_color_background_white_24dp"
+				app:srcCompat="@drawable/ic_color_background_white_24dp"
 				android:contentDescription="@string/content_description_entry_background_color"
 				style="@style/KeePassPNStyle.ImageButton.Simple.Mini" />
 			<ImageView
@@ -66,7 +67,7 @@
 				android:layout_height="wrap_content"
 				android:layout_gravity="top|end"
 				android:layout_margin="25dp"
-				android:src="@drawable/ic_color_foreground_white_24dp"
+				app:srcCompat="@drawable/ic_color_foreground_white_24dp"
 				android:contentDescription="@string/content_description_entry_background_color"
 				style="@style/KeePassPNStyle.ImageButton.Simple.Mini" />
 

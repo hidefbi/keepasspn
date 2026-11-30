@@ -211,7 +211,7 @@
                     android:layout_weight="1"
                     android:ellipsize="middle"
                     android:fontFamily="monospace"
-                    android:maxLines="1"
+                    android:singleLine="true"
                     android:textSize="12sp"/>
 
                 <ImageView
@@ -219,7 +219,7 @@
                     android:layout_height="24dp"
                     android:layout_marginStart="8dp"
                     android:contentDescription="@null"
-                    android:src="@drawable/ic_content_copy_white_24dp"
+                    app:srcCompat="@drawable/ic_content_copy_white_24dp"
                     app:tint="?attr/colorControlNormal"/>
             </LinearLayout>
             <LinearLayout
@@ -244,7 +244,7 @@
                     android:layout_weight="1"
                     android:ellipsize="middle"
                     android:fontFamily="monospace"
-                    android:maxLines="1"
+                    android:singleLine="true"
                     android:textSize="12sp"/>
 
                 <ImageView
@@ -252,7 +252,7 @@
                     android:layout_height="24dp"
                     android:layout_marginStart="8dp"
                     android:contentDescription="@null"
-                    android:src="@drawable/ic_content_copy_white_24dp"
+                    app:srcCompat="@drawable/ic_content_copy_white_24dp"
                     app:tint="?attr/colorControlNormal"/>
             </LinearLayout>
             <LinearLayout
@@ -277,7 +277,7 @@
                     android:layout_weight="1"
                     android:ellipsize="middle"
                     android:fontFamily="monospace"
-                    android:maxLines="1"
+                    android:singleLine="true"
                     android:textSize="12sp"/>
 
                 <ImageView
@@ -285,7 +285,7 @@
                     android:layout_height="24dp"
                     android:layout_marginStart="8dp"
                     android:contentDescription="@null"
-                    android:src="@drawable/ic_content_copy_white_24dp"
+                    app:srcCompat="@drawable/ic_content_copy_white_24dp"
                     app:tint="?attr/colorControlNormal"/>
             </LinearLayout>
                         </LinearLayout>

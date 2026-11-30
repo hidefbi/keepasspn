@@ -74,7 +74,7 @@
 			android:contentDescription="@string/content_description_add_item"
 			app:layout_constraintTop_toTopOf="parent"
 			app:layout_constraintEnd_toEndOf="parent"
-			android:src="@drawable/ic_add_white_24dp" />
+			app:srcCompat="@drawable/ic_add_white_24dp" />
 	</androidx.constraintlayout.widget.ConstraintLayout>
 
 	<androidx.recyclerview.widget.RecyclerView

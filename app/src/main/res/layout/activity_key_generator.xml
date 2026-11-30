@@ -57,7 +57,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:contentDescription="@string/validate"
-            android:src="@drawable/ic_check_white_24dp"
+            app:srcCompat="@drawable/ic_check_white_24dp"
             app:fabCustomSize="@dimen/button_small_size"
             app:layout_constraintTop_toTopOf="@+id/toolbar"
             app:layout_constraintBottom_toTopOf="@+id/screenshot_mode_banner"

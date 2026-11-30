@@ -110,7 +110,7 @@ object ImportParser {
  */
 internal object ImportText {
 
-    private const val BYTE_ORDER_MARK = '﻿'
+    private const val BYTE_ORDER_MARK = '\uFEFF'
 
     fun decodeUtf8(bytes: ByteArray): String {
         val decoder = Charsets.UTF_8.newDecoder()

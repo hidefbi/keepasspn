@@ -413,7 +413,7 @@ class MainCredentialActivity : DatabaseModeActivity() {
 
         // Back to previous keyboard is setting activated
         if (PreferencesUtil.isKeyboardPreviousDatabaseCredentialsEnable(this@MainCredentialActivity)) {
-            sendBroadcast(Intent(BACK_PREVIOUS_KEYBOARD_ACTION))
+            sendBroadcast(Intent(BACK_PREVIOUS_KEYBOARD_ACTION).setPackage(packageName))
         }
 
         databaseFileLoadRequested = true

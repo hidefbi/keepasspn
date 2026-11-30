@@ -27,5 +27,5 @@
     android:contentDescription="@string/import_otp_scan_menu"
     android:padding="8dp"
     android:scaleType="fitCenter"
-    android:src="@drawable/ic_qr_scan_white_24dp"
+    app:srcCompat="@drawable/ic_qr_scan_white_24dp"
     app:tint="?attr/colorControlNormal" />

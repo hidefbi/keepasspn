@@ -105,7 +105,9 @@ class AutofillSettingsFragment : PreferenceFragmentCompat() {
             .setTitle(R.string.trusted_browsers_confirm_title)
             .setMessage(getString(R.string.trusted_browsers_confirm_message, packages.joinToString("\n") { labelOf(it) }))
             .setPositiveButton(android.R.string.ok) { _, _ ->
-                packages.forEach { TrustedBrowsers.addUserBrowser(context, it) }
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+                    packages.forEach { TrustedBrowsers.addUserBrowser(context, it) }
+                }
             }
             .setNegativeButton(android.R.string.cancel, null)
             .show()

@@ -400,7 +400,7 @@ abstract class DatabaseLockActivity : DatabaseModeActivity() {
     private fun lockDatabaseAndExit() {
         closeDatabase(mDatabase)
         mExitLock = true
-        sendBroadcast(Intent(LOCK_ACTION))
+        sendBroadcast(Intent(LOCK_ACTION).setPackage(packageName))
         finish()
     }
 

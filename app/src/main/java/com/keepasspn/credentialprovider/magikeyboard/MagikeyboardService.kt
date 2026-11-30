@@ -446,7 +446,7 @@ class MagikeyboardService : InputMethodService(),
             KEY_LOCK -> {
                 removeSearchInfo()
                 removeEntryInfo()
-                sendBroadcast(Intent(LOCK_ACTION))
+                sendBroadcast(Intent(LOCK_ACTION).setPackage(packageName))
                 dismissCustomKeys()
             }
             KEY_USERNAME -> {
@@ -654,7 +654,7 @@ class MagikeyboardService : InputMethodService(),
 
         fun removeEntry(context: Context) {
             removeEntryInfo()
-            context.sendBroadcast(Intent(REMOVE_ENTRY_MAGIKEYBOARD_ACTION))
+            context.sendBroadcast(Intent(REMOVE_ENTRY_MAGIKEYBOARD_ACTION).setPackage(context.packageName))
         }
 
         /**

@@ -92,7 +92,7 @@ object EntrySelectionHelper {
         } else {
             closeDatabase(ContextualDatabase.getInstance())
             // Let the database service and the lock receivers release their state
-            this.sendBroadcast(Intent(LOCK_ACTION))
+            this.sendBroadcast(Intent(LOCK_ACTION).setPackage(this.packageName))
         }
     }
 

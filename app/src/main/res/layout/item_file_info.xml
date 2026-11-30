@@ -127,7 +127,7 @@
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintStart_toEndOf="@+id/file_alias_edit"
                     app:layout_constraintEnd_toEndOf="parent"
-                    android:src="@drawable/ic_save_white_24dp"
+                    app:srcCompat="@drawable/ic_save_white_24dp"
                     android:contentDescription="@string/content_description_file_information"
                     style="@style/KeePassPNStyle.ImageButton.OnSurface"/>
             </androidx.constraintlayout.widget.ConstraintLayout>
@@ -152,7 +152,7 @@
                     android:id="@+id/file_modify_button"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:src="@drawable/ic_mode_edit_white_24dp"
+                    app:srcCompat="@drawable/ic_mode_edit_white_24dp"
                     android:scaleX="-1"
                     android:scaleY="-1"
                     android:contentDescription="@string/content_description_update_from_list"
@@ -210,7 +210,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:contentDescription="@string/content_description_remove_from_list"
-                    android:src="@drawable/ic_content_delete_white_24dp"
+                    app:srcCompat="@drawable/ic_content_delete_white_24dp"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:tint="?attr/colorOnSurface"

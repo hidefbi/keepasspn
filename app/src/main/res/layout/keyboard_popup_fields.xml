@@ -19,6 +19,7 @@
   along with KeePassPN.  If not, see <http://www.gnu.org/licenses/>.
 -->
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:background="@color/grey_blue_deep"
     android:layout_width="match_parent"
     android:layout_height="wrap_content">
@@ -42,5 +43,5 @@
         android:padding="8dp"
         android:background="@drawable/key_background"
         android:contentDescription="@string/content_description_keyboard_close_fields"
-        android:src="@drawable/ic_close_white_24dp" />
+        app:srcCompat="@drawable/ic_close_white_24dp" />
 </RelativeLayout>

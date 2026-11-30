@@ -20,6 +20,7 @@
  */
 package com.keepasspn.view
 
+import android.annotation.SuppressLint
 import android.animation.Animator
 import android.animation.AnimatorSet
 import android.animation.ValueAnimator
@@ -303,6 +304,7 @@ fun CoordinatorLayout.showActionErrorIfNeeded(result: ActionRunnable.Result) {
     }
 }
 
+@SuppressLint("RestrictedApi")
 fun Toolbar.changeControlColor(color: Int) {
     val colorFilter = PorterDuffColorFilter(color, PorterDuff.Mode.SRC_ATOP);
     for (i in 0 until childCount) {

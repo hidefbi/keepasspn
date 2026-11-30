@@ -56,7 +56,7 @@
     <string name="error_out_of_memory">Visas datubāzes ielādēšanai nepietiek atmiņas.</string>
     <string name="error_pass_gen_type">Ir jāatlasa vismaz viens paroles ģenerēšanas veids.</string>
     <string name="error_pass_match">Paroles nesakrīt.</string>
-    <string name="error_rounds_too_large">\"Šifrēšanas kārtas\" vērtība ir pārāk liela. Iestata uz 2%1$s.</string>
+    <string name="error_rounds_too_large">\"Šifrēšanas kārtas\" vērtība ir pārāk liela. Iestata uz %1$s.</string>
     <string name="error_string_key">Katrai virknei ir jābūt nosaukumam.</string>
     <string name="error_wrong_length">Laukā \"Garums\" jāievada pozitīvs vesels skaitlis.</string>
     <string name="field_name">Lauka nosaukums</string>

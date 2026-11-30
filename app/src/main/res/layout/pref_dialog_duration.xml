@@ -101,7 +101,7 @@
 					android:layout_width="wrap_content"
 					android:layout_height="match_parent"
 					android:gravity="center"
-					android:src="@drawable/ic_day_white_24dp"
+					app:srcCompat="@drawable/ic_day_white_24dp"
 					app:tint="?android:attr/textColor"
 					android:contentDescription="@string/digits" />
 			</LinearLayout>

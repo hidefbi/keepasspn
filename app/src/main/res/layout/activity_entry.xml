@@ -183,7 +183,7 @@
                 android:layout_marginHorizontal="12dp"
                 android:visibility="gone"
                 android:contentDescription="@string/menu_edit"
-                android:src="@drawable/ic_mode_edit_white_24dp" />
+                app:srcCompat="@drawable/ic_mode_edit_white_24dp" />
 
         </androidx.coordinatorlayout.widget.CoordinatorLayout>
 

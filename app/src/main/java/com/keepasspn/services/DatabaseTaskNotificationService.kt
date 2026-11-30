@@ -418,7 +418,7 @@ open class DatabaseTaskNotificationService : LockNotificationService(), Progress
                         if (isMainAction) {
                             TimeoutHelper.temporarilyDisableTimeout()
 
-                            sendBroadcast(Intent(DATABASE_START_TASK_ACTION).apply {
+                            sendBroadcast(Intent(DATABASE_START_TASK_ACTION).setPackage(packageName).apply {
                                 putExtra(DATABASE_TASK_TITLE_KEY, mProgressMessage.titleId)
                                 putExtra(DATABASE_TASK_MESSAGE_KEY, mProgressMessage.messageId)
                                 putExtra(DATABASE_TASK_WARNING_KEY, mProgressMessage.warningId)
@@ -496,7 +496,7 @@ open class DatabaseTaskNotificationService : LockNotificationService(), Progress
                                 }
                                 mTaskRemovedRequested = false
                             }
-                            sendBroadcast(Intent(DATABASE_STOP_TASK_ACTION))
+                            sendBroadcast(Intent(DATABASE_STOP_TASK_ACTION).setPackage(packageName))
                         }
                         mActionRunning--
                         if (mActionRunning == 0) {

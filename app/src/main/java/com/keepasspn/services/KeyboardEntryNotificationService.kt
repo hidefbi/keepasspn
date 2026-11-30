@@ -56,7 +56,7 @@ class KeyboardEntryNotificationService : LockNotificationService() {
     private fun stopNotificationAndSendLockIfNeeded() {
         // Clear the entry if define in preferences
         if (PreferencesUtil.isClearKeyboardNotificationEnable(this)) {
-            sendBroadcast(Intent(LOCK_ACTION))
+            sendBroadcast(Intent(LOCK_ACTION).setPackage(packageName))
         }
         // Stop the service
         stopService()
@@ -118,12 +118,12 @@ class KeyboardEntryNotificationService : LockNotificationService() {
                     type = NotificationServiceType.KEYBOARD,
                     timeoutMilliseconds = mNotificationTimeoutMilliSecs,
                     actionAfterASecond = { progress ->
-                        sendBroadcast(Intent(UPDATE_TIMEOUT_PROGRESS_ACTION).apply {
+                        sendBroadcast(Intent(UPDATE_TIMEOUT_PROGRESS_ACTION).setPackage(packageName).apply {
                             putExtra(EXTRA_PROGRESS, progress)
                         })
                     }
                 ) {
-                    sendBroadcast(Intent(UPDATE_TIMEOUT_PROGRESS_ACTION).apply {
+                    sendBroadcast(Intent(UPDATE_TIMEOUT_PROGRESS_ACTION).setPackage(packageName).apply {
                         putExtra(EXTRA_PROGRESS, 0)
                     })
                     stopNotificationAndSendLockIfNeeded()
