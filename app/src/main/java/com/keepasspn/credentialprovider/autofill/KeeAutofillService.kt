@@ -605,12 +605,8 @@ class KeeAutofillService : AutofillService() {
 }
 
 fun Context.isCredentialProviderActivated(): Boolean {
-    return if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-        ContextCompat.getSystemService(
-            this,
-            AutofillManager::class.java
-        )?.hasEnabledAutofillServices() == true
-    } else {
-        false
-    }
+    return ContextCompat.getSystemService(
+        this,
+        AutofillManager::class.java
+    )?.hasEnabledAutofillServices() == true
 }

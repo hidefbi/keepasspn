@@ -473,8 +473,7 @@ class DeviceUnlockManager(private var appContext: Context) {
 }
 
 fun deviceUnlockError(error: Throwable, context: Context): String {
-    return if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M
-        && (error is UnrecoverableKeyException
+    return if ((error is UnrecoverableKeyException
                 || error is KeyPermanentlyInvalidatedException
                 // altered or wrong data
                 || error is AEADBadTagException
@@ -529,8 +528,6 @@ private fun isUserNotAuthenticatedException(
     exception: Exception
 ): Boolean {
     return isDeviceCredentialOperation(deviceCredentialUnlockEnable)
-            && ((Build.VERSION.SDK_INT >= Build.VERSION_CODES.M
-                && exception is UserNotAuthenticatedException)
-            || (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M
-                && exception.cause is UserNotAuthenticatedException))
+            && ((exception is UserNotAuthenticatedException)
+            || (exception.cause is UserNotAuthenticatedException))
 }

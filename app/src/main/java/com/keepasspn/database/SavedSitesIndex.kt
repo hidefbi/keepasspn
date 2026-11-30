@@ -19,7 +19,6 @@
 package com.keepasspn.database
 
 import android.content.Context
-import android.os.Build
 import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties
 import com.keepasspn.database.element.Database
@@ -58,8 +57,6 @@ object SavedSitesIndex {
      * Call it from a background thread, it is replaced by the next rebuild.
      */
     fun rebuild(context: Context, database: Database) {
-        // The Keystore HMAC key needs API 23
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) return
         try {
             val key = secretKey()
             val rawKeys = HashSet<String>()
@@ -96,7 +93,6 @@ object SavedSitesIndex {
      * Call it from a background thread.
      */
     fun contains(context: Context, webDomain: String?, applicationId: String?): Boolean {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) return false
         try {
             val stored = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
                 .getStringSet(PREFS_KEY_TOKENS, null)

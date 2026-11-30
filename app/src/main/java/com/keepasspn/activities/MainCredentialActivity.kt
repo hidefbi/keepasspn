@@ -148,9 +148,7 @@ class MainCredentialActivity : DatabaseModeActivity() {
 
     private val mMainCredentialViewModel: MainCredentialViewModel by viewModels()
     private val mDeviceUnlockViewModel: DeviceUnlockViewModel? by lazy {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-            ViewModelProvider(this)[DeviceUnlockViewModel::class.java]
-        } else null
+        ViewModelProvider(this)[DeviceUnlockViewModel::class.java]
     }
 
     private val mPasswordActivityEducation = PasswordActivityEducation(this)
@@ -191,22 +189,20 @@ class MainCredentialActivity : DatabaseModeActivity() {
         getUriFromIntent(intent)
 
         // PIN quick-unlock (independent from biometric/device-credential "Advanced Unlock")
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-            pinUnlockButton?.setOnClickListener {
-                showPinUnlockDialog()
+        pinUnlockButton?.setOnClickListener {
+            showPinUnlockDialog()
+        }
+        pinUnlockButton?.setOnLongClickListener {
+            showRemovePinConfirmDialog()
+            true
+        }
+        appOpenPolicyJob = lifecycleScope.launch {
+            try {
+                PinPolicyManager.onAppOpened(applicationContext)
+            } catch (e: Exception) {
+                NoOpLog.e(TAG, "Unable to apply PIN validity policy", e)
             }
-            pinUnlockButton?.setOnLongClickListener {
-                showRemovePinConfirmDialog()
-                true
-            }
-            appOpenPolicyJob = lifecycleScope.launch {
-                try {
-                    PinPolicyManager.onAppOpened(applicationContext)
-                } catch (e: Exception) {
-                    NoOpLog.e(TAG, "Unable to apply PIN validity policy", e)
-                }
-                refreshPinUnlockButtonVisibility()
-            }
+            refreshPinUnlockButtonVisibility()
         }
 
         // Show appearance
@@ -216,9 +212,7 @@ class MainCredentialActivity : DatabaseModeActivity() {
 
         // Listen password checkbox to init advanced unlock and confirmation button
         mainCredentialView.onConditionToStoreCredentialChanged = { _, verified ->
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-                mDeviceUnlockViewModel?.checkConditionToStoreCredential(condition = verified)
-            }
+            mDeviceUnlockViewModel?.checkConditionToStoreCredential(condition = verified)
             mMainCredentialViewModel.onConditionChanged(mainCredentialView.isFill())
         }
 
@@ -241,9 +235,7 @@ class MainCredentialActivity : DatabaseModeActivity() {
         // password or an auto-unlock request from the caller: the user always types the
         // master password or confirms the PIN / biometric prompt themselves.
         // Init Biometric elements
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-            mDeviceUnlockViewModel?.connect(mMainCredentialViewModel.databaseFileUri)
-        }
+        mDeviceUnlockViewModel?.connect(mMainCredentialViewModel.databaseFileUri)
         // To validate with the keyboard
         mainCredentialView.onValidateListener = {
             loadDatabase()
@@ -274,11 +266,7 @@ class MainCredentialActivity : DatabaseModeActivity() {
                         // remembered key file / hardware key must be restored
                         // before PIN unlock starts.
                         if (databaseFileLoadRequested && !state.loading) {
-                            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-                                if (!maybeAutoUnlockWithPin()) {
-                                    mainCredentialView.focusPasswordFieldAndOpenKeyboard()
-                                }
-                            } else {
+                            if (!maybeAutoUnlockWithPin()) {
                                 mainCredentialView.focusPasswordFieldAndOpenKeyboard()
                             }
                         }
@@ -353,32 +341,30 @@ class MainCredentialActivity : DatabaseModeActivity() {
                     }
                 }
                 launch {
-                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-                        mDeviceUnlockViewModel?.let { deviceUnlockViewModel ->
-                            deviceUnlockViewModel.uiState.collect { uiState ->
-                                // New value received
-                                uiState.credentialRequiredCipher?.let { cipher ->
-                                    deviceUnlockViewModel.encryptCredential(
-                                        credential = getCredentialForEncryption(),
-                                        cipher = cipher
-                                    )
-                                }
-                                uiState.cipherEncryptDatabase?.let { cipherEncryptDatabase ->
-                                    onCredentialEncrypted(cipherEncryptDatabase)
-                                    deviceUnlockViewModel.consumeCredentialEncrypted()
-                                }
-                                uiState.cipherDecryptDatabase?.let { cipherDecryptDatabase ->
-                                    onCredentialDecrypted(cipherDecryptDatabase)
-                                    deviceUnlockViewModel.consumeCredentialDecrypted()
-                                }
-                                uiState.exception?.let { error ->
-                                    Snackbar.make(
-                                        coordinatorLayout,
-                                        deviceUnlockError(error, this@MainCredentialActivity),
-                                        Snackbar.LENGTH_LONG
-                                    ).asError().show()
-                                    deviceUnlockViewModel.exceptionShown()
-                                }
+                    mDeviceUnlockViewModel?.let { deviceUnlockViewModel ->
+                        deviceUnlockViewModel.uiState.collect { uiState ->
+                            // New value received
+                            uiState.credentialRequiredCipher?.let { cipher ->
+                                deviceUnlockViewModel.encryptCredential(
+                                    credential = getCredentialForEncryption(),
+                                    cipher = cipher
+                                )
+                            }
+                            uiState.cipherEncryptDatabase?.let { cipherEncryptDatabase ->
+                                onCredentialEncrypted(cipherEncryptDatabase)
+                                deviceUnlockViewModel.consumeCredentialEncrypted()
+                            }
+                            uiState.cipherDecryptDatabase?.let { cipherDecryptDatabase ->
+                                onCredentialDecrypted(cipherDecryptDatabase)
+                                deviceUnlockViewModel.consumeCredentialDecrypted()
+                            }
+                            uiState.exception?.let { error ->
+                                Snackbar.make(
+                                    coordinatorLayout,
+                                    deviceUnlockError(error, this@MainCredentialActivity),
+                                    Snackbar.LENGTH_LONG
+                                ).asError().show()
+                                deviceUnlockViewModel.exceptionShown()
                             }
                         }
                     }
@@ -391,8 +377,7 @@ class MainCredentialActivity : DatabaseModeActivity() {
         super.onResume()
 
         // Init Biometric elements only if allowed
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M
-            && PreferencesUtil.isDeviceUnlockEnable(this)) {
+        if (PreferencesUtil.isDeviceUnlockEnable(this)) {
             deviceUnlockFragment = supportFragmentManager
                 .findFragmentByTag(UNLOCK_FRAGMENT_TAG) as? DeviceUnlockFragment?
             if (deviceUnlockFragment == null) {
@@ -423,9 +408,7 @@ class MainCredentialActivity : DatabaseModeActivity() {
             typeMode = mTypeMode
         )
 
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-            refreshPinUnlockButtonVisibility()
-        }
+        refreshPinUnlockButtonVisibility()
     }
 
     override fun onDatabaseRetrieved(database: ContextualDatabase) {
@@ -444,11 +427,9 @@ class MainCredentialActivity : DatabaseModeActivity() {
             ACTION_DATABASE_LOAD_TASK -> {
                 if (result.isSuccess) {
                     // A successful master-password unlock ends any PIN lockout
-                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-                        mMainCredentialViewModel.databaseFileUri?.let { logicalUri ->
-                            lifecycleScope.launch {
-                                PinPolicyManager.onMasterPasswordSuccess(applicationContext, logicalUri)
-                            }
+                    mMainCredentialViewModel.databaseFileUri?.let { logicalUri ->
+                        lifecycleScope.launch {
+                            PinPolicyManager.onMasterPasswordSuccess(applicationContext, logicalUri)
                         }
                     }
                     // Persist a private KDBX copy after the first successful
@@ -461,8 +442,7 @@ class MainCredentialActivity : DatabaseModeActivity() {
                             database.fileUri
                         )
                     }
-                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M
-                        && lastPasswordAttemptBytes != null) {
+                    if (lastPasswordAttemptBytes != null) {
                         // Delay entering the group/vault screen until the
                         // "enable PIN?" flow (if any) is fully resolved -
                         // otherwise this activity finishes/navigates away
@@ -473,8 +453,7 @@ class MainCredentialActivity : DatabaseModeActivity() {
                     }
                 } else {
                     // Wrong master password: count towards removal of the database copy
-                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M
-                        && result.exception is InvalidCredentialsDatabaseException) {
+                    if (result.exception is InvalidCredentialsDatabaseException) {
                         mMainCredentialViewModel.databaseFileUri?.let { logicalUri ->
                             lifecycleScope.launch {
                                 handleMasterPasswordFailure(logicalUri)
@@ -1045,9 +1024,7 @@ class MainCredentialActivity : DatabaseModeActivity() {
                             performedNextEducation(menu)
                         })
                 try {
-                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M
-                        && !userVerificationEducationPerformed
-                    ) {
+                    if (!userVerificationEducationPerformed) {
                         val biometricCanAuthenticate = DeviceUnlockManager.canAuthenticate(this)
                         if ((biometricCanAuthenticate == BiometricManager.BIOMETRIC_ERROR_NONE_ENROLLED
                                     || biometricCanAuthenticate == BiometricManager.BIOMETRIC_SUCCESS)
@@ -1139,9 +1116,7 @@ class MainCredentialActivity : DatabaseModeActivity() {
 
     override fun onDestroy() {
         super.onDestroy()
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-            mDeviceUnlockViewModel?.disconnect()
-        }
+        mDeviceUnlockViewModel?.disconnect()
         // Hygiene: don't leave a copy of the just-typed master password
         // sitting in memory longer than necessary if the activity is torn
         // down mid-flow (e.g. user backgrounds the app during the "enable

@@ -81,7 +81,6 @@ object PassphraseVault {
      */
     fun unwrap(stored: CharArray): CharArray? {
         if (!isWrapped(stored)) return stored.copyOf()
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) return null
         val prefix = if (startsWith(stored, PREFIX_V2)) PREFIX_V2 else PREFIX_V1
         val alias = if (prefix == PREFIX_V2) KEY_ALIAS_V2 else KEY_ALIAS_V1
         return try {

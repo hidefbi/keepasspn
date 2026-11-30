@@ -373,14 +373,11 @@ object EntrySelectionHelper {
                             searchInfo
                         )
                         TypeMode.AUTOFILL -> {
-                            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                                selectionAction.invoke(
-                                    isIntentSenderMode(specialMode, typeMode),
-                                    typeMode,
-                                    searchInfo
-                                )
-                            } else
-                                defaultAction.invoke()
+                            selectionAction.invoke(
+                                isIntentSenderMode(specialMode, typeMode),
+                                typeMode,
+                                searchInfo
+                            )
                         }
                         TypeMode.PASSWORD,
                         TypeMode.PASSKEY ->

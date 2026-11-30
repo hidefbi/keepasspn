@@ -61,17 +61,15 @@ abstract class NotificationServiceParam<T> : Service() {
 
         notificationManager = NotificationManagerCompat.from(this)
 
-        // Create notification channel for Oreo+
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            if (notificationManager?.getNotificationChannel(retrieveChannelId()) == null) {
-                val channel = NotificationChannel(retrieveChannelId(),
-                        retrieveChannelName(),
-                        NotificationManager.IMPORTANCE_DEFAULT).apply {
-                    enableVibration(false)
-                    setSound(null, null)
-                }
-                notificationManager?.createNotificationChannel(channel)
+        // Create notification channel
+        if (notificationManager?.getNotificationChannel(retrieveChannelId()) == null) {
+            val channel = NotificationChannel(retrieveChannelId(),
+                    retrieveChannelName(),
+                    NotificationManager.IMPORTANCE_DEFAULT).apply {
+                enableVibration(false)
+                setSound(null, null)
             }
+            notificationManager?.createNotificationChannel(channel)
         }
 
         // Get the color
@@ -188,11 +186,7 @@ abstract class NotificationServiceParam<T> : Service() {
             this,
             randomRequestCode(),
             intent,
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-                PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
-            } else {
-                PendingIntent.FLAG_UPDATE_CURRENT
-            }
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
         )
     }
 
@@ -203,11 +197,7 @@ abstract class NotificationServiceParam<T> : Service() {
             this,
             randomRequestCode(),
             intent,
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-                PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
-            } else {
-                PendingIntent.FLAG_UPDATE_CURRENT
-            }
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
         )
     }
 

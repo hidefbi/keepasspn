@@ -47,11 +47,7 @@ object TimeoutHelper {
         return PendingIntent.getBroadcast(context.applicationContext,
             REQUEST_ID,
             Intent(LOCK_ACTION).setPackage(context.packageName),
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-                PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_CANCEL_CURRENT
-            } else {
-                PendingIntent.FLAG_CANCEL_CURRENT
-            }
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_CANCEL_CURRENT
         )
     }
 

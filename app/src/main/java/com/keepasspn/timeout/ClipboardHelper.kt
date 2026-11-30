@@ -144,10 +144,8 @@ fun Context.copyToClipboard(
 ) {
     clipboardManager()?.setPrimaryClip(
         ClipData.newPlainText(DEFAULT_LABEL, value).apply {
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
-                description.extras = PersistableBundle().apply {
-                    putBoolean("android.content.extra.IS_SENSITIVE", sensitive)
-                }
+            description.extras = PersistableBundle().apply {
+                putBoolean("android.content.extra.IS_SENSITIVE", sensitive)
             }
         },
     )

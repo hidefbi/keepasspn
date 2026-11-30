@@ -23,7 +23,6 @@ package com.keepasspn.credentialprovider
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
-import android.os.Build
 import androidx.biometric.BiometricManager
 import androidx.biometric.BiometricManager.Authenticators.BIOMETRIC_WEAK
 import androidx.biometric.BiometricManager.Authenticators.DEVICE_CREDENTIAL
@@ -137,7 +136,6 @@ class UserVerificationHelper {
         }
 
         private suspend fun isPinSetSafely(context: Context, databaseUri: Uri): Boolean {
-            if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) return false
             return try {
                 PinCryptoHelper.isPinSet(context, databaseUri)
             } catch (e: Exception) {
@@ -154,7 +152,6 @@ class UserVerificationHelper {
             dataToVerify: UserVerificationData,
             databaseUri: Uri
         ) {
-            if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) return
             userVerificationViewModel.dataToVerify = dataToVerify
             PinVerificationDialog.show(
                 activity = this,

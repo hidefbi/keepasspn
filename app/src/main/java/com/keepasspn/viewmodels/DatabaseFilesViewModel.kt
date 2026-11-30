@@ -135,13 +135,11 @@ class DatabaseFilesViewModel(application: Application) : AndroidViewModel(applic
                     // a later reappearance of the same URI could silently
                     // resurrect the deleted vault.
                     CipherDatabaseAction.getInstance(context).deleteByDatabaseUri(databaseUri)
-                    if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.M) {
-                        viewModelScope.launch(Dispatchers.IO) {
-                            com.keepasspn.biometric.PinCryptoHelper.removePin(
-                                context,
-                                databaseUri,
-                            )
-                        }
+                    viewModelScope.launch(Dispatchers.IO) {
+                        com.keepasspn.biometric.PinCryptoHelper.removePin(
+                            context,
+                            databaseUri,
+                        )
                     }
                     LocalDatabaseBackupManager.deleteBackup(context, databaseUri)
                 }
