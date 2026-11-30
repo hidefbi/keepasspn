@@ -8,7 +8,7 @@ reviewing the code.
 
 | # | Finding | Fix | Where |
 |---|---------|-----|-------|
-| 1 | Passkey RP ID was trusted from any caller | Passkeys are offered only to *privileged* callers (verified browsers and allow-listed apps). Their origin is computed by the platform. For a browser the RP ID must match the page host or a parent of it, and public suffixes are refused (third review, H-2). Other apps get no passkeys (fail closed). The RP ID is also checked for DNS-name syntax before use. | `PasskeyProviderService.kt`, `PrivilegedAllowLists.kt` |
+| 1 | Passkey RP ID was trusted from any caller | Passkeys are offered only to *privileged* callers (verified browsers and allow-listed apps). Their origin is computed by the platform. For a browser the RP ID must match the page host or a parent of it, and public suffixes are refused (third review, H-2). An allow-listed app that reports no web origin (`android:apk-key-hash`) gets no passkeys, because its RP ID can't be checked (fail closed). The RP ID is also checked for DNS-name syntax before use. | `PasskeyProviderService.kt`, `PrivilegedAllowLists.kt` |
 | 2 | Autofill trusted any `webDomain` set by an app | A web domain (and web scheme) is used only when the window belongs to an installed browser on the privileged allow list. A non-browser window can no longer borrow another site's credentials. | `StructureParser.kt`, `AppUtil.trustedBrowserPackages` |
 | 3 | Exported VIEW activity accepted a password and auto-unlock flags | The `password` and `launchImmediately` extras are removed. No caller can pre-fill or unlock. | `MainCredentialActivity.kt` |
 | 4 | Clipboard "sensitive" flag depended on the field's protection flag | Every copy is marked sensitive by default (hidden in Android 13+ clipboard previews). | `ClipboardHelper.kt`, `EntryActivity.kt` |
@@ -28,6 +28,8 @@ which needs network access. Adding it would change the privacy model, so native 
 that call Credential Manager directly are refused.
 
 - Browsers on the privileged allow list keep working.
+- Allow-listed apps that report no web origin are refused too (audit N-1). On Android 13 and below a browser
+  that reports no origin loses passkeys. That is intended (fail closed). Android 14 and later report the web origin.
 - A browser missing from the allow list will not show passkeys. The custom privileged
   list (`PrivilegedAllowLists.saveCustomPrivilegedApps`) is the existing way to fix that.
 - If native-app passkeys must work, the trade-off is an opt-in network permission plus a
@@ -265,3 +267,58 @@ are the ones that fit this code.
 42. Start a long file encrypt, cancel it, then press Clear PGP cache. No file is left under pgp/.
 43. Tap the entry picker while another app's window covers it: the tap must not go through.
 44. PGP Verify tab: import the signer's public key by paste and by file. The fingerprint is shown and nothing is added before Use is tapped. Verify a signature from it: it passes. Leave the screen and come back: the key is gone. Tick Also save to the database on another import: the key is in the list after.
+
+## Second audit follow-up
+
+Items from the second audit that were changed or documented. N-11 and N-13 need no change.
+
+### Passkey origin (N-1)
+Only `https://` origins are checked. An allow-listed app without a web origin is refused, since
+its RP ID can't be verified. The check is `PasskeyOrigin.kt`, covered by `PasskeyOriginTest`.
+
+### Passphrase vault (N-3)
+Nothing is kept below Android 9. From Android 9 the value is wrapped with the unlock-only key (v2).
+A v1 value is wrapped again with v2 the next time the passphrase is used on Android 9 and later.
+
+### OpenPGP key protection (N-2)
+New secret keys use the iterated and salted S2K count the app has always used, which is not
+memory-hard. BouncyCastle 1.78.1 has no RFC 9580 Argon2 S2K, so the algorithm is unchanged.
+A long random passphrase is the real protection for a PGP key. The generate dialog shows a hint to use a long passphrase.
+
+### Signature types and signing subkeys (N-6)
+Only binary and canonical text document signatures are accepted. A signing subkey must carry the
+sign-data flag. The primary key is exempt, since keys made by the app sign with it.
+
+### Decompressed database size (N-5)
+A gzip-compressed database is refused past 256 MB of decompressed data (`LimitedInputStream`).
+
+### Session key (N-12)
+`LoadedKey` is no longer `Serializable`, so it can't be written out by accident.
+
+### PGP decrypt (N-4)
+Decrypt writes the plain data to a scratch file first, and copies it to the output only after the
+integrity check passed. The app passes its own staging file, so the output never holds unchecked data.
+The test `tamperedMessageIsRefused` checks that nothing is written.
+
+### PGP run queue (N-7)
+A run that is refused because another run or a key job is busy drops its passphrase and input file.
+
+### PGP file picker (N-9)
+If the picker is left open and the screen stays stopped, the PGP files are removed after one minute.
+Coming back before that cancels the timer.
+
+### Encryption subkeys without flags (N-10)
+Renew gives an encryption subkey with no key flags the encryption flags. Signing subkeys without
+flags are still skipped, since their purpose is unknown.
+
+### Search and OTP from other apps (N-8)
+A search or a one-time code sent by another app waits for a yes. The dialog names the sender, taken
+from the referrer when Android gives it, otherwise it says "another app".
+
+### Built-in browsers (N-14)
+A built-in browser trusts only its own fingerprints. A user entry for one of them is ignored, since
+the settings list never offers built-in browsers.
+
+### Tests (N-15)
+Added: expired key, two recipients, SHA-1 refused, oversized signature and key. Still missing:
+messages without an MDC, nested compression, revoked keys.

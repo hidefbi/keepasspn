@@ -1,4 +1,18 @@
 KeePassPN
+ * Fix: TOTP Summary icon was black in the top bar, and the folder now shows its path like the others
+ * Change: TOTP Summary icon is darker
+ * Security: passkeys are refused for allow-listed apps that report no web origin
+ * Security: the passphrase is kept only from Android 9, older copies are wrapped again when used
+ * Security: signatures that are not document signatures are refused, and a signing subkey needs the sign-data flag
+ * Security: a gzip database is refused past 256 MB of decompressed data
+ * Security: PGP decrypt writes the output only after the integrity check passed, inside the library
+ * Security: a search or one-time code sent by another app asks first and names the sender
+ * Security: a built-in browser keeps only its own fingerprints
+ * Change: the PGP generate dialog asks for a long passphrase
+ * Fix: a PGP run refused while busy no longer leaves the passphrase or the input file behind
+ * Change: PGP files are removed after a minute when the file picker stays open
+ * Change: an encryption subkey without key flags gets the encryption flags when the key is renewed
+ * Change: tests for expired keys, two recipients, SHA-1 signatures and the size limits
  * Change: the recycle bin stays at the very bottom of the list when the option is on
  * Fix: crash after dragging a row in the list
  * Change: PGP tab text is centred, the selected tab has no shadow, the copy and renew bar uses the surface colour from the design

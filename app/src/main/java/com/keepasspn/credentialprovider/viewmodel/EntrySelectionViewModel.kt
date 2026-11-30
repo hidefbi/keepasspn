@@ -32,11 +32,18 @@ import java.io.IOException
 class EntrySelectionViewModel(application: Application): CredentialLauncherViewModel(application) {
 
     private var searchShareForMagikeyboard: Boolean = false
+    // Who sent the text or the OTP, shown before a search from another app runs
+    private var externalSource: String? = null
+    private var pendingExternal: PendingExternal? = null
     private val mUiState = MutableStateFlow<UIState>(UIState.Loading)
     val uiState: StateFlow<UIState> = mUiState.asStateFlow()
 
     fun initialize() {
         searchShareForMagikeyboard = getApplication<Application>().isKeyboardActivatedInSettings()
+    }
+
+    fun setExternalSource(source: String?) {
+        externalSource = source
     }
 
     override fun launchActionIfNeeded(
@@ -74,7 +81,7 @@ class EntrySelectionViewModel(application: Application): CredentialLauncherViewM
                                 sharedWebDomain = extra.toUri().host
                         }
                     }
-                    launchSelection(database, sharedWebDomain, otpString)
+                    requestExternalSearch(database, sharedWebDomain, otpString)
                 }
                 Intent.ACTION_VIEW -> {
                     // Retrieve OTP
@@ -82,7 +89,7 @@ class EntrySelectionViewModel(application: Application): CredentialLauncherViewM
                         if (OtpEntryFields.isOTPUri(extra))
                             otpString = extra
                     }
-                    launchSelection(database, null, otpString)
+                    requestExternalSearch(database, null, otpString)
                 }
                 else -> {
                     if (database != null && database.loaded) {
@@ -209,6 +216,38 @@ class EntrySelectionViewModel(application: Application): CredentialLauncherViewM
         )
     }
 
+    /**
+     * A search or an OTP sent by another app waits for the user to say yes. Nothing is searched before that.
+     */
+    private fun requestExternalSearch(database: ContextualDatabase?, webDomain: String?, otpString: String?) {
+        if (webDomain == null && otpString == null) {
+            launchSelection(database, null, null)
+            return
+        }
+        pendingExternal = PendingExternal(database, webDomain, otpString)
+        mUiState.value = UIState.ConfirmExternalRequest(
+            isOtp = otpString != null,
+            query = webDomain ?: "",
+            source = externalSource
+        )
+    }
+
+    fun confirmExternalRequest() {
+        val pending = pendingExternal ?: return
+        pendingExternal = null
+        mUiState.value = UIState.Loading
+        viewModelScope.launch {
+            launchSelection(pending.database, pending.webDomain, pending.otpString)
+        }
+    }
+
+    fun declineExternalRequest() {
+        if (pendingExternal == null) return
+        pendingExternal = null
+        mUiState.value = UIState.Loading
+        cancelResult()
+    }
+
     private fun populateKeyboard(entryInfoList: List<EntryInfo>) {
         // Automatically populate keyboard
         mUiState.value = UIState.PopulateKeyboard(entryInfoList)
@@ -282,7 +321,18 @@ class EntrySelectionViewModel(application: Application): CredentialLauncherViewM
             val database: ContextualDatabase,
             val searchInfo: SearchInfo
         ): UIState()
+        data class ConfirmExternalRequest(
+            val isOtp: Boolean,
+            val query: String,
+            val source: String?
+        ): UIState()
     }
+
+    private class PendingExternal(
+        val database: ContextualDatabase?,
+        val webDomain: String?,
+        val otpString: String?
+    )
 
     companion object {
         private val TAG = EntrySelectionViewModel::class.java.name

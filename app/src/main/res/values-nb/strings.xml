@@ -922,4 +922,9 @@ For å bevare friheten vår, rette feil, legge til funksjoner og holde prosjekte
     <string name="pgp_verify_session_title">Nøkler bare for denne kontrollen</string>
     <string name="pgp_verify_session_empty">Ingen ekstra nøkler. Nøkler lagt til her fjernes når du forlater siden.</string>
     <string name="pgp_key_known">Denne nøkkelen finnes allerede</string>
+    <string name="pgp_s2k_hint">Bruk en lang passfrase. En nøkkel kopiert ut av databasen kan prøves frakoblet, så en kort er lett å gjette.</string>
+    <string name="external_request_title">Søke fra en annen app?</string>
+    <string name="external_search_message">%1$s vil søke etter %2$s i databasen din og vise de matchende oppføringene.</string>
+    <string name="external_otp_message">%1$s vil legge til en engangskode i databasen din.</string>
+    <string name="external_source_unknown">En annen app</string>
 </resources>

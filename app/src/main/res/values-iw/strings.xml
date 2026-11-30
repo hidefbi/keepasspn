@@ -909,4 +909,9 @@
     <string name="pgp_verify_session_title">מפתחות לבדיקה הזו בלבד</string>
     <string name="pgp_verify_session_empty">אין מפתחות נוספים. מפתחות שנוספו כאן נמחקים כשיוצאים מהדף.</string>
     <string name="pgp_key_known">המפתח הזה כבר קיים</string>
+    <string name="pgp_s2k_hint">השתמשו בביטוי סיסמה ארוך. מפתח שהועתק מחוץ למסד הנתונים אפשר לנסות בלי חיבור, ולכן קצר קל לניחוש.</string>
+    <string name="external_request_title">לחפש מאפליקציה אחרת?</string>
+    <string name="external_search_message">%1$s רוצה לחפש את %2$s במסד הנתונים שלך ולהציג את הרשומות המתאימות.</string>
+    <string name="external_otp_message">%1$s רוצה להוסיף קוד חד-פעמי למסד הנתונים שלך.</string>
+    <string name="external_source_unknown">אפליקציה אחרת</string>
 </resources>

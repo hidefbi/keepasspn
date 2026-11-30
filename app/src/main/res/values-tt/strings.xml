@@ -209,4 +209,9 @@
     <string name="pgp_verify_session_title">Бу тикшерү өчен генә ачкычлар</string>
     <string name="pgp_verify_session_empty">Өстәмә ачкычлар юк. Монда өстәлгән ачкычлар биттән чыкканда бетәләр.</string>
     <string name="pgp_key_known">Бу ачкыч инде бар</string>
+    <string name="pgp_s2k_hint">Озын парольдән файдаланыгыз. Мәгълүмат базасыннан күчерелгән ачкыч офлайнда тикшерелә ала, шуңа күрә кыска пароль җиңел чамаланыра.</string>
+    <string name="external_request_title">Башка кушымтадан эзләргә рөхсәт итәргәме?</string>
+    <string name="external_search_message">%1$s мәгълүмат базаңда %2$s эзләргә һәм туры килгән язуларны күрсәтергә тели.</string>
+    <string name="external_otp_message">%1$s мәгълүмат базаңа бер тапкыр кулланыла торган код өстәргә тели.</string>
+    <string name="external_source_unknown">Башка кушымта</string>
 </resources>

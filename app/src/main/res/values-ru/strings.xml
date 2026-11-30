@@ -938,4 +938,9 @@
     <string name="pgp_verify_session_title">Ключи только для этой проверки</string>
     <string name="pgp_verify_session_empty">Дополнительных ключей нет. Ключи, добавленные здесь, удаляются при выходе со страницы.</string>
     <string name="pgp_key_known">Этот ключ уже есть</string>
+    <string name="pgp_s2k_hint">Используйте длинную парольную фразу. Ключ, скопированный из базы, можно подбирать офлайн, поэтому короткую фразу легко угадать.</string>
+    <string name="external_request_title">Разрешить поиск из другого приложения?</string>
+    <string name="external_search_message">%1$s хочет искать в вашей базе %2$s и показать подходящие записи.</string>
+    <string name="external_otp_message">%1$s хочет добавить одноразовый код в вашу базу.</string>
+    <string name="external_source_unknown">Другое приложение</string>
 </resources>

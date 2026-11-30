@@ -604,4 +604,9 @@ Jotta säilyttäisimme vapautemme, korjaisimme virheitä, lisäisimme ominaisuuk
     <string name="pgp_verify_session_title">Avaimet vain tähän tarkistukseen</string>
     <string name="pgp_verify_session_empty">Ei ylimääräisiä avaimia. Täällä lisätyt avaimet poistuvat, kun poistut sivulta.</string>
     <string name="pgp_key_known">Tämä avain on jo mukana</string>
+    <string name="pgp_s2k_hint">Käytä pitkää salalausetta. Tietokannasta kopioitua avainta voi kokeilla offline-tilassa, joten lyhyen salalauseen arvaaminen on helppoa.</string>
+    <string name="external_request_title">Haetaanko toisesta sovelluksesta?</string>
+    <string name="external_search_message">%1$s haluaa hakea tietokannastasi %2$s ja näyttää osuvat merkinnät.</string>
+    <string name="external_otp_message">%1$s haluaa lisätä tietokantaasi kertakäyttökoodin.</string>
+    <string name="external_source_unknown">Toinen sovellus</string>
 </resources>

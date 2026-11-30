@@ -914,4 +914,9 @@
     <string name="pgp_verify_session_title">Ключове само за тази проверка</string>
     <string name="pgp_verify_session_empty">Няма допълнителни ключове. Ключовете, добавени тук, се изтриват при напускане на страницата.</string>
     <string name="pgp_key_known">Този ключ вече е наличен</string>
+    <string name="pgp_s2k_hint">Използвайте дълга парола. Ключ, копиран извън базата, може да се проверява офлайн, затова къса парола е лесна за налучкване.</string>
+    <string name="external_request_title">Търсене от друго приложение?</string>
+    <string name="external_search_message">%1$s иска да търси във вашата база за %2$s и да покаже съвпадащите записи.</string>
+    <string name="external_otp_message">%1$s иска да добави еднократен код във вашата база.</string>
+    <string name="external_source_unknown">Друго приложение</string>
 </resources>

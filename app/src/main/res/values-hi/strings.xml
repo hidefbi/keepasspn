@@ -323,4 +323,9 @@
     <string name="pgp_verify_session_title">केवल इस जाँच के लिए कुंजियाँ</string>
     <string name="pgp_verify_session_empty">कोई अतिरिक्त कुंजी नहीं। यहाँ जोड़ी गई कुंजियाँ पेज छोड़ने पर हट जाती हैं।</string>
     <string name="pgp_key_known">यह कुंजी पहले से मौजूद है</string>
+    <string name="pgp_s2k_hint">लंबा पासफ़्रेज़ इस्तेमाल करें। डेटाबेस से बाहर कॉपी की गई कुंजी ऑफ़लाइन आज़माई जा सकती है, इसलिए छोटा पासफ़्रेज़ आसानी से अनुमानित हो जाता है।</string>
+    <string name="external_request_title">किसी दूसरे ऐप से खोज करने दें?</string>
+    <string name="external_search_message">%1$s आपके डेटाबेस में %2$s खोजना और मिलती हुई एंट्री दिखाना चाहता है।</string>
+    <string name="external_otp_message">%1$s आपके डेटाबेस में एक बार का कोड जोड़ना चाहता है।</string>
+    <string name="external_source_unknown">कोई दूसरा ऐप</string>
 </resources>

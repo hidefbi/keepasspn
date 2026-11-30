@@ -203,4 +203,9 @@
     <string name="pgp_verify_session_title">Клучеви само за оваа проверка</string>
     <string name="pgp_verify_session_empty">Нема дополнителни клучеви. Клучевите додадени овде се бришат кога ќе ја напуштите страницата.</string>
     <string name="pgp_key_known">Овој клуч веќе постои</string>
+    <string name="pgp_s2k_hint">Користете долга лозинка. Клучот копиран надвор од базата може да се проба офлајн, па кратката лозинка лесно се погодува.</string>
+    <string name="external_request_title">Да се бара од друга апликација?</string>
+    <string name="external_search_message">%1$s сака да ја пребара вашата база за %2$s и да ги прикаже соодветните записи.</string>
+    <string name="external_otp_message">%1$s сака да додаде еднократен код во вашата база.</string>
+    <string name="external_source_unknown">Друга апликација</string>
 </resources>

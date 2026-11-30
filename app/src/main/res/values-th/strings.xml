@@ -879,4 +879,9 @@
     <string name="pgp_verify_session_title">กุญแจสำหรับการตรวจสอบนี้เท่านั้น</string>
     <string name="pgp_verify_session_empty">ไม่มีกุญแจเพิ่มเติม กุญแจที่เพิ่มที่นี่จะถูกลบเมื่อออกจากหน้านี้</string>
     <string name="pgp_key_known">มีกุญแจนี้อยู่แล้ว</string>
+    <string name="pgp_s2k_hint">ใช้วลีรหัสผ่านที่ยาว กุญแจที่คัดลอกออกจากฐานข้อมูลสามารถลองถอดรหัสแบบออฟไลน์ได้ จึงเดาวลีสั้นๆ ได้ง่าย</string>
+    <string name="external_request_title">ค้นหาจากแอปอื่นไหม</string>
+    <string name="external_search_message">%1$s ต้องการค้นหา %2$s ในฐานข้อมูลของคุณและแสดงรายการที่ตรงกัน</string>
+    <string name="external_otp_message">%1$s ต้องการเพิ่มรหัสครั้งเดียวลงในฐานข้อมูลของคุณ</string>
+    <string name="external_source_unknown">แอปอื่น</string>
 </resources>

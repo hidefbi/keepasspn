@@ -896,4 +896,9 @@ Meie vabaduse säilitamiseks, vigade parandamiseks, uute funktsioonide lisamisek
     <string name="pgp_verify_session_title">Võtmed ainult selle kontrolli jaoks</string>
     <string name="pgp_verify_session_empty">Lisavõtmeid pole. Siin lisatud võtmed kustuvad lehelt lahkumisel.</string>
     <string name="pgp_key_known">See võti on juba olemas</string>
+    <string name="pgp_s2k_hint">Kasuta pikka paroolifraasi. Andmebaasist kopeeritud võtit saab võrguühenduseta proovida, seega lühikest on kerge arvata.</string>
+    <string name="external_request_title">Kas lubada otsing teisest rakendusest?</string>
+    <string name="external_search_message">%1$s soovib otsida sinu andmebaasist %2$s ja kuvada vastavad kirjed.</string>
+    <string name="external_otp_message">%1$s soovib lisada sinu andmebaasi ühekordse koodi.</string>
+    <string name="external_source_unknown">Teine rakendus</string>
 </resources>

@@ -222,4 +222,9 @@ Erkinligimizni saqlash, xatolarni tuzatish, yangi imkoniyatlar qo\'shish va loyi
     <string name="pgp_verify_session_title">Faqat bu tekshiruv uchun kalitlar</string>
     <string name="pgp_verify_session_empty">Qo\'shimcha kalit yo\'q. Bu yerga qo\'shilgan kalitlar sahifadan chiqqanda o\'chadi.</string>
     <string name="pgp_key_known">Bu kalit allaqachon bor</string>
+    <string name="pgp_s2k_hint">Uzun parol ishlating. Ma\'lumotlar bazasidan nusxalangan kalitni oflaynda sinash mumkin, shuning uchun qisqa parolni topish oson.</string>
+    <string name="external_request_title">Boshqa ilovadan qidirishga ruxsat berilsinmi?</string>
+    <string name="external_search_message">%1$s ma\'lumotlar bazangizdan %2$s ni qidirib, mos yozuvlarni ko‘rsatmoqchi.</string>
+    <string name="external_otp_message">%1$s ma\'lumotlar bazangizga bir martalik kod qo‘shmoqchi.</string>
+    <string name="external_source_unknown">Boshqa ilova</string>
 </resources>

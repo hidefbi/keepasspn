@@ -928,4 +928,9 @@ Aby zachować naszą wolność, naprawiać błędy, dodawać funkcje i utrzymywa
     <string name="pgp_verify_session_title">Klucze tylko do tego sprawdzenia</string>
     <string name="pgp_verify_session_empty">Brak dodatkowych kluczy. Klucze dodane tutaj znikną po wyjściu z tej strony.</string>
     <string name="pgp_key_known">Ten klucz już jest</string>
+    <string name="pgp_s2k_hint">Użyj długiego hasła. Klucz skopiowany z bazy można sprawdzać offline, więc krótkie hasło łatwo odgadnąć.</string>
+    <string name="external_request_title">Wyszukiwać z innej aplikacji?</string>
+    <string name="external_search_message">%1$s chce przeszukać Twoją bazę pod kątem %2$s i pokazać pasujące wpisy.</string>
+    <string name="external_otp_message">%1$s chce dodać jednorazowy kod do Twojej bazy.</string>
+    <string name="external_source_unknown">Inna aplikacja</string>
 </resources>

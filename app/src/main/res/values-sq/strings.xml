@@ -866,4 +866,9 @@ Për të ruajtur lirinë tonë, për të rregulluar gabimet, për të shtuar fun
     <string name="pgp_verify_session_title">Çelësa vetëm për këtë kontroll</string>
     <string name="pgp_verify_session_empty">Nuk ka çelësa shtesë. Çelësat e shtuar këtu fshihen kur largohesh nga faqja.</string>
     <string name="pgp_key_known">Ky çelës ekziston tashmë</string>
+    <string name="pgp_s2k_hint">Përdorni një frazë kalimi të gjatë. Një çelës i kopjuar jashtë bazës mund të provohet offline, prandaj një e shkurtër merret lehtë me hamendje.</string>
+    <string name="external_request_title">Të kërkohet nga një aplikacion tjetër?</string>
+    <string name="external_search_message">%1$s dëshiron të kërkojë %2$s në bazën tuaj të të dhënave dhe të shfaqë hyrjet përkatëse.</string>
+    <string name="external_otp_message">%1$s dëshiron të shtojë një kod për një përdorim në bazën tuaj.</string>
+    <string name="external_source_unknown">Një aplikacion tjetër</string>
 </resources>

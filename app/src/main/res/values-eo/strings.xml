@@ -300,4 +300,9 @@ Por konservi nian liberecon, ripari erarojn, aldoni funkciojn kaj konservi la pr
     <string name="pgp_verify_session_title">Ŝlosiloj nur por ĉi tiu kontrolo</string>
     <string name="pgp_verify_session_empty">Neniu plia ŝlosilo. Ŝlosiloj aldonitaj ĉi tie forigiĝas kiam vi forlasas la paĝon.</string>
     <string name="pgp_key_known">Ĉi tiu ŝlosilo jam estas</string>
+    <string name="pgp_s2k_hint">Uzu longan pasfrazon. Ŝlosilo kopiita el la datumbazo povas esti provata senkonekte, do mallonga facile divenebla.</string>
+    <string name="external_request_title">Serĉi el alia aplikaĵo?</string>
+    <string name="external_search_message">%1$s volas serĉi en via datumbazo %2$s kaj montri la kongruajn erojn.</string>
+    <string name="external_otp_message">%1$s volas aldoni unufojan kodon al via datumbazo.</string>
+    <string name="external_source_unknown">Alia aplikaĵo</string>
 </resources>

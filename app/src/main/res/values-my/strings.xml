@@ -206,4 +206,9 @@
     <string name="pgp_verify_session_title">ဤစစ်ဆေးမှုအတွက်သာ ကီးများ</string>
     <string name="pgp_verify_session_empty">အပို ကီးမရှိပါ။ ဤနေရာတွင် ထည့်ထားသော ကီးများကို စာမျက်နှာမှ ထွက်သည်နှင့် ဖျက်ပါမည်။</string>
     <string name="pgp_key_known">ဤကီး ရှိပြီးသားပါ</string>
+    <string name="pgp_s2k_hint">ရှည်လျားသော စကားဝှက်ကို သုံးပါ။ ဒေတာဘေ့စ်မှ ကူးထားသော ကီးကို အော့ဖ်လိုင်းတွင် စမ်းသပ်နိုင်သဖြင့် တိုတောင်းသော စကားဝှက်ကို လွယ်လွယ်ခန့်မှန်းနိုင်ပါသည်။</string>
+    <string name="external_request_title">အခြားအက်ပ်မှ ရှာဖွေမလား။</string>
+    <string name="external_search_message">%1$s က သင့်ဒေတာဘေ့စ်တွင် %2$s ကို ရှာဖွေပြီး ကိုက်ညီသော အချက်အလက်များကို ပြလိုသည်။</string>
+    <string name="external_otp_message">%1$s က သင့်ဒေတာဘေ့စ်သို့ တစ်ကြိမ်သုံး ကုဒ် ထည့်လိုသည်။</string>
+    <string name="external_source_unknown">အခြားအက်ပ်</string>
 </resources>

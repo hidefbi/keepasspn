@@ -929,4 +929,9 @@ Uygulama kullanıcı verilerini toplamaz, hiçbir sunucuya bağlanmaz, yalnızca
     <string name="pgp_verify_session_title">Yalnızca bu kontrol için anahtarlar</string>
     <string name="pgp_verify_session_empty">Ek anahtar yok. Burada eklenen anahtarlar sayfadan çıkınca silinir.</string>
     <string name="pgp_key_known">Bu anahtar zaten var</string>
+    <string name="pgp_s2k_hint">Uzun bir parola kullanın. Veritabanından kopyalanan bir anahtar çevrimdışı denenebilir, bu yüzden kısa parolalar kolay tahmin edilir.</string>
+    <string name="external_request_title">Başka bir uygulamadan arama yapılsın mı?</string>
+    <string name="external_search_message">%1$s veritabanınızda %2$s aramak ve eşleşen kayıtları göstermek istiyor.</string>
+    <string name="external_otp_message">%1$s veritabanınıza tek kullanımlık bir kod eklemek istiyor.</string>
+    <string name="external_source_unknown">Başka bir uygulama</string>
 </resources>

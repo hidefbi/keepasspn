@@ -833,4 +833,9 @@ Gure askatasuna mantentzeko, akatsak konpontzeko, funtzio berriak gehitzeko eta 
     <string name="pgp_verify_session_title">Gakoak egiaztapen honetarako bakarrik</string>
     <string name="pgp_verify_session_empty">Ez dago gako gehigarririk. Hemen gehitutako gakoak orritik irtetean ezabatzen dira.</string>
     <string name="pgp_key_known">Gako hau dagoeneko badago</string>
+    <string name="pgp_s2k_hint">Erabili pasahitz luzea. Datu-basetik kopiatutako gakoa lineaz kanpo probatu daiteke, beraz laburra erraz asma daiteke.</string>
+    <string name="external_request_title">Beste aplikazio batetik bilatu?</string>
+    <string name="external_search_message">%1$s zure datu-basean %2$s bilatu eta bat datozen sarrerak erakutsi nahi ditu.</string>
+    <string name="external_otp_message">%1$s behin-behineko kode bat gehitu nahi du zure datu-basean.</string>
+    <string name="external_source_unknown">Beste aplikazio bat</string>
 </resources>

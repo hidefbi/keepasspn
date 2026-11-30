@@ -1,6 +1,5 @@
 package com.keepasspn.database.element.binary
 
-import java.io.Serializable
 import javax.crypto.KeyGenerator
 import javax.crypto.SecretKey
 
@@ -10,7 +9,7 @@ import javax.crypto.SecretKey
  * AES-256 in GCM mode (authenticated encryption). A fresh random nonce is generated for
  * every file and stored in that file's header, so a key is never reused with the same nonce.
  */
-class LoadedKey(val key: SecretKey) : Serializable {
+class LoadedKey(val key: SecretKey) {
     companion object {
         const val BINARY_CIPHER = "AES/GCM/NoPadding"
         const val GCM_IV_LENGTH = 12

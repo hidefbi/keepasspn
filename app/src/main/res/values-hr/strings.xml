@@ -854,4 +854,9 @@ Kako bismo očuvali slobodu, ispravljali greške, dodavali značajke i održaval
     <string name="pgp_verify_session_title">Ključevi samo za ovu provjeru</string>
     <string name="pgp_verify_session_empty">Nema dodatnih ključeva. Ključevi dodani ovdje brišu se kad napustite stranicu.</string>
     <string name="pgp_key_known">Ovaj ključ već postoji</string>
+    <string name="pgp_s2k_hint">Koristite dugu lozinku. Ključ kopiran iz baze može se isprobavati izvan mreže, pa se kratka lozinka lako pogađa.</string>
+    <string name="external_request_title">Pretražiti iz druge aplikacije?</string>
+    <string name="external_search_message">%1$s želi pretražiti vašu bazu za %2$s i prikazati odgovarajuće unose.</string>
+    <string name="external_otp_message">%1$s želi dodati jednokratni kod u vašu bazu.</string>
+    <string name="external_source_unknown">Druga aplikacija</string>
 </resources>

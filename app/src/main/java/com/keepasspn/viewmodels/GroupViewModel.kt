@@ -159,7 +159,15 @@ class GroupViewModel(application: Application): AndroidViewModel(application) {
                         mMainGroupState = GroupState(group.nodeId, showFromPosition, showFromOffset)
                         // Breadcrumbs
                         val breadcrumbs = if (summaryNode != null) {
-                            listOf(summaryNode)
+                            // Root first, so the top bar works like any other folder
+                            val rootPath = mDatabase?.rootGroup?.nodeId?.let { rootId ->
+                                mDatabase?.getBreadcrumbsFrom(
+                                    groupId = rootId,
+                                    recursiveNumberOfEntries = mRecursiveNumberEntries,
+                                    nodeFilter = mNodeFilter
+                                )
+                            }.orEmpty()
+                            rootPath + summaryNode
                         } else {
                             mDatabase?.getBreadcrumbsFrom(
                                 groupId = group.nodeId,

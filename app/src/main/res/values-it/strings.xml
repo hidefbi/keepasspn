@@ -941,4 +941,9 @@ Per mantenere la nostra libertà, correggere i bug, aggiungere funzionalità e m
     <string name="pgp_verify_session_title">Chiavi solo per questa verifica</string>
     <string name="pgp_verify_session_empty">Nessuna chiave extra. Le chiavi aggiunte qui vengono eliminate quando lasci la pagina.</string>
     <string name="pgp_key_known">Questa chiave è già presente</string>
+    <string name="pgp_s2k_hint">Usa una password lunga. Una chiave copiata fuori dal database si può provare offline, quindi una corta è facile da indovinare.</string>
+    <string name="external_request_title">Cercare da un’altra app?</string>
+    <string name="external_search_message">%1$s vuole cercare %2$s nel tuo database e mostrare le voci corrispondenti.</string>
+    <string name="external_otp_message">%1$s vuole aggiungere un codice monouso al tuo database.</string>
+    <string name="external_source_unknown">Un’altra app</string>
 </resources>

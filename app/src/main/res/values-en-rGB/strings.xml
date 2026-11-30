@@ -493,4 +493,9 @@ To keep our freedom, fix bugs, add features and keep the project active, we welc
     <string name="pgp_verify_session_title">Keys for this check only</string>
     <string name="pgp_verify_session_empty">No extra keys. Keys added here are dropped when you leave the page.</string>
     <string name="pgp_key_known">This key is already here</string>
+    <string name="pgp_s2k_hint">Use a long passphrase. A key copied out of the database can be tried offline, so a short one is easy to guess.</string>
+    <string name="external_request_title">Search from another app?</string>
+    <string name="external_search_message">%1$s wants to search your database for %2$s and show the matching entries.</string>
+    <string name="external_otp_message">%1$s wants to add a one-time code to your database.</string>
+    <string name="external_source_unknown">Another app</string>
 </resources>

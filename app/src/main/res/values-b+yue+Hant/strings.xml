@@ -302,4 +302,9 @@
     <string name="pgp_verify_session_title">只用於今次驗證嘅金鑰</string>
     <string name="pgp_verify_session_empty">冇額外金鑰。呢度加入嘅金鑰離開頁面時會清除。</string>
     <string name="pgp_key_known">呢個金鑰已經有㗎</string>
+    <string name="pgp_s2k_hint">用長啲嘅密碼。由資料庫複製出嚟嘅金匙可以離線試，所以短密碼容易被估到。</string>
+    <string name="external_request_title">容許其他應用程式搜尋？</string>
+    <string name="external_search_message">%1$s想喺你嘅資料庫搜尋%2$s，並顯示符合嘅項目。</string>
+    <string name="external_otp_message">%1$s想將一個一次性驗證碼加入你嘅資料庫。</string>
+    <string name="external_source_unknown">其他應用程式</string>
 </resources>

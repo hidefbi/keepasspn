@@ -877,4 +877,9 @@ Siekdami išsaugoti laisvę, taisyti klaidas, pridėti funkcijų ir palaikyti pr
     <string name="pgp_verify_session_title">Raktai tik šiam patikrinimui</string>
     <string name="pgp_verify_session_empty">Papildomų raktų nėra. Čia pridėti raktai pašalinami išėjus iš puslapio.</string>
     <string name="pgp_key_known">Šis raktas jau yra</string>
+    <string name="pgp_s2k_hint">Naudokite ilgą slaptafrazę. Iš duomenų bazės nukopijuotą raktą galima bandyti be interneto, todėl trumpą lengva atspėti.</string>
+    <string name="external_request_title">Ieškoti iš kitos programos?</string>
+    <string name="external_search_message">%1$s nori ieškoti jūsų duomenų bazėje %2$s ir rodyti atitinkamus įrašus.</string>
+    <string name="external_otp_message">%1$s nori pridėti vienkartinį kodą prie jūsų duomenų bazės.</string>
+    <string name="external_source_unknown">Kita programa</string>
 </resources>

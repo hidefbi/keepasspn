@@ -879,4 +879,9 @@
     <string name="pgp_verify_session_title">Ключы толькі для гэтай праверкі</string>
     <string name="pgp_verify_session_empty">Дадатковых ключоў няма. Ключы, дададзеныя тут, выдаляюцца пры выхадзе са старонкі.</string>
     <string name="pgp_key_known">Гэты ключ ужо ёсць</string>
+    <string name="pgp_s2k_hint">Выкарыстоўвайце доўгі пароль. Ключ, скапіяваны з базы, можна падбіраць афлайн, таму кароткі пароль лёгка адгадаць.</string>
+    <string name="external_request_title">Шукаць з іншай праграмы?</string>
+    <string name="external_search_message">%1$s хоча шукаць у вашай базе «%2$s» і паказаць адпаведныя запісы.</string>
+    <string name="external_otp_message">%1$s хоча дадаць аднаразовы код у вашу базу.</string>
+    <string name="external_source_unknown">Іншая праграма</string>
 </resources>

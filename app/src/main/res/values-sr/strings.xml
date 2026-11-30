@@ -557,4 +557,9 @@
     <string name="pgp_verify_session_title">Кључеви само за ову проверу</string>
     <string name="pgp_verify_session_empty">Нема додатних кључева. Кључеви додати овде бришу се кад напустите страницу.</string>
     <string name="pgp_key_known">Овај кључ већ постоји</string>
+    <string name="pgp_s2k_hint">Користите дугу лозинку. Кључ копиран изван базе може се испробавати ван мреже, па се кратка лозинка лако погађа.</string>
+    <string name="external_request_title">Претражити из друге апликације?</string>
+    <string name="external_search_message">%1$s жели да претражи вашу базу за %2$s и прикаже одговарајуће ставке.</string>
+    <string name="external_otp_message">%1$s жели да дода једнократни код у вашу базу.</string>
+    <string name="external_source_unknown">Друга апликација</string>
 </resources>

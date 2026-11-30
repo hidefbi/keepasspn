@@ -908,4 +908,9 @@ För att bevara vår frihet, rätta buggar, lägga till funktioner och hålla pr
     <string name="pgp_verify_session_title">Nycklar bara för den här kontrollen</string>
     <string name="pgp_verify_session_empty">Inga extra nycklar. Nycklar som läggs till här tas bort när du lämnar sidan.</string>
     <string name="pgp_key_known">Den här nyckeln finns redan</string>
+    <string name="pgp_s2k_hint">Använd en lång lösenfras. En nyckel som kopierats ut ur databasen kan testas offline, så en kort är lätt att gissa.</string>
+    <string name="external_request_title">Söka från en annan app?</string>
+    <string name="external_search_message">%1$s vill söka efter %2$s i din databas och visa matchande poster.</string>
+    <string name="external_otp_message">%1$s vill lägga till en engångskod i din databas.</string>
+    <string name="external_source_unknown">En annan app</string>
 </resources>

@@ -457,4 +457,9 @@ Lai saglabātu mūsu brīvību, labotu kļūdas, pievienotu funkcijas un uzturē
     <string name="pgp_verify_session_title">Atslēgas tikai šai pārbaudei</string>
     <string name="pgp_verify_session_empty">Papildu atslēgu nav. Šeit pievienotās atslēgas tiek dzēstas, kad lapa tiek pamesta.</string>
     <string name="pgp_key_known">Šī atslēga jau ir</string>
+    <string name="pgp_s2k_hint">Izmantojiet garu paroli. Atslēgu, kas nokopēta ārpus datubāzes, var pārbaudīt bezsaistē, tāpēc īsu paroli ir viegli uzminēt.</string>
+    <string name="external_request_title">Meklēt no citas lietotnes?</string>
+    <string name="external_search_message">%1$s vēlas meklēt jūsu datubāzē %2$s un parādīt atbilstošos ierakstus.</string>
+    <string name="external_otp_message">%1$s vēlas pievienot vienreizējo kodu jūsu datubāzei.</string>
+    <string name="external_source_unknown">Cita lietotne</string>
 </resources>

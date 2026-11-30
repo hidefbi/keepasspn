@@ -198,4 +198,9 @@
     <string name="pgp_verify_session_title">ఈ తనిఖీకి మాత్రమే కీలు</string>
     <string name="pgp_verify_session_empty">అదనపు కీలు లేవు. ఇక్కడ జోడించిన కీలు పేజీ నుంచి బయటకు వెళ్లినప్పుడు తొలగిపోతాయి.</string>
     <string name="pgp_key_known">ఈ కీ ఇప్పటికే ఉంది</string>
+    <string name="pgp_s2k_hint">పొడవైన పాస్‌ఫ్రేజ్ వాడండి. డేటాబేస్ నుంచి కాపీ చేసిన కీని ఆఫ్‌లైన్‌లో పరీక్షించవచ్చు, కాబట్టి చిన్నదాన్ని సులువుగా ఊహించవచ్చు.</string>
+    <string name="external_request_title">వేరే యాప్ నుంచి వెతకనివ్వాలా?</string>
+    <string name="external_search_message">%1$s మీ డేటాబేస్‌లో %2$s కోసం వెతికి సరిపోలే ఎంట్రీలను చూపాలనుకుంటోంది.</string>
+    <string name="external_otp_message">%1$s మీ డేటాబేస్‌కు ఒకసారి వాడే కోడ్‌ను జోడించాలనుకుంటోంది.</string>
+    <string name="external_source_unknown">వేరే యాప్</string>
 </resources>

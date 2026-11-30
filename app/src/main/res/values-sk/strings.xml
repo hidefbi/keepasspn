@@ -930,4 +930,9 @@ Aby sme zachovali slobodu, opravovali chyby, pridávali funkcie a udržali proje
     <string name="pgp_verify_session_title">Kľúče len na túto kontrolu</string>
     <string name="pgp_verify_session_empty">Žiadne ďalšie kľúče. Kľúče pridané tu sa po opustení stránky zahodia.</string>
     <string name="pgp_key_known">Tento kľúč tu už je</string>
+    <string name="pgp_s2k_hint">Použite dlhé heslo. Kľúč skopírovaný z databázy sa dá skúšať offline, takže krátke heslo sa ľahko uhádne.</string>
+    <string name="external_request_title">Hľadať z inej aplikácie?</string>
+    <string name="external_search_message">%1$s chce v databáze hľadať %2$s a zobraziť zodpovedajúce položky.</string>
+    <string name="external_otp_message">%1$s chce do databázy pridať jednorazový kód.</string>
+    <string name="external_source_unknown">Iná aplikácia</string>
 </resources>

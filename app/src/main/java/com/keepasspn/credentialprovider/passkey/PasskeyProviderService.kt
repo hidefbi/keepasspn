@@ -72,7 +72,6 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.io.IOException
-import java.net.URI
 import java.time.Instant
 
 @RequiresApi(Build.VERSION_CODES.UPSIDE_DOWN_CAKE)
@@ -445,7 +444,7 @@ class PasskeyProviderService : CredentialProviderService() {
     /**
      * The relying party id must not be a public suffix (co.uk, github.io...). For a browser it must also be
      * the host of its verified web origin, or a parent domain of that host, so a page can't use another
-     * site's id. Allow-listed apps have no web origin here, so only the public suffix rule applies to them.
+     * site's id. An allow-listed app has no web origin the platform can check, so it is refused (fail closed).
      */
     private suspend fun isRelyingPartyAllowed(rpId: String, callingAppInfo: CallingAppInfo?): Boolean {
         val appInfo = callingAppInfo ?: return false
@@ -456,13 +455,7 @@ class PasskeyProviderService : CredentialProviderService() {
                 }
                 val origin = PrivilegedAllowLists.getOriginFromPrivilegedAllowLists(appInfo, applicationContext)
                     ?: return@withContext false
-                if (!origin.startsWith("https://", ignoreCase = true)) {
-                    // Not a web origin, an allow-listed app
-                    return@withContext true
-                }
-                val pageHost = URI(origin).host?.lowercase() ?: return@withContext false
-                val rp = rpId.lowercase()
-                pageHost == rp || pageHost.endsWith(".$rp")
+                PasskeyOrigin.matches(origin, rpId)
             } catch (_: Exception) {
                 false
             }

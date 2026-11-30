@@ -809,4 +809,9 @@ Azadlığımızı qorumaq, səhvləri düzəltmək, yeni funksiyalar əlavə etm
     <string name="pgp_verify_session_title">Yalnız bu yoxlama üçün açarlar</string>
     <string name="pgp_verify_session_empty">Əlavə açar yoxdur. Burada əlavə edilən açarlar səhifədən çıxanda silinir.</string>
     <string name="pgp_key_known">Bu açar artıq mövcuddur</string>
+    <string name="pgp_s2k_hint">Uzun parol istifadə edin. Verilənlər bazasından köçürülən açar oflayn yoxlana bilər, qısa parolu tapmaq asandır.</string>
+    <string name="external_request_title">Başqa tətbiqdən axtarış edilsin?</string>
+    <string name="external_search_message">%1$s verilənlər bazanızda %2$s üçün axtarış etmək və uyğun qeydləri göstərmək istəyir.</string>
+    <string name="external_otp_message">%1$s verilənlər bazanıza birdəfəlik kod əlavə etmək istəyir.</string>
+    <string name="external_source_unknown">Başqa tətbiq</string>
 </resources>

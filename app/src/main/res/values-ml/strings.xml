@@ -520,4 +520,9 @@
     <string name="pgp_verify_session_title">ഈ പരിശോധനയ്ക്ക് മാത്രമുള്ള കീകൾ</string>
     <string name="pgp_verify_session_empty">അധിക കീകളില്ല. ഇവിടെ ചേർക്കുന്ന കീകൾ പേജ് വിടുമ്പോൾ നീക്കം ചെയ്യും.</string>
     <string name="pgp_key_known">ഈ കീ ഇതിനകം ഉണ്ട്</string>
+    <string name="pgp_s2k_hint">നീളമുള്ള പാസ്‌ഫ്രേസ് ഉപയോഗിക്കുക. ഡാറ്റാബേസിൽ നിന്ന് പകർത്തിയ കീ ഓഫ്‌ലൈനായി പരീക്ഷിക്കാം, അതിനാൽ ചെറിയത് എളുപ്പത്തിൽ ഊഹിക്കാം.</string>
+    <string name="external_request_title">മറ്റൊരു ആപ്പിൽ നിന്ന് തിരയണോ?</string>
+    <string name="external_search_message">%1$s നിങ്ങളുടെ ഡാറ്റാബേസിൽ %2$s തിരയാനും പൊരുത്തപ്പെടുന്ന എൻട്രികൾ കാണിക്കാനും ആഗ്രഹിക്കുന്നു.</string>
+    <string name="external_otp_message">%1$s നിങ്ങളുടെ ഡാറ്റാബേസിൽ ഒറ്റത്തവണ കോഡ് ചേർക്കാൻ ആഗ്രഹിക്കുന്നു.</string>
+    <string name="external_source_unknown">മറ്റൊരു ആപ്പ്</string>
 </resources>

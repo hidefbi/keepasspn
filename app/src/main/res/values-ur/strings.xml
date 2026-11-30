@@ -173,4 +173,9 @@
     <string name="pgp_verify_session_title">صرف اس تصدیق کے لیے کلیدیں</string>
     <string name="pgp_verify_session_empty">کوئی اضافی کلید نہیں۔ یہاں شامل کی گئی کلیدیں صفحہ چھوڑنے پر حذف ہو جائیں گی۔</string>
     <string name="pgp_key_known">یہ کلید پہلے سے موجود ہے</string>
+    <string name="pgp_s2k_hint">لمبا پاس فریز استعمال کریں۔ ڈیٹابیس سے کاپی کی گئی کلید آف لائن آزمائی جا سکتی ہے، اس لیے چھوٹا پاس فریز آسانی سے اندازہ ہو جاتا ہے۔</string>
+    <string name="external_request_title">کسی دوسری ایپ سے تلاش کریں؟</string>
+    <string name="external_search_message">%1$s آپ کے ڈیٹابیس میں %2$s تلاش کرنا اور ملتی جلتی اندراجات دکھانا چاہتی ہے۔</string>
+    <string name="external_otp_message">%1$s آپ کے ڈیٹابیس میں ایک بار استعمال ہونے والا کوڈ شامل کرنا چاہتی ہے۔</string>
+    <string name="external_source_unknown">ایک اور ایپ</string>
 </resources>

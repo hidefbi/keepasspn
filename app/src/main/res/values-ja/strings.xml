@@ -929,4 +929,9 @@
     <string name="pgp_verify_session_title">今回の検証専用の鍵</string>
     <string name="pgp_verify_session_empty">追加の鍵はありません。ここで追加した鍵はページを離れると消えます。</string>
     <string name="pgp_key_known">この鍵は既にあります</string>
+    <string name="pgp_s2k_hint">長いパスフレーズを使ってください。データベースからコピーした鍵はオフラインで試せるため、短いパスフレーズは推測されやすくなります。</string>
+    <string name="external_request_title">他のアプリからの検索を許可しますか?</string>
+    <string name="external_search_message">%1$s がデータベースで %2$s を検索し、一致した項目を表示しようとしています。</string>
+    <string name="external_otp_message">%1$s がワンタイムコードをデータベースに追加しようとしています。</string>
+    <string name="external_source_unknown">別のアプリ</string>
 </resources>

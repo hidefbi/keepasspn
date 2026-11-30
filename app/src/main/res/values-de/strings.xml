@@ -936,4 +936,9 @@ Um unsere Freiheit zu bewahren, Fehler zu beheben, neue Funktionen hinzuzufügen
     <string name="pgp_verify_session_title">Schlüssel nur für diese Prüfung</string>
     <string name="pgp_verify_session_empty">Keine zusätzlichen Schlüssel. Hier hinzugefügte Schlüssel werden beim Verlassen der Seite entfernt.</string>
     <string name="pgp_key_known">Dieser Schlüssel ist bereits vorhanden</string>
+    <string name="pgp_s2k_hint">Verwende eine lange Passphrase. Ein aus der Datenbank kopierter Schlüssel kann offline geprüft werden, eine kurze ist also leicht zu erraten.</string>
+    <string name="external_request_title">Suche aus einer anderen App zulassen?</string>
+    <string name="external_search_message">%1$s möchte in deiner Datenbank nach %2$s suchen und passende Einträge anzeigen.</string>
+    <string name="external_otp_message">%1$s möchte einen Einmalcode zu deiner Datenbank hinzufügen.</string>
+    <string name="external_source_unknown">Eine andere App</string>
 </resources>

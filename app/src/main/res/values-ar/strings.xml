@@ -912,4 +912,9 @@
     <string name="pgp_verify_session_title">مفاتيح لهذا التحقق فقط</string>
     <string name="pgp_verify_session_empty">لا توجد مفاتيح إضافية. المفاتيح المضافة هنا تُحذف عند مغادرة الصفحة.</string>
     <string name="pgp_key_known">هذا المفتاح موجود بالفعل</string>
+    <string name="pgp_s2k_hint">استخدم عبارة مرور طويلة. يمكن تجربة المفتاح المنسوخ من قاعدة البيانات دون اتصال، لذلك تسهل تخمين العبارة القصيرة.</string>
+    <string name="external_request_title">هل تسمح بالبحث من تطبيق آخر؟</string>
+    <string name="external_search_message">يريد %1$s البحث في قاعدة بياناتك عن %2$s وعرض الإدخالات المطابقة.</string>
+    <string name="external_otp_message">يريد %1$s إضافة رمز لمرة واحدة إلى قاعدة بياناتك.</string>
+    <string name="external_source_unknown">تطبيق آخر</string>
 </resources>

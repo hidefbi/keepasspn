@@ -200,7 +200,7 @@ class DatabaseInputKDBX(database: DatabaseKDBX)
             }
 
             val inputStreamXml: InputStream = when (mDatabase.compressionAlgorithm) {
-                CompressionAlgorithm.GZIP -> GZIPInputStream(plainInputStream)
+                CompressionAlgorithm.GZIP -> LimitedInputStream(GZIPInputStream(plainInputStream), MAX_DECOMPRESSED_BYTES)
                 else -> plainInputStream
             }
 

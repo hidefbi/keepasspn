@@ -866,4 +866,9 @@ Per mantenir la nostra llibertat, corregir errors, afegir funcions i mantenir el
     <string name="pgp_verify_session_title">Claus només per a aquesta comprovació</string>
     <string name="pgp_verify_session_empty">No hi ha claus extra. Les claus afegides aquí s\'esborren en sortir de la pàgina.</string>
     <string name="pgp_key_known">Aquesta clau ja hi és</string>
+    <string name="pgp_s2k_hint">Feu servir una contrasenya llarga. Una clau copiada fora de la base es pot provar sense connexió, així que una de curta és fàcil d’endevinar.</string>
+    <string name="external_request_title">Cercar des d’una altra aplicació?</string>
+    <string name="external_search_message">%1$s vol cercar a la vostra base de dades %2$s i mostrar les entrades coincidents.</string>
+    <string name="external_otp_message">%1$s vol afegir un codi d’un sol ús a la vostra base de dades.</string>
+    <string name="external_source_unknown">Una altra aplicació</string>
 </resources>

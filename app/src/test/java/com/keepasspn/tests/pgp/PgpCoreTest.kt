@@ -28,10 +28,20 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.io.ByteArrayInputStream
 import java.io.ByteArrayOutputStream
+import java.io.File
+import java.io.InputStream
+import java.io.OutputStream
+import java.util.Date
 
 class PgpCoreTest {
 
     private val passphrase = "pass phrase"
+
+    private fun scratch(): File = File.createTempFile("pgp-test", ".tmp")
+
+    private fun decrypt(secret: String, pass: CharArray, input: InputStream, sink: OutputStream) {
+        PgpCore.decrypt(secret, pass, input, scratch(), sink)
+    }
 
     private fun newKey(): PgpCore.GeneratedKey {
         return PgpCore.generate("Tester <tester@example.com>", passphrase.toCharArray(), PgpCore.KeyType.CURVE25519)
@@ -61,7 +71,7 @@ class PgpCoreTest {
         val key = newKey()
         val encrypted = encryptText(key.publicArmored, "hello there")
         val out = ByteArrayOutputStream()
-        PgpCore.decrypt(key.secretArmored, passphrase.toCharArray(), ByteArrayInputStream(encrypted), out)
+        decrypt(key.secretArmored, passphrase.toCharArray(), ByteArrayInputStream(encrypted), out)
         assertEquals("hello there", out.toString(Charsets.UTF_8.name()))
     }
 
@@ -70,7 +80,7 @@ class PgpCoreTest {
         val key = newKey()
         val encrypted = encryptText(key.publicArmored, "secret")
         val reason = reasonOf {
-            PgpCore.decrypt(
+            decrypt(
                 key.secretArmored, "wrong".toCharArray(),
                 ByteArrayInputStream(encrypted), ByteArrayOutputStream()
             )
@@ -91,10 +101,13 @@ class PgpCoreTest {
         val replacement = if (line[pos] == 'A') 'B' else 'A'
         lines[bodyIndex] = line.substring(0, pos) + replacement + line.substring(pos + 1)
         val tampered = lines.joinToString("\n").toByteArray(Charsets.UTF_8)
+        val out = ByteArrayOutputStream()
         val reason = reasonOf {
-            PgpCore.decrypt(key.secretArmored, passphrase.toCharArray(), ByteArrayInputStream(tampered), ByteArrayOutputStream())
+            decrypt(key.secretArmored, passphrase.toCharArray(), ByteArrayInputStream(tampered), out)
         }
         assertNotNull(reason)
+        // Nothing reaches the output before the integrity check passes
+        assertEquals(0, out.size())
     }
 
     @Test
@@ -139,7 +152,7 @@ class PgpCoreTest {
         assertEquals(key.fingerprint, renewed.fingerprint)
         assertTrue(PgpCore.inspect(renewed.publicArmored).canEncrypt)
         val out = ByteArrayOutputStream()
-        PgpCore.decrypt(
+        decrypt(
             renewed.secretArmored,
             passphrase.toCharArray(),
             ByteArrayInputStream(encryptText(renewed.publicArmored, "after renew")),
@@ -159,5 +172,90 @@ class PgpCoreTest {
     fun currentKeysAreNotReprotected() {
         val key = newKey()
         assertNull(PgpCore.reprotect(key.secretArmored, passphrase.toCharArray()))
+    }
+
+    @Test
+    fun certificationTypeSignatureIsRefused() {
+        val key = newKey()
+        // 0x10 is a certification, not a signature over data
+        val signature = PgpCore.sign(
+            key.secretArmored, passphrase.toCharArray(), ByteArrayInputStream("data".toByteArray()),
+            signatureType = 0x10
+        )
+        val reason = reasonOf {
+            PgpCore.verify(listOf(key.publicArmored), ByteArrayInputStream("data".toByteArray()), signature)
+        }
+        assertEquals(PgpCore.Reason.INVALID_DATA, reason)
+    }
+
+    @Test
+    fun canonicalTextSignatureIsAccepted() {
+        val key = newKey()
+        val signature = PgpCore.sign(
+            key.secretArmored, passphrase.toCharArray(), ByteArrayInputStream("data".toByteArray()),
+            signatureType = 0x01
+        )
+        val result = PgpCore.verify(listOf(key.publicArmored), ByteArrayInputStream("data".toByteArray()), signature)
+        assertTrue(result.valid)
+    }
+
+    @Test
+    fun messageForTwoRecipientsOpensWithEither() {
+        val first = newKey()
+        val second = newKey()
+        val bytes = "for both".toByteArray(Charsets.UTF_8)
+        val sink = ByteArrayOutputStream()
+        PgpCore.encrypt(
+            listOf(first.publicArmored, second.publicArmored), ByteArrayInputStream(bytes),
+            "message.txt", true, bytes.size.toLong(), sink
+        )
+        val out = ByteArrayOutputStream()
+        decrypt(second.secretArmored, passphrase.toCharArray(), ByteArrayInputStream(sink.toByteArray()), out)
+        assertEquals("for both", out.toString(Charsets.UTF_8.name()))
+    }
+
+    @Test
+    fun expiredKeyIsNotUsable() {
+        val key = newKey()
+        val signature = PgpCore.sign(
+            key.secretArmored, passphrase.toCharArray(), ByteArrayInputStream("data".toByteArray())
+        )
+        // Four years later the three year key has expired
+        val later = Date(System.currentTimeMillis() + 4L * 365 * 24 * 60 * 60 * 1000)
+        val result = PgpCore.verify(
+            listOf(key.publicArmored), ByteArrayInputStream("data".toByteArray()), signature, now = later
+        )
+        assertFalse(result.keyUsable)
+        assertFalse(result.valid)
+    }
+
+    @Test
+    fun sha1SignatureIsRefused() {
+        val key = newKey()
+        // 2 is SHA-1
+        val signature = PgpCore.sign(
+            key.secretArmored, passphrase.toCharArray(), ByteArrayInputStream("data".toByteArray()),
+            hashAlgorithm = 2
+        )
+        val reason = reasonOf {
+            PgpCore.verify(listOf(key.publicArmored), ByteArrayInputStream("data".toByteArray()), signature)
+        }
+        assertEquals(PgpCore.Reason.INVALID_DATA, reason)
+    }
+
+    @Test
+    fun oversizedSignatureIsRefused() {
+        val reason = reasonOf {
+            PgpCore.verify(listOf(""), ByteArrayInputStream(ByteArray(0)), ByteArray(PgpCore.MAX_SIGNATURE_CHARS + 1))
+        }
+        assertEquals(PgpCore.Reason.TOO_LARGE, reason)
+    }
+
+    @Test
+    fun oversizedKeyIsRefused() {
+        val reason = reasonOf {
+            PgpCore.inspect("a".repeat(PgpCore.MAX_KEY_CHARS + 1))
+        }
+        assertEquals(PgpCore.Reason.TOO_LARGE, reason)
     }
 }

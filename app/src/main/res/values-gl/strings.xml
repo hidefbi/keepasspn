@@ -914,4 +914,9 @@ Para manter a nosa liberdade, corrixir erros, engadir funcións e manter o proxe
     <string name="pgp_verify_session_title">Claves só para esta comprobación</string>
     <string name="pgp_verify_session_empty">Non hai claves extra. As claves engadidas aquí bórranse ao saír da páxina.</string>
     <string name="pgp_key_known">Esta clave xa está</string>
+    <string name="pgp_s2k_hint">Usa un contrasinal longo. Unha chave copiada fóra da base pódese probar sen conexión, así que un curto é fácil de adiviñar.</string>
+    <string name="external_request_title">Buscar desde outra aplicación?</string>
+    <string name="external_search_message">%1$s quere buscar %2$s na túa base de datos e mostrar as entradas coincidentes.</string>
+    <string name="external_otp_message">%1$s quere engadir un código de uso único á túa base de datos.</string>
+    <string name="external_source_unknown">Outra aplicación</string>
 </resources>

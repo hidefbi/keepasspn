@@ -80,11 +80,12 @@ object PgpKeyEntries {
     }
 
     /**
-     * True when the kept passphrase is an old plain copy, not one wrapped with the Keystore.
+     * True when the kept passphrase should be stored again: an old plain copy, or a v1 wrap on
+     * Android 9 and later. See PassphraseVault.needsRewrap.
      */
-    fun hasLegacyPassphrase(entryInfo: EntryInfo): Boolean {
+    fun needsPassphraseRewrap(entryInfo: EntryInfo): Boolean {
         val stored = valueOf(entryInfo, FIELD_PASSPHRASE) ?: return false
-        return !PassphraseVault.isWrapped(stored)
+        return PassphraseVault.needsRewrap(stored)
     }
 
     fun setSecretKey(entryInfo: EntryInfo, armored: String) {
@@ -96,13 +97,13 @@ object PgpKeyEntries {
     }
 
     /**
-     * Fixes old protection once the passphrase has been used: a plain passphrase copy is wrapped
-     * again (or dropped when the Keystore can't do it), and the secret key gets the current S2K
+     * Fixes old protection once the passphrase has been used: a plain copy or a v1 wrap is wrapped
+     * again with the current key (or dropped when the Keystore can't do it), and the secret key gets the current S2K
      * count. Returns true when the entry changed, the caller saves it.
      */
     fun upgradeProtection(entryInfo: EntryInfo, passphrase: CharArray): Boolean {
         var changed = false
-        if (hasLegacyPassphrase(entryInfo)) {
+        if (needsPassphraseRewrap(entryInfo)) {
             val wrapped = PassphraseVault.wrap(passphrase)
             replaceField(entryInfo, FIELD_PASSPHRASE, wrapped?.let { ProtectedString(true, it.toCharArray()) })
             changed = true

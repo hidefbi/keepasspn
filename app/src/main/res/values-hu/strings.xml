@@ -932,4 +932,9 @@ Szabadságunk megőrzése, a hibák javítása, új funkciók hozzáadása és a
     <string name="pgp_verify_session_title">Kulcsok csak ehhez az ellenőrzéshez</string>
     <string name="pgp_verify_session_empty">Nincs további kulcs. Az itt hozzáadott kulcsok az oldal elhagyásakor törlődnek.</string>
     <string name="pgp_key_known">Ez a kulcs már szerepel</string>
+    <string name="pgp_s2k_hint">Használjon hosszú jelmondatot. Az adatbázisból kimásolt kulcs offline is kipróbálható, a rövid jelmondatot ezért könnyű kitalálni.</string>
+    <string name="external_request_title">Keresés másik alkalmazásból?</string>
+    <string name="external_search_message">%1$s az adatbázisában keresne rá: %2$s, és megjelenítené a találatokat.</string>
+    <string name="external_otp_message">%1$s egyszer használatos kódot szeretne hozzáadni az adatbázisához.</string>
+    <string name="external_source_unknown">Másik alkalmazás</string>
 </resources>

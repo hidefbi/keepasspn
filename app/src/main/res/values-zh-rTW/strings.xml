@@ -918,4 +918,9 @@
     <string name="pgp_verify_session_title">僅用於本次驗證的金鑰</string>
     <string name="pgp_verify_session_empty">沒有額外的金鑰。這裡加入的金鑰離開頁面後會被清除。</string>
     <string name="pgp_key_known">這個金鑰已經存在</string>
+    <string name="pgp_s2k_hint">請使用較長的密碼。從資料庫複製出來的金鑰可以離線嘗試，短密碼很容易被猜到。</string>
+    <string name="external_request_title">允許其他應用程式搜尋？</string>
+    <string name="external_search_message">%1$s 想在你的資料庫中搜尋 %2$s，並顯示相符的項目。</string>
+    <string name="external_otp_message">%1$s 想將一次性驗證碼加入你的資料庫。</string>
+    <string name="external_source_unknown">其他應用程式</string>
 </resources>

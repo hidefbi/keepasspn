@@ -918,4 +918,9 @@
     <string name="pgp_verify_session_title">Ключі лише для цієї перевірки</string>
     <string name="pgp_verify_session_empty">Додаткових ключів немає. Ключі, додані тут, видаляються після виходу з сторінки.</string>
     <string name="pgp_key_known">Цей ключ уже є</string>
+    <string name="pgp_s2k_hint">Використовуйте довгу парольну фразу. Ключ, скопійований із бази, можна перебирати офлайн, тож коротку фразу легко вгадати.</string>
+    <string name="external_request_title">Дозволити пошук з іншого застосунку?</string>
+    <string name="external_search_message">%1$s хоче шукати у вашій базі %2$s і показати відповідні записи.</string>
+    <string name="external_otp_message">%1$s хоче додати одноразовий код до вашої бази.</string>
+    <string name="external_source_unknown">Інший застосунок</string>
 </resources>

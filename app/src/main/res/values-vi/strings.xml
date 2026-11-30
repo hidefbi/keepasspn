@@ -919,4 +919,9 @@
     <string name="pgp_verify_session_title">Khóa chỉ dùng cho lần kiểm tra này</string>
     <string name="pgp_verify_session_empty">Không có khóa thêm. Khóa thêm ở đây sẽ bị xóa khi bạn rời trang.</string>
     <string name="pgp_key_known">Khóa này đã có rồi</string>
+    <string name="pgp_s2k_hint">Hãy dùng mật khẩu dài. Khóa được sao chép ra khỏi cơ sở dữ liệu có thể thử ngoại tuyến, nên mật khẩu ngắn rất dễ đoán.</string>
+    <string name="external_request_title">Tìm kiếm từ ứng dụng khác?</string>
+    <string name="external_search_message">%1$s muốn tìm %2$s trong cơ sở dữ liệu của bạn và hiển thị các mục khớp.</string>
+    <string name="external_otp_message">%1$s muốn thêm mã dùng một lần vào cơ sở dữ liệu của bạn.</string>
+    <string name="external_source_unknown">Ứng dụng khác</string>
 </resources>

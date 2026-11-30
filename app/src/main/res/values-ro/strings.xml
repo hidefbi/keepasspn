@@ -924,4 +924,9 @@ Pentru a ne menține libertatea, a repara erori, a adăuga funcționalități ș
     <string name="pgp_verify_session_title">Chei doar pentru această verificare</string>
     <string name="pgp_verify_session_empty">Nicio cheie suplimentară. Cheile adăugate aici se șterg când părăsești pagina.</string>
     <string name="pgp_key_known">Cheia există deja</string>
+    <string name="pgp_s2k_hint">Folosiți o parolă lungă. O cheie copiată din baza de date poate fi încercată offline, deci una scurtă se ghicește ușor.</string>
+    <string name="external_request_title">Căutați dintr-o altă aplicație?</string>
+    <string name="external_search_message">%1$s vrea să caute %2$s în baza ta de date și să afișeze intrările potrivite.</string>
+    <string name="external_otp_message">%1$s vrea să adauge un cod de unică folosință în baza ta de date.</string>
+    <string name="external_source_unknown">Altă aplicație</string>
 </resources>

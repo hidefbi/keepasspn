@@ -175,4 +175,9 @@
     <string name="pgp_verify_session_title">କେବଳ ଏହି ଯାଞ୍ଚ ପାଇଁ କୀ</string>
     <string name="pgp_verify_session_empty">ଅତିରିକ୍ତ କୀ ନାହିଁ। ଏଠାରେ ଯୋଗ ହୋଇଥିବା କୀ ପୃଷ୍ଠା ଛାଡ଼ିଲେ ବାହାର ହୋଇଯିବ।</string>
     <string name="pgp_key_known">ଏହି କୀ ପୂର୍ବରୁ ଅଛି</string>
+    <string name="pgp_s2k_hint">ଲମ୍ବା ପାସଫ୍ରେଜ୍ ବ୍ୟବହାର କରନ୍ତୁ। ଡାଟାବେସ୍ ବାହାରକୁ କପି ହୋଇଥିବା କୀ ଅଫଲାଇନ୍ ପରୀକ୍ଷା ହୋଇପାରେ, ତେଣୁ ଛୋଟ ପାସଫ୍ରେଜ୍ ସହଜରେ ଅନୁମାନ ହୁଏ।</string>
+    <string name="external_request_title">ଅନ୍ୟ ଆପ୍‌ରୁ ଖୋଜିବେ?</string>
+    <string name="external_search_message">%1$s ଆପଣଙ୍କ ଡାଟାବେସ୍‌ରେ %2$s ଖୋଜିବାକୁ ଏବଂ ମେଳ ଖାଉଥିବା ଏଣ୍ଟ୍ରି ଦେଖାଇବାକୁ ଚାହୁଁଛି।</string>
+    <string name="external_otp_message">%1$s ଆପଣଙ୍କ ଡାଟାବେସ୍‌ରେ ଏକ ଥରିଆ କୋଡ୍ ଯୋଡ଼ିବାକୁ ଚାହୁଁଛି।</string>
+    <string name="external_source_unknown">ଅନ୍ୟ ଏକ ଆପ୍</string>
 </resources>

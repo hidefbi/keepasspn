@@ -63,6 +63,7 @@ import org.bouncycastle.openpgp.operator.jcajce.JcePublicKeyDataDecryptorFactory
 import org.bouncycastle.openpgp.operator.jcajce.JcePublicKeyKeyEncryptionMethodGenerator
 import java.io.ByteArrayInputStream
 import java.io.ByteArrayOutputStream
+import java.io.File
 import java.io.IOException
 import java.io.InputStream
 import java.io.OutputStream
@@ -234,7 +235,10 @@ object PgpCore {
                 if (sub.isMasterKey) continue
                 var subPublic = sub.publicKey
                 val oldBindings = subPublic.getSignaturesOfType(PGPSignature.SUBKEY_BINDING).asSequence().toList()
-                val flags = oldBindings.lastOrNull()?.hashedSubPackets?.keyFlags ?: continue
+                // Keys from other tools can lack the flags subpacket, an encryption subkey then gets the defaults
+                val flags = oldBindings.lastOrNull()?.hashedSubPackets?.keyFlags?.takeIf { it != 0 }
+                    ?: defaultEncryptionFlags(subPublic.algorithm)
+                    ?: continue
                 for (old in oldBindings) subPublic = PGPPublicKey.removeCertification(subPublic, old)
                 val binder = PGPSignatureGenerator(
                     JcaPGPContentSignerBuilder(masterPublic.algorithm, HashAlgorithmTags.SHA256).setProvider(PROVIDER)
@@ -427,6 +431,8 @@ object PgpCore {
     /**
      * Decrypts a message with the matching secret key and writes the plain data to [sink].
      * Stops with TOO_LARGE when the data is over [MAX_DATA_BYTES].
+     * Plain data reaches [sink] only after the integrity check passed. [scratch] holds it until then,
+     * and is removed either way.
      *
      * The plain data is written before the integrity check runs at the end of the stream.
      * When this throws, the sink may already hold unverified data, so the caller must drop it.
@@ -435,6 +441,7 @@ object PgpCore {
         secretArmored: String,
         passphrase: CharArray,
         source: InputStream,
+        scratch: File,
         sink: OutputStream,
         control: Control = Control()
     ) {
@@ -456,10 +463,16 @@ object PgpCore {
                 val clear = pubEncrypted.getDataStream(
                     JcePublicKeyDataDecryptorFactoryBuilder().setProvider(PROVIDER).build(privateKey)
                 )
-                writeLiteral(clear, sink, control)
-                // The integrity check runs once the whole stream has been read
-                if (!pubEncrypted.verify()) {
-                    throw PgpError(Reason.INVALID_DATA)
+                try {
+                    scratch.outputStream().use { writeLiteral(clear, it, control) }
+                    // The integrity check runs once the whole stream has been read
+                    if (!pubEncrypted.verify()) {
+                        throw PgpError(Reason.INVALID_DATA)
+                    }
+                    // Only checked data gets this far
+                    scratch.inputStream().use { copy(it, sink, control) }
+                } finally {
+                    scratch.delete()
                 }
                 return
             }
@@ -477,7 +490,9 @@ object PgpCore {
         passphrase: CharArray,
         source: InputStream,
         control: Control = Control(),
-        now: Date = Date()
+        now: Date = Date(),
+        signatureType: Int = PGPSignature.BINARY_DOCUMENT,
+        hashAlgorithm: Int = HashAlgorithmTags.SHA256
     ): String {
         try {
             val ring = readSecretRing(secretArmored)
@@ -486,9 +501,9 @@ object PgpCore {
             if (!usable(ring.publicKey, signingKey.publicKey, now)) throw PgpError(Reason.KEY_UNUSABLE)
             val privateKey = extractPrivateKey(signingKey, passphrase)
             val generator = PGPSignatureGenerator(
-                JcaPGPContentSignerBuilder(signingKey.publicKey.algorithm, HashAlgorithmTags.SHA256).setProvider(PROVIDER)
+                JcaPGPContentSignerBuilder(signingKey.publicKey.algorithm, hashAlgorithm).setProvider(PROVIDER)
             )
-            generator.init(PGPSignature.BINARY_DOCUMENT, privateKey)
+            generator.init(signatureType, privateKey)
             copy(countingInput(source, control), updater { b, off, len -> generator.update(b, off, len) }, control)
             val signature = generator.generate()
             return armor { arm -> signature.encode(arm) }
@@ -536,6 +551,12 @@ object PgpCore {
             if (sig.hashAlgorithm == HashAlgorithmTags.SHA1 || sig.hashAlgorithm == HashAlgorithmTags.MD5) {
                 throw PgpError(Reason.INVALID_DATA)
             }
+            // Only signatures over data count. Certifications and revocations are not data signatures.
+            if (sig.signatureType != PGPSignature.BINARY_DOCUMENT &&
+                sig.signatureType != PGPSignature.CANONICAL_TEXT_DOCUMENT
+            ) {
+                throw PgpError(Reason.INVALID_DATA)
+            }
 
             // Every key with this key ID. Two different keys with one ID can't tell who signed.
             val candidates = publicArmored
@@ -547,6 +568,7 @@ object PgpCore {
             val (primary, signerKey) = candidates.firstOrNull()
                 ?: return VerifyResult(signerFound = false, valid = false, keyUsable = false, signerFingerprint = null)
             val keyUsable = usable(primary, signerKey, now)
+            if (!canSignData(primary, signerKey)) throw PgpError(Reason.INVALID_DATA)
 
             sig.init(JcaPGPContentVerifierBuilderProvider().setProvider(PROVIDER), signerKey)
             copy(countingInput(source, control), updater { b, off, len -> sig.update(b, off, len) }, control)
@@ -723,6 +745,29 @@ object PgpCore {
      * A key can be used when nothing revokes it, it has not expired and, for a subkey, the
      * binding signature from the primary key checks out. When in doubt it is not usable.
      */
+    /**
+     * Flags for an encryption subkey that has none. Only algorithms that can't sign get them.
+     */
+    private fun defaultEncryptionFlags(algorithm: Int): Int? {
+        return when (algorithm) {
+            PublicKeyAlgorithmTags.ECDH, PublicKeyAlgorithmTags.ELGAMAL_ENCRYPT, PublicKeyAlgorithmTags.RSA_ENCRYPT ->
+                KeyFlags.ENCRYPT_COMMS or KeyFlags.ENCRYPT_STORAGE
+            else -> null
+        }
+    }
+
+    /**
+     * The primary key may sign data. A subkey must carry the sign-data key flag in its binding,
+     * so an encryption-only subkey can't be used to make a signature.
+     */
+    private fun canSignData(primary: PGPPublicKey, key: PGPPublicKey): Boolean {
+        if (key.keyID == primary.keyID) return true
+        val flags = key.getSignaturesOfType(PGPSignature.SUBKEY_BINDING).asSequence()
+            .mapNotNull { it.hashedSubPackets?.keyFlags }
+            .lastOrNull() ?: return false
+        return (flags and KeyFlags.SIGN_DATA) != 0
+    }
+
     private fun usable(primary: PGPPublicKey, key: PGPPublicKey, now: Date): Boolean {
         if (hasValidRevocation(primary, null)) return false
         if (expired(primary, now)) return false

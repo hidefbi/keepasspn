@@ -936,4 +936,9 @@ Pour préserver notre liberté, corriger les bugs, ajouter des fonctionnalités 
     <string name="pgp_verify_session_title">Clés pour cette vérification uniquement</string>
     <string name="pgp_verify_session_empty">Aucune clé supplémentaire. Les clés ajoutées ici sont supprimées en quittant la page.</string>
     <string name="pgp_key_known">Cette clé est déjà là</string>
+    <string name="pgp_s2k_hint">Utilisez une phrase de passe longue. Une clé copiée hors de la base peut être testée hors ligne, une courte est donc facile à deviner.</string>
+    <string name="external_request_title">Rechercher depuis une autre application ?</string>
+    <string name="external_search_message">%1$s veut rechercher %2$s dans votre base et afficher les entrées correspondantes.</string>
+    <string name="external_otp_message">%1$s veut ajouter un code à usage unique à votre base.</string>
+    <string name="external_source_unknown">Une autre application</string>
 </resources>

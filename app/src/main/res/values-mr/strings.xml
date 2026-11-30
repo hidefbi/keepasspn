@@ -184,4 +184,9 @@
     <string name="pgp_verify_session_title">फक्त या तपासणीसाठी की</string>
     <string name="pgp_verify_session_empty">अतिरिक्त की नाहीत. येथे जोडलेल्या की पेज सोडताना काढल्या जातात.</string>
     <string name="pgp_key_known">ही की आधीच आहे</string>
+    <string name="pgp_s2k_hint">लांब पासफ्रेज वापरा. डेटाबेसबाहेर कॉपी केलेली की ऑफलाइन तपासता येते, त्यामुळे लहान पासफ्रेज सहज अंदाजता येतो.</string>
+    <string name="external_request_title">दुसऱ्या अॅपमधून शोधायचे?</string>
+    <string name="external_search_message">%1$s तुमच्या डेटाबेसमध्ये %2$s शोधून जुळणाऱ्या नोंदी दाखवू इच्छितो.</string>
+    <string name="external_otp_message">%1$s तुमच्या डेटाबेसमध्ये एकदाचा कोड जोडू इच्छितो.</string>
+    <string name="external_source_unknown">दुसरे अॅप</string>
 </resources>

@@ -469,4 +469,9 @@
     <string name="pgp_verify_session_title">ਸਿਰਫ਼ ਇਸ ਜਾਂਚ ਲਈ ਕੁੰਜੀਆਂ</string>
     <string name="pgp_verify_session_empty">ਕੋਈ ਵਾਧੂ ਕੁੰਜੀ ਨਹੀਂ। ਇੱਥੇ ਜੋੜੀਆਂ ਕੁੰਜੀਆਂ ਪੰਨਾ ਛੱਡਣ ਤੇ ਹਟ ਜਾਂਦੀਆਂ ਹਨ।</string>
     <string name="pgp_key_known">ਇਹ ਕੁੰਜੀ ਪਹਿਲਾਂ ਹੀ ਹੈ</string>
+    <string name="pgp_s2k_hint">ਲੰਮਾ ਪਾਸਫ੍ਰੇਜ਼ ਵਰਤੋ। ਡੇਟਾਬੇਸ ਤੋਂ ਕਾਪੀ ਕੀਤੀ ਕੁੰਜੀ ਆਫਲਾਈਨ ਅਜ਼ਮਾਈ ਜਾ ਸਕਦੀ ਹੈ, ਇਸ ਲਈ ਛੋਟਾ ਪਾਸਫ੍ਰੇਜ਼ ਆਸਾਨੀ ਨਾਲ ਅੰਦਾਜ਼ਾ ਲੱਗ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="external_request_title">ਕਿਸੇ ਹੋਰ ਐਪ ਤੋਂ ਖੋਜਣਾ ਹੈ?</string>
+    <string name="external_search_message">%1$s ਤੁਹਾਡੇ ਡੇਟਾਬੇਸ ਵਿੱਚ %2$s ਖੋਜਣਾ ਚਾਹੁੰਦਾ ਹੈ ਅਤੇ ਮੇਲ ਖਾਂਦੀਆਂ ਐਂਟਰੀਆਂ ਦਿਖਾਉਣਾ ਚਾਹੁੰਦਾ ਹੈ।</string>
+    <string name="external_otp_message">%1$s ਤੁਹਾਡੇ ਡੇਟਾਬੇਸ ਵਿੱਚ ਇੱਕ ਵਾਰੀ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ ਕੋਡ ਜੋੜਨਾ ਚਾਹੁੰਦਾ ਹੈ।</string>
+    <string name="external_source_unknown">ਕੋਈ ਹੋਰ ਐਪ</string>
 </resources>

@@ -937,4 +937,9 @@
     <string name="pgp_verify_session_title">仅用于本次验证的密钥</string>
     <string name="pgp_verify_session_empty">没有额外的密钥。这里添加的密钥离开页面后会被清除。</string>
     <string name="pgp_key_known">这个密钥已经存在</string>
+    <string name="pgp_s2k_hint">请使用较长的口令。从数据库复制出来的密钥可以离线尝试，短口令很容易被猜到。</string>
+    <string name="external_request_title">允许其他应用发起搜索？</string>
+    <string name="external_search_message">%1$s 想在你的数据库中搜索 %2$s，并显示匹配的条目。</string>
+    <string name="external_otp_message">%1$s 想向你的数据库添加一个一次性验证码。</string>
+    <string name="external_source_unknown">其他应用</string>
 </resources>

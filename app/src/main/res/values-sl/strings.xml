@@ -226,4 +226,9 @@ Da bi ohranili svobodo, odpravljali napake, dodajali funkcije in ohranjali proje
     <string name="pgp_verify_session_title">Ključi samo za to preverjanje</string>
     <string name="pgp_verify_session_empty">Ni dodatnih ključev. Ključi, dodani tukaj, se ob odhodu s strani izbrišejo.</string>
     <string name="pgp_key_known">Ta ključ že obstaja</string>
+    <string name="pgp_s2k_hint">Uporabite dolgo geslo. Ključ, kopiran iz baze, se lahko preizkuša brez povezave, zato je kratko geslo enostavno uganiti.</string>
+    <string name="external_request_title">Iskanje iz druge aplikacije?</string>
+    <string name="external_search_message">%1$s želi v vaši bazi iskati %2$s in prikazati ustrezne vnose.</string>
+    <string name="external_otp_message">%1$s želi v vašo bazo dodati enkratno kodo.</string>
+    <string name="external_source_unknown">Druga aplikacija</string>
 </resources>

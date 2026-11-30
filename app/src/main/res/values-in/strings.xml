@@ -913,4 +913,9 @@ Untuk menjaga kebebasan kami, memperbaiki bug, menambah fitur, dan menjaga proye
     <string name="pgp_verify_session_title">Kunci hanya untuk pemeriksaan ini</string>
     <string name="pgp_verify_session_empty">Tidak ada kunci tambahan. Kunci yang ditambahkan di sini dihapus saat Anda keluar dari halaman.</string>
     <string name="pgp_key_known">Kunci ini sudah ada</string>
+    <string name="pgp_s2k_hint">Gunakan frasa sandi yang panjang. Kunci yang disalin dari basis data bisa dicoba secara offline, jadi frasa sandi pendek mudah ditebak.</string>
+    <string name="external_request_title">Cari dari aplikasi lain?</string>
+    <string name="external_search_message">%1$s ingin mencari %2$s di basis data Anda dan menampilkan entri yang cocok.</string>
+    <string name="external_otp_message">%1$s ingin menambahkan kode sekali pakai ke basis data Anda.</string>
+    <string name="external_source_unknown">Aplikasi lain</string>
 </resources>

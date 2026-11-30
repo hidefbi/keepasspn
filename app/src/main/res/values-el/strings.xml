@@ -859,4 +859,9 @@
     <string name="pgp_verify_session_title">Κλειδιά μόνο για αυτόν τον έλεγχο</string>
     <string name="pgp_verify_session_empty">Δεν υπάρχουν επιπλέον κλειδιά. Τα κλειδιά που προστίθενται εδώ διαγράφονται όταν φύγετε από τη σελίδα.</string>
     <string name="pgp_key_known">Αυτό το κλειδί υπάρχει ήδη</string>
+    <string name="pgp_s2k_hint">Χρησιμοποιήστε μεγάλη φράση πρόσβασης. Ένα κλειδί που αντιγράφεται από τη βάση μπορεί να δοκιμαστεί εκτός σύνδεσης, οπότε μια μικρή φράση μαντεύεται εύκολα.</string>
+    <string name="external_request_title">Αναζήτηση από άλλη εφαρμογή;</string>
+    <string name="external_search_message">Η εφαρμογή %1$s θέλει να αναζητήσει στη βάση σας το %2$s και να εμφανίσει τις αντίστοιχες καταχωρίσεις.</string>
+    <string name="external_otp_message">Η εφαρμογή %1$s θέλει να προσθέσει έναν κωδικό μίας χρήσης στη βάση σας.</string>
+    <string name="external_source_unknown">Άλλη εφαρμογή</string>
 </resources>

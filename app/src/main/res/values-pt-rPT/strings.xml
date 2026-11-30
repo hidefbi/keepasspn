@@ -927,4 +927,9 @@ Para manter a nossa liberdade, corrigir erros, adicionar funcionalidades e mante
     <string name="pgp_verify_session_title">Chaves só para esta verificação</string>
     <string name="pgp_verify_session_empty">Não há chaves extra. As chaves adicionadas aqui são eliminadas ao sair da página.</string>
     <string name="pgp_key_known">Esta chave já existe</string>
+    <string name="pgp_s2k_hint">Use uma palavra-passe longa. Uma chave copiada para fora da base pode ser testada offline, por isso uma curta é fácil de adivinhar.</string>
+    <string name="external_request_title">Pesquisar a partir de outra aplicação?</string>
+    <string name="external_search_message">%1$s quer pesquisar %2$s na sua base de dados e mostrar as entradas correspondentes.</string>
+    <string name="external_otp_message">%1$s quer adicionar um código de utilização única à sua base de dados.</string>
+    <string name="external_source_unknown">Outra aplicação</string>
 </resources>

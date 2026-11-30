@@ -172,4 +172,9 @@
     <string name="pgp_verify_session_title">Тек осы тексеруге арналған кілттер</string>
     <string name="pgp_verify_session_empty">Қосымша кілттер жоқ. Осы жерде қосылған кілттер беттен шыққанда жойылады.</string>
     <string name="pgp_key_known">Бұл кілт бар</string>
+    <string name="pgp_s2k_hint">Ұзын құпия сөз қолданыңыз. Деректер қорынан көшірілген кілтті желіден тыс тексеруге болады, сондықтан қысқа құпия сөзді оңай табуға болады.</string>
+    <string name="external_request_title">Басқа қолданбадан іздеуге рұқсат па?</string>
+    <string name="external_search_message">%1$s деректер қорыңыздан %2$s іздеп, сәйкес жазбаларды көрсетпек.</string>
+    <string name="external_otp_message">%1$s деректер қорыңызға бір реттік код қосқысы келеді.</string>
+    <string name="external_source_unknown">Басқа қолданба</string>
 </resources>

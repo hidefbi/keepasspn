@@ -851,4 +851,9 @@ For at bevare vores frihed, rette fejl, tilføje funktioner og holde projektet a
     <string name="pgp_verify_session_title">Nøgler kun til denne kontrol</string>
     <string name="pgp_verify_session_empty">Ingen ekstra nøgler. Nøgler tilføjet her fjernes, når du forlader siden.</string>
     <string name="pgp_key_known">Denne nøgle findes allerede</string>
+    <string name="pgp_s2k_hint">Brug en lang adgangssætning. En nøgle kopieret ud af databasen kan afprøves offline, så en kort er let at gætte.</string>
+    <string name="external_request_title">Søg fra en anden app?</string>
+    <string name="external_search_message">%1$s vil søge i din database efter %2$s og vise de matchende poster.</string>
+    <string name="external_otp_message">%1$s vil tilføje en engangskode til din database.</string>
+    <string name="external_source_unknown">En anden app</string>
 </resources>

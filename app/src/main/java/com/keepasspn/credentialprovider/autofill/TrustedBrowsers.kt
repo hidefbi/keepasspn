@@ -79,6 +79,8 @@ object TrustedBrowsers {
     /** Browsers added by the user, with the fingerprints pinned when they were confirmed */
     fun userBrowsers(context: Context): Map<String, Set<String>> {
         return prefs(context).all.mapNotNull { (packageName, value) ->
+            // Built-in browsers keep only their own fingerprints
+            if (packageName in BUILTIN_BROWSERS) return@mapNotNull null
             (value as? Set<*>)?.filterIsInstance<String>()?.toSet()?.let { packageName to it }
         }.toMap()
     }
@@ -89,6 +91,7 @@ object TrustedBrowsers {
      */
     @RequiresApi(Build.VERSION_CODES.P)
     fun addUserBrowser(context: Context, packageName: String): Boolean {
+        if (packageName in BUILTIN_BROWSERS) return false
         val fingerprints = installedFingerprints(context, packageName)
         if (fingerprints.isEmpty()) return false
         return prefs(context).edit().putStringSet(packageName, fingerprints).commit()
@@ -108,8 +111,9 @@ object TrustedBrowsers {
         BUILTIN_BROWSERS.forEach { (packageName, fingerprints) ->
             expected[packageName] = fingerprints
         }
+        // userBrowsers never lists a built-in browser, so a user entry can't add to one
         userBrowsers(context).forEach { (packageName, fingerprints) ->
-            expected[packageName] = (expected[packageName] ?: emptySet()) + fingerprints
+            expected[packageName] = fingerprints
         }
         return expected.filter { (packageName, fingerprints) ->
             installedFingerprints(context, packageName).any { it in fingerprints }

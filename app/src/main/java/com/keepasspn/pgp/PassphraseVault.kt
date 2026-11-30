@@ -36,10 +36,11 @@ import javax.crypto.spec.GCMParameterSpec
 /**
  * Keeps a PGP passphrase wrapped with a key from the Android Keystore. That key stays on the
  * device, so a backup copied to another phone can't open the passphrase and the app asks for
- * it again. Below Android 6 nothing is kept, the passphrase is asked each time.
+ * it again.
  *
- * From Android 9 the key can only be used while the device is unlocked (v2). Values wrapped
- * before that (v1) are still opened, with the old key.
+ * Nothing is kept below Android 9, the passphrase is asked each time there. From Android 9 the
+ * key can only be used while the device is unlocked (v2). Values wrapped before that (v1, no
+ * unlock limit) are still opened, and wrapped again with v2 when they are used on Android 9 and later.
  */
 object PassphraseVault {
 
@@ -53,19 +54,17 @@ object PassphraseVault {
 
     /**
      * Returns the wrapped passphrase as text, or null when it can't be wrapped on this device.
+     * Below Android 9 nothing is wrapped, so nothing is kept there.
      */
     fun wrap(passphrase: CharArray): String? {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) return null
-        val unlockedOnly = Build.VERSION.SDK_INT >= Build.VERSION_CODES.P
-        val alias = if (unlockedOnly) KEY_ALIAS_V2 else KEY_ALIAS_V1
-        val prefix = if (unlockedOnly) PREFIX_V2 else PREFIX_V1
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.P) return null
         return try {
             val plain = encode(passphrase)
             try {
                 val cipher = Cipher.getInstance(TRANSFORMATION)
-                cipher.init(Cipher.ENCRYPT_MODE, wrappingKey(alias, unlockedOnly))
+                cipher.init(Cipher.ENCRYPT_MODE, wrappingKey())
                 val sealed = cipher.doFinal(plain)
-                prefix + Base64.encodeToString(cipher.iv, Base64.NO_WRAP) + ":" +
+                PREFIX_V2 + Base64.encodeToString(cipher.iv, Base64.NO_WRAP) + ":" +
                     Base64.encodeToString(sealed, Base64.NO_WRAP)
             } finally {
                 plain.fill(0)
@@ -106,6 +105,15 @@ object PassphraseVault {
         }
     }
 
+    /**
+     * True when a stored value should be stored again: a plain copy from before wrapping (wrapped
+     * now, or dropped below Android 9), or a v1 value on Android 9 and later (wrapped with v2).
+     */
+    fun needsRewrap(stored: CharArray): Boolean {
+        if (!isWrapped(stored)) return true
+        return startsWith(stored, PREFIX_V1) && Build.VERSION.SDK_INT >= Build.VERSION_CODES.P
+    }
+
     fun isWrapped(value: CharArray): Boolean {
         return startsWith(value, PREFIX_V1) || startsWith(value, PREFIX_V2)
     }
@@ -115,9 +123,8 @@ object PassphraseVault {
     }
 
     @RequiresApi(Build.VERSION_CODES.M)
-    private fun wrappingKey(alias: String, unlockedOnly: Boolean): SecretKey {
-        return existingKey(alias)
-            ?: createKey(alias, strongBox = Build.VERSION.SDK_INT >= Build.VERSION_CODES.P, unlockedOnly = unlockedOnly)
+    private fun wrappingKey(): SecretKey {
+        return existingKey(KEY_ALIAS_V2) ?: createKey(KEY_ALIAS_V2, strongBox = true)
     }
 
     @RequiresApi(Build.VERSION_CODES.M)
@@ -128,7 +135,7 @@ object PassphraseVault {
     }
 
     @RequiresApi(Build.VERSION_CODES.M)
-    private fun createKey(alias: String, strongBox: Boolean, unlockedOnly: Boolean): SecretKey {
+    private fun createKey(alias: String, strongBox: Boolean): SecretKey {
         val spec = KeyGenParameterSpec.Builder(
             alias,
             KeyProperties.PURPOSE_ENCRYPT or KeyProperties.PURPOSE_DECRYPT
@@ -136,7 +143,7 @@ object PassphraseVault {
             .setBlockModes(KeyProperties.BLOCK_MODE_GCM)
             .setEncryptionPaddings(KeyProperties.ENCRYPTION_PADDING_NONE)
             .setKeySize(256)
-        if (unlockedOnly && Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
             // No use while the device is locked, the app asks for the passphrase instead
             spec.setUnlockedDeviceRequired(true)
         }
@@ -149,7 +156,7 @@ object PassphraseVault {
             generator.generateKey()
         } catch (e: ProviderException) {
             // StrongBox is missing on many phones, the normal Keystore is the fallback
-            if (strongBox) createKey(alias, strongBox = false, unlockedOnly = unlockedOnly) else throw e
+            if (strongBox) createKey(alias, strongBox = false) else throw e
         }
     }
 

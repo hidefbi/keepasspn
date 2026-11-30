@@ -940,4 +940,9 @@ Om onze vrijheid te behouden, bugs te verhelpen, functies toe te voegen en het p
     <string name="pgp_verify_session_title">Sleutels alleen voor deze controle</string>
     <string name="pgp_verify_session_empty">Geen extra sleutels. Hier toegevoegde sleutels worden verwijderd als je de pagina verlaat.</string>
     <string name="pgp_key_known">Deze sleutel staat er al</string>
+    <string name="pgp_s2k_hint">Gebruik een lange wachtzin. Een sleutel die uit de database is gekopieerd kan offline worden getest, dus een korte is makkelijk te raden.</string>
+    <string name="external_request_title">Zoeken vanuit een andere app toestaan?</string>
+    <string name="external_search_message">%1$s wil in je database naar %2$s zoeken en de passende items tonen.</string>
+    <string name="external_otp_message">%1$s wil een eenmalige code aan je database toevoegen.</string>
+    <string name="external_source_unknown">Een andere app</string>
 </resources>

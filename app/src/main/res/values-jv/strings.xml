@@ -195,4 +195,9 @@ Kanggo njaga kebebasan kita, mbenerake bug, nambah fitur, lan njaga proyek tetep
     <string name="pgp_verify_session_title">Kunci mung kanggo priksa iki</string>
     <string name="pgp_verify_session_empty">Ora ana kunci tambahan. Kunci sing ditambahake ing kene bakal ilang nalika metu saka kaca.</string>
     <string name="pgp_key_known">Kunci iki wis ana</string>
+    <string name="pgp_s2k_hint">Gunakake frasa sandhi sing dawa. Kunci sing disalin saka database bisa dicoba offline, mula sing cendhek gampang ditebak.</string>
+    <string name="external_request_title">Golek saka aplikasi liya?</string>
+    <string name="external_search_message">%1$s arep golek %2$s ing database sampeyan lan nampilake entri sing cocog.</string>
+    <string name="external_otp_message">%1$s arep nambahake kode sekali pakai ing database sampeyan.</string>
+    <string name="external_source_unknown">Aplikasi liya</string>
 </resources>

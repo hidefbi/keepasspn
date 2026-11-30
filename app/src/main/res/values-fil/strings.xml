@@ -441,4 +441,9 @@ Upang mapanatili ang aming kalayaan, ayusin ang mga bug, magdagdag ng mga featur
     <string name="pgp_verify_session_title">Mga key para sa check na ito lang</string>
     <string name="pgp_verify_session_empty">Walang dagdag na key. Mawawala ang mga key na idinagdag dito kapag umalis ka sa pahina.</string>
     <string name="pgp_key_known">Nandito na ang key na ito</string>
+    <string name="pgp_s2k_hint">Gumamit ng mahabang passphrase. Ang key na kinopya sa database ay maaaring subukan offline, kaya madaling hulaan ang maikli.</string>
+    <string name="external_request_title">Maghanap mula sa ibang app?</string>
+    <string name="external_search_message">Gustong hanapin ng %1$s ang %2$s sa iyong database at ipakita ang mga tugmang entry.</string>
+    <string name="external_otp_message">Gustong magdagdag ng %1$s ng one-time code sa iyong database.</string>
+    <string name="external_source_unknown">Ibang app</string>
 </resources>

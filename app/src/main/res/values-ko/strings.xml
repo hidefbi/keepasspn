@@ -516,4 +516,9 @@
     <string name="pgp_verify_session_title">이번 확인에만 쓰는 키</string>
     <string name="pgp_verify_session_empty">추가 키가 없습니다. 여기서 추가한 키는 페이지를 떠나면 지워집니다.</string>
     <string name="pgp_key_known">이 키는 이미 있습니다</string>
+    <string name="pgp_s2k_hint">긴 암호문을 사용하세요. 데이터베이스 밖으로 복사된 키는 오프라인에서 시도할 수 있어 짧은 암호문은 쉽게 추측됩니다.</string>
+    <string name="external_request_title">다른 앱에서 검색할까요?</string>
+    <string name="external_search_message">%1$s이(가) 데이터베이스에서 %2$s을(를) 검색하고 일치하는 항목을 표시하려고 합니다.</string>
+    <string name="external_otp_message">%1$s이(가) 데이터베이스에 일회용 코드를 추가하려고 합니다.</string>
+    <string name="external_source_unknown">다른 앱</string>
 </resources>

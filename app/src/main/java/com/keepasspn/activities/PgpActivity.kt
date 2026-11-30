@@ -65,6 +65,8 @@ import com.keepasspn.tasks.ActionRunnable
 import com.keepasspn.timeout.timeoutCopyToClipboard
 import com.keepasspn.view.showActionErrorIfNeeded
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.io.File
@@ -77,6 +79,8 @@ import java.nio.charset.CodingErrorAction
  * Files and text are streamed through the PGP cache folder, nothing is kept in memory
  * beyond the key being used. Secret keys and passphrases are read only after user verification.
  */
+private const val PICKER_TIMEOUT_MS = 60_000L
+
 class PgpActivity : DatabaseLockActivity() {
 
     private class KeyRow(
@@ -126,6 +130,7 @@ class PgpActivity : DatabaseLockActivity() {
     private var toolsFile: Source? = null
     // A system file picker is open. It stops this screen, which must not drop its files then.
     private var awaitingPicker = false
+    private var pickerWatch: Job? = null
     // Fingerprint of the key just added, selected once the list is read again
     private var pendingSelectFingerprint: String? = null
     private lateinit var renewKeyButton: Button
@@ -428,20 +433,35 @@ class PgpActivity : DatabaseLockActivity() {
     override fun onResume() {
         super.onResume()
         // The picker result comes back before this, so a picker that never answered is not left open
+        pickerWatch?.cancel()
+        pickerWatch = null
         awaitingPicker = false
     }
 
     override fun onStop() {
         super.onStop()
-        // Leaving the screen (another app, the lock screen) cancels a run and drops the files.
-        // Rotation keeps them, and so does a system picker, which stops the screen too.
-        if (!isChangingConfigurations && !awaitingPicker) {
-            cancelRequested = true
-            releaseFiles()
-            sessionKeys.clear()
-            renderSessionKeys()
-            PgpWorkspace.clearAll(this)
+        // Rotation keeps the files. Leaving the screen (another app, the lock screen) cancels a run and drops them.
+        if (isChangingConfigurations) return
+        if (awaitingPicker) {
+            // A system picker stops this screen too. If it never answers, the files go after a minute.
+            pickerWatch?.cancel()
+            pickerWatch = lifecycleScope.launch {
+                delay(PICKER_TIMEOUT_MS)
+                awaitingPicker = false
+                dropPgpFiles()
+            }
+            return
         }
+        dropPgpFiles()
+    }
+
+    /** Cancels a run and removes the files and session keys of this screen. */
+    private fun dropPgpFiles() {
+        cancelRequested = true
+        releaseFiles()
+        sessionKeys.clear()
+        renderSessionKeys()
+        PgpWorkspace.clearAll(this)
     }
 
     override fun onDestroy() {
@@ -752,8 +772,8 @@ class PgpActivity : DatabaseLockActivity() {
     }
 
     private fun encryptInput(input: Source, recipients: List<String>) {
-        if (busy) {
-            // runWork skips the work when busy, so the typed text is dropped here
+        if (busy || generatingKey) {
+            // runWork skips the work when busy or making a key, so the typed text is dropped here
             discardInput(input)
             return
         }
@@ -815,7 +835,7 @@ class PgpActivity : DatabaseLockActivity() {
                     return@launch
                 }
                 when {
-                    busy -> passphrase?.fill('\u0000')
+                    busy || generatingKey -> passphrase?.fill('\u0000')
                     passphrase != null -> useWithPassphrase(info, secret, passphrase, upgrade, ready)
                     // Not kept, or the Keystore can't open it here: ask for it
                     else -> askPassphrase { typed -> useWithPassphrase(info, secret, typed, upgrade, ready) }
@@ -912,26 +932,25 @@ class PgpActivity : DatabaseLockActivity() {
     }
 
     private fun decryptInput(input: Source, secret: String, passphrase: CharArray) {
-        if (busy) {
+        if (busy || generatingKey) {
             passphrase.fill('\u0000')
             discardInput(input)
             return
         }
-        // Plain data is written to a staging file first. It only becomes the output after decrypt
-        // has checked the integrity of the whole message, so unchecked data is never shown or saved.
+        // decrypt checks the integrity of the whole message before any plain data reaches the output,
+        // the staging file only holds it until then
         val staging = PgpWorkspace.newFile(this, "staging")
         val out = PgpWorkspace.newFile(this, "output")
         runWork(
             total = input.file.length(),
-            produced = staging,
+            produced = out,
             work = { control ->
                 try {
                     input.file.inputStream().use { src ->
-                        staging.outputStream().use { dst ->
-                            PgpCore.decrypt(secret, passphrase, src, dst, control)
+                        out.outputStream().use { dst ->
+                            PgpCore.decrypt(secret, passphrase, src, staging, dst, control)
                         }
                     }
-                    if (!staging.renameTo(out)) throw IOException("cannot move the output")
                 } finally {
                     passphrase.fill('\u0000')
                     discardInput(input)
@@ -942,7 +961,7 @@ class PgpActivity : DatabaseLockActivity() {
     }
 
     private fun signInput(input: Source, secret: String, passphrase: CharArray) {
-        if (busy) {
+        if (busy || generatingKey) {
             passphrase.fill('\u0000')
             discardInput(input)
             return

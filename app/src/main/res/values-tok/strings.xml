@@ -112,4 +112,9 @@
     <string name="pgp_verify_session_title">Keys for this check only</string>
     <string name="pgp_verify_session_empty">No extra keys. Keys added here are dropped when you leave the page.</string>
     <string name="pgp_key_known">This key is already here</string>
+    <string name="pgp_s2k_hint">o kepeken nimi lawa suli. ilo ni li ken ante ala tawa ma pi ilo ante, taso nimi lili li lili, ni la jan ken sona e ona.</string>
+    <string name="external_request_title">ilo ante li wile alasa e ijo?</string>
+    <string name="external_search_message">%1$s li wile alasa e %2$s lon ma sona sina, li wile lukin e sitelen pona.</string>
+    <string name="external_otp_message">%1$s li wile pana e nanpa lukin tawa ma sona sina.</string>
+    <string name="external_source_unknown">ilo ante</string>
 </resources>

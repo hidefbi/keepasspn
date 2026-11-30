@@ -467,4 +467,9 @@
     <string name="pgp_verify_session_title">کلیدها فقط برای این بررسی</string>
     <string name="pgp_verify_session_empty">کلید اضافی وجود ندارد. کلیدهای افزوده‌شده در اینجا با خروج از صفحه حذف می‌شوند.</string>
     <string name="pgp_key_known">این کلید از قبل وجود دارد</string>
+    <string name="pgp_s2k_hint">از یک عبارت عبور بلند استفاده کنید. کلیدی که از پایگاه داده کپی شود آفلاین قابل آزمایش است، پس عبارت کوتاه به راحتی حدس زده می‌شود.</string>
+    <string name="external_request_title">جستجو از برنامه‌ای دیگر انجام شود؟</string>
+    <string name="external_search_message">%1$s می‌خواهد در پایگاه داده شما به دنبال %2$s بگردد و ورودی‌های مطابق را نشان دهد.</string>
+    <string name="external_otp_message">%1$s می‌خواهد یک کد یک‌بار مصرف به پایگاه داده شما اضافه کند.</string>
+    <string name="external_source_unknown">برنامه‌ای دیگر</string>
 </resources>

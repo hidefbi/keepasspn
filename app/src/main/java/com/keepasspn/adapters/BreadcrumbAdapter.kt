@@ -34,6 +34,7 @@ import com.keepasspn.R
 import com.keepasspn.database.element.Tag
 import com.keepasspn.icons.IconDrawableFactory
 import com.keepasspn.model.SortedGroupInfo
+import androidx.core.widget.ImageViewCompat
 import com.keepasspn.otp.TotpSummary
 import com.keepasspn.settings.PreferencesUtil
 import com.keepasspn.view.strikeOut
@@ -116,6 +117,8 @@ class BreadcrumbAdapter(val context: Context)
         holder.groupIconView?.let { imageView ->
             if (TotpSummary.isSummary(node)) {
                 imageView.clearColorFilter()
+                // The important layout sets a tint, clearColorFilter does not remove it
+                ImageViewCompat.setImageTintList(imageView, null)
                 imageView.setImageResource(R.drawable.ic_totp_summary)
             } else {
                 iconDrawableFactory?.assignDatabaseIcon(
