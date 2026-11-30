@@ -22,9 +22,20 @@
     <!-- Light WhiteBar Style -->
     <style name="KeePassPNStyle.Light" parent="KeePassPNStyle.Light.v27" />
     <style name="KeePassPNStyle.Light.v27" parent="KeePassPNStyle.Light.v23" />
-    <style name="KeePassPNStyle.Light.v23" parent="KeePassPNStyle.Light.v21" />
-    <style name="KeePassPNStyle.Light.v21" parent="KeePassPNStyle.Light.v14" />
-    <style name="KeePassPNStyle.Light.v14" parent="KeePassPNStyle.Light.Base" />
+    <style name="KeePassPNStyle.Light.v23" parent="KeePassPNStyle.Light.v21" >
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <!-- To encapsulate elevation & status bar color -->
+    <style name="KeePassPNStyle.Light.v21" parent="KeePassPNStyle.Light.v14" >
+        <item name="preferenceTheme">@style/KeePassPNStyle.Preference.Theme</item>
+        <item name="android:statusBarColor">@color/grey_dark</item>
+        <item name="android:navigationBarColor">@color/grey_dark</item>
+    </style>
+    <!-- For setting encapsulation -->
+    <style name="KeePassPNStyle.Light.v14" parent="KeePassPNStyle.Light.Base" >
+        <item name="preferenceTheme">@style/PreferenceThemeOverlay.v14</item>
+    </style>
     <style name="KeePassPNStyle.Light.Base" parent="Theme.Material3.Light">
 
         <item name="colorPrimary">@color/forest_theme_light_primary</item>
@@ -118,9 +129,18 @@
     <!-- Night application theme -->
     <style name="KeePassPNStyle.Night" parent="KeePassPNStyle.Night.v27" />
     <style name="KeePassPNStyle.Night.v27" parent="KeePassPNStyle.Night.v23" />
-    <style name="KeePassPNStyle.Night.v23" parent="KeePassPNStyle.Night.v21" />
-    <style name="KeePassPNStyle.Night.v21" parent="KeePassPNStyle.Night.v14" />
-    <style name="KeePassPNStyle.Night.v14" parent="KeePassPNStyle.Night.Base" />
+    <style name="KeePassPNStyle.Night.v23" parent="KeePassPNStyle.Night.v21" >
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="KeePassPNStyle.Night.v21" parent="KeePassPNStyle.Night.v14" >
+        <item name="preferenceTheme">@style/KeePassPNStyle.Preference.Theme</item>
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:navigationBarColor">?attr/colorSurface</item>
+    </style>
+    <style name="KeePassPNStyle.Night.v14" parent="KeePassPNStyle.Night.Base" >
+        <item name="preferenceTheme">@style/PreferenceThemeOverlay.v14</item>
+    </style>
     <style name="KeePassPNStyle.Night.Base" parent="Theme.Material3.Dark">
 
         <item name="colorPrimary">@color/forest_theme_night_primary</item>
@@ -213,7 +233,10 @@
 
     <!-- Toolbar Style -->
     <style name="KeePassPNStyle.Toolbar.Base" parent="Widget.Material3.Toolbar.Surface" />
-    <style name="KeePassPNStyle.Toolbar.v21" parent="KeePassPNStyle.Toolbar.Base" />
+    <!-- Toolbar -->
+    <style name="KeePassPNStyle.Toolbar.v21" parent="KeePassPNStyle.Toolbar.Base">
+        <item name="android:elevation">0dp</item>
+    </style>
     <style name="KeePassPNStyle.Toolbar" parent="KeePassPNStyle.Toolbar.v21" >
         <item name="elevation">0dp</item>
     </style>
@@ -378,7 +401,10 @@
 
     <!-- Text Style -->
     <style name="KeePassPNStyle.TextView" parent="KeePassPNStyle.TextView.v17"/>
-    <style name="KeePassPNStyle.TextView.v17" parent="KeePassPNStyle.TextView.Base"/>
+    <!-- Text Style -->
+    <style name="KeePassPNStyle.TextView.v17" parent="KeePassPNStyle.TextView.Base">
+        <item name="android:textAlignment">viewStart</item>
+    </style>
     <style name="KeePassPNStyle.TextView.Base" parent="Widget.AppCompat.TextView"/>
 
     <style name="KeePassPNStyle.Text" parent="android:style/TextAppearance">
@@ -486,8 +512,9 @@
         <item name="android:layout_margin">8dp</item>
     </style>
     <style name="KeePassPNStyle.Base.ImageButton" parent="Widget.AppCompat.ImageButton" />
-    <style name="KeePassPNStyle.v21.ImageButton" parent="KeePassPNStyle.Base.ImageButton">
-        <item name="android:gravity">center</item>
+    <!-- Button Style -->
+    <style name="KeePassPNStyle.v21.ImageButton" parent="KeePassPNStyle.Base.ImageButton" >
+        <item name="android:elevation">4dp</item>
     </style>
     <style name="KeePassPNStyle.ImageButton" parent="KeePassPNStyle.v21.ImageButton">
         <item name="android:colorForeground">?attr/colorOnSecondary</item>
@@ -614,4 +641,14 @@
     <style name="KeePassPNStyle.Light.Dynamic" parent="KeePassPNStyle.Light" />
     <style name="KeePassPNStyle.Night.Dynamic" parent="KeePassPNStyle.Night" />
 
+
+    <!-- Preference Theme -->
+    <style name="KeePassPNStyle.Preference.Theme" parent="@style/PreferenceThemeOverlay">
+        <item name="android:tint">?attr/colorOnSurface</item>
+    </style>
+
+    <!-- Menu FAB -->
+    <style name="KeePassPNStyle.Fab.MenuText.v21" parent="android:style/TextAppearance">
+        <item name="android:elevation">2dp</item>
+    </style>
 </resources>

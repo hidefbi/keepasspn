@@ -64,7 +64,6 @@ import java.io.IOException
 import kotlin.math.min
 
 
-@RequiresApi(api = Build.VERSION_CODES.O)
 object AutofillHelper {
 
     private const val EXTRA_BASE_STRUCTURE = "com.keepasspn.autofill.BASE_STRUCTURE"

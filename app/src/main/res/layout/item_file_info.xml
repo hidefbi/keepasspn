@@ -27,8 +27,7 @@
     android:layout_height="wrap_content"
     android:orientation="vertical"
     android:background="?attr/colorSurface"
-    android:paddingBottom="8dp"
-    tools:targetApi="lollipop">
+    android:paddingBottom="8dp">
 
     <ViewSwitcher
         android:id="@+id/file_main_switcher"

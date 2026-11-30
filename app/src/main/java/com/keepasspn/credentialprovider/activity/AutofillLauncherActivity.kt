@@ -30,7 +30,6 @@ import android.widget.Toast
 import androidx.activity.result.ActivityResultLauncher
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
-import androidx.annotation.RequiresApi
 import androidx.lifecycle.lifecycleScope
 import com.keepasspn.R
 import com.keepasspn.activities.FileDatabaseSelectActivity
@@ -56,7 +55,6 @@ import com.keepasspn.utils.AppUtil.randomRequestCode
 import com.keepasspn.view.toastError
 import kotlinx.coroutines.launch
 
-@RequiresApi(api = Build.VERSION_CODES.O)
 class AutofillLauncherActivity : DatabaseModeActivity() {
 
     private val autofillLauncherViewModel: AutofillLauncherViewModel by viewModels()

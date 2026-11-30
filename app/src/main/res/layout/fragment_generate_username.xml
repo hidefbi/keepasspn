@@ -25,8 +25,7 @@
     android:layout_width="wrap_content"
     android:layout_height="match_parent"
     android:importantForAutofill="noExcludeDescendants"
-    android:paddingBottom="@dimen/card_view_margin_vertical"
-    tools:targetApi="o">
+    android:paddingBottom="@dimen/card_view_margin_vertical">
 
     <FrameLayout
         android:layout_width="match_parent"

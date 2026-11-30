@@ -205,8 +205,7 @@
             </intent-filter>
         </activity>
         <activity
-            android:name="com.keepasspn.settings.AutofillSettingsActivity"
-            tools:targetApi="26" />
+            android:name="com.keepasspn.settings.AutofillSettingsActivity" />
         <activity
             android:name="com.keepasspn.settings.PasskeysSettingsActivity"
             tools:targetApi="34" />

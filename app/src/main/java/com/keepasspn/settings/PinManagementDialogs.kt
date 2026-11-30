@@ -24,10 +24,8 @@ import com.keepasspn.utils.toCharArrayCopy
 import com.keepasspn.utils.wipe
 import android.content.Context
 import android.net.Uri
-import android.os.Build
 import android.view.LayoutInflater
 import android.widget.Toast
-import androidx.annotation.RequiresApi
 import androidx.appcompat.app.AlertDialog
 import androidx.documentfile.provider.DocumentFile
 import androidx.lifecycle.LifecycleCoroutineScope
@@ -49,7 +47,6 @@ import kotlinx.coroutines.withContext
  * Every dialog uses the activity theme and the app's text-field style, so it follows
  * all KeePassPN themes and fonts.
  */
-@RequiresApi(Build.VERSION_CODES.M)
 object PinManagementDialogs {
 
     fun showDatabaseList(context: Context, scope: LifecycleCoroutineScope) {

@@ -21,12 +21,10 @@
 package com.keepasspn.biometric
 
 import android.net.Uri
-import android.os.Build
 import android.view.LayoutInflater
 import android.view.View
 import android.widget.ProgressBar
 import android.widget.Toast
-import androidx.annotation.RequiresApi
 import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.FragmentActivity
 import androidx.lifecycle.lifecycleScope
@@ -45,7 +43,6 @@ import kotlinx.coroutines.launch
  * after the limit the PIN is deleted and [onFailed] receives [PinWipedException].
  * The dialog uses the app's text-field style, so it follows every theme.
  */
-@RequiresApi(Build.VERSION_CODES.M)
 object PinVerificationDialog {
 
     /**

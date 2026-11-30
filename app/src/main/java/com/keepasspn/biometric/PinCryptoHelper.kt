@@ -26,7 +26,6 @@ import android.os.Build
 import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties
 import android.util.Base64
-import androidx.annotation.RequiresApi
 import com.keepasspn.encrypt.argon2.Argon2Transformer
 import com.keepasspn.encrypt.argon2.Argon2Type
 import com.keepasspn.app.database.AppDatabase
@@ -88,7 +87,6 @@ class PinCorruptedException(message: String, cause: Throwable? = null) : Excepti
  * Entries written by the previous revision (v1, no prefix) still unlock. On success they
  * are re-wrapped in the v2 format.
  */
-@RequiresApi(Build.VERSION_CODES.M)
 object PinCryptoHelper {
 
     private const val TAG = "PinCryptoHelper"

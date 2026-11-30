@@ -22,11 +22,9 @@ package com.keepasspn.credentialprovider.autofill
 
 import android.app.Activity
 import android.content.Intent
-import android.os.Build
 import android.os.Bundle
 import android.service.autofill.Dataset
 import android.view.autofill.AutofillManager
-import androidx.annotation.RequiresApi
 import com.keepasspn.R
 import com.keepasspn.model.OtpModel
 import com.keepasspn.otp.OtpElement
@@ -41,7 +39,6 @@ import com.keepasspn.utils.getParcelableExtraCompat
  * then the prepared dataset is returned to the autofill framework.
  * The fill never depends on the copy: the dataset is returned even if the copy fails.
  */
-@RequiresApi(api = Build.VERSION_CODES.O)
 class AutofillTotpCopyActivity : Activity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {

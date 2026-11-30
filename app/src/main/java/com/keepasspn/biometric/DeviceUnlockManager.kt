@@ -31,7 +31,6 @@ import android.security.keystore.UserNotAuthenticatedException
 import android.util.Base64
 import com.keepasspn.utils.NoOpLog
 import android.widget.Toast
-import androidx.annotation.RequiresApi
 import androidx.biometric.BiometricManager
 import androidx.biometric.BiometricManager.Authenticators.BIOMETRIC_STRONG
 import androidx.biometric.BiometricManager.Authenticators.BIOMETRIC_WEAK
@@ -51,7 +50,6 @@ import javax.crypto.SecretKey
 import javax.crypto.spec.GCMParameterSpec
 import javax.crypto.spec.IvParameterSpec
 
-@RequiresApi(api = Build.VERSION_CODES.M)
 class DeviceUnlockManager(private var appContext: Context) {
 
     private var keyStore: KeyStore? = null
@@ -390,7 +388,6 @@ class DeviceUnlockManager(private var appContext: Context) {
             }
         }
 
-        @RequiresApi(api = Build.VERSION_CODES.M)
         fun canAuthenticate(context: Context): Int {
             return try {
                 BiometricManager.from(context).canAuthenticate(

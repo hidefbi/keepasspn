@@ -29,7 +29,6 @@ import android.os.Bundle
 import com.keepasspn.utils.NoOpLog
 import android.widget.RemoteViews
 import androidx.activity.result.ActivityResultLauncher
-import androidx.annotation.RequiresApi
 import androidx.core.content.ContextCompat
 import androidx.core.graphics.drawable.IconCompat
 import com.keepasspn.R
@@ -436,7 +435,6 @@ object EntrySelectionHelper {
     /**
      * Method to assign a drawable to a new icon from a database icon
      */
-    @RequiresApi(Build.VERSION_CODES.M)
     fun EntryInfo.buildIcon(
         context: Context,
         database: ContextualDatabase

@@ -25,8 +25,7 @@
 	android:orientation="vertical"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
-	android:importantForAutofill="noExcludeDescendants"
-	tools:targetApi="o">
+	android:importantForAutofill="noExcludeDescendants">
 	<com.kunzisoft.androidclearchroma.view.ChromaColorView
 		android:id="@+id/chroma_color_view"
 		android:layout_width="match_parent"

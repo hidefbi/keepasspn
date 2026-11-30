@@ -22,8 +22,6 @@ package com.keepasspn.biometric
 
 import android.content.Context
 import android.net.Uri
-import android.os.Build
-import androidx.annotation.RequiresApi
 import com.keepasspn.app.database.AppDatabase
 import com.keepasspn.app.database.CipherDatabaseAction
 import com.keepasspn.database.pin.PinPolicy
@@ -39,7 +37,6 @@ import kotlinx.coroutines.withContext
  * its history entry, PIN, device unlock entry and private recovery copy. The
  * user's original .kdbx file is never touched, so it can be imported again.
  */
-@RequiresApi(Build.VERSION_CODES.M)
 object PinPolicyManager {
 
     /**

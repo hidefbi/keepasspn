@@ -77,8 +77,7 @@
 			android:orientation="vertical"
 			android:layout_width="match_parent"
 			android:layout_height="wrap_content"
-			android:padding="@dimen/default_margin"
-			tools:targetApi="o">
+			android:padding="@dimen/default_margin">
 
 			<!-- Note -->
 			<androidx.appcompat.widget.AppCompatTextView

@@ -156,8 +156,7 @@
                 android:layout_gravity="bottom|center_horizontal"
                 app:layout_constraintTop_toTopOf="parent"
                 app:layout_constraintBottom_toBottomOf="parent"
-                app:tabMode="fixed"
-                tools:targetApi="lollipop">
+                app:tabMode="fixed">
 
                 <com.google.android.material.tabs.TabItem
                     android:id="@+id/entry_content_tab_main"

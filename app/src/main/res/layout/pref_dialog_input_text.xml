@@ -27,8 +27,7 @@
 	android:orientation="vertical"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
-	android:importantForAutofill="noExcludeDescendants"
-	tools:targetApi="o">
+	android:importantForAutofill="noExcludeDescendants">
 	<androidx.appcompat.widget.AppCompatTextView
 		android:id="@+id/explanation_text"
 		android:layout_height="wrap_content"

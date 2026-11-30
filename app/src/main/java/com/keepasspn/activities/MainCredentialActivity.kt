@@ -604,7 +604,6 @@ class MainCredentialActivity : DatabaseModeActivity() {
     // See PinCryptoHelper for the crypto design and its threat-model notes.
     // -------------------------------------------------------------------
 
-    @androidx.annotation.RequiresApi(Build.VERSION_CODES.M)
     private suspend fun handleMasterPasswordFailure(logicalUri: Uri) {
         val outcome = PinPolicyManager.onMasterPasswordFailure(applicationContext, logicalUri)
             ?: run {
@@ -630,7 +629,6 @@ class MainCredentialActivity : DatabaseModeActivity() {
         }
     }
 
-    @androidx.annotation.RequiresApi(Build.VERSION_CODES.M)
     private fun refreshPinUnlockButtonVisibility() {
         val uri = mMainCredentialViewModel.databaseFileUri ?: run {
             NoOpLog.d(TAG, "refreshPinUnlockButtonVisibility: no databaseFileUri yet, hiding PIN button")
@@ -662,7 +660,6 @@ class MainCredentialActivity : DatabaseModeActivity() {
      * repeated dialogs caused by lifecycle callbacks while the same credential
      * screen remains alive.
      */
-    @androidx.annotation.RequiresApi(Build.VERSION_CODES.M)
     private suspend fun maybeAutoUnlockWithPin(): Boolean {
         appOpenPolicyJob?.join()
         if (pinAutoUnlockPrompted) return true
@@ -689,7 +686,6 @@ class MainCredentialActivity : DatabaseModeActivity() {
         return true
     }
 
-    @androidx.annotation.RequiresApi(Build.VERSION_CODES.M)
     private fun showPinUnlockDialog() {
         val uri = mMainCredentialViewModel.databaseFileUri ?: return
         val pinEditText = EditText(this).apply {
@@ -757,7 +753,6 @@ class MainCredentialActivity : DatabaseModeActivity() {
         }, 100L)
     }
 
-    @androidx.annotation.RequiresApi(Build.VERSION_CODES.M)
     private fun showRemovePinConfirmDialog() {
         val uri = mMainCredentialViewModel.databaseFileUri ?: return
         lifecycleScope.launch {
@@ -783,7 +778,6 @@ class MainCredentialActivity : DatabaseModeActivity() {
      * to set one up. Whatever the user chooses, [proceedIntoVault] always
      * runs exactly once at the end so the app never gets stuck on this screen.
      */
-    @androidx.annotation.RequiresApi(Build.VERSION_CODES.M)
     private fun maybeOfferPinSetup(database: ContextualDatabase) {
         fun proceedIntoVault() {
             mMainCredentialViewModel.onDatabaseRetrieved(database)
@@ -830,7 +824,6 @@ class MainCredentialActivity : DatabaseModeActivity() {
         lastPasswordAttemptBytes = null
     }
 
-    @androidx.annotation.RequiresApi(Build.VERSION_CODES.M)
     private fun showSetPinDialog(
         uri: Uri,
         passwordBytes: ByteArray,
@@ -869,7 +862,6 @@ class MainCredentialActivity : DatabaseModeActivity() {
             .show()
     }
 
-    @androidx.annotation.RequiresApi(Build.VERSION_CODES.M)
     private fun showConfirmPinDialog(
         uri: Uri, passwordBytes: ByteArray, firstPin: CharArray, onDone: () -> Unit
     ) {

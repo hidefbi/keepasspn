@@ -23,7 +23,6 @@ import android.os.Build
 import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties
 import android.util.Base64
-import androidx.annotation.RequiresApi
 import java.nio.ByteBuffer
 import java.nio.CharBuffer
 import java.security.KeyStore
@@ -121,19 +120,16 @@ object PassphraseVault {
         return value.size > prefix.length && prefix.indices.all { value[it] == prefix[it] }
     }
 
-    @RequiresApi(Build.VERSION_CODES.M)
     private fun wrappingKey(): SecretKey {
         return existingKey(KEY_ALIAS_V2) ?: createKey(KEY_ALIAS_V2, strongBox = true)
     }
 
-    @RequiresApi(Build.VERSION_CODES.M)
     private fun existingKey(alias: String): SecretKey? {
         val store = KeyStore.getInstance(KEYSTORE)
         store.load(null)
         return store.getKey(alias, null) as? SecretKey
     }
 
-    @RequiresApi(Build.VERSION_CODES.M)
     private fun createKey(alias: String, strongBox: Boolean): SecretKey {
         val spec = KeyGenParameterSpec.Builder(
             alias,

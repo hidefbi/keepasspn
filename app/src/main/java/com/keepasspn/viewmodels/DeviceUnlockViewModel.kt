@@ -2,9 +2,7 @@ package com.keepasspn.viewmodels
 
 import android.app.Application
 import android.net.Uri
-import android.os.Build
 import com.keepasspn.utils.NoOpLog
-import androidx.annotation.RequiresApi
 import androidx.biometric.BiometricManager
 import androidx.biometric.BiometricPrompt
 import androidx.lifecycle.AndroidViewModel
@@ -32,7 +30,6 @@ import kotlinx.coroutines.launch
 import javax.crypto.Cipher
 
 
-@RequiresApi(Build.VERSION_CODES.M)
 class DeviceUnlockViewModel(application: Application): AndroidViewModel(application) {
     private var cipherDatabase: CipherEncryptDatabase? = null
 

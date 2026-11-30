@@ -20,12 +20,9 @@
  */
 package com.keepasspn.settings
 
-import android.os.Build
-import androidx.annotation.RequiresApi
 import androidx.preference.PreferenceFragmentCompat
 import com.keepasspn.R
 
-@RequiresApi(Build.VERSION_CODES.O)
 class AutofillSettingsActivity : ExternalSettingsActivity() {
 
     override fun retrieveTitle(): Int {

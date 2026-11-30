@@ -28,8 +28,7 @@
         android:orientation="vertical"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:importantForAutofill="noExcludeDescendants"
-        tools:targetApi="o">
+        android:importantForAutofill="noExcludeDescendants">
 
         <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
