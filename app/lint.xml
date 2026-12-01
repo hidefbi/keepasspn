@@ -48,5 +48,15 @@
     <issue id="UseRequiresApi">
         <ignore path="src/main/java/com/keepasspn/credentialprovider/autofill/CompatInlineSuggestionsRequest.kt" />
     </issue>
+    <!-- core-ktx 1.18 has no Context.withStyledAttributes, the old calls stay -->
+    <issue id="UseKtx">
+        <ignore path="src/main/java/com/keepasspn/adapters/EntryAttachmentsItemsAdapter.kt" />
+        <ignore path="src/main/java/com/keepasspn/activities/fragments/EntryEditFragment.kt" />
+        <ignore path="src/main/java/com/keepasspn/adapters/NodesAdapter.kt" />
+        <ignore path="src/main/java/com/keepasspn/adapters/TagsAdapter.kt" />
+        <ignore path="src/main/java/com/keepasspn/view/TagsCompletionView.kt" />
+        <!-- commit() result is returned to the caller, edit {} can not give it back -->
+        <ignore path="src/main/java/com/keepasspn/credentialprovider/autofill/TrustedBrowsers.kt" />
+    </issue>
     <issue id="Overdraw" severity="ignore" />
 </lint>
