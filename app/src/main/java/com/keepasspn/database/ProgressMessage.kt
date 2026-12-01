@@ -3,11 +3,11 @@ package com.keepasspn.database
 import androidx.annotation.StringRes
 
 data class ProgressMessage(
-    @StringRes
+    @param:StringRes
     var titleId: Int? = null,
-    @StringRes
+    @param:StringRes
     var messageId: Int? = null,
-    @StringRes
+    @param:StringRes
     var warningId: Int? = null,
     var cancelable: (() -> Unit)? = null
 )

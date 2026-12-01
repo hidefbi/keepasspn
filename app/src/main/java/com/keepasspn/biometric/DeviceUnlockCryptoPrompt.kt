@@ -6,8 +6,8 @@ import javax.crypto.Cipher
 data class DeviceUnlockCryptoPrompt(
     var type: DeviceUnlockCryptoPromptType,
     var cipher: Cipher,
-    @StringRes var titleId: Int,
-    @StringRes var descriptionId: Int? = null,
+    @param:StringRes var titleId: Int,
+    @param:StringRes var descriptionId: Int? = null,
     var isDeviceCredentialOperation: Boolean,
     var isBiometricOperation: Boolean
 ) {

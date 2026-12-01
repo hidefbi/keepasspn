@@ -2,7 +2,7 @@
 agp = "9.1.1"
 kotlin = "2.3.21"
 desugar-jdk-libs = "2.1.5"
-ksp = "2.3.12"
+ksp = "2.3.13"
 kotlin-coroutines = "1.11.0"
 android-core = "1.19.1"
 android-lifecycle = "2.11.1"

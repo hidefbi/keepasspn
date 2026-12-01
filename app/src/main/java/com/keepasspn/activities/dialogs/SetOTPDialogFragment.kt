@@ -268,7 +268,7 @@ class SetOTPDialogFragment : DatabaseDialogFragment() {
             }
 
             root?.findViewById<View>(R.id.otp_scan)?.setOnClickListener {
-                activity?.let { context ->
+                activity.let { context ->
                     ImportOtpPrompt.showForEntry(context) {
                         mOtpScanLauncher?.launch(
                             Intent(context, ImportOtpScannerActivity::class.java)
