@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="info">အချက်အလက်</string>
     <string name="feedback">တုံ့ပြန်ချက်</string>
     <string name="homepage">ပင်မစာမျက်နှာ</string>
-    <string name="accept">လက်ခံသည်</string>
     <string name="add_entry">စကားဝှက်ထည့်မည်</string>
     <string name="add_group">ဂရုထဲထည့်မည်</string>
     <string name="master_key">မာစတာ ကီး</string>
@@ -12,7 +10,6 @@
     <string name="key_derivation_function">မာစတာကီးအား ကုဒ်ဝှက်ခြင်းလုပ်ဆောင်ချက်</string>
     <string name="app_timeout">အချိန်ပြည့်</string>
     <string name="application">အက်ပ်</string>
-    <string name="allow">ခွင့်ပြုသည်</string>
     <string name="clipboard_error_title">ကလစ်ဘုတ် အယ်ရာ</string>
     <string name="contact">ဆက်သွယ်ရန်</string>
     <string name="contribution">ပါဝင်အားဖြည့်မှု</string>
@@ -21,7 +18,6 @@
     <string name="file_manager_install_description">ဒေတာဘေ့ ဖန်တီးရန်၊ဖွင့်ရန်နှင့်သိမ်းဆည်းရန်အတွက် ACTION_CREATE_DOCUMENT နှင့် ACTION_OPEN_DOCUMENT လုပ်ဆောင်ချက်များပါဝင် သောဖိုင်မန်နေဂျာလိုအပ်ပါသည်။</string>
     <string name="clipboard_timeout">ကလစ်ဘုတ် သတ်မှတ်ချိန်ကုန်သွားသည်</string>
     <string name="clipboard_timeout_summary">ကလစ်ဘုတ်ရှိ သိုလှောင်မှုကြာချိန် (သင့်ဖုန်းမှပံ့ပိုးပေးလျှင်)</string>
-    <string name="brackets">ကွင်းစကွင်းပိတ်များ</string>
     <string name="content_description_add_item">အိုင်တမ်ထည့်မည်</string>
     <string name="content_description_keyfile_checkbox">Keyfile စစ်ဆေးရန်</string>
     <string name="content_description_repeat_toggle_password_visibility">password မြင်နိုင်စွမ်းအား ထပ်တလဲလဲ ပြရန်</string>
@@ -74,7 +70,6 @@
 
 ကျွန်ုပ်တို့၏ လွတ်လပ်ခွင့်ကို ထိန်းသိမ်းရန်၊ ချွတ်ယွင်းချက်များ ပြင်ဆင်ရန်၊ အင်္ဂါရပ်အသစ်များ ထည့်သွင်းရန်နှင့် ပရောဂျက်ကို အသက်ဝင်နေစေရန် သင်၏ ပံ့ပိုးမှုကို မျှော်လင့်ပါသည်။</string>
 
-    <string name="extended_ASCII">ထပ်တိုးထားသော အေအက်စ်စီအိုင်အိုင်</string>
 
     <string name="database_category_import_key">database_category_import</string>
     <string name="import_entries_key">import_entries</string>

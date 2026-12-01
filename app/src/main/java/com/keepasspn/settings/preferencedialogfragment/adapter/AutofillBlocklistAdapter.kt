@@ -20,6 +20,7 @@
  */
 package com.keepasspn.settings.preferencedialogfragment.adapter
 
+import android.annotation.SuppressLint
 import android.content.Context
 import android.view.LayoutInflater
 import android.view.View
@@ -54,6 +55,8 @@ class AutofillBlocklistAdapter<T : ObjectNameResource>(private val context: Cont
         return items.size
     }
 
+// Full list reload, a range update would need the old and new positions
+    @SuppressLint("NotifyDataSetChanged")
     fun replaceItems(items: List<T>) {
         this.items.clear()
         this.items.addAll(items)
@@ -62,6 +65,8 @@ class AutofillBlocklistAdapter<T : ObjectNameResource>(private val context: Cont
 
     private inner class OnItemDeleteClickListener(private val itemClicked: T) : View.OnClickListener {
 
+// Full list reload, a range update would need the old and new positions
+        @SuppressLint("NotifyDataSetChanged")
         override fun onClick(view: View) {
             itemDeletedCallback?.onItemDeleted(itemClicked)
             notifyDataSetChanged()

@@ -20,6 +20,7 @@
  */
 package com.keepasspn.icons
 
+import android.annotation.SuppressLint
 import android.content.Context
 import com.keepasspn.utils.NoOpLog
 import com.keepasspn.BuildConfig
@@ -75,6 +76,8 @@ object IconPackChooser {
     /**
      * Construct dynamically the icon pack provide by the default string resource "resource_id"
      */
+    // Icon packs are resolved by resource name on purpose
+    @SuppressLint("DiscouragedApi")
     private fun addDefaultIconPack(context: Context) {
         val resourceId = context.resources.getIdentifier("resource_id", "string", context.packageName)
         iconPackList.add(IconPack(context.packageName, context.resources, resourceId))
@@ -83,6 +86,7 @@ object IconPackChooser {
     /**
      * Utility method to add new icon pack or catch exception if not retrieve
      */
+    @SuppressLint("DiscouragedApi")
     private fun addOrCatchNewIconPack(context: Context, iconPackString: String) {
         try {
             iconPackList.add(

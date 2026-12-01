@@ -19,7 +19,6 @@
     Czech translation by Jan Vaněk
 --><resources>
     <string name="homepage">Domovská stránka</string>
-    <string name="accept">Přijmout</string>
     <string name="add_entry">Přidat záznam</string>
     <string name="add_group">Přidat skupinu</string>
     <string name="encryption_algorithm">Šifrovací algoritmus</string>
@@ -27,7 +26,6 @@
     <string name="app_timeout_summary">Doba nečinnosti, po které se aplikace zamkne</string>
     <string name="application">Aplikace</string>
     <string name="menu_app_settings">Nastavení aplikace</string>
-    <string name="brackets">Závorky</string>
     <string name="file_manager_install_description">K založení, otevření a uložení databázových souborů je potřebný správce souborů, který přijímá akci záměru ACTION_CREATE_DOCUMENT a ACTION_OPEN_DOCUMENT.</string>
     <string name="clipboard_error_title">Chyba schránky</string>
     <string name="clipboard_timeout">Časový limit schránky</string>
@@ -75,7 +73,6 @@
     <string name="list_size_title">Velikost položek seznamu</string>
     <string name="list_size_summary">Velikost textu v seznamu prvků</string>
     <string name="loading_database">Načítám databázi…</string>
-    <string name="lowercase">Malá písmena</string>
     <string name="about">O aplikaci</string>
     <string name="menu_change_key_settings">Změnit hlavní klíč</string>
     <string name="settings">Nastavení</string>
@@ -85,7 +82,6 @@
     <string name="menu_open">Otevřít</string>
     <string name="menu_search">Hledat</string>
     <string name="menu_showpass">Ukázat heslo</string>
-    <string name="minus">Mínus</string>
     <string name="never">Nikdy</string>
     <string name="no_results">Žádné výsledky hledání</string>
     <string name="no_url_handler">Pro otevření tohoto URL nainstalujte webový prohlížeč.</string>
@@ -97,11 +93,8 @@
     <string name="saving_database">Ukládám databázi…</string>
     <string name="space">Mezera</string>
     <string name="sort_db">Přirozené řazení</string>
-    <string name="special">Speciální</string>
     <string name="search">Hledat</string>
-    <string name="underline">Podtržítko</string>
     <string name="unsupported_db_version">Nepodporovaná verze databáze.</string>
-    <string name="uppercase">Velká písmena</string>
     <string name="version_label">Verze %1$s</string>
     <string name="education_unlock_summary">Databázi odemknete zadáním hesla a/nebo souboru s klíčem.
 \n
@@ -113,7 +106,6 @@
     </string-array>
     <string name="encryption">Šifrování</string>
     <string name="key_derivation_function">Funkce pro tvorbu klíče</string>
-    <string name="allow">Povolit</string>
     <string name="error_load_database">Databázi se nepodařilo načíst.</string>
     <string name="error_load_database_KDF_memory">Využití paměti KDF je příliš vysoké.</string>
     <string name="file_not_found_content">Soubor nenalezen</string>
@@ -126,7 +118,6 @@
     <string name="menu_paste">Vložit</string>
     <string name="menu_file_selection_read_only">Chráněno před zápisem</string>
     <string name="menu_open_file_read_and_write">Čtení a zápis</string>
-    <string name="read_only">Chráněno před zápisem</string>
     <string name="encryption_explanation">Algoritmus šifrování databáze použit pro všechna data</string>
     <string name="kdf_explanation">Klíč pro šifrovací algoritmus je vytvořen transformací hlavního klíče pomocí funkce odvození klíče s náhodně přidanou složkou, tzv. solí.</string>
     <string name="memory_usage">Využití paměti</string>
@@ -221,23 +212,15 @@
     <string name="education_lock_summary">Rychle uzamknout databázi. Je možné nastavit, aby se databáze zamkla po určitém čase a také po zhasnutí obrazovky.</string>
     <string name="education_sort_title">Řazení položek</string>
     <string name="education_sort_summary">Vyberte řazení položek a skupin.</string>
-    <string name="html_text_ad_free">Na rozdíl od mnoha aplikací pro správu hesel je tato &lt;strong&gt;bez reklam&lt;/strong&gt;, je &lt;strong&gt;svobodný software pod copyleft licencí&lt;/strong&gt; a nesbírá žádné osobní údaje na svých serverech bez ohledu na to, jakou verzi používáte.</string>
-    <string name="html_text_buy_pro">Zakoupením varianty \"pro\" získáte přístup k tomuto &lt;strong&gt;vizuálnímu stylu&lt;/strong&gt; a hlavně pomůžete &lt;strong&gt;uskutečnění komunitních projektů.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">Tento &lt;strong&gt;vizuální styl&lt;/strong&gt; je k dispozici díky vaší štědrosti.</string>
-    <string name="html_text_donation">&lt;strong&gt;Přispěním&lt;/strong&gt; do projektu &lt;i&gt;(peněžně, kódem, překlady)&lt;/i&gt; mu pomůžete žít a prosperovat a dostanete přístup k postupu odemčení &lt;strong&gt;motivů&lt;/strong&gt;.</string>
     <string name="html_text_dev_feature">Tato funkce je &lt;strong&gt;ve vývoji&lt;/strong&gt; a potřebuje Váš &lt;strong&gt;příspěvek&lt;/strong&gt;, aby byla brzy k dispozici.</string>
     <string name="html_text_dev_feature_contibute">&lt;strong&gt;Podpořením vývoje&lt;/strong&gt;,</string>
     <string name="html_text_dev_feature_encourage">povzbudíte vývojáře k doplnění &lt;strong&gt;nových funkcí&lt;/strong&gt; a &lt;strong&gt;opravám chyb&lt;/strong&gt; dle vašich připomínek.</string>
-    <string name="html_text_dev_feature_thanks">Mnohokrát děkujeme za Váš příspěvek.</string>
-    <string name="html_text_dev_feature_work_hard">Tvrdě pracujeme na brzkém vydání této funkce.</string>
-    <string name="html_text_dev_feature_upgrade">Pamatujte na aktualizaci aplikace instalováním nových verzí.</string>
     <string name="download">Stáhnout</string>
     <string name="contribute">Podpořit vývoj</string>
     <string name="style_choose_title">Vzhled aplikace</string>
     <string name="style_choose_summary">Motiv vzhledu aplikace</string>
     <string name="icon_pack_choose_title">Sada ikon</string>
     <string name="icon_pack_choose_summary">Sada ikon používaných v aplikaci</string>
-    <string name="build_label">Sestavení %1$s</string>
     <string name="keyboard_label">Klávesnice Magikeyboard (KeePassPN)</string>
     <string name="keyboard_setting_label">Magikeyboard nastavení</string>
     <string name="keyboard_entry_timeout_title">Časový limit</string>
@@ -277,7 +260,6 @@
     <string name="content_description_keyboard_close_fields">Zavřít kolonky</string>
     <string name="error_create_database_file">Nepodařilo se vytvořit databázi s tímto heslem a souborem klíče.</string>
     <string name="menu_device_unlock_settings">Odemknutí zařízení</string>
-    <string name="biometric">Biometrika</string>
     <string name="biometric_auto_open_prompt_title">Automaticky otevřít pobídku</string>
     <string name="biometric_auto_open_prompt_summary">Automaticky žádat odemykání zařízení, je-li databáze nastavena k jejímu použití</string>
     <string name="enable">Zapnout</string>
@@ -319,7 +301,6 @@
     <string name="settings_database_force_changing_master_key_next_time_title">Vynutit změnu příště</string>
     <string name="database_default_username_title">Výchozí uživatelské jméno</string>
     <string name="database_custom_color_title">Vlastní barva databáze</string>
-    <string name="compression">Komprese</string>
     <string name="compression_none">Žádná</string>
     <string name="compression_gzip">Gzip</string>
     <string name="device_keyboard_setting_title">Nastavení klávesnice zařízení</string>
@@ -357,9 +338,6 @@
     <string name="show_recent_files_summary">Ukázat umístění nedávných databází</string>
     <string name="hide_broken_locations_title">Skrýt chybné odkazy na databáze</string>
     <string name="hide_broken_locations_summary">Skrýt chybné odkazy v seznamu nedávných databází</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi je &lt;strong&gt;open source&lt;/strong&gt; a &lt;strong&gt;bez reklam&lt;/strong&gt;.
-\nJe poskytován jak je, pod licencí &lt;strong&gt;GPLv3&lt;/strong&gt;, bez jakékoli záruky.</string>
-    <string name="html_about_contribution">Abychom si &lt;strong&gt;udrželi svoji svobodu&lt;/strong&gt;, &lt;strong&gt;mohli opravovat chyby&lt;/strong&gt;, &lt;strong&gt;přidávat nové funkce&lt;/strong&gt; a &lt;strong&gt;byli pořád aktivní&lt;/strong&gt;, počítáme s Vaším &lt;strong&gt;přispěním&lt;/strong&gt;.</string>
     <string name="error_create_database">Nepodařilo se vytvořit soubor databáze.</string>
     <string name="entry_add_attachment">Přidat přílohu</string>
     <string name="discard">Zahodit</string>
@@ -574,7 +552,6 @@
     <string name="character_count">Počet znaků: %1$d</string>
     <string name="error_location_unknown">Umístění databáze je neznámé, akci na databázi nelze provést.</string>
     <string name="auto_type">Automatické zadání</string>
-    <string name="html_about_privacy">&lt;strong&gt;Nenačítají se žádná uživatelská data&lt;/strong&gt;, tato aplikace se nespojuje s žádnými servery, pracuje pouze lokálně a plně respektuje soukromí uživatelů.</string>
     <string name="hardware_key">Hardwarový klíč</string>
     <string name="error_XML_malformed">XML chybný.</string>
     <string name="error_response_already_provided">Odpověď byla již poskytnuta.</string>
@@ -596,7 +573,6 @@
     <string name="remember_hardware_key_title">Pamatovat si hardwarové klíče</string>
     <string name="remember_hardware_key_summary">Udržuje znalost o použitých hardwarových klíčích</string>
     <string name="merge_success">Sloučení úspěšně dokončeno</string>
-    <string name="info">Informace</string>
     <string name="menu_app_settings_summary">Vyhledávání, uzamčení, historie, vlastnosti</string>
     <string name="menu_form_filling_settings_summary">Klávesnice, automatické vyplnění, schránka</string>
     <string name="menu_device_unlock_settings_summary">Biometrie, údaje zařízení</string>
@@ -630,7 +606,6 @@
     <string name="warning_overwrite_data_title">Přepsat existující data?</string>
     <string name="warning_overwrite_data_description">Tato akce nahradí existující data v položce, pokud je povolena historie, můžete původní data získat.</string>
     <string name="credential_provider">Poskytovatel údajů</string>
-    <string name="passkeys">Přístupové klíče</string>
     <string name="passkeys_preference_title">Nastavení přístupových klíčů</string>
     <string name="passkeys_close_database_title">Zavřít databázi</string>
     <string name="passkeys_close_database_summary">Zavřít databázi po výběru přístupového klíče</string>
@@ -747,7 +722,6 @@ Aplikace neshromažďuje žádná uživatelská data, nepřipojuje se k žádné
 
 Abychom zachovali svobodu, opravovali chyby, přidávali funkce a udrželi projekt aktivní, těšíme se na váš příspěvek.</string>
 
-    <string name="extended_ASCII">Rozšířené ASCII</string>
     <string name="lower_case">malá písmena</string>
     <string name="style_name_classic">Klasický</string>
     <string name="style_name_dark">Tmavý</string>

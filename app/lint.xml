@@ -3,4 +3,27 @@
     <issue id="Assert">
         <ignore path="src/org" />
     </issue>
+
+    <!-- mipmap PNGs are fallbacks only, minSdk 26 always uses the adaptive xml -->
+    <issue id="IconXmlAndPng">
+        <ignore path="src/main/res/mipmap-xxxhdpi" />
+    </issue>
+
+    <!-- stays unscaled on purpose, nodpi would change the tile size -->
+    <issue id="IconLocation">
+        <ignore path="src/main/res/drawable/background_img_repeat.png" />
+    </issue>
+    <!-- en-GB counts read as ranges ("between X and Y"), not plural forms -->
+    <issue id="PluralsCandidate">
+        <ignore path="src/main/res/values-en-rGB/strings.xml" />
+    </issue>
+
+    <!-- only referenced from a commented out line -->
+    <issue id="UnusedResources">
+        <!-- fragment_entry.xml still uses this one, lint misses the reference -->
+        <ignore regexp="custom_data" />
+        <ignore regexp="unit_gibibyte" />
+    </issue>
+    <!-- overdraw is a perf hint only, layouts stay as they are for now -->
+    <issue id="Overdraw" severity="ignore" />
 </lint>

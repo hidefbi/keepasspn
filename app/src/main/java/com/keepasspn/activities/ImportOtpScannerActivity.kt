@@ -18,6 +18,9 @@
  *  along with KeePassPN.  If not, see <http://www.gnu.org/licenses/>.
  *
  */
+// android.hardware.Camera is deprecated, a CameraX move is a separate change
+@file:Suppress("DEPRECATION")
+
 package com.keepasspn.activities
 
 import android.Manifest

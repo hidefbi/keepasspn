@@ -2,7 +2,7 @@
 <!--
  Copyright 2020 Jeremy Jamet / Kunzisoft.
  Modified by hidefbi, 2026.
-     
+
  This file is part of KeePassPN.
 
   KeePassPN is free software: you can redistribute it and/or modify
@@ -52,9 +52,7 @@
 		android:layout_height="wrap_content"
 		android:layout_marginTop="8dp"
 		android:layout_marginStart="24dp"
-		android:layout_marginLeft="24dp"
 		android:layout_marginEnd="24dp"
-		android:layout_marginRight="24dp"
 		android:orientation="horizontal">
 		<EditText
 			android:id="@+id/input_text"
@@ -82,8 +80,7 @@
 		android:layout_height="wrap_content"
 		android:layout_marginTop="@dimen/default_margin"
 		android:paddingStart="24dp"
-		android:paddingLeft="24dp"
 		android:paddingEnd="24dp"
-		android:paddingRight="24dp" />
+	 />
 
 </LinearLayout>

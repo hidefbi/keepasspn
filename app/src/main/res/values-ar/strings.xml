@@ -18,13 +18,10 @@
     along with KeePassPN.  If not, see <http://www.gnu.org/licenses/>.
 --><resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
     <string name="homepage">الصفحة الرئيسية</string>
-    <string name="accept">قبول</string>
     <string name="add_group">إضافة مجموعة</string>
     <string name="encryption">التشفير</string>
     <string name="encryption_algorithm">خوارزمية التشفير</string>
     <string name="application">التطبيق</string>
-    <string name="brackets">الأقواس</string>
-    <string name="allow">السماح</string>
     <string name="clipboard_error_title">خطأ في الحافظة</string>
     <string name="database">قاعدة البيانات</string>
     <string name="decrypting_db">جارٍ فك تشفير محتوى قاعدة البيانات…</string>
@@ -54,7 +51,6 @@
     <string name="list_size_title">حجم عناصر القائمة</string>
     <string name="list_size_summary">حجم النص في قائمة العناصر</string>
     <string name="loading_database">جارٍ تحميل قاعدة البيانات…</string>
-    <string name="lowercase">الأحرف الصغيرة</string>
     <string name="about">عن التطبيق</string>
     <string name="menu_change_key_settings">تغيير المفتاح الرئيسي</string>
     <string name="settings">الإعدادات</string>
@@ -64,12 +60,10 @@
     <string name="menu_edit">تعديل</string>
     <string name="menu_open">فتح</string>
     <string name="menu_search">البحث</string>
-    <string name="minus">ناقص</string>
     <string name="never">أبداً</string>
     <string name="no_results">لا توجد نتائج البحث</string>
     <string name="no_url_handler">تثبيت متصفح ويب لفتح هذا الرابط.</string>
     <string name="protection">الحماية</string>
-    <string name="read_only">محمي من التعديل</string>
     <string name="content_description_remove_from_list">إزالة</string>
     <string name="root">الجذر</string>
     <string name="memory_usage">استخدام الذاكرة</string>
@@ -82,10 +76,7 @@
     <string name="sort_username">اسم المستخدِم</string>
     <string name="sort_creation_time">الإنشاء</string>
     <string name="sort_last_modify_time">التعديل</string>
-    <string name="special">خاص</string>
     <string name="search">البحث</string>
-    <string name="underline">تسطير</string>
-    <string name="uppercase">الأحرف الكبيرة</string>
     <string name="warning">تحذير</string>
     <string name="warning_empty_password">هل تريد متابعة بدون حماية قاعدة البيانات بكلمة سر؟</string>
     <string name="warning_no_encryption_key">هل تريد المتابعة بدون مفتاح التشفير؟</string>
@@ -104,7 +95,6 @@
     <string name="clipboard_timeout_summary">مدة التخزين في الحافظة (إذا كان جهازك يدعمها)</string>
     <string name="retrieving_db_key">جارٍ استرجاع مفتاح قاعدة البيانات…</string>
     <string name="default_checkbox">استخدامها كقاعدة بيانات افتراضية</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi هو برنامج &lt;strong&gt;مفتوح المصدر&lt;/strong&gt; و&lt;strong&gt;خالٍ من الإعلانات&lt;/strong&gt;.\nيُقدَّم كما هو بموجب ترخيص &lt;strong&gt;GPLv3&lt;/strong&gt;، دون أي ضمان.</string>
     <string name="entry_accessed">تم الوصول إليه</string>
     <string name="entry_expires">تنتهي صلاحيته في</string>
     <string name="entry_keyfile">ملف المفتاح</string>
@@ -133,7 +123,6 @@
     <string name="create_keepass_file">إنشاء خزنة جديدة</string>
     <string name="encryption_explanation">خوارزمية تشفير قاعدة البيانات المستخدمة لجميع البيانات</string>
     <string name="unsupported_db_version">إصدار قاعدة البيانات غير مدعوم.</string>
-    <string name="build_label">بناء %1$s</string>
     <string name="unavailable">غير متوفر</string>
     <string name="menu_appearance_settings">المظهر</string>
     <string name="general">عام</string>
@@ -233,7 +222,6 @@
     <string name="otp_counter">العداد</string>
     <string name="entry_setup_otp">إعداد رمز كلمة سر لمرة واحدة</string>
     <string name="entry_UUID">UUID</string>
-    <string name="html_about_contribution">لكي نحافظ على حريتنا، ونُصلح الأخطاء، ونضيف ميزات جديدة، ونواصل نشاطنا، فإننا نعتمد على مساهماتكم.</string>
     <string name="content_description_keyfile_checkbox">خانة تأشير ملف المفتاح</string>
     <string name="content_description_password_checkbox">خانة تأشير كلمة السر</string>
     <string name="content_description_add_item">أضف عنصر</string>
@@ -264,7 +252,6 @@
     <string name="error_disallow_no_credentials">يجب تعيين بيانات اعتماد واحدة على الأقل.</string>
     <string name="contribution">المساهمة</string>
     <string name="contact">التواصل</string>
-    <string name="biometric">المقاييس البيومترية</string>
     <string name="warning_empty_keyfile_explanation">يجب عدم تغيير محتوى ملف المفتاح مطلقًا، وفي أفضل الأحوال، يجب أن يحتوي على بيانات تم إنشاؤها عشوائيًا.</string>
     <string name="warning_empty_keyfile">لا يُنصح بإضافة ملف مفتاح فارغ.</string>
     <string name="warning_sure_remove_data">هل تريد حذف هذه البيانات على أي حال؟</string>
@@ -324,7 +311,6 @@
     <string name="recycle_bin">سلة المحذوفات</string>
     <string name="compression_gzip">Gzip</string>
     <string name="compression_none">بدون</string>
-    <string name="compression">الضغط</string>
     <string name="database_custom_color_title">لون قاعدة البيانات المخصص</string>
     <string name="database_default_username_title">اسم المستخدم الافتراضي</string>
     <string name="disable">تعطيل</string>
@@ -459,7 +445,6 @@
     <string name="autofill_inline_suggestions_title">اقتراحات مضمنة</string>
     <string name="education_setup_OTP_summary">قم بإعداد إدارة كلمة السر لمرة واحدة (HOTP / TOTP) لإنشاء رمز مميز مطلوب للمصادقة الثنائية (2FA).</string>
     <string name="education_field_copy_summary">يمكن نسخ الحقول ولصقها في أي مكان.\n\nاستخدم طريقة ملء النموذج التي تفضلها.</string>
-    <string name="html_text_dev_feature_work_hard">نحن نعمل بجد لإصدار هذه الميزة بسرعة.</string>
     <string name="autofill_inline_suggestions_summary">حاول عرض اقتراحات الملء التلقائي مباشرة من لوحة مفاتيح متوافقة</string>
     <string name="autofill_copy_totp_title">نسخ TOTP بعد الملء التلقائي</string>
     <string name="autofill_copy_totp_summary">نسخ رمز المرة الواحدة الحالي إلى الحافظة عند الملء التلقائي لعنصر يحتوي عليه</string>
@@ -496,7 +481,6 @@
     <string name="icon_brand_none">لا توجد أيقونة علامة تجارية مطابقة لهذا الموقع.</string>
     <string name="keyboard_previous_fill_in_summary">العودة تلقائيًا إلى لوحة المفاتيح السابقة بعد تنفيذ \"إجراء المفتاح التلقائي\"</string>
     <string name="download_attachment">ثبِّت %1$s</string>
-    <string name="html_about_privacy">لا يتم جمع أي بيانات للمستخدم، لا يتصل هذا التطبيق بأي خادم، و يعمل محليًا فقط، و يحترم خصوصية المستخدمين احترامًا كاملًا.</string>
     <string name="error_cancel_by_user">تم الإلغاء من قبل المستخدم.</string>
     <string name="show_otp_token_title">عرض رمز OTP</string>
     <string name="show_otp_token_summary">يعرض رموز OTP افتراضيًا</string>
@@ -524,8 +508,6 @@
     <string name="backspace">مسح للخلف</string>
     <string name="enter">الإدخال</string>
     <string name="education_sort_summary">اختر كيفية فرز الإدخالات والمجموعات.</string>
-    <string name="html_text_feature_generosity">هذا &lt;strong&gt;النمط المرئي&lt;/strong&gt; متاح بفضل كرمك.</string>
-    <string name="info">المعلومات</string>
     <string name="waiting_challenge_response">في انتظار استجابة التحدي…</string>
     <string name="bank_identifier_code">SWIFT / BIC</string>
     <string name="international_bank_account_number">IBAN</string>
@@ -581,15 +563,10 @@
     <string name="education_validate_entry_summary">تذكر التحقق من صحة بياناتك وحفظها في قاعدة البيانات.\n\nإذا تم تفعيل القفل التلقائي ونسيت أنك كنت تُجري تعديلاً، فقد تفقد بياناتك.</string>
     <string name="education_entry_new_field_summary">قم بتسجيل حقل إضافي، وأضف قيمة إليه، ويمكنك حمايته اختيارياً.</string>
     <string name="education_unlock_summary">أدخل كلمة السر / أو ملف المفتاح لفتح قاعدة البيانات.\n\nاحفظ نسخة احتياطية من ملف قاعدة البيانات في مكان آمن بعد كل تغيير.</string>
-    <string name="html_text_dev_feature_thanks">شكرا جزيلا لمساهمتك.</string>
     <string name="at_least_one_char">حرف واحد على الأقل من كل نوع</string>
-    <string name="html_text_dev_feature_upgrade">تذكر أن تحافظ على تحديث تطبيقك عن طريق تثبيت إصدارات جديدة.</string>
     <string name="download">تثبيت</string>
-    <string name="html_text_ad_free">على عكس العديد من تطبيقات إدارة كلمات السر، فإن هذا التطبيق &lt;strong&gt;خالٍ من الإعلانات&lt;/strong&gt;، و&lt;strong&gt;برنامج مفتوح المصدر&lt;/strong&gt; ولا يجمع البيانات الشخصية على خوادمه، بغض النظر عن الإصدار الذي تستخدمه.</string>
     <string name="download_initialization">جارِ التهيئة…</string>
     <string name="download_progression">قيد التقدم: %1$d%%</string>
-    <string name="html_text_buy_pro">بشراء النسخة الاحترافية، ستتمكن من الوصول إلى هذا &lt;strong&gt;النمط البصري&lt;/strong&gt;، وستساهم بشكل خاص في &lt;strong&gt;إنجاز المشاريع المجتمعية.&lt;/strong&gt;</string>
-    <string name="html_text_donation">من خلال &lt;strong&gt;المساهمة&lt;/strong&gt; في المشروع &lt;i&gt;(مالياً أو برمجياً أو ترجمة)&lt;/i&gt;، ستساعده على الاستمرار في الحياة والازدهار، وستكون مؤهلاً أيضاً لإجراء فتح &lt;strong&gt;السمة&lt;/strong&gt;.</string>
     <string name="html_text_dev_feature_encourage">أنت تشجع المطورين على إنشاء &lt;strong&gt;ميزات جديدة&lt;/strong&gt; و &lt;strong&gt;إصلاح الخلل&lt;/strong&gt; وفقًا لملاحظاتك.</string>
     <string name="warning_database_info_changed_options_read_only">يُرجى إعادة تحميل قاعدة البيانات بأحدث التغييرات.</string>
     <string name="hide_templates_summary">لا يتم عرض القوالب</string>
@@ -604,7 +581,6 @@
     <string name="warning_overwrite_data_title">هل تريد استبدال البيانات الموجودة؟</string>
     <string name="warning_overwrite_data_description">سيؤدي هذا الإجراء إلى استبدال البيانات الموجودة في الإدخال، ويمكنك استعادة البيانات القديمة إذا كان سجل التغييرات مفعّلًا.</string>
     <string name="credential_provider">موفّر بيانات الاعتماد</string>
-    <string name="passkeys">مفاتيح المرور</string>
     <string name="passkeys_preference_title">إعدادات مفاتيح المرور</string>
     <string name="passkeys_close_database_title">أغلق قاعدة البيانات</string>
     <string name="passkeys_close_database_summary">أغلق قاعدة البيانات بعد اختيار مفتاح المرور</string>
@@ -720,7 +696,6 @@
 
 من أجل الحفاظ على حريتنا، وإصلاح الأخطاء، وإضافة ميزات جديدة، والحفاظ على نشاط المشروع، نرحب بمساهماتكم.</string>
 
-    <string name="extended_ASCII">ASCII ممتد</string>
     <string name="lower_case">الأحرف الصغيرة</string>
     <string name="style_name_classic">كلاسيكي</string>
     <string name="style_name_dark">داكن</string>

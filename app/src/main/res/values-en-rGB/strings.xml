@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="warning_password_encoding">Avoid password characters outside of text encoding format in database file (unrecognised chars are converted to the same letter).</string>
     <string name="keystore_not_accessible">The keystore is not properly initialised.</string>
     <string name="colorize_password_summary">Colourise password characters by type</string>
@@ -18,11 +18,9 @@
 \n
 \nGroups (~folders) organise entries in your database.</string>
     <string name="error_otp_type">The existing OTP type is not recognised by this form, and its validation may no longer correctly generate the token.</string>
-    <string name="html_text_buy_pro">By buying the pro version, you will have access to this &lt;strong&gt;visual style&lt;/strong&gt; and you will especially help &lt;strong&gt;the realisation of community projects.&lt;/strong&gt;</string>
     <string name="key_derivation_function">Key derivation function</string>
     <string name="feedback">Feedback</string>
     <string name="homepage">Homepage</string>
-    <string name="accept">Accept</string>
     <string name="add_entry">Add entry</string>
     <string name="add_group">Add group</string>
     <string name="master_key">Master key</string>
@@ -34,8 +32,6 @@
     <string name="app_timeout">Timeout</string>
     <string name="app_timeout_summary">Idle time before locking the database</string>
     <string name="application">App</string>
-    <string name="brackets">Brackets</string>
-    <string name="allow">Allow</string>
     <string name="content_description_node_children">Node children</string>
     <string name="content_description_add_node">Add node</string>
     <string name="content_description_add_item">Add item</string>
@@ -45,7 +41,6 @@
     <string name="content_description_nav_header">Navigation header</string>
     <string name="navigation_drawer_open">Navigation drawer open</string>
     <string name="content_description_remove_from_list">Remove</string>
-    <string name="info">Info</string>
     <string name="clipboard_error_title">Clipboard error</string>
     <string name="clipboard_timeout_summary">Duration of storage in the clipboard (if supported by your device)</string>
     <string name="content_description_keyfile_checkbox">Keyfile checkbox</string>
@@ -57,7 +52,6 @@
     <string name="content_description_password_length">Password length</string>
     <string name="content_description_keyboard_close_fields">Close fields</string>
     <string name="retrieving_db_key">Retrieving database key…</string>
-    <string name="html_about_contribution">In order to &lt;strong&gt;keep our freedom&lt;/strong&gt;, &lt;strong&gt;fix bugs&lt;/strong&gt;, &lt;strong&gt;add features&lt;/strong&gt; and &lt;strong&gt;to be always active&lt;/strong&gt;, we count on your &lt;strong&gt;contribution&lt;/strong&gt;.</string>
     <string name="entry_accessed">Accessed</string>
     <string name="clipboard_timeout">Clipboard timeout</string>
     <string name="content_description_password_checkbox">Password checkbox</string>
@@ -73,8 +67,6 @@
     <string name="entry_add_attachment">Add attachment</string>
     <string name="content_description_remove_field">Remove field</string>
     <string name="content_description_update_from_list">Update</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi is &lt;strong&gt;open source&lt;/strong&gt; and &lt;strong&gt;without advertising&lt;/strong&gt;. \nIt is provided as is, under &lt;strong&gt;GPLv3&lt;/strong&gt; license, without any warranty.</string>
-    <string name="html_about_privacy">&lt;strong&gt;No user data is retrieved&lt;/strong&gt;, this application does not connect to any server, works only locally and fully respects the privacy of users.</string>
     <string name="entry_cancel">Cancel</string>
     <string name="entry_notes">Notes</string>
     <string name="entry_created">Created</string>
@@ -243,7 +235,6 @@
     <string name="menu_restore_entry_history">Restore history</string>
     <string name="menu_delete_entry_history">Delete history</string>
     <string name="menu_external_icon">External icon</string>
-    <string name="minus">Minus</string>
     <string name="never">Never</string>
     <string name="no_results">No search results</string>
     <string name="no_url_handler">Install a web browser to open this URL.</string>
@@ -254,7 +245,6 @@
     <string name="subdomain_search_title">Subdomain search</string>
     <string name="subdomain_search_summary">Search web domains with subdomains constraints</string>
     <string name="protection">Protection</string>
-    <string name="read_only">Write-protected</string>
     <string name="contains_duplicate_uuid">The database contains duplicate UUIDs.</string>
     <string name="contains_duplicate_uuid_procedure">Solve problem by generating new UUIDs for duplicates to continue?</string>
     <string name="search_mode">Search mode</string>
@@ -267,11 +257,8 @@
     <string name="sort_creation_time">Creation</string>
     <string name="sort_last_modify_time">Modification</string>
     <string name="sort_last_access_time">Access</string>
-    <string name="special">Special</string>
     <string name="search">Search</string>
-    <string name="underline">Underline</string>
     <string name="unsupported_db_version">Unsupported database version.</string>
-    <string name="uppercase">Upper-case</string>
     <string name="warning">Warning</string>
     <string name="warning_database_link_revoked">Access to the file revoked by the file manager</string>
     <string name="warning_database_already_opened">A database is already open, close it first to open the new one</string>
@@ -309,7 +296,6 @@
     <string name="merge_success">Merge successfully completed</string>
     <string name="permission">Permission</string>
     <string name="version_label">Version %1$s</string>
-    <string name="build_label">Build %1$s</string>
     <string name="configure">Configure</string>
     <string name="configure_biometric">No biometric or device credential is enrolled.</string>
     <string name="biometric_security_update_required">Biometric security update required.</string>
@@ -355,7 +341,7 @@
     <string name="pin_change_confirm_hint">Confirm new PIN</string>
     <string name="pin_change_wrong_old">Wrong PIN (%1$d attempt(s) left before the PIN is deleted)</string>
     <string name="pin_change_done">PIN changed</string>
-    <string name="pin_master_lockout_remaining">Wrong master password (%1$d attempt(s) left before the database is removed from the app)</string>
+    <string name="pin_master_lockout_remaining" tools:ignore="PluralsCandidate">Wrong master password (%1$d attempt(s) left before the database is removed from the app)</string>
     <string name="pin_master_lockout_database_deleted">The database was removed from the app after repeated wrong master passwords. Import the .kdbx file again.</string>
     <string name="about_description">KeePassPN is an open-source password manager for Android that works with KeePass (KDBX) databases. It is an independent, community-maintained modified version, released under the GNU GPLv3 licence, with no warranty of any kind.
 
@@ -363,7 +349,6 @@ It does not collect user data. The app does not connect to any server, works onl
 
 To keep our freedom, fix bugs, add features and keep the project active, we welcome your contributions.</string>
 
-    <string name="extended_ASCII">Extended ASCII</string>
 
     <string name="database_category_import_key">database_category_import</string>
     <string name="import_entries_key">import_entries</string>
@@ -377,8 +362,8 @@ To keep our freedom, fix bugs, add features and keep the project active, we welc
     <string name="import_entries_read_failed">Unable to read the file</string>
     <string name="import_entries_none">No entry can be imported from this file</string>
     <string name="import_entries_status_ready">Review the entries below before importing</string>
-    <string name="import_entries_removed_characters">%1$d characters will be removed because a database cannot store them</string>
-    <string name="import_entries_summary_count">%1$d entries ready to import</string>
+    <string name="import_entries_removed_characters" tools:ignore="PluralsCandidate">%1$d characters will be removed because a database cannot store them</string>
+    <string name="import_entries_summary_count" tools:ignore="PluralsCandidate">%1$d entries ready to import</string>
     <string name="import_entries_group_label">Name of the new group</string>
     <string name="import_entries_group_default">Import %1$s</string>
     <string name="import_entries_group_invalid">The group name is empty, too long or contains invalid characters</string>
@@ -443,7 +428,7 @@ To keep our freedom, fix bugs, add features and keep the project active, we welc
     <string name="pgp_verify">Verify</string>
     <string name="pgp_output_copy">Copy</string>
     <string name="pgp_output_save">Save as file</string>
-    <string name="pgp_binary_result">Binary result, %1$d bytes. Save it as a file.</string>
+    <string name="pgp_binary_result" tools:ignore="PluralsCandidate">Binary result, %1$d bytes. Save it as a file.</string>
     <string name="pgp_signature_title">Signature</string>
     <string name="pgp_signature_hint">Paste an armored signature</string>
     <string name="pgp_verify_good">Good signature from %1$s</string>

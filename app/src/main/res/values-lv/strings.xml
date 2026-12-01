@@ -19,7 +19,6 @@
 --><resources>
     <string name="feedback">Atsauksmes</string>
     <string name="homepage">Mājaslapa</string>
-    <string name="accept">Pieņemt</string>
     <string name="add_entry">Pievienot ierakstu</string>
     <string name="add_group">Jauna grupa</string>
     <string name="encryption_algorithm">Šifrēšanas algoritms</string>
@@ -27,7 +26,6 @@
     <string name="app_timeout_summary">Bloķēšanas taimauts, kad programma nav aktīva</string>
     <string name="application">Lietotne</string>
     <string name="menu_app_settings">Lietotnes iestatījumi</string>
-    <string name="brackets">Iekavas</string>
     <string name="file_manager_install_description">Failu pārlūkošanai nepieciešams pārlūks.</string>
     <string name="clipboard_error_title">Starpliktuves kļūda</string>
     <string name="clipboard_timeout">Starpliktuves taimauts</string>
@@ -75,7 +73,6 @@
     <string name="list_size_title">Saraksta vienumu lielums</string>
     <string name="list_size_summary">Teksta izmērs ierakstos un grupu sarakstos</string>
     <string name="loading_database">Ielādēt datu bāzi…</string>
-    <string name="lowercase">Mazie burti</string>
     <string name="about">Par</string>
     <string name="menu_change_key_settings">Mainīt galveno paroli</string>
     <string name="settings">Iestatījumi</string>
@@ -85,7 +82,6 @@
     <string name="menu_open">Atvērt</string>
     <string name="menu_search">Meklēšana</string>
     <string name="menu_showpass">Rādīt paroli</string>
-    <string name="minus">Minus</string>
     <string name="never">Nekad</string>
     <string name="no_results">Nav meklēšanas rezultātu</string>
     <string name="no_url_handler">Jāuzstāda tīmekļa pārlūks, lai atvērtu šo URL.</string>
@@ -97,11 +93,8 @@
     <string name="saving_database">Saglabā datubāzi…</string>
     <string name="space">Atstarpe</string>
     <string name="sort_db">Dabiska secība</string>
-    <string name="special">Speciālie</string>
     <string name="search">Ieraksta nosaukums/apraksts</string>
-    <string name="underline">Pasvītrojums</string>
     <string name="unsupported_db_version">Neatbalstīta datu bāzes versija.</string>
-    <string name="uppercase">Lielie burti</string>
     <string name="version_label">Versija %1$s</string>
     <string name="education_unlock_summary">Jāievada parole un/vai atslēgas datne, lai atslēgtu datubāzi.\n\nPēc katras izmaiņas drošā vietā jāsaglabā datubāzes datnes rezerves kopija.</string>
     <string-array name="list_size_options">
@@ -110,8 +103,6 @@
         <item>Liels</item>
     </string-array>
     <string name="encryption">Šifrēšana</string>
-    <string name="allow">Atļaut</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi — &lt;strong&gt;atvērtā pirmkoda&lt;/strong&gt; lietotne &lt;strong&gt;bez reklāmām&lt;/strong&gt;.\nTā tiek izplatīta tāda, kāda tā ir, saskaņā ar &lt;strong&gt;GPLv3&lt;/strong&gt; licenci bez jebkādām garantijām.</string>
     <string name="menu_copy">Kopēt</string>
     <string name="education_lock_title">Bloķēt datubāzi</string>
     <string name="character_count">Rakstzīmju skaits: %1$d</string>
@@ -149,7 +140,6 @@
     <string name="database_history">Vēsture</string>
     <string name="keyboard_keys_category">Taustiņi</string>
     <string name="autofill">Automātiskā aizpildīšana</string>
-    <string name="info">Informācija</string>
     <string name="menu_move">Pārvietot</string>
     <string name="menu_paste">Ielīmēt</string>
     <string name="sort_title">Nosaukuma</string>
@@ -167,12 +157,10 @@
     <string name="entropy_high">Entropija: Augsta</string>
     <string name="create_keepass_file">Izveidot jaunu seifglabātavu</string>
     <string name="device_unlock_prompt_store_credential_message">BRĪDINĀJUMS: Jums joprojām ir jāiegaumē savas seifglabātavas galvenie piekļuves dati</string>
-    <string name="read_only">Aizsargāts pret rakstīšanu (tikai lasāms)</string>
     <string name="path">Ceļš</string>
     <string name="contribute">Dot savu artavu</string>
     <string name="menu_file_selection_read_only">Aizsargāts pret rakstīšanu (tikai lasāms)</string>
     <string name="general">Vispārīgie</string>
-    <string name="passkeys">Piekļuves atslēgas</string>
     <string name="passkeys_preference_title">Piekļuves atslēgu iestatījumi</string>
     <string name="passkeys_close_database_title">Aizvērt datubāzi</string>
     <string name="passkeys_close_database_summary">Aizvērt datubāzi pēc piekļuves atslēgas atlases</string>
@@ -317,7 +305,6 @@ Lietotne neapkopo lietotāju datus, nesavienojas ar nevienu serveri, darbojas ti
 
 Lai saglabātu mūsu brīvību, labotu kļūdas, pievienotu funkcijas un uzturētu projektu aktīvu, mēs ceram uz jūsu ieguldījumu.</string>
 
-    <string name="extended_ASCII">Paplašinātais ASCII</string>
     <string name="style_name_classic">Klasisks</string>
     <string name="style_name_dark">Tumšs</string>
     <string name="style_name_divine">Dievišķīgs</string>

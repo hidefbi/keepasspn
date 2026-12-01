@@ -2,7 +2,6 @@
 <resources>
     <string name="no_results">Pencarian Tidak Ditemukan</string>
     <string name="never">Tak Pernah</string>
-    <string name="minus">Minimal</string>
     <string name="menu_delete_entry_history">Hapus Riwayat</string>
     <string name="menu_restore_entry_history">Pulihkan Riwayat</string>
     <string name="menu_empty_recycle_bin">Kosongkan Tempat Sampah</string>
@@ -27,7 +26,6 @@
     <string name="copy_field">Salinan dari %1$s</string>
     <string name="menu_change_key_settings">Ubah Kunci Utama</string>
     <string name="about">Tentang</string>
-    <string name="lowercase">Huruf Kecil</string>
     <string name="loading_database">Memuat basis data…</string>
     <string name="creating_database">Pembuatan basis data…</string>
     <string name="list_size_summary">Ukuran teks dalam daftar elemen</string>
@@ -106,9 +104,6 @@
     <string name="entry_notes">Catatan</string>
     <string name="entry_cancel">Batalkan</string>
     <string name="entry_accessed">Diakses</string>
-    <string name="html_about_contribution">Untuk &lt;strong&gt;menjaga kebebasan kami&lt;/strong&gt;, &lt;strong&gt;memperbaiki bug&lt;/strong&gt;, &lt;strong&gt; menambah fitur&lt;/strong&gt; dan &lt;strong&gt;agar selalu aktif&lt;/strong&gt;, kami mengandalkan &lt;strong&gt; kontribusi&lt;/strong&gt;.</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi &lt;strong&gt;open source&lt;/strong&gt; dan &lt;strong&gt;tanpa iklan&lt;/strong&gt;.
-\nTersedia apa adanya, di bawah lisensi &lt;strong&gt;GPLv3&lt;/strong&gt;, tanpa jaminan apa pun.</string>
     <string name="default_checkbox">Gunakan sebagai basis data standar</string>
     <string name="decrypting_db">Mendekripsi konten basis data…</string>
     <string name="database">Basis Data</string>
@@ -129,8 +124,6 @@
     <string name="content_description_add_node">Tambahkan Node</string>
     <string name="content_description_node_children">Node Anak</string>
     <string name="clipboard_error_title">Kesalahan Papan Klip</string>
-    <string name="allow">Ijinkan</string>
-    <string name="brackets">Tanda Kurung</string>
     <string name="application">Aplikasi</string>
     <string name="app_timeout">Waktu habis</string>
     <string name="key_derivation_function">Fungsi Derivasi Kunci</string>
@@ -140,7 +133,6 @@
     <string name="master_key">Kunci Utama</string>
     <string name="add_group">Tambahkan Grup</string>
     <string name="add_entry">Tambahkan Entri</string>
-    <string name="accept">Terima</string>
     <string name="homepage">Beranda</string>
     <string name="feedback">Umpan Balik</string>
     <string name="contribution">Kontribusi</string>
@@ -165,7 +157,6 @@
     <string name="selection_mode">Mode seleksi</string>
     <string name="contains_duplicate_uuid_procedure">Selesaikan masalah dengan menghasilkan UUID baru, lanjutkan\?</string>
     <string name="contains_duplicate_uuid">Basis data berisi UUID yang terduplikat.</string>
-    <string name="read_only">Terlindung dari penulisan</string>
     <string name="protection">Perlindungan</string>
     <string name="subdomain_search_summary">Cari Domain Web dengan Kendala Subdomain</string>
     <string name="subdomain_search_title">Pencarian Subdomain</string>
@@ -174,13 +165,10 @@
     <string name="recycle_bin_summary">Memindah grup dan entri ke \"Recycle bin\" sebelum menghapus</string>
     <string name="recycle_bin_title">Penggunaan Recycle bin</string>
     <string name="space">Jarak</string>
-    <string name="special">Khusus</string>
     <string name="sort_menu">Urutan</string>
-    <string name="underline">Garis bawah</string>
     <string name="sort_db">Pengurutan alami</string>
     <string name="sort_recycle_bin_bottom">Tong Sampah di bawah</string>
     <string name="sort_groups_before">Grup sebelumnya</string>
-    <string name="build_label">Bangun %1$s</string>
     <string name="version_label">Versi %1$s</string>
     <string name="warning_empty_keyfile_explanation">Isi dari keyfile sebaiknya tidak di ubah, dan yang terbaik harus berupa data acak.</string>
     <string name="warning_empty_keyfile">Tidak disarankan menambah keyfile kosong.</string>
@@ -200,7 +188,6 @@
     <string name="recycle_bin">Keranjang sampah</string>
     <string name="compression_gzip">Gzip</string>
     <string name="compression_none">Kosong</string>
-    <string name="compression">Kompresi</string>
     <string name="other">Lainnya</string>
     <string name="application_appearance">Tampilan</string>
     <string name="device_unlock_prompt_store_credential_title">Tautan ke pembukaan kunci perangkat</string>
@@ -255,7 +242,6 @@
     <string name="unit_byte">B</string>
     <string name="show_uuid_summary">Tampilkan UUID yang ditautkan ke entri atau grup</string>
     <string name="warning_password_encoding">Hindari karakter kata sandi di luar format pengkodean teks dalam file basis data (karakter yang tidak dikenal dikonversi ke huruf yang sama).</string>
-    <string name="uppercase">Huruf besar</string>
     <string name="sort_creation_time">Penciptaan</string>
     <string name="sort_ascending">Terendah pertama ↓</string>
     <string name="filter">Saring</string>
@@ -311,7 +297,6 @@
     <string name="keyboard_label">Magikeyboard (KeePassPN)</string>
     <string name="device_keyboard_setting_title">Pengaturan papan tik perangkat</string>
     <string name="education_add_attachment_title">Tambah lampiran</string>
-    <string name="html_text_dev_feature_work_hard">Kami bekerja keras untuk merilis fitur ini segera.</string>
     <string name="icon_section_custom">Kustom</string>
     <string name="icon_section_brand">Merek</string>
     <string name="icon_brand_none">Tidak ada ikon merek yang cocok dengan situs web ini.</string>
@@ -321,7 +306,6 @@
     <string name="download_attachment">Unduh %1$s</string>
     <string name="contribute">Kontribusi</string>
     <string name="download">Unduh</string>
-    <string name="html_text_dev_feature_upgrade">Ingatlah untuk selalu memperbarui aplikasi Anda.</string>
     <string name="error_remove_file">Timbul galat saat menghapus data berkas.</string>
     <string name="error_duplicate_file">Data berkas sudah ada.</string>
     <string name="error_upload_file">Timbul galat saat mengunggah data berkas.</string>
@@ -333,7 +317,6 @@
     <string name="education_create_database_title">Buat berkas basis data Anda</string>
     <string name="delete_entered_password_title">Hapus kata sandi</string>
     <string name="education_sort_title">Pengurutan item</string>
-    <string name="html_text_dev_feature_thanks">Terima kasih banyak atas kontribusinya.</string>
     <string name="html_text_dev_feature_contibute">Dengan &lt;strong&gt;berkontribusi&lt;/strong&gt;,</string>
     <string name="education_lock_title">Kunci basis data</string>
     <string name="education_unlock_title">Buka basis data Anda</string>
@@ -374,7 +357,6 @@
     <string name="autofill_sign_in_prompt">Masuk dengan KeePassPN</string>
     <string name="autofill">Isi otomatis</string>
     <string name="general">Umum</string>
-    <string name="biometric">Biometrik</string>
     <string name="menu_appearance_settings">Tampilan</string>
     <string name="database_history">Riwayat</string>
     <string name="international_bank_account_number">NRBI (IBAN)</string>
@@ -430,7 +412,6 @@
 \n\"Terlindungi-tulis\" mencegah perubahan tak diinginkan ke basis data.
 \n\"Bisa dimodifikasi\" memungkinkan Anda untuk menambah, menghapus, atau menyunting semua elemen yang Anda inginkan.</string>
     <string name="show_otp_token_summary">Menampilkan token OTP secara bawaan</string>
-    <string name="html_text_buy_pro">Dengan membeli versi pro, Anda akan mendapatkan akses ke &lt;strong&gt;gaya visual &lt;/strong&gt; ini dan Anda akan terutama membantu &lt;strong&gt;realisasi proyek komunitas.&lt;/strong&gt;</string>
     <string name="allow_copy_password_warning">Peringatan: Papan klip dipakai oleh semua aplikasi. Jika data sensitif disalin, perangkat lunak lain mungkin dapat mendapatkannya.</string>
     <string name="education_lock_summary">Kunci basis data Anda dengan cepat, Anda bisa mengatur aplikasi untuk mengunci sendiri setelah beberapa saat dan ketika layar berubah mati.</string>
     <string name="education_sort_summary">Pilih bagaimana entri dan grup diurut.</string>
@@ -450,9 +431,6 @@
     <string name="education_field_copy_summary">Daerah yang disalin bisa ditempel di mana saja.
 \n
 \nGunakan metode pengisian formulir yang Anda sukai.</string>
-    <string name="html_text_ad_free">Tidak seperti banyak aplikasi pengelola kata sandi, ini &lt;strong&gt;bebas iklan&lt;/strong&gt;, &lt;strong&gt;perangkat lunak libre copyleft&lt;/strong&gt;, dan tidak mengumpulkan data pribadi di peladennya, tidak peduli versi apa yang Anda gunakan.</string>
-    <string name="html_text_feature_generosity">&lt;strong&gt;Gaya visual&lt;/strong&gt; ini tersedia berkat kemurahan hati Anda.</string>
-    <string name="html_text_donation">Dengan &lt;strong&gt;berkontribusi&lt;/strong&gt; kepada proyek &lt;i&gt;(dalam bentuk uang, kode, penerjemahan)&lt;/i&gt;, Anda akan membantu proyek tersebut supaya terus hidup dan berkembang, dan Anda juga akan memenuhi syarat untuk prosedur pembukaan kunci &lt;strong&gt;tema&lt;/strong&gt;.</string>
     <string name="html_text_dev_feature">Fitur ini &lt;strong&gt;sedang dalam pengembangan&lt;/strong&gt; dan memerlukan &lt;strong&gt;kontribusi&lt;/strong&gt; Anda untuk bisa tersedia segera.</string>
     <string name="show_otp_token_title">Tampilkan Token OTP</string>
     <string name="text_appearance">Teks</string>
@@ -569,11 +547,9 @@
     <string name="enable_screenshot_mode_title">Mode tangkapan layar</string>
     <string name="remember_hardware_key_summary">Mengingat kunci perangkat keras yang telah digunakan</string>
     <string name="enable_screenshot_mode_summary">Perbolehkan aplikasi pihak ketiga untuk merekam atau mengambil tangkapan layar aplikasi</string>
-    <string name="html_about_privacy">&lt;strong&gt;Tidak ada data pengguna yang didapatkan&lt;/strong&gt;, aplikasi ini tidak menghubungkan ke server apa pun, bekerja secara lokal dan menghargai privasi pengguna.</string>
     <string name="content_description_nav_header">Tajuk navigasi</string>
     <string name="auto_type">Ketik Otomatis</string>
     <string name="merge_success">Penggabungan berhasil dilakukan</string>
-    <string name="info">Info</string>
     <string name="menu_app_settings_summary">Cari, kunci, riwayat, properti</string>
     <string name="menu_form_filling_settings_summary">Papan ketik, isi otomatis, papan klip</string>
     <string name="menu_device_unlock_settings_summary">Biometri, kredensial perangkat</string>
@@ -609,7 +585,6 @@
     <string name="warning_overwrite_data_title">Timpa data yang ada?</string>
     <string name="warning_overwrite_data_description">Tindakan ini akan mengganti data yang ada pada entri; Anda dapat memulihkan data lama jika riwayat diaktifkan.</string>
     <string name="credential_provider">Penyedia kredensial</string>
-    <string name="passkeys">Passkey</string>
     <string name="passkeys_preference_title">Pengaturan passkey</string>
     <string name="passkeys_close_database_title">Tutup basis data</string>
     <string name="passkeys_close_database_summary">Tutup basis data setelah pemilihan passkey</string>
@@ -721,7 +696,6 @@ Aplikasi ini tidak mengumpulkan data pengguna, tidak terhubung ke server mana pu
 
 Untuk menjaga kebebasan kami, memperbaiki bug, menambah fitur, dan menjaga proyek tetap aktif, kami mengharapkan kontribusi Anda.</string>
 
-    <string name="extended_ASCII">ASCII Diperluas</string>
     <string name="lower_case">huruf kecil</string>
     <string name="style_name_classic">Klasik</string>
     <string name="style_name_dark">Gelap</string>

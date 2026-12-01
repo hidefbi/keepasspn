@@ -22,6 +22,7 @@ package com.keepasspn.credentialprovider.autofill
 
 import android.app.Activity
 import android.content.Intent
+import android.os.Build
 import android.os.Bundle
 import android.service.autofill.Dataset
 import android.view.autofill.AutofillManager
@@ -56,7 +57,12 @@ class AutofillTotpCopyActivity : Activity() {
             )
         }
         finish()
-        overridePendingTransition(0, 0)
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+            overrideActivityTransition(Activity.OVERRIDE_TRANSITION_CLOSE, 0, 0)
+        } else {
+            @Suppress("DEPRECATION")
+            overridePendingTransition(0, 0)
+        }
     }
 
     private fun copyTotpIfNeeded(otpModel: OtpModel?) {

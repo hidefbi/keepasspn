@@ -19,7 +19,6 @@
 --><resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
     <string name="feedback">Comentários</string>
     <string name="homepage">Página inicial</string>
-    <string name="accept">Aceitar</string>
     <string name="add_entry">Adicionar entrada</string>
     <string name="add_group">Adicionar grupo</string>
     <string name="encryption_algorithm">Algoritmo de encriptação</string>
@@ -27,7 +26,6 @@
     <string name="app_timeout_summary">Inatividade antes de bloquear a base de dados</string>
     <string name="application">Aplicação</string>
     <string name="menu_app_settings">Configurações da aplicação</string>
-    <string name="brackets">Parênteses</string>
     <string name="file_manager_install_description">Um gestor de ficheiros que aceita a ação intencional ACTION_CREATE_DOCUMENT e ACTION_OPEN_DOCUMENT é necessário para criar, abrir e gravar ficheiros da base de dados.</string>
     <string name="clipboard_error_title">Erro na área de transferência</string>
     <string name="clipboard_timeout">Tempo de espera da área de transferência</string>
@@ -37,8 +35,6 @@
     <string name="decrypting_db">A desencriptar o conteúdo da base de dados…</string>
     <string name="default_checkbox">Utilizar como base de dados predefinida</string>
     <string name="digits">Dígitos</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi tem o &lt;strong&gt;código-fonte aberto&lt;/strong&gt; e &lt;strong&gt;sem publicidade&lt;/strong&gt;.
-\nÉ fornecido como está, sob a &lt;strong&gt;licença GPLv3&lt;/strong&gt;, sem qualquer garantia.</string>
     <string name="select_database_file">Abrir o cofre existente</string>
     <string name="entry_accessed">Acedido</string>
     <string name="entry_cancel">Cancelar</string>
@@ -78,7 +74,6 @@
     <string name="list_size_title">Tamanho da lista de grupos</string>
     <string name="list_size_summary">Tamanho do texto na lista de grupos</string>
     <string name="loading_database">A carregar a base de dados…</string>
-    <string name="lowercase">Minúsculas</string>
     <string name="about">Sobre</string>
     <string name="menu_change_key_settings">Alterar chave mestra</string>
     <string name="settings">Configurações</string>
@@ -88,12 +83,10 @@
     <string name="menu_open">Abrir</string>
     <string name="menu_search">Pesquisar</string>
     <string name="menu_showpass">Mostrar palavra-passe</string>
-    <string name="minus">Menos</string>
     <string name="never">Nunca</string>
     <string name="no_results">A pesquisa não obteve resultados</string>
     <string name="no_url_handler">Instale um navegador para abrir esta URL.</string>
     <string name="protection">Proteção</string>
-    <string name="read_only">Apenas leitura</string>
     <string name="content_description_remove_from_list">Remover</string>
     <string name="root">Raiz</string>
     <string name="rounds">Rodadas de transformação</string>
@@ -101,11 +94,8 @@
     <string name="saving_database">A guardar a base de dados…</string>
     <string name="space">Espaço</string>
     <string name="sort_db">Ordenação natural</string>
-    <string name="special">Especiais</string>
     <string name="search">Pesquisar</string>
-    <string name="underline">Sublinhado</string>
     <string name="unsupported_db_version">Versão da base de dados não suportada.</string>
-    <string name="uppercase">Maiúsculas</string>
     <string name="warning">Aviso</string>
     <string name="warning_password_encoding">Evite caracteres fora do formato de codificação do ficheiro da base de dados (todos os caracteres não reconhecidos são convertidos para a mesma letra).</string>
     <string name="version_label">Versão %1$s</string>
@@ -117,7 +107,6 @@
         <item>Média</item>
         <item>Grande</item>
     </string-array>
-    <string name="allow">Permitir</string>
     <string name="error_load_database">Não foi possível abrir a base de dados.</string>
     <string name="error_load_database_KDF_memory">Não foi possível carregar a chave. Tente diminuir o \"Uso de memória\" do KDF.</string>
     <string name="list_entries_show_username_title">Mostrar nomes de utilizador</string>
@@ -145,7 +134,6 @@
     <string name="sort_last_access_time">Último acesso</string>
     <string name="warning_empty_password">Continuar sem proteção de desbloqueio por palavra-passe\?</string>
     <string name="warning_no_encryption_key">Continuar sem a chave de encriptação\?</string>
-    <string name="build_label">Compilação %1$s</string>
     <string name="unavailable">Não disponível</string>
     <string name="database_history">Histórico</string>
     <string name="menu_appearance_settings">Aparência</string>
@@ -206,16 +194,9 @@
     <string name="education_lock_summary">Bloqueie a sua base de dados rapidamente. Pode configurar a aplicação para bloqueá-la após um tempo e quando o ecrã se desliga.</string>
     <string name="education_sort_title">Ordenação de itens</string>
     <string name="education_sort_summary">Escolha como são ordenadas as entradas e os grupos.</string>
-    <string name="html_text_ad_free">Ao contrário de muitas aplicações de gestão de palavras-passe, esta aplicação &lt;strong&gt;não tem anúncios&lt;/strong&gt;, é &lt;strong&gt;um programa de código-fonte livre&lt;/strong&gt; e não recolhe dados pessoais para os servidores dela, seja qual for a versão que utiliza.</string>
-    <string name="html_text_buy_pro">Ao comprar a versão pro, terá acesso a este &lt;strong&gt;estilo visual&lt;/strong&gt; e ajudará especialmente a &lt;strong&gt;realizar projetos comunitários.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">Este &lt;strong&gt;estilo visual&lt;/strong&gt; está disponível graças à sua generosidade.</string>
-    <string name="html_text_donation">Ao &lt;strong&gt;contribuir&lt;/strong&gt; para o projeto &lt;i&gt;(monetariamente, código, tradução)&lt;/i&gt;, ajudá-lo-á a continuar a viver e prosperar, e também será elegível para o &lt;strong&gt;tema&lt;/strong&gt; procedimento de desbloqueio.</string>
     <string name="html_text_dev_feature">Esta funcionalidade está &lt;strong&gt;em desenvolvimento&lt;/strong&gt; e necessita da sua &lt;strong&gt;contribuição&lt;/strong&gt; para que esteja disponível brevemente.</string>
     <string name="html_text_dev_feature_contibute">Ao &lt;strong&gt;contribuir&lt;/strong&gt;,</string>
     <string name="html_text_dev_feature_encourage">está a incentivar os programadores a adicionar &lt;strong&gt;novas funcionalidades&lt;/strong&gt; e a &lt;strong&gt;corrigir erros&lt;/strong&gt; reportados pelos utilizadores.</string>
-    <string name="html_text_dev_feature_thanks">Obrigado pela sua contribuição.</string>
-    <string name="html_text_dev_feature_work_hard">Estamos a trabalhar para lançar esta funcionalidade o mais rápido possível.</string>
-    <string name="html_text_dev_feature_upgrade">Lembre-se de manter a sua aplicação atualizada, instalando novas versões.</string>
     <string name="download">Descarregar</string>
     <string name="contribute">Contribuir</string>
     <string name="style_choose_title">Tema da aplicação</string>
@@ -307,7 +288,6 @@
     <string name="otp_type">Tipo do OTP</string>
     <string name="entry_add_attachment">Adicionar anexo</string>
     <string name="education_setup_OTP_title">Configurar o OTP</string>
-    <string name="compression">Compressão</string>
     <string name="validate">Validar</string>
     <string name="remember_keyfile_locations_summary">Mantém um registo dos locais onde os ficheiros-chave são armazenados</string>
     <string name="entry_history">Histórico</string>
@@ -322,7 +302,6 @@
     <string name="error_otp_secret_key">A chave secreta tem de ser no formato Base32.</string>
     <string name="enable">Ativar</string>
     <string name="database_data_compression_title">Compressão de dados</string>
-    <string name="html_about_contribution">Para &lt;strong&gt;manter a liberdade&lt;/strong&gt;, &lt;strong&gt;corrigir erros&lt;/strong&gt;, &lt;strong&gt;adicionar funcionalidades&lt;/strong&gt; e &lt;strong&gt;para sermos sempre ativos&lt;/strong&gt;, contamos com sua &lt;strong&gt;contribuição&lt;/strong&gt;.</string>
     <string name="biometric_unlock_enable_title">Desbloqueio biométrico</string>
     <string name="entry_attachments">Anexos</string>
     <string name="compression_gzip">Gzip</string>
@@ -351,7 +330,6 @@
     <string name="security">Segurança</string>
     <string name="hide_broken_locations_title">Ocultar ligações quebradas de bases de dados</string>
     <string name="content_description_keyboard_close_fields">Fechar campos</string>
-    <string name="biometric">Biométrico</string>
     <string name="error_create_database">Não foi possível criar o ficheiro da base de dados.</string>
     <string name="error_otp_counter">O contador tem de estar entre %1$d e %2$d.</string>
     <string name="otp_period">Período (segundos)</string>
@@ -411,7 +389,7 @@
     <string name="device_unlock_prompt_store_credential_title">Ligação para o desbloqueio do dispositivo</string>
     <string name="biometric_security_update_required">É necessária uma atualização de segurança biométrica.</string>
     <string name="configure_biometric">Não está registada nenhuma credencial biométrica ou de dispositivo.</string>
-    <string name="warning_database_revoked">Acesso ao ficheiro revogado pelo gestor de ficheiros. Feche a base de dados e reabra-a a partir da sua localização.</string>
+    <string name="warning_database_revoked">Acesso ao ficheiro revogado pelo gestor de ficheiros. Feche a base de dados e reabra-a partir da sua localização.</string>
     <string name="warning_database_info_changed_options">Unir os dados, substituir as alterações externas guardado a base de dados ou recarregá-los com as últimas alterações.</string>
     <string name="warning_database_info_changed">A informação contida no seu ficheiro da base de dados foi alterada fora da aplicação.</string>
     <string name="warning_empty_recycle_bin">Eliminar permanentemente todos os nós do caixote da reciclagem\? Esta ação não pode ser anulada.</string>
@@ -530,7 +508,6 @@
     <string name="content_description_hardware_key_checkbox">Caixa de verificação da chave física</string>
     <string name="waiting_challenge_request">À espera do pedido de desafio…</string>
     <string name="waiting_challenge_response">À espera da resposta ao desafio…</string>
-    <string name="html_about_privacy">&lt;strong&gt;Nenhum dado de utilizador é recuperado&lt;/strong&gt;, esta aplicação não se liga a nenhum servidor, funciona apenas localmente e respeita plenamente a privacidade dos utilizadores.</string>
     <string name="tags">Etiquetas</string>
     <string name="search_filters">Filtros de pesquisa</string>
     <string name="wireless">Wi-Fi</string>
@@ -595,7 +572,6 @@
     <string name="menu_merge_from">Unir de…</string>
     <string name="menu_save_copy_to">Guardar uma cópia em…</string>
     <string name="merge_success">Fusão concluída com sucesso</string>
-    <string name="info">Informação</string>
     <string name="menu_app_settings_summary">Pesquisar, bloquear, histórico, propriedades</string>
     <string name="menu_form_filling_settings_summary">Teclado, preenchimento automático, área de transferência</string>
     <string name="menu_security_settings_summary">Encriptação, função de derivação de chaves</string>
@@ -631,7 +607,6 @@
     <string name="warning_overwrite_data_title">Gravar por cima dos dados existentes?</string>
     <string name="warning_overwrite_data_description">Esta acção substituirá os dados existentes. Pode recuperar os dados antigos se o histórico estiver activado.</string>
     <string name="credential_provider">Fornecedor de credenciais</string>
-    <string name="passkeys">Chaves de acesso</string>
     <string name="passkeys_preference_title">Configurações das chaves de acesso</string>
     <string name="passkeys_close_database_title">Fechar base de dados</string>
     <string name="passkeys_close_database_summary">Feche a base de dados após a selecção da chave de acesso</string>
@@ -735,7 +710,6 @@ Não recolhe dados dos utilizadores, não se liga a nenhum servidor, funciona ap
 
 Para manter a nossa liberdade, corrigir erros, adicionar funcionalidades e manter o projeto ativo, contamos com a sua contribuição.</string>
 
-    <string name="extended_ASCII">ASCII estendido</string>
     <string name="lower_case">minúsculas</string>
     <string name="style_name_classic">Clássico</string>
     <string name="style_name_dark">Escuro</string>

@@ -20,6 +20,7 @@
  */
 package com.keepasspn.adapters
 
+import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.drawable.Icon
 import android.view.LayoutInflater
@@ -97,6 +98,8 @@ class KeyboardEntriesAdapter(context: Context) : RecyclerView.Adapter<KeyboardEn
         var title: TextView = itemView.findViewById(R.id.magikeyboard_entry_text)
         var subtitle: TextView = itemView.findViewById(R.id.magikeyboard_entry_subtext)
 
+        // Full list reload, a range update would need the old and new positions
+        @SuppressLint("NotifyDataSetChanged")
         fun bind(item: KeyboardEntry, listener: EntrySelectionListener?) {
             itemView.setOnClickListener {
                 selectedEntry = item

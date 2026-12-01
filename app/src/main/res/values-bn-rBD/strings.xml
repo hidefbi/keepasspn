@@ -4,7 +4,6 @@
     <string name="feedback">প্রতিক্রিয়া</string>
     <string name="contribution">অবদান</string>
     <string name="contact">যোগাযোগ</string>
-    <string name="brackets">ব্র্যাকেট</string>
     <string name="application">অ্যাপ</string>
     <string name="app_timeout_summary">ডাটাবেস লক করার আগে অব্যবহৃত সময়</string>
     <string name="app_timeout">অ্যাপের সময় পার হয়ে গিয়েছিলো</string>
@@ -15,9 +14,7 @@
     <string name="master_key">প্রধান চাবি</string>
     <string name="add_group">গ্রুপ যোগ করুন</string>
     <string name="add_entry">এন্টরি যোগ করুন</string>
-    <string name="accept">গ্রহণ</string>
     <string name="clipboard_error_title">ক্লিপবোর্ড ত্রুটি</string>
-    <string name="allow">অনুমোদন</string>
     <string name="file_manager_install_description">ACTION_CREATE_DOCUMENT এবং ACTION_OPEN_DOCUMENT অভিপ্রায় গ্রহণ করে এমন একটি ফাইল ম্যানেজার ডাটাবেস ফাইলগুলো তৈরি করা, খোলা এবং সংরক্ষণ করতে প্রয়োজন।</string>
     <string name="digits">ডিজিট</string>
     <string name="database">তথ্যভিত্তি</string>
@@ -38,7 +35,6 @@
     <string name="otp_digits">সংখ্যা</string>
     <string name="password">পাসওয়ার্ড</string>
     <string name="menu_open">খুলো</string>
-    <string name="read_only">লিখন-সুরক্ষিত</string>
     <string name="space">স্পেস</string>
     <string name="menu_file_selection_read_only">লিখন-সুরক্ষিত</string>
     <string name="protection">সুরক্ষা</string>
@@ -51,7 +47,6 @@
     <string name="menu_edit">সম্পাদনা</string>
     <string name="sort_title">শিরোনাম</string>
     <string name="sort_username">নাম</string>
-    <string name="uppercase">বড় হাতের</string>
     <string name="menu_appearance_settings">চেহারা</string>
     <string name="entry_url">ইউআরএল</string>
     <string name="menu_copy">অনুলিপি</string>
@@ -60,7 +55,6 @@
     <string name="sort_last_modify_time">পরিবর্তন</string>
     <string name="otp_counter">গণক</string>
     <string name="parallelism">উপমা</string>
-    <string name="minus">বিয়োগ</string>
     <string name="never">কখনো না</string>
     <string name="menu_move">স্থানান্তর</string>
     <string name="otp_secret">গোপন</string>
@@ -71,12 +65,9 @@
     <string name="entry_otp">ওটিপি</string>
     <string name="entry_user_name">নাম</string>
     <string name="settings">পছন্দসমূহ</string>
-    <string name="lowercase">ছোটো হাতের</string>
     <string name="menu_delete">মুছো</string>
     <string name="menu_search">অনুসন্ধান</string>
     <string name="menu_open_file_read_and_write">পরিবর্তনযোগ্য</string>
-    <string name="special">বিশেষ</string>
-    <string name="underline">নিম্নরেখা</string>
     <string name="sort_last_access_time">প্রবেশ</string>
     <string name="search">অনুসন্ধান</string>
     <string name="pin_unlock_wiped">অনেকবার ভুল PIN দেওয়া হয়েছে। PIN মুছে ফেলা হয়েছে। আপনার মূল পাসওয়ার্ড লিখুন।</string>
@@ -121,7 +112,6 @@
 
 আমাদের স্বাধীনতা রক্ষা করতে, বাগ ঠিক করতে, নতুন ফিচার যোগ করতে এবং প্রকল্পটিকে সক্রিয় রাখতে, আমরা আপনার অবদানের অপেক্ষায় আছি।</string>
 
-    <string name="extended_ASCII">বর্ধিত ASCII</string>
 
     <string name="database_category_import_key">database_category_import</string>
     <string name="import_entries_key">import_entries</string>

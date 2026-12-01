@@ -1,11 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="contact">Кантакт</string>
-    <string name="info">Iнфа</string>
     <string name="contribution">Унёсак</string>
     <string name="feedback">Зваротная сувязь</string>
     <string name="homepage">Хатняя старонка</string>
-    <string name="accept">Прыняць</string>
     <string name="add_entry">Дадаць запіс</string>
     <string name="add_group">Дадаць групу</string>
     <string name="master_key">Галоўны ключ</string>
@@ -17,7 +15,6 @@
     <string name="app_timeout_summary">Час бяздзейнасці перад блакаваннем базы дадзеных</string>
     <string name="application">Праграма</string>
     <string name="file_manager_install_description">Каб ствараць, адкрываць і захоўваць файлы базы дадзеных, патрабуецца файлавы мэнэджар, які прымае дзеянні ACTION_CREATE_DOCUMENT і ACTION_OPEN_DOCUMENT.</string>
-    <string name="allow">Дазволіць</string>
     <string name="clipboard_error_title">Памылка буфера абмену</string>
     <string name="clipboard_timeout">Тайм-аўт буфера абмену</string>
     <string name="clipboard_timeout_summary">Працягласць захоўвання ў буферы абмену (калі падтрымліваецца прыладай)</string>
@@ -25,7 +22,6 @@
     <string name="content_description_add_item">Дадаць элемент</string>
     <string name="content_description_file_information">Інфармацыя пра файл</string>
     <string name="content_description_credentials_information">Інфармацыя пра ўліковыя дадзеныя</string>
-    <string name="brackets">Дужкі</string>
     <string name="content_description_node_children">Даччыныя вузлы</string>
     <string name="content_description_password_checkbox">Сцяжок пароля</string>
     <string name="content_description_keyfile_checkbox">Сцяжок файла ключа</string>
@@ -55,9 +51,6 @@
     <string name="decrypting_db">Расшыфроўка змесціва базы дадзеных…</string>
     <string name="default_checkbox">Выкарыстоўваць як базу дадзеных па змаўчанні</string>
     <string name="digits">Лічбы</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi з\'яўляецца &lt;strong&gt;праграмай з адкрытым зыходным кодам&lt;/strong&gt; і &lt;strong&gt;без рэкламы&lt;/strong&gt;. \nПрадастаўляецца «як ёсць», па ліцэнзіі &lt;strong&gt;GPLv3&lt;/strong&gt;, без якіх-небудзь гарантый.</string>
-    <string name="html_about_privacy">&lt;strong&gt;Карыстальніцкія дадзеныя не атрымліваюцца&lt;/strong&gt;, гэтая праграма не падключаецца да сервераў, працуе толькі лакальна і цалкам паважае прыватнасць карыстальнікаў.</string>
-    <string name="html_about_contribution">Каб &lt;strong&gt;захаваць нашу свабоду&lt;/strong&gt;, &lt;strong&gt;выпраўляць памылкі&lt;/strong&gt;, &lt;strong&gt;дадаваць функцыі&lt;/strong&gt; і &lt;strong&gt;заўсёды быць актыўнымі&lt;/strong&gt;, мы разлічваем на ваш &lt;strong&gt;уклад&lt;/strong&gt;.</string>
     <string name="entry_accessed">Доступ</string>
     <string name="entry_cancel">Адмена</string>
     <string name="entry_notes">Заўвагі</string>
@@ -202,7 +195,6 @@
     <string name="list_size_summary">Памер тэксту ў спісе элементаў</string>
     <string name="creating_database">Стварэнне базы дадзеных…</string>
     <string name="loading_database">Загрузка базы дадзеных…</string>
-    <string name="lowercase">Ніжні рэгістр</string>
     <string name="about">Аб праграме</string>
     <string name="menu_change_key_settings">Змяніць галоўны ключ</string>
     <string name="copy_field">Копія %1$s</string>
@@ -239,7 +231,6 @@
     <string name="menu_restore_entry_history">Аднавіць гісторыю</string>
     <string name="menu_delete_entry_history">Выдаліць гісторыю</string>
     <string name="menu_external_icon">Знешні значок</string>
-    <string name="minus">Мінус</string>
     <string name="never">Ніколі</string>
     <string name="no_results">Няма вынікаў пошуку</string>
     <string name="no_url_handler">Усталюйце вэб-браўзер, каб адкрыць гэты URL.</string>
@@ -250,7 +241,6 @@
     <string name="subdomain_search_title">Пошук па паддаменах</string>
     <string name="subdomain_search_summary">Пошук вэб-даменаў з абмежаваннямі паддаменаў</string>
     <string name="protection">Абарона</string>
-    <string name="read_only">Абаронены ад запісу</string>
     <string name="contains_duplicate_uuid">База дадзеных змяшчае дублікаты UUID.</string>
     <string name="contains_duplicate_uuid_procedure">Вырашыць праблему шляхам генерацыі новых UUID для дублікатаў, каб працягнуць?</string>
     <string name="search_mode">Рэжым пошуку</string>
@@ -299,11 +289,8 @@
     <string name="sort_creation_time">Стварэнне</string>
     <string name="sort_last_modify_time">Змена</string>
     <string name="sort_last_access_time">Доступ</string>
-    <string name="special">Спецыяльныя</string>
     <string name="search">Пошук</string>
-    <string name="underline">Падкрэсліванне</string>
     <string name="unsupported_db_version">Непадтрымліваемая версія базы дадзеных.</string>
-    <string name="uppercase">ВЕРХНІ РЭГІСТР</string>
     <string name="warning">Папярэджанне</string>
     <string name="warning_password_encoding">Пазбягайце сімвалаў пароляў па-за межамі фармату кадоўкі тэксту ў файле базы дадзеных (нераспазнаныя сімвалы пераўтвараюцца ў адну і тую ж літару).</string>
     <string name="warning_database_link_revoked">Доступ да файла скасаваны файлавым мэнэджарам</string>
@@ -334,7 +321,6 @@
     <string name="merge_success">Аб\'яднанне паспяхова завершана</string>
     <string name="permission">Дазвол</string>
     <string name="version_label">Версія %1$s</string>
-    <string name="build_label">Зборка %1$s</string>
     <string name="configure">Наладзіць</string>
     <string name="configure_biometric">Біяметрычныя або ўліковыя дадзеныя прылады не зарэгістраваны.</string>
     <string name="biometric_security_update_required">Патрабуецца абнаўленне біяметрычнай бяспекі.</string>
@@ -352,7 +338,6 @@
     <string name="properties">Уласцівасці</string>
     <string name="menu_appearance_settings">Знешні выгляд</string>
     <string name="menu_appearance_settings_summary">Тэмы, колеры, значкі, шрыфты, атрыбуты</string>
-    <string name="biometric">Біяметрычны</string>
     <string name="general">Агульнае</string>
     <string name="autofill">Аўтазапаўненне</string>
     <string name="autofill_sign_in_prompt">Увайсці з дапамогай KeePassPN</string>
@@ -427,7 +412,6 @@
     <string name="text_appearance">Тэкст</string>
     <string name="application_appearance">Інтэрфейс</string>
     <string name="other">Іншае</string>
-    <string name="compression">Сцісканне</string>
     <string name="compression_none">Няма</string>
     <string name="compression_gzip">Gzip</string>
     <string name="recycle_bin">Смеццевая скрыня</string>
@@ -533,16 +517,9 @@
     <string name="education_lock_summary">Хутка заблакаваць базу дадзеных, вы можаце наладзіць праграму, каб яна блакавалася праз некаторы час і калі экран выключаецца.</string>
     <string name="education_sort_title">Сартаванне элементаў</string>
     <string name="education_sort_summary">Выберыце, як сартаваць запісы і групы.</string>
-    <string name="html_text_ad_free">У адрозненне ад многіх праграм для кіравання паролямі, гэтая &lt;strong&gt;без рэкламы&lt;/strong&gt;, &lt;strong&gt;копілефтнае свабоднае праграмнае забеспячэнне&lt;/strong&gt; і не збірае персанальныя дадзеныя на сваіх серверах, незалежна ад версіі, якой вы карыстаецеся.</string>
-    <string name="html_text_buy_pro">Купляючы pro-версію, вы атрымаеце доступ да гэтага &lt;strong&gt;візуальнага стылю&lt;/strong&gt; і асабліва дапаможаце &lt;strong&gt;рэалізацыі грамадскіх праектаў.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">Гэты &lt;strong&gt;візуальны стыль&lt;/strong&gt; даступны дзякуючы вашай шчодрасці.</string>
-    <string name="html_text_donation">&lt;strong&gt;Унёсшы ўклад&lt;/strong&gt; у праект &lt;i&gt;(матэрыяльна, кодам, перакладам)&lt;/i&gt;, вы дапаможаце яму працягваць жыць і развівацца, а таксама будзеце мець права на працэдуру разблакіроўкі &lt;strong&gt;тэмы&lt;/strong&gt;.</string>
     <string name="html_text_dev_feature">Гэтая функцыя &lt;strong&gt;знаходзіцца ў стадыі распрацоўкі&lt;/strong&gt; і патрабуе вашага &lt;strong&gt;ўкладу&lt;/strong&gt;, каб неўзабаве стаць даступнай.</string>
     <string name="html_text_dev_feature_contibute">&lt;strong&gt;Унёсшы ўклад&lt;/strong&gt;,</string>
     <string name="html_text_dev_feature_encourage">вы заахвочваеце распрацоўшчыкаў ствараць &lt;strong&gt;новыя функцыі&lt;/strong&gt; і &lt;strong&gt;выпраўляць памылкі&lt;/strong&gt; ў адпаведнасці з вашымі заўвагамі.</string>
-    <string name="html_text_dev_feature_thanks">Вялікі дзякуй за ваш уклад.</string>
-    <string name="html_text_dev_feature_work_hard">Мы прыкладаем усе намаганні, каб хутка выпусціць гэтую функцыю.</string>
-    <string name="html_text_dev_feature_upgrade">Не забудзьцеся абнаўляць праграму, усталёўваючы новыя версіі.</string>
     <string name="download">Спампаваць</string>
     <string name="contribute">Унесці ўклад</string>
     <string name="download_attachment">Спампаваць %1$s</string>
@@ -589,7 +566,6 @@
     <string name="warning_overwrite_data_description">Гэта дзеянне заменіць у запісе даныя, якія існуюць. Вы можаце атрымаць старыя даныя, калі гісторыя ўключаная.</string>
     <string name="credential_provider">Пастаўшчык даных для ўваходу</string>
     <string name="set_credential_provider_service_title">Сэрвіс пастаўшчыка даных для ўваходу</string>
-    <string name="passkeys">Ключы доступу</string>
     <string name="passkeys_preference_title">Налады ключоў доступу</string>
     <string name="passkeys_close_database_title">Закрыць базу даных</string>
     <string name="passkeys_close_database_summary">Закрыць базу даных пасля абрання ключа доступу</string>
@@ -687,7 +663,6 @@
 
 Каб захаваць нашу свабоду, выпраўляць памылкі, дадаваць новыя функцыі і падтрымліваць праект актыўным, мы чакаем вашых унёскаў.</string>
 
-    <string name="extended_ASCII">Пашыраны ASCII</string>
     <string name="lower_case">ніжні рэгістр</string>
     <string name="style_name_classic">Класічны</string>
     <string name="style_name_dark">Цёмная</string>

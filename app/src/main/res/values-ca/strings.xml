@@ -20,7 +20,6 @@
 --><resources>
     <string name="feedback">Comentaris</string>
     <string name="homepage">Lloc web</string>
-    <string name="accept">Accepta</string>
     <string name="add_entry">Afegeix entrada</string>
     <string name="add_group">Afegeix grup</string>
     <string name="encryption_algorithm">Algoritme de xifrat</string>
@@ -28,7 +27,6 @@
     <string name="app_timeout_summary">Temps d\'inactivitat abans de blocar la base de dades</string>
     <string name="application">Aplicació</string>
     <string name="menu_app_settings">Configuració de l\'aplicació</string>
-    <string name="brackets">Parèntesis</string>
     <string name="file_manager_install_description">Cal crear un gestor de fitxers que accepti les accions intencionals ACTION_CREATE_DOCUMENT i ACTION_OPEN_DOCUMENT per crear, obrir i desar fitxers de base de dades.</string>
     <string name="clipboard_timeout">Temps d\'espera del porta-retalls</string>
     <string name="clipboard_timeout_summary">Temps abans de netejar el porta-retalls (si el teu dispositiu ho suporta)</string>
@@ -37,8 +35,6 @@
     <string name="decrypting_db">Desxifrant la base de dades…</string>
     <string name="default_checkbox">Utilitza com a base de dades per defecte</string>
     <string name="digits">Dígits</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi és &lt;strong&gt; programari lliure &lt;/strong&gt; i &lt;strong&gt;sense anuncis&lt;/strong&gt;.
-\nEs proporciona tal com està, sota una llicència &lt;strong&gt;GPLv3&lt;/strong&gt;, sense cap garantia.</string>
     <string name="select_database_file">Obre una caixa forta existent</string>
     <string name="entry_accessed">Accedida</string>
     <string name="entry_cancel">Cancel·la</string>
@@ -74,7 +70,6 @@
     <string name="list_size_title">Mida de la llista de grups</string>
     <string name="list_size_summary">Mida del text a la llista de grups</string>
     <string name="loading_database">Carregant base de dades…</string>
-    <string name="lowercase">Minúscules</string>
     <string name="about">Sobre</string>
     <string name="menu_change_key_settings">Canvia Clau Mestra</string>
     <string name="settings">Paràmetres</string>
@@ -84,7 +79,6 @@
     <string name="menu_open">Obre</string>
     <string name="menu_search">Cerca</string>
     <string name="menu_showpass">Mostra la contrasenya</string>
-    <string name="minus">Menys</string>
     <string name="never">Mai</string>
     <string name="no_results">Cap resultat de cerca</string>
     <string name="no_url_handler">Instal·leu un navegador web per a obrir aquest URL.</string>
@@ -95,11 +89,8 @@
     <string name="saving_database">Guardant la base de dades…</string>
     <string name="space">Espai</string>
     <string name="sort_db">Ordre natural</string>
-    <string name="special">Especial</string>
     <string name="search">Cerca</string>
-    <string name="underline">Subratllat</string>
     <string name="unsupported_db_version">Versió de la base de dades no suportada.</string>
-    <string name="uppercase">Majúscules</string>
     <string name="version_label">Versió %1$s</string>
     <string name="education_unlock_summary">Introduïu una contrasenya i/o un fitxer de clau per a desblocar la base de dades.
 \n
@@ -117,7 +108,6 @@
     <string name="sort_username">Nom d’usuari</string>
     <string name="sort_title">Títol</string>
     <string name="sort_menu">Ordena</string>
-    <string name="allow">Permet</string>
     <string name="database_default_username_title">Nom d\'usuari per defecte</string>
     <string name="database_description_title">Descripció de la base de dades</string>
     <string name="database_name_title">Nom de la base de dades</string>
@@ -148,7 +138,6 @@
     <string name="autofill_sign_in_prompt">Inicia sessió amb KeePassPN</string>
     <string name="autofill">Autocompleta</string>
     <string name="general">General</string>
-    <string name="biometric">Biomètric</string>
     <string name="menu_appearance_settings">Aparença</string>
     <string name="database_history">Història</string>
     <string name="warning_permanently_delete_nodes">Voleu suprimir definitivament els nodes seleccionats\? Aquesta acció no es pot desfer.</string>
@@ -175,7 +164,6 @@
     <string name="selection_mode">Mode de selecció</string>
     <string name="contains_duplicate_uuid_procedure">Voleu resoldre el problema creant nous UUIDs per als duplicats per a continuar\?</string>
     <string name="contains_duplicate_uuid">La base de dades conté UUIDs duplicats.</string>
-    <string name="read_only">Protegit contra escriptura</string>
     <string name="protection">Protecció</string>
     <string name="auto_focus_search_summary">Sol·licita una cerca quan s\'obre una base de dades</string>
     <string name="auto_focus_search_title">Cerca ràpida</string>
@@ -223,7 +211,6 @@
     <string name="entry_attachments">Adjunts</string>
     <string name="entry_history">Història</string>
     <string name="entry_UUID">UUID</string>
-    <string name="html_about_contribution">Per tal de &lt;strong&gt;mantenir la nostra llibertat&lt;/strong&gt;, &lt;strong&gt;corregir errors&lt;/strong&gt;, &lt;strong&gt;afegir característiques&lt;/strong&gt; i &lt;strong&gt;estar sempre actius&lt;/strong&gt;, comptem amb la vostra &lt;strong&gt;contribució&lt;/strong&gt;.</string>
     <string name="content_description_keyboard_close_fields">Tanca camps</string>
     <string name="content_description_update_from_list">Actualitza</string>
     <string name="content_description_remove_field">Suprimeix camp</string>
@@ -260,8 +247,6 @@
     <string name="content_description_credentials_information">Informació de credencials</string>
     <string name="content_description_add_item">Afegeix un element</string>
     <string name="education_lock_title">Bloca la base de dades</string>
-    <string name="html_text_feature_generosity">Aquest &lt;strong&gt;estil visual&lt;/strong&gt; és disponible gràcies a la vostra generositat.</string>
-    <string name="html_text_dev_feature_upgrade">No us oblideu de mantenir l’aplicació actualitzada instal·lant les versions noves.</string>
     <string name="icon_section_standard">Estàndard</string>
     <string name="show_uuid_title">Mostra l\'UUID</string>
     <string name="hide_expired_entries_summary">No es mostren les entrades expirades</string>
@@ -292,7 +277,6 @@
     <string name="unlock">Desbloqueja</string>
     <string name="bank">Banc</string>
     <string name="compression_none">Cap</string>
-    <string name="info">Info</string>
     <string name="content_description_entry_background_color">Color de fons d\'entrada</string>
     <string name="error_empty_key">La clau no pot ser buida.</string>
     <string name="custom_data">Dades personalitzades</string>
@@ -303,14 +287,12 @@
     <string name="ignore_chars_filter">Ignora caràcters</string>
     <string name="ask">Pregunta</string>
     <string name="searchable">Cercable</string>
-    <string name="html_text_dev_feature_thanks">Moltes gràcies per la teva contribució.</string>
     <string name="menu_form_filling_settings_summary">Teclat, autoemplena, porta-retalls</string>
     <string name="export_app_properties_title">Exporta la configuració de l\'aplicació</string>
     <string name="email">Email</string>
     <string name="content_description_nav_header">Títol de navegació</string>
     <string name="navigation_drawer_close">Tancar calaix de navegació</string>
     <string name="properties">Propietats</string>
-    <string name="html_about_privacy">&lt;strong&gt;No s\'agafa cap dada d\'usuari&lt;/strong&gt;, aquesta aplicació no connecta a cap servidor, només treballa localment i respecta la privacitat dels usuaris en la seva totalitat.</string>
     <string name="notification">Notificació</string>
     <string name="device_unlock">Desbloqueja dispositiu</string>
     <string name="template">Plantilla</string>
@@ -324,7 +306,6 @@
     <string name="name">Nom</string>
     <string name="import_app_properties_summary">Selecciona un fitxer per importar la configuració de l\'aplicació</string>
     <string name="monospace_font_fields_enable_summary">Canvia la font usada en els camps per una millor visibilitat dels caràcters</string>
-    <string name="html_text_dev_feature_work_hard">Estem treballant de valent per implementar aquesta característica ràpidament.</string>
     <string name="autofill_close_database_summary">Tanca la base de dades després d\'auto-completar</string>
     <string name="screenshot_mode_banner_text">Mode captura de pantalla</string>
     <string name="application_appearance">Interfície</string>
@@ -357,7 +338,6 @@
     <string name="waiting_challenge_response">Esperant la resposta de desafiament…</string>
     <string name="wireless">Wi-Fi</string>
     <string name="set_credential_provider_service_title">Estableix el servei d\'emplenament automàtic predeterminat</string>
-    <string name="compression">Compressió</string>
     <string name="id_card">Targeta d\'identificació</string>
     <string name="error_hardware_key_unsupported">Clau física no suportada.</string>
     <string name="menu_device_unlock_settings_summary">Biometria, credencial de dispositiu</string>
@@ -444,7 +424,6 @@
     <string name="autofill_copy_totp_title">Copia el TOTP després de l\'emplenament automàtic</string>
     <string name="autofill_copy_totp_summary">Copia el codi d\'un sol ús actual al portapapers quan emplenes automàticament una entrada que en té un</string>
     <string name="warning_database_already_opened">Ja hi ha oberta una base de dades, tanqueu-la primer abans d\'obrir-ne una de nova</string>
-    <string name="build_label">Construeix 2%1$s</string>
     <string name="device_unlock_prompt_extract_credential_title">Reconeixement de desbloqueig del dispositiu</string>
     <string name="temp_device_unlock_enable_title">Desbloqueig temporal del dispositiu</string>
     <string name="temp_device_unlock_enable_summary">No emmagatzemeu cap contingut xifrat per utilitzar el desbloqueig del dispositiu</string>
@@ -587,13 +566,11 @@
     <string name="education_unlock_title">Desbloqueja la base de dades</string>
     <string name="education_setup_OTP_summary">Configureu la gestió de contrasenyes d\'un sol ús (HOTP / TOTP) per generar un testimoni sol·licitat per a l\'autenticació de dos factors (2FA).</string>
     <string name="education_field_copy_title">Copia un camp</string>
-    <string name="html_text_donation">Al &lt;strong&gt;contribuir&lt;/strong&gt; al projecte &lt;i&gt;(monetàriament, codi, traducció)&lt;/i&gt;, l\'ajudareu a continuar vivint i prosperant, i també podreu optar al procediment de desbloqueig del &lt;strong&gt;tema&lt;/strong&gt;.</string>
     <string name="upload_attachment">Puja %1$s</string>
     <string name="download_finalization">S\'està finalitzant…</string>
     <string name="entropy">Entropia: %1$s bit</string>
     <string name="warning_exact_alarm">No heu permès que l\'aplicació utilitzi una alarma exacta. Com a resultat, les característiques que requereixen un temporitzador no es faran amb un temps exacte.</string>
     <string name="warning_keyfile_integrity">El hash del fitxer no està garantit perquè Android pot canviar les seves dades al moment. Canvia l\'extensió del fitxer a .bin per a una integritat correcta.</string>
-    <string name="html_text_ad_free">A diferència de moltes aplicacions de gestió de contrasenyes, aquest un és un &lt;strong&gt;programari sense anuncis&lt;/strong&gt;, &lt;strong&gt; copyleft i lliure&lt;/strong&gt; i no recull dades personals en els seus servidors, no importa quina versió utilitzeu.</string>
     <string name="education_field_copy_summary">Els camps copiats es poden enganxar en qualsevol lloc.\n\nUtilitza el mètode d\'emplenament de formularis que prefereixis.</string>
     <string name="generate_keyfile">Genera un fitxer de claus</string>
     <string name="nodes">Nodes</string>
@@ -607,7 +584,6 @@
     <string name="education_read_only_summary">Canvieu el mode inaugural per a la sessió. \n \n\"Escriu-emparat\" impedeix canvis involuntaris a la base de dades. \n\"Modificable\" us permet afegir, eliminar o modificar tots els elements com vulgueu.</string>
     <string name="warning_database_info_changed_options_read_only">Torna a carregar la base de dades amb els darrers canvis.</string>
     <string name="warning_database_notification_permission">El permís de notificació permet mostrar l\'estat de la base de dades i bloquejar-la amb un botó de fàcil accés.\n\nSi no activeu aquest permís, la base de dades oberta en segon pla no serà visible si hi ha una altra aplicació en primer pla.</string>
-    <string name="html_text_buy_pro">En comprar la versió pro, tindreu accés a aquest &lt;strong&gt; estil visual&lt;/strong&gt; i sereu ajundant especialment &lt;strong&gt; a la realització de projectes comunitaris.&lt;/strong&gt;</string>
     <string name="html_text_dev_feature">Aquesta característica és &lt;strong&gt;en desenvolupament&lt;/strong&gt; i requereix que la vostra &lt;strong&gt;contribució&lt;/strong&gt; estigui disponible aviat.</string>
     <string name="hide_templates_title">Amaga les plantilles</string>
     <string name="hide_templates_summary">Les plantilles no són mostrades</string>
@@ -619,7 +595,6 @@
     <string name="warning_overwrite_data_title">Voleu sobreescriure les dades actuals?</string>
     <string name="warning_overwrite_data_description">Aquesta acció substituirà les dades actuals de l\'entrada, pots recuperar les dades antigues si tens activat l\'historial.</string>
     <string name="credential_provider">Proveïdora de credencials</string>
-    <string name="passkeys">Passkeys</string>
     <string name="passkeys_preference_title">Configuració de Passkeys</string>
     <string name="passkeys_close_database_title">Tanca la base de dades</string>
     <string name="passkeys_close_database_summary">Tanca la base de dades després de triar una passkey</string>
@@ -674,7 +649,6 @@ No recull dades dels usuaris, no es connecta a cap servidor, funciona només en 
 
 Per mantenir la nostra llibertat, corregir errors, afegir funcions i mantenir el projecte actiu, comptem amb la vostra contribució.</string>
 
-    <string name="extended_ASCII">ASCII estès</string>
     <string name="lower_case">minúscula</string>
     <string name="style_name_classic">Clàssic</string>
     <string name="style_name_dark">Obscur</string>

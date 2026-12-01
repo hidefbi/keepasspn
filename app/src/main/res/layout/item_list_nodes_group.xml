@@ -2,7 +2,7 @@
 <!--
  Copyright 2019 Jeremy Jamet / Kunzisoft.
  Modified by hidefbi, 2026.
-     
+
  This file is part of KeePassPN.
 
   KeePassPN is free software: you can redistribute it and/or modify
@@ -45,13 +45,10 @@
             android:layout_width="32dp"
             android:layout_height="32dp"
             android:layout_alignParentStart="true"
-            android:layout_alignParentLeft="true"
             android:layout_centerVertical="true"
             android:layout_marginStart="@dimen/image_list_margin_vertical"
-            android:layout_marginLeft="@dimen/image_list_margin_vertical"
             android:layout_marginTop="@dimen/image_list_margin_horizontal"
             android:layout_marginEnd="@dimen/image_list_margin_vertical"
-            android:layout_marginRight="@dimen/image_list_margin_vertical"
             android:layout_marginBottom="@dimen/image_list_margin_horizontal"
             android:scaleType="fitXY"
             android:src="@drawable/ic_blank_32dp" />
@@ -63,8 +60,6 @@
             android:layout_height="wrap_content"
             android:layout_alignTop="@+id/node_icon"
             android:layout_marginStart="8dp"
-            android:layout_marginLeft="8dp"
-            android:layout_alignParentLeft="true"
             android:layout_alignParentStart="true"
             tools:text="123" />
 
@@ -75,9 +70,7 @@
             android:paddingBottom="4dp"
             android:layout_centerVertical="true"
             android:layout_toStartOf="@+id/node_image_identifier"
-            android:layout_toLeftOf="@+id/node_image_identifier"
             android:layout_toEndOf="@+id/node_icon"
-            android:layout_toRightOf="@+id/node_icon"
             android:orientation="vertical">
 
             <androidx.appcompat.widget.AppCompatTextView
@@ -113,22 +106,17 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_alignParentEnd="true"
-            android:layout_alignParentRight="true"
             android:layout_centerVertical="true"
             android:layout_marginStart="@dimen/image_list_margin_vertical"
-            android:layout_marginLeft="@dimen/image_list_margin_vertical"
             android:layout_marginEnd="12dp"
-            android:layout_marginRight="12dp"
             android:src="@drawable/ic_arrow_right_white_24dp" />
         <androidx.appcompat.widget.AppCompatImageView
             android:id="@+id/node_drag_handle"
             android:layout_width="24dp"
             android:layout_height="24dp"
             android:layout_alignParentEnd="true"
-            android:layout_alignParentRight="true"
             android:layout_centerVertical="true"
             android:layout_marginEnd="44dp"
-            android:layout_marginRight="44dp"
             android:background="?attr/selectableItemBackgroundBorderless"
             android:contentDescription="@string/group_drag_handle"
             app:srcCompat="@drawable/ic_drag_handle_24dp"

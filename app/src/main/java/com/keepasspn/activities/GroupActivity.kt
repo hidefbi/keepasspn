@@ -19,6 +19,7 @@
  */
 package com.keepasspn.activities
 
+import android.annotation.SuppressLint
 import com.keepasspn.activities.dialogs.MoveDestinationDialog
 import com.keepasspn.activities.dialogs.NodeActionsPopup
 import com.keepasspn.database.element.Group
@@ -282,11 +283,13 @@ class GroupActivity : DatabaseLockActivity() {
 
     override fun manageDatabaseInfo(): Boolean = true
 
+    // null root is on purpose here, layout params of the root are not needed
+    @SuppressLint("InflateParams")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
         // Construct main view
-        setContentView(layoutInflater.inflate(R.layout.activity_group, null))
+        setContentView(layoutInflater.inflate(R.layout.activity_group, null, false))
 
         // Initialize views
         header = findViewById(R.id.activity_group_header)

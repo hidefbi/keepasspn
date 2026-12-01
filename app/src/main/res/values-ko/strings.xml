@@ -19,7 +19,6 @@
 --><resources>
     <string name="feedback">피드백</string>
     <string name="homepage">홈페이지</string>
-    <string name="accept">확인</string>
     <string name="add_entry">항목 추가</string>
     <string name="add_group">그룹 추가</string>
     <string name="encryption">암호화</string>
@@ -28,9 +27,7 @@
     <string name="app_timeout">자동 종료 시간</string>
     <string name="app_timeout_summary">데이터베이스를 잠그기 전 유휴 시간</string>
     <string name="application">앱</string>
-    <string name="brackets">브라켓</string>
     <string name="file_manager_install_description">파일 관리자는 데이터베이스 파일 생성, 열기 및 저장하기 위해 ACTION_CREATE_DOCUMENT 및 ACTION_OPEN_DOCUMENT 인텐트 액션의 허가가 필요합니다.</string>
-    <string name="allow">허가</string>
     <string name="clipboard_error_title">클립보드 오류</string>
     <string name="clipboard_timeout">클립보드 시간 초과</string>
     <string name="clipboard_timeout_summary">클립보드 저장이 유지될 시간 (장치가 지원한다면)</string>
@@ -39,7 +36,6 @@
     <string name="decrypting_db">데이터베이스 컨텐츠 암호 해독 중…</string>
     <string name="default_checkbox">기본 데이터베이스로 사용</string>
     <string name="digits">단위</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi는 보증이 적용되지 않습니다; 이것은 &lt;strong&gt;자유 소프트웨어&lt;/strong&gt;이며, &lt;strong&gt;광고가 없습니다&lt;/strong&gt;. \n이 것은 보증 없이 있는 그대로, &lt;strong&gt;GPL 버전 3&lt;/strong&gt; 라이선스로 제공됩니다.</string>
     <string name="entry_accessed">접근됨</string>
     <string name="entry_cancel">취소</string>
     <string name="entry_notes">노트</string>
@@ -82,7 +78,6 @@
     <string name="list_size_title">리스트 항목 크기</string>
     <string name="list_size_summary">요소 목록 텍스트 크기</string>
     <string name="loading_database">데이터베이스 로딩 중…</string>
-    <string name="lowercase">소문자</string>
     <string name="about">정보</string>
     <string name="menu_change_key_settings">마스터 키 바꾸기</string>
     <string name="copy_field">%1$s의 사본</string>
@@ -100,14 +95,12 @@
     <string name="menu_showpass">비밀번호 보이기</string>
     <string name="menu_file_selection_read_only">쓰기 보호됨</string>
     <string name="menu_open_file_read_and_write">수정 가능</string>
-    <string name="minus">마이너스</string>
     <string name="never">절대 하지 않음</string>
     <string name="no_results">검색 결과가 없음</string>
     <string name="no_url_handler">이 URL을 열기 위해 웹 브라우저를 설치하십시오.</string>
     <string name="select_database_file">기존 저장소 열기</string>
     <string name="create_keepass_file">새 저장소 생성</string>
     <string name="protection">보호</string>
-    <string name="read_only">쓰기 보호됨</string>
     <string name="content_description_remove_from_list">삭제</string>
     <string name="root">루트</string>
     <string name="encryption_explanation">데이터베이스 암호화 알고리즘이 모든 데이터에 적용됩니다</string>
@@ -158,7 +151,6 @@
     <string name="contact">문의</string>
     <string name="content_description_update_from_list">갱신</string>
     <string name="validate">검증</string>
-    <string name="html_about_contribution">&lt;strong&gt;우리의 자유를 지키고&lt;/strong&gt;, &lt;strong&gt;버그를 고치고&lt;/strong&gt;, &lt;strong&gt;기능을 추가&lt;/strong&gt;하고, &lt;strong&gt;언제나 활성화&lt;/strong&gt;되기 위해 우리는 당신의 &lt;strong&gt;기여&lt;/strong&gt;를 믿습니다.</string>
     <string name="entry_setup_otp">일회용 비밀번호 설정</string>
     <string name="otp_type">OTP 유형</string>
     <string name="otp_period">주기 (초)</string>
@@ -231,7 +223,6 @@
     <string name="colorize_password_title">비밀번호에 색상 부여</string>
     <string name="colorize_password_summary">타입에 따라 비밀번호 문자에 색상을 부여</string>
     <string name="export_app_properties_title">앱 설정 내보내기</string>
-    <string name="uppercase">대문자</string>
     <string name="menu_security_settings">보안 설정</string>
     <string name="menu_reload_database">데이터 다시 읽기</string>
     <string name="menu_empty_recycle_bin">휴지통 비우기</string>
@@ -288,7 +279,6 @@
     <string name="error_export_app_properties">앱 속성을 내보내던 중 오류 발생.</string>
     <string name="rounds">변환 차수</string>
     <string name="parallelism_explanation">키 파생 함수에 사용되는 병렬 처리 수준(즉, 스레드의 갯수).</string>
-    <string name="html_about_privacy">&lt;strong&gt;사용자 데이터를 받아오지 않습니다.&lt;/strong&gt; 어떤 서버에도 연결하지 않고 로컬로만 동작하며 사용자의 사생활(프라이버시)를 최우선시합니다.</string>
     <string name="error_file_to_big">업로드하려는 파일이 너무 큽니다.</string>
     <string name="error_no_response_from_challenge">요청한 시도로부터 응답을 받을 수 없습니다.</string>
     <string name="error_cancel_by_user">사용자가 취소했습니다.</string>
@@ -304,18 +294,14 @@
     <string name="menu_keystore_remove_key">디바이스 잠금 해제 키 삭제</string>
     <string name="sort_last_access_time">접근</string>
     <string name="invalid_db_same_uuid">%1$s 와 동일한 UUID %2$s 가 이미 존재합니다.</string>
-    <string name="underline">밑줄</string>
     <string name="unsupported_db_version">지원하지 않는 데이터베이스 버전입니다.</string>
     <string name="permission">권한</string>
     <string name="menu_appearance_settings">테마</string>
-    <string name="biometric">생체 인증</string>
     <string name="generate_keyfile">키 파일 생성하기</string>
     <string name="menu_form_filling_settings_summary">키보드, 자동 완성, 클립보드</string>
     <string name="menu_app_settings_summary">검색, 잠금, 기록, 속성</string>
     <string name="merge_success">병합이 성공적으로 완료되었습니다</string>
     <string name="version_label">버전 %1$s</string>
-    <string name="info">정보</string>
-    <string name="build_label">빌드 %1$s</string>
     <string name="configure_biometric">생체 인식 또는 장치 자격 증명이 등록되지 않았습니다.</string>
     <string name="properties">속성</string>
     <string name="menu_appearance_settings_summary">테마, 색상, 아이콘, 글꼴, 속성</string>
@@ -386,7 +372,6 @@
 
 우리의 자유를 지키고, 버그를 수정하고, 기능을 추가하며, 프로젝트를 계속 활발하게 유지하기 위해 여러분의 기여를 기다리고 있습니다.</string>
 
-    <string name="extended_ASCII">확장 ASCII</string>
     <string name="autofill_trusted_browsers_title">신뢰할 수 있는 브라우저</string>
     <string name="autofill_trusted_browsers_summary">자동 완성에 현재 웹사이트를 알려줄 수 있는 브라우저입니다. 내장 브라우저는 서명으로 검증됩니다.</string>
     <string name="trusted_browsers_dialog_title">추가 신뢰할 수 있는 브라우저</string>

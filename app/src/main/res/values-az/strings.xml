@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="info">Məlumat</string>
     <string name="contact">Əlaqə</string>
     <string name="homepage">Ana səhifə</string>
     <string name="add_entry">Şifrə əlavə et</string>
@@ -9,8 +8,6 @@
     <string name="app_timeout">Taym-aut</string>
     <string name="app_timeout_summary">Məlumat bazasını kilidləmədən öncəki boşluq müddəti</string>
     <string name="application">Tətbiq</string>
-    <string name="brackets">Mötərizə</string>
-    <string name="allow">İcazə ver</string>
     <string name="clipboard_error_title">Mübadilə buferi xətası</string>
     <string name="clipboard_timeout">Mübadilə buferinin taym-aut (boşda qalma) müddəti</string>
     <string name="clipboard_timeout_summary">Mübadilə buferində məlumatların saxlanma müddəti (əgər cihazınız dəstəkləyirsə)</string>
@@ -32,7 +29,6 @@
     <string name="decrypting_db">Məlumat bazası məzmunun şifrəsi açılır …</string>
     <string name="digits">Rəqəmlər</string>
     <string name="default_checkbox">Standart məlumat bazası olaraq istifədə et</string>
-    <string name="html_about_privacy">&lt;strong&gt;Heç bir istifadəçi məlumatı toplanmır&lt;/strong&gt;, bu tətbiq heç bir serverə bağlanmır, yalnız lokal olaraq işləyir və tamamilə istidəçilərin gizliliyinə hörmət edir.</string>
     <string name="entry_accessed">Giriş edildi</string>
     <string name="entry_cancel">Ləğv et</string>
     <string name="entry_notes">Qeydlər</string>
@@ -54,7 +50,6 @@
     <string name="error_otp_period">Dövr %1$dvə%2$d saniyə aralığında olmalıdır.</string>
     <string name="contribution">İanə</string>
     <string name="feedback">Rəy</string>
-    <string name="accept">Qəbul et</string>
     <string name="master_key">Ana şifrə</string>
     <string name="security">Təhlükəsizlik</string>
     <string name="encryption">Şifrələmə</string>
@@ -66,7 +61,6 @@
     <string name="discard">Ləğv et</string>
     <string name="content_description_update_from_list">Yenilə</string>
     <string name="content_description_remove_from_list">Sil</string>
-    <string name="html_about_contribution">&lt;strong&gt;Müstəqilliyimiz qorumaq&lt;/strong&gt;, &lt;strong&gt;xətaları düzəltmək&lt;/strong&gt;,&lt;strong&gt;yeni funskiyalar əlavə etmək&lt;/strong&gt; və &lt;strong&gt;hər zaman aktiv olmaq&lt;/strong&gt;üçün&lt;strong&gt;sizin &lt;/strong&gt;dəstəyinizə etibar edirik.</string>
     <string name="entry_created">Yaradıldı</string>
     <string name="entry_expires">İstifadə müddəti biti</string>
     <string name="tags">Etiketlər</string>
@@ -102,7 +96,6 @@
     <string name="list_size_summary">Element listindəki mətnin ölçüsü</string>
     <string name="creating_database">Məlumat bazası yaradılır …</string>
     <string name="loading_database">Məlumat bazası yüklənir …</string>
-    <string name="lowercase">Kiçik hərf</string>
     <string name="about">Haqqında</string>
     <string name="menu_change_key_settings">Ana açarı dəyişdir</string>
     <string name="copy_field">%1$s nüsxələndi</string>
@@ -155,8 +148,6 @@
     <string name="sort_creation_time">Yaradılma</string>
     <string name="sort_last_modify_time">Dəyişiklik</string>
     <string name="search">Axtar</string>
-    <string name="underline">Altdan xətt</string>
-    <string name="uppercase">Böyük hərf</string>
     <string name="warning">Xəbərdarlıq</string>
     <string name="error_import_app_properties">Tətbiqin parametrlərinin idxalı zamanı xəta baş verdi.</string>
     <string name="error_export_app_properties">Tətbiqin parametrləri idxal edilən zaman xəta baş verdi.</string>
@@ -164,7 +155,6 @@
     <string name="sort_menu">Çeşidlə</string>
     <string name="sort_username">İstifadəçi adı</string>
     <string name="sort_last_access_time">Giriş</string>
-    <string name="special">Özəl</string>
     <string name="unsupported_db_version">Dəstəklənməyən məlumat bazas versiyası.</string>
     <string name="merge_success">Birləşdirmə uğurla tamamlandı</string>
     <string name="warning_permission">Mübadilə buferi bildiriş funksiyası üçün bildiriş icazəsinə ehtiyyac var.</string>
@@ -180,7 +170,6 @@
     <string name="warning_keyfile_integrity">Android, məlumatlarını anında dəyişdirə biləcəyindən faylın heşi qaranti edilməyib. Doğru bütünlük üçün fayl əlavəsini .bin olaraq dəyişin.</string>
     <string name="permission">İcazə</string>
     <string name="version_label">Versiya %1$s</string>
-    <string name="build_label">Nüvə%1$s</string>
     <string name="configure_biometric">Biometrik və ya cihaz şəxsiyyəti ilə doğrulama məlumatları tapılmadı.</string>
     <string name="biometric_security_update_required">Biometrik təhlükəsizlik yenilənməsi lazımdır.</string>
     <string name="unlock_and_link_biometric">Cihaz kilid açma linki</string>
@@ -191,7 +180,6 @@
     <string name="properties">Xüsusiyyətlər</string>
     <string name="menu_appearance_settings">Görünüş</string>
     <string name="menu_appearance_settings_summary">Tema, rəng və atributlar</string>
-    <string name="biometric">Biometriya</string>
     <string name="general">Ümumi</string>
     <string name="autofill">Avtomatik doldurma</string>
     <string name="autofill_sign_in_prompt">KeePassPN ile giriş edin</string>
@@ -248,7 +236,6 @@
     <string name="text_appearance">Mətn</string>
     <string name="application_appearance">İnterfeys</string>
     <string name="other">Digər</string>
-    <string name="compression">Sıxışdırma</string>
     <string name="compression_none">Heç biri</string>
     <string name="compression_gzip">Gzip</string>
     <string name="recycle_bin">Zibil qutusu</string>
@@ -272,8 +259,6 @@
     <string name="education_field_copy_title">Bölməni (sahəni) nüsxələyin</string>
     <string name="education_field_copy_summary">Nüsxələnmiş bölmələr (sahələr) istənilən yerə nüsxələnə bilər.\n\nÜntünlük verdiyiniz form doldurma metodunu seçin.</string>
     <string name="education_lock_title">Məlumat bazasını kilidləyin</string>
-    <string name="html_text_donation">Azadlığımızı qorumaq və daima aktiv olmağınız üçün sizin &lt;strong&gt;yardımınıza güvənirik.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">Bu &lt;strong&gt;görünüş stili&lt;/strong&gt;sizin əliaçıqlığınız sayəsində mövuddur.</string>
     <string name="html_text_dev_feature">Bu xüsusiyyət &lt;strong&gt;hazırlıq mərhələsindədir&lt;/strong&gt; və tezliklə &lt;strong&gt;istifadə verilməsi üçün sizin &lt;strong&gt;yardımınıza ehtiyyacı var.</string>
     <string name="html_text_dev_feature_encourage">tərtibatçıları &lt;strong&gt;yeni funksiyalar əlavə etməyə&lt;/strong&gt;və &lt;strong&gt;sizin rəylərinizə əsasən &lt;/strong&gt;xətaları düzəltməyə həvəsləndirirsiniz.</string>
     <string name="contribute">Yardım et</string>
@@ -297,7 +282,6 @@
     <string name="warning_database_info_changed_options">Məlumatları birləşdirin, məlumat bazasını yadda saxlayaraq xarici dəyişikliklərin üzərinə yazın və ya ən son dəyişikliklər ilə onu yenidən yükləyin.</string>
     <string name="clipboard">Mübadilə buferi</string>
     <string name="clipboard_warning">Əgər mübadilə buferinin avtomatik silinməsi uğursuz olarsa, onun tarixçəsini əllə silin.</string>
-    <string name="html_text_ad_free">Digər bir çox şifrə menecerlerindən fərqli olaraq, bu tətbiq &lt;strong&gt;reklamsız&lt;/strong&gt;,&lt;strong&gt;azad lisenziyaya sahibdir&lt;/strong&gt; və hansı versiyanı istifadə etdiyinizdən asılı olmayaraq, şəxsi məlumatlarınızı öz serverlərində toplamır.</string>
     <string name="device_unlock_keystore_warning">Bu xüsusiyyət, şifrələnən şəxsiyyəti təsdiq edən məlumatları cihazın təhlükəsiz açar bazasında saxlayacaqdır.\n\nƏməliyyat sisteminin yerli APİ-nin tətbiqindən asılı olaraq, tam olaraq funksional olmaya bilər.\n\nCihazın istehsalçısı və istifadə etdiyiniz ROM-un tərtibatçısı ilə açar bazasının uyğunluğu və təhlükəsizliyini yoxlayın.</string>
     <string name="autofill_inline_suggestions_title">Cümlə daxili təkliflər</string>
     <string name="autofill_inline_suggestions_summary">Birbaşa uyğun olan klaviaturadan avtomatik doldurma təkliflərini göstərməyə çalış</string>
@@ -327,7 +311,6 @@
     <string name="entry_add_field">Sahə (bölmə) əlavə et</string>
     <string name="content_description_remove_field">Sahəni (bölməni) sil</string>
     <string name="content_description_keyboard_close_fields">Sahələri (bölmələri) bağla</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi&lt;strong&gt;açıq mənbəlidir və&lt;/strong&gt;və&lt;strong&gt;ondan heç bir reklam yoxdur&lt;/strong&gt;.\n&lt;strong&gt;GPLv3&lt;/strong&gt;lisenziyasına sahibdir, hər hansısa bir qarantiyası yoxdur.</string>
     <string name="inherited">İdxal et</string>
     <string name="auto_type">Avtomatik yazma</string>
     <string name="auto_type_sequence">Avtomatik yazma sırası</string>
@@ -413,7 +396,6 @@
     <string name="menu_restore_entry_history">Tarixçəni bərpa et</string>
     <string name="menu_delete_entry_history">Tarixçəni sil</string>
     <string name="menu_external_icon">Xarici ikona</string>
-    <string name="minus">Mənfi</string>
     <string name="never">Heç vaxt</string>
     <string name="no_results">Axtarılan nəticə tapılmadı</string>
     <string name="no_url_handler">Bu URL-ni açmaq üçün bir veb brauzer quraşdır.</string>
@@ -424,7 +406,6 @@
     <string name="subdomain_search_title">Alt domendə axtarış</string>
     <string name="subdomain_search_summary">Veb domenləri, alt domen məhdudiyyətləri ilə arxtarın</string>
     <string name="protection">Qoruma</string>
-    <string name="read_only">Yazma qorumalı</string>
     <string name="contains_duplicate_uuid">Məluamt bazasında təkrarlanan UUİD-lər mövcuddur.</string>
     <string name="contains_duplicate_uuid_procedure">Təkrarlananlar üçün yeni UUİD-lər yaradaraq problemi həll edib davam et istəyirsinizmi?</string>
     <string name="search_mode">Axtarış modu</string>
@@ -534,11 +515,7 @@
     <string name="education_entry_edit_summary">Şifrəyə özəl sahələrlə (bölmə) düzəliş edin. Ümumi məlumatlara müxtəlif şifrə sahələri arasında istinad edilə bilər.</string>
     <string name="education_sort_title">Məlumatları (fayl) sıralayın</string>
     <string name="education_sort_summary">Şifrə və qrupların necə sıralandığını seçin.</string>
-    <string name="html_text_buy_pro">Pro versiyasını alaraq, bu &lt;strong&gt;görünüş stilindən&lt;/strong&gt;istifadə edə və xüsusilə &lt;strong&gt;ictimai layihələrinin həyata keçirilməsinə yardım etmiş olacaqsınız.&lt;/strong&gt;</string>
     <string name="html_text_dev_feature_contibute">&lt;strong&gt;Yardım göstərərək&lt;/strong&gt;,</string>
-    <string name="html_text_dev_feature_thanks">Yardım etdiyiniz üçün çox sağ olun.</string>
-    <string name="html_text_dev_feature_work_hard">Bu funksiyası tezliklə yayımlamaq üçün çox çaılşırıq.</string>
-    <string name="html_text_dev_feature_upgrade">Yeni versiyaları quraşdıraraq tətbiqi yeni saxlamağı unutmayın.</string>
     <string name="download">Yüklə</string>
     <string name="download_attachment">Yüklə%1$s</string>
     <string name="upload_attachment">%1$sYüklə</string>
@@ -617,7 +594,6 @@ Tətbiq istifadəçi məlumatlarını toplamır, heç bir serverə qoşulmur, ya
 
 Azadlığımızı qorumaq, səhvləri düzəltmək, yeni funksiyalar əlavə etmək və layihəni aktiv saxlamaq üçün töhfələrinizi gözləyirik.</string>
 
-    <string name="extended_ASCII">Artırılmış ASCII</string>
     <string name="lower_case">kiçik hərf</string>
     <string name="style_name_classic">Klassik</string>
     <string name="style_name_dark">Tünd</string>

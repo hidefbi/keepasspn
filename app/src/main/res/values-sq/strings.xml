@@ -30,13 +30,11 @@
     <string name="autofill_close_database_title">Mbylle bazën e të dhënave</string>
     <string name="menu_database_settings">Rregullime baze të dhënash</string>
     <string name="settings">Rregullime</string>
-    <string name="accept">Pranoje</string>
     <string name="case_sensitive">Ndjeshmëri ndaj shkrimi me të mëdha/të vogla</string>
     <string name="general">Të përgjithshme</string>
     <string name="security">Siguri</string>
     <string name="contribution">Kontribut</string>
     <string name="feedback">Përshtypje</string>
-    <string name="allow">Lejoje</string>
     <string name="content_description_add_node">Shtoni nyjë</string>
     <string name="entry_add_field">Shtoni fushë</string>
     <string name="template_group_name">Gjedhe</string>
@@ -51,14 +49,10 @@
     <string name="parallelism">Paralelizëm</string>
     <string name="permission">Leje</string>
     <string name="credential_before_click_device_unlock_button">Shtypni fjalëkalimin dhe mandej klikoni mbi këtë buton.</string>
-    <string name="biometric">Biometrik</string>
     <string name="biometric_delete_all_key_title">Fshi kyçe fshehtëzimi</string>
     <string name="notification">Njoftim</string>
-    <string name="compression">Ngjeshje</string>
     <string name="compression_none">Asnjë</string>
     <string name="autofill_manual_selection_title">Përzgjedhje dorazi</string>
-    <string name="html_text_dev_feature_thanks">Shumë faleminderit për kontributin tuaj.</string>
-    <string name="html_text_dev_feature_work_hard">Po punojmë fort për ta hedhur sa më shpejt në qarkullim këtë veçori.</string>
     <string name="contribute">Kontribuoni</string>
     <string name="upload_attachment">Ngarko %1$s</string>
     <string name="download_initialization">Po gatitet…</string>
@@ -180,7 +174,6 @@
     <string name="list_groups_show_number_entries_summary">Shfaq numrin e zërave në një grup</string>
     <string name="creating_database">Po krijohet bazë të dhënash…</string>
     <string name="loading_database">Po ngarkohet baza e të dhënave…</string>
-    <string name="lowercase">Të vogla</string>
     <string name="copy_field">Kopje e %1$s</string>
     <string name="menu_app_settings">Rregullime aplikacioni</string>
     <string name="menu_device_unlock_settings">Shkyçje pajisjeje</string>
@@ -195,7 +188,6 @@
     <string name="menu_empty_recycle_bin">Zbraz koshin e riciklimeve</string>
     <string name="menu_restore_entry_history">Rikthe historikun</string>
     <string name="menu_delete_entry_history">Fshije historikun</string>
-    <string name="minus">Minus</string>
     <string name="never">Kurrë</string>
     <string name="no_results">S’ka përfundime kërkimi</string>
     <string name="no_url_handler">Që të hapni këtë URL, instaloni një shfletues.</string>
@@ -220,10 +212,7 @@
     <string name="sort_creation_time">Krijim</string>
     <string name="sort_last_modify_time">Ndryshim më</string>
     <string name="sort_last_access_time">Hapur më</string>
-    <string name="special">Special</string>
-    <string name="underline">Nënvijë</string>
     <string name="unsupported_db_version">Version i pambuluar baze të dhënash.</string>
-    <string name="uppercase">Të mëdha</string>
     <string name="warning_no_encryption_key">Të vazhdohet pa kyç fshehtëzimi\?</string>
     <string name="warning_sure_add_file">Të shtohet kartela, sido qoftë\?</string>
     <string name="warning_sure_remove_data">Të hiqen këto të dhëna, sido qoftë\?</string>
@@ -327,7 +316,6 @@
     <string name="content_description_entry_background_color">Ngjyrë sfondi e zërit</string>
     <string name="navigation_drawer_open">Panel lëvizjesh i hapur</string>
     <string name="invalid_db_same_uuid">Ka tashmë %1$s me të njëjtën UUID %2$s.</string>
-    <string name="html_about_contribution">Që të mund të &lt;strong&gt;ruajmë lirinë tonë&lt;/strong&gt;, &lt;strong&gt;ndreqim të meta&lt;/strong&gt;, &lt;strong&gt;shtojmë veçori&lt;/strong&gt; dhe &lt;strong&gt;të jemi përherë aktivë&lt;/strong&gt;, kemi shpresa për &lt;strong&gt;kontribut&lt;/strong&gt; tuajin.</string>
     <string name="error_location_unknown">Vendndodhja e bazës së të dhënave është e panjohur, veprimi mbi bazën e të dhënave s’mund të kryhet.</string>
     <string name="error_hardware_key_unsupported">S’mbulohet kyçi hardware.</string>
     <string name="generate_keyfile">Prodho kartelë kyçi</string>
@@ -400,21 +388,16 @@
     <string name="menu_file_selection_read_only">Mbrojtur nga shkrimi</string>
     <string name="menu_external_icon">Ikonë e jashtme</string>
     <string name="subdomain_search_summary">Kërko përkatësi web me kufizime për nënpërkatësitë</string>
-    <string name="read_only">Mbrojtur nga shkrimi</string>
     <string name="export_app_properties_title">Eksportoni rregullime aplikacioni</string>
     <string name="device_unlock_prompt_store_credential_title">Lidhje për te shkyçje pajisjeje</string>
     <string name="temp_device_unlock_timeout_title">Skadim shkyçjeje pajisjeje</string>
     <string name="enter"/>
     <string name="education_device_unlock_title">Shkyçje baze të dhënash pajisjeje</string>
-    <string name="info">Informacion</string>
     <string name="key_derivation_function">Funksion përftimi kyçesh</string>
-    <string name="brackets">Kllapa</string>
     <string name="clipboard_timeout_summary">Kohëzgjatje e depozitimit te e papastra (nëse mbulohet nga pajisja juaj)</string>
     <string name="content_description_node_children">Pjella nyjeje</string>
     <string name="waiting_challenge_request">Po pritet për kërkesë sfide…</string>
     <string name="waiting_challenge_response">Po pritet për përgjigje sfide…</string>
-    <string name="html_about_privacy">&lt;strong&gt;S’merren hollësi përdoruesi&lt;/strong&gt;, ky aplikacion s’lidhet me ndonjë shërbyes, funksionon vetëm lokalisht dhe respekton plotësisht privatësinë e përdoruesve.</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi është &lt;strong&gt;me burim të hapët&lt;/strong&gt; dhe &lt;strong&gt;pa reklama&lt;/strong&gt;. \nJepet siç është, nën licencën &lt;strong&gt;GPLv3&lt;/strong&gt;, pa ndonjë garanci.</string>
     <string name="hardware_key">Kyç hardware</string>
     <string name="place_of_issue">Vend i problemit</string>
     <string name="error_word_reserved">Kjo fjalë është e rezervuar dhe s’mund të përdoret.</string>
@@ -453,7 +436,6 @@
     <string name="later">Më vonë</string>
     <string name="ask">Pyet</string>
     <string name="merge_success">Përzierja u plotësua me sukses</string>
-    <string name="build_label">Montimi %1$s</string>
     <string name="configure">Formësojeni</string>
     <string name="configure_biometric">S’janë regjistruar kredenciale biometrike apo të pajisjes.</string>
     <string name="biometric_security_update_required">Lypset përditësim sigurie biometrike.</string>
@@ -525,7 +507,6 @@
     <string name="autofill_close_database_summary">Mbylle bazën e të dhënave, pas një përzgjedhjeje vetëplotësimi</string>
     <string name="education_entry_new_field_summary">Regjistroni një fushë shtesë, shtoni një vlerë dhe, në daçi, mbrojeni.</string>
     <string name="education_sort_summary">Zgjidhni si renditen zërat dhe grupet.</string>
-    <string name="html_text_dev_feature_upgrade">Mos harroni ta mbani aplikacionin tuaj të përditësuar, duke instaluar versione të rinj.</string>
     <string name="device_unlock_invalid_key">S’mund të lexohet kyç shkyçjeje pajisjeje. Ju lutemi, fshijeni dhe përsëritni procedurën e njohjes së shkyçjeve.</string>
     <string name="temp_device_unlock_timeout_summary">Kohëzgjatje përdorimi shkyçjeve pajisjeje, para se të fshihet lënda e saj</string>
     <string name="monospace_font_fields_enable_summary">Ndryshoni lloj shkronjash të përdorura te fusha, për pamje më të mirë të shenjave</string>
@@ -544,14 +525,11 @@
     <string name="education_new_node_summary">Zërat ju ndihmojnë të administroni identitetet tuaj dixhitalë.\n\nGrupet (~dosjet) sistemojnë zërat në bazën tuaj të të dhënave.</string>
     <string name="education_validate_entry_summary">Mos harroni të vlerësoni zërin tuaj dhe të ruani bazën tuaj të të dhënave.\n\nNëse është aktivizuar kyçje e automatizuar dhe harroni se po bënit një ndryshim, rrezikoni të humbni të dhënat tuaja.</string>
     <string name="education_unlock_summary">Që të shkyçet baza juaj e të dhënave, jepni fjalëkalimin dhe/ose kartelë kyç.\n\nKopjeruajeni kartelën e bazës suaj të të dhënave në një vend të sigurt, pas çdo ndryshimi.</string>
-    <string name="html_text_feature_generosity">Ky &lt;strong&gt;stil pamor&lt;/strong&gt; është i passhëm falë bujarisë tuaj.</string>
     <string name="html_text_dev_feature">Kjo veçori është &lt;strong&gt;duke u zhvilluar&lt;/strong&gt; dhe lyp &lt;strong&gt;kontributin&lt;/strong&gt; tuaj që të jetë gati së shpejti.</string>
     <string name="education_generate_password_summary">Prodhoni një fjalëkalim të fuqishëm, për t’ia përshoqëruar zërit tuaj, përcaktojeni kollaj, sipas kritereve të formularit dhe mos harroni të siguroni fjalëkalimin.</string>
     <string name="delete_entered_password_summary">Fshin fjalëkalimin e dhënë, pas një përpjekje për lidhje te një bazë të dhënash</string>
     <string name="education_lock_summary">Kyçeni shpejt e shpejt bazën tuaj të të dhënave, mund ta ujdisni aplikacionin ta mbyllë pas një farë kohe dhe kur fiket ekrani.</string>
     <string name="education_field_copy_summary">Ç’kopjohet te fusha, mund të ngjitet kudo.\n\nPërdorni metodën mbushje formularësh, nëse parapëlqeni.</string>
-    <string name="html_text_ad_free">Ndryshe nga shumë aplikacione administrimi fjalëkalimesh, ky është &lt;strong&gt;pa reklama&lt;/strong&gt;, &lt;strong&gt;<em>software</em> i lirë në <em>copylef</em>&lt;/strong&gt; dhe s’grumbullon të dhëna personale në shërbyesit e tij, pavarësisht versionit që përdorni.</string>
-    <string name="html_text_buy_pro">Duke blerë versionin Pro, do të mund të përdorni këtë &lt;strong&gt;stil pamor&lt;/strong&gt; dhe do të ndihmoni veçanërisht në &lt;strong&gt;realizimin e projekteve të bashkësisë.&lt;/strong&gt;</string>
     <string name="warning_file_too_big">Një bazë të dhënash KeePass supozohet se përmban vetëm kartela të vockla mjetesh (b.f., kartela kyçesh PGP).\n\nMe këtë ngarkim baza juaj e të dhënave mund të bëhet shumë e madhe dhe të ulet funksionimi i saj.</string>
     <string name="education_read_only_summary">Ndryshoni mënyrë hapjeje për këtë sesion. \n \n“Mbrojtur nga shkimi” parandalon ndryshime të paqëllimta te baza e të dhënave. \n“E ndryshueshme” ju lejon të shtoni, fshini ose ndryshoni krejt elementët, sipas dëshirës.</string>
     <string name="html_text_dev_feature_encourage">po i nxisni zhvilluesit të krijojnë &lt;strong&gt;veçori të reja&lt;/strong&gt; dhe të &lt;strong&gt;ndreqin të meta&lt;/strong&gt; në përputhje me sugjerimet tuaja.</string>
@@ -570,7 +548,6 @@
     <string name="autofill_block_restart">Rinisni aplikacionin që përmban formularin, që të aktivizohet bllokimi.</string>
     <string name="enable_education_screens_summary">Thekso elementë për të mësuar se si funksionon aplikacioni</string>
     <string name="reset_education_screens_summary">Shfaq sërish krejt informacionin edukativ</string>
-    <string name="html_text_donation">Duke &lt;strong&gt;dhënë ndihmesë&lt;/strong&gt; te projekti &lt;i&gt;(financiarisht, kod, përkthim)&lt;/i&gt;, do ta ndihmoni të vazhdojë të jetojë dhe të lulëzojë dhe do të mund të përfitoni shkyçje &lt;strong&gt;teme&lt;/strong&gt;.</string>
     <string name="show_entry_colors_summary">Bën shfaqje ngjyrash të përparme dhe të pasme për një zë</string>
     <string name="autofill_inline_suggestions_summary">Provo të shfaqësh sugjerime vetëplotësimi drejt e nga një tastierë e përputhshme</string>
     <string name="autofill_copy_totp_title">Kopjo TOTP pas plotësimit automatik</string>
@@ -583,7 +560,6 @@
     <string name="warning_overwrite_data_title">Të mbishkruhen të dhëna ekzistuese?</string>
     <string name="warning_overwrite_data_description">Ky veprim do të zëvendësojë të dhënat ekzistuese te zëri, të dhënat e vjetra mund t’i rimerrni nëse është i aktivizuar historiku.</string>
     <string name="credential_provider">Furnizues kredencialesh</string>
-    <string name="passkeys">Kyçkalime</string>
     <string name="passkeys_preference_title">Rregullime kyçkalimi</string>
     <string name="passkeys_close_database_title">Mbylle bazën e të dhënave</string>
     <string name="passkeys_close_database_summary">Mbylle bazën e të dhënave, pas një përzgjedhjeje kyçkalimi</string>
@@ -675,7 +651,6 @@ Aplikacioni nuk mbledh të dhëna të përdoruesve, nuk lidhet me asnjë server,
 
 Për të ruajtur lirinë tonë, për të rregulluar gabimet, për të shtuar funksione dhe për ta mbajtur projektin aktiv, presim kontributin tuaj.</string>
 
-    <string name="extended_ASCII">ASCII e Zgjeruar</string>
     <string name="lower_case">të vogla</string>
     <string name="style_name_classic">Klasik</string>
     <string name="style_name_dark">E errët</string>

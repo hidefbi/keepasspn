@@ -42,7 +42,6 @@
     <string name="autofill_manual_selection_title">Ручни одабир</string>
     <string name="unit_kibibyte">KiB</string>
     <string name="hide_expired_entries_summary">Истекли уноси нису приказани</string>
-    <string name="info">Информације</string>
     <string name="homepage">Почетна страна</string>
     <string name="application">Апликација</string>
     <string name="bank">Банка</string>
@@ -62,7 +61,6 @@
     <string name="database">База података</string>
     <string name="entry_created">Креирано</string>
     <string name="default_checkbox">Користи као подразумевану базу података</string>
-    <string name="html_about_privacy">&lt;strong&gt;Не преузимају се никакви кориснички подаци&lt;/strong&gt;, ова апликација се не повезује ни на један сервер, ради само локално и у потпуности поштује приватност корисника.</string>
     <string name="entry_cancel">Откажи</string>
     <string name="entry_keyfile">Датотека кључа</string>
     <string name="entry_attachments">Прилози</string>
@@ -102,15 +100,12 @@
     <string name="do_not_kill_app">Не убијајте апликацију…</string>
     <string name="kdf_explanation">Да би се генерисао кључ за алгоритам шифровања, главни кључ се трансформише коришћењем насумично слане функције извођења кључа.</string>
     <string name="contribution">Допринос</string>
-    <string name="accept">Прихвати</string>
     <string name="encryption">Шифрованје</string>
     <string name="encryption_algorithm">Алгоритам шифрованја</string>
     <string name="app_timeout_summary">Неактивно време пре заклјучаванја базе података</string>
     <string name="key_derivation_function">Функција за генерисанје клјуча</string>
     <string name="app_timeout">Време истека апликације</string>
-    <string name="brackets">Заграде</string>
     <string name="file_manager_install_description">За креиранје, отваранје и чуванје датотека базе података потребан је менаджер датотека који прихвата Интент акције ACTION_CREATE_DOCUMENT и ACTION_OPEN_DOCUMENT.</string>
-    <string name="allow">Дозволи</string>
     <string name="clipboard_error_title">Грешка међуспремника</string>
     <string name="clipboard_timeout">Време истека међуспремника</string>
     <string name="clipboard_timeout_summary">Трајанје похране у међуспремнику (ако је подржано од стране уређаја)</string>
@@ -137,8 +132,6 @@
     <string name="waiting_challenge_response">Чека се одговор на изазов…</string>
     <string name="template_group_name">Предлошци</string>
     <string name="decrypting_db">Дешифровање садржаја базе података…</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi је &lt;strong&gt;отвореног кода&lt;/strong&gt; и&lt;strong&gt;не даржи рекламе&lt;/strong&gt;.\nПонуђен је онакав какав јесте, под &lt;strong&gt;GPLv3&lt;/strong&gt; лиценцом, без икаквих гаранција.</string>
-    <string name="html_about_contribution">Како бисмо&lt;strong&gt;задржали нашу слободу&lt;/strong&gt;, &lt;strong&gt;исправљали грешке&lt;/strong&gt;, &lt;strong&gt;додавали нове опције&lt;/strong&gt; и &lt;strong&gt;увек били активни&lt;/strong&gt;, рачунамо на Ваш&lt;strong&gt;допринос&lt;/strong&gt;.</string>
     <string name="entry_notes">Напомене</string>
     <string name="expired">Истекло</string>
     <string name="entry_UUID">Јединствени идентификатор корисника (UUID)</string>
@@ -236,7 +229,6 @@
     <string name="list_size_summary">Величина текста у листи елемената</string>
     <string name="creating_database">Креирање базе података…</string>
     <string name="loading_database">Учитавање базе података…</string>
-    <string name="lowercase">Мала слова</string>
     <string name="menu_change_key_settings">Промени главни кључ</string>
     <string name="copy_field">Копија од %1$s</string>
     <string name="settings">Поставке</string>
@@ -267,14 +259,12 @@
     <string name="menu_delete_entry_history">Избриши историју</string>
     <string name="menu_external_icon">Вањска икона</string>
     <string name="auto_focus_search_summary">Затражите претрагу приликом отварања базе података</string>
-    <string name="minus">Минус</string>
     <string name="no_results">Нема резултата претраге</string>
     <string name="subdomain_search_title">Претрага поддомена</string>
     <string name="subdomain_search_summary">Претражујте веб домене са ограничењима поддомена</string>
     <string name="no_url_handler">Инсталирајте веб прегледач да бисте отворили ову УРЛ адресу.</string>
     <string name="select_database_file">Отворите постојећи трезор</string>
     <string name="create_keepass_file">Направите нови трезор</string>
-    <string name="read_only">Заштићено од писања</string>
     <string name="contains_duplicate_uuid">База података садржи дуплиране УУИД-ове.</string>
     <string name="contains_duplicate_uuid_procedure">Решити проблем генерисањем нових УУИД-ова за наставак дупликата?</string>
     <string name="search_mode">Режим претраге</string>
@@ -314,11 +304,8 @@
     <string name="sort_creation_time">Стварање</string>
     <string name="sort_last_modify_time">Измена</string>
     <string name="sort_last_access_time">Приступ</string>
-    <string name="special">Специјалан</string>
     <string name="search">Претрага</string>
-    <string name="underline">Подвлачење</string>
     <string name="unsupported_db_version">Неподржана верзија базе података.</string>
-    <string name="uppercase">Велика слова</string>
     <string name="warning_password_encoding">Избегавај карактере у шифри који су изван формата енкодера у датотеки за базу података (карактери који нису препознати су преведени у иста слова).</string>
     <string name="warning_database_link_revoked">Приступ датотеки опозван од стране менаџера датотека</string>
     <string name="warning_database_already_opened">База података је већ отворена, затвори је прво да би отворио нову</string>
@@ -344,7 +331,6 @@
     <string name="merge_success">Спајање успешно завршено</string>
     <string name="permission">Дозвола</string>
     <string name="version_label">Верзија %1$s</string>
-    <string name="build_label">Изградња %1$s</string>
     <string name="configure">Подеси</string>
     <string name="configure_biometric">Нису додати ни биометријски ни акредитиви уређаја.</string>
     <string name="biometric_security_update_required">Потребно је биометријско заштитно ажурирање.</string>
@@ -362,10 +348,8 @@
     <string name="database_history">Историја</string>
     <string name="properties">Својства</string>
     <string name="menu_appearance_settings_summary">Теме, боје, иконе, фонтови и атрибути</string>
-    <string name="biometric">Биометрика</string>
     <string name="credential_provider">Пружалац акредитива</string>
     <string name="set_credential_provider_service_title">Сервис пружаоца акредитива</string>
-    <string name="passkeys">Приступни кључеви</string>
     <string name="nodes">Чворови</string>
     <string name="passkeys_preference_title">Подешавања за приступне кључеве</string>
     <string name="passkeys_close_database_title">Затвори базу података</string>
@@ -427,7 +411,6 @@
 
 Да бисмо сачували нашу слободу, исправљали грешке, додавали функције и одржавали пројекат активним, очекујемо ваш допринос.</string>
 
-    <string name="extended_ASCII">Проширени АСЦИИ</string>
 
     <string name="database_category_import_key">database_category_import</string>
     <string name="import_entries_key">import_entries</string>

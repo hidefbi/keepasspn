@@ -3,6 +3,7 @@ package com.keepasspn.receivers
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
+import androidx.core.content.edit
 import com.keepasspn.timeout.cleanClipboard
 
 /**
@@ -14,7 +15,7 @@ class ClipboardCleanReceiver : BroadcastReceiver() {
         val copyToken = intent.getStringExtra(EXTRA_COPY_TOKEN) ?: return
         val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
         if (prefs.getString(KEY_LATEST_TOKEN, null) == copyToken) {
-            prefs.edit().remove(KEY_LATEST_TOKEN).apply()
+            prefs.edit { remove(KEY_LATEST_TOKEN) }
             context.cleanClipboard()
         }
     }

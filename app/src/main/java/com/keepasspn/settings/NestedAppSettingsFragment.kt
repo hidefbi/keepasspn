@@ -25,6 +25,7 @@ import android.os.Build
 import android.os.Bundle
 import android.widget.Toast
 import androidx.appcompat.app.AlertDialog
+import androidx.core.content.edit
 import androidx.fragment.app.DialogFragment
 import androidx.fragment.app.FragmentActivity
 import androidx.lifecycle.lifecycleScope
@@ -370,11 +371,11 @@ class NestedAppSettingsFragment : NestedSettingsFragment() {
                 // To allow only one toast
                 if (mCount == 0) {
                     val sharedPreferences = Education.getEducationSharedPreferences(activity)
-                    val editor = sharedPreferences.edit()
-                    for (resourceId in Education.educationResourcesKeys) {
-                        editor.putBoolean(getString(resourceId), false)
+                    sharedPreferences.edit {
+                        for (resourceId in Education.educationResourcesKeys) {
+                            putBoolean(getString(resourceId), false)
+                        }
                     }
-                    editor.apply()
                     Toast.makeText(context, R.string.reset_education_screens_text, Toast.LENGTH_SHORT).show()
                 }
                 mCount++

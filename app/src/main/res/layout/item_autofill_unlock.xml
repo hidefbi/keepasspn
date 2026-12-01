@@ -25,7 +25,6 @@
         android:layout_height="24dp"
         android:layout_gravity="center"
         android:layout_marginStart="12dp"
-        android:layout_marginLeft="12dp"
         android:contentDescription="@string/app_name"
         android:src="@mipmap/ic_launcher"/>
     <TextView
@@ -34,9 +33,7 @@
         android:gravity="center_vertical"
         android:text="@string/autofill_sign_in_prompt"
         android:layout_gravity="center"
-        android:paddingRight="12dp"
         android:paddingEnd="12dp"
-        android:paddingLeft="12dp"
         android:paddingStart="12dp"
         android:textAppearance="?android:attr/textAppearanceListItemSmall" />
 </LinearLayout>

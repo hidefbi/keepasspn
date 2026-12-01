@@ -19,7 +19,6 @@
 --><resources>
     <string name="feedback">Zgłoś błąd lub sugestię</string>
     <string name="homepage">Strona główna</string>
-    <string name="accept">Akceptuj</string>
     <string name="add_entry">Dodaj wpis</string>
     <string name="add_group">Dodaj grupę</string>
     <string name="encryption_algorithm">Algorytm szyfrowania</string>
@@ -27,7 +26,6 @@
     <string name="app_timeout_summary">Czas bezczynności przed zablokowaniem bazy danych</string>
     <string name="application">Aplikacja</string>
     <string name="menu_app_settings">Ustawienia ogólne</string>
-    <string name="brackets">Nawiasy</string>
     <string name="file_manager_install_description">Do tworzenia, otwierania i zapisywania plików bazy danych wymagany jest menedżer plików akceptujący zamierzone działania ACTION_CREATE_DOCUMENT i ACTION_OPEN_DOCUMENT.</string>
     <string name="clipboard_timeout">Czas wygaśnięcia schowka</string>
     <string name="clipboard_timeout_summary">Czas przechowywania w schowku (jeśli jest obsługiwany przez urządzenie)</string>
@@ -71,7 +69,6 @@
     <string name="list_size_title">Rozmiar elementów listy</string>
     <string name="list_size_summary">Rozmiar tekstu na liście elementów</string>
     <string name="loading_database">Wczytywanie bazy danych…</string>
-    <string name="lowercase">Małe litery</string>
     <string name="about">O aplikacji</string>
     <string name="menu_change_key_settings">Zmień klucz główny</string>
     <string name="settings">Ustawienia</string>
@@ -81,7 +78,6 @@
     <string name="menu_open">Otwórz</string>
     <string name="menu_search">Szukaj</string>
     <string name="menu_showpass">Pokaż hasło</string>
-    <string name="minus">Minus</string>
     <string name="never">Nigdy</string>
     <string name="no_results">Brak wyników wyszukiwania</string>
     <string name="no_url_handler">Zainstaluj przeglądarkę internetową, aby otworzyć ten adres URL.</string>
@@ -92,11 +88,8 @@
     <string name="saving_database">Zapisywanie bazy danych…</string>
     <string name="space">Spacja</string>
     <string name="sort_db">Porządek domyślny</string>
-    <string name="special">Znaki specjalne</string>
     <string name="search">Szukaj</string>
-    <string name="underline">Podkreślenie</string>
     <string name="unsupported_db_version">Nieobsługiwana wersja bazy danych.</string>
-    <string name="uppercase">Wielkie litery</string>
     <string name="education_unlock_summary">Wprowadź hasło i/lub plik klucza, aby odblokować bazę danych.
 \n
 \nUtwórz kopię zapasową pliku bazy danych w bezpiecznym miejscu po każdej zmianie.</string>
@@ -107,9 +100,7 @@
     </string-array>
     <string name="encryption">Szyfrowanie</string>
     <string name="key_derivation_function">Funkcja wyprowadzania klucza</string>
-    <string name="allow">Zezwól</string>
     <string name="clipboard_error_title">Błąd schowka</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi jest &lt;strong&gt;open source&lt;/strong&gt; i &lt;strong&gt;bez reklam&lt;/strong&gt;. \nJest on dostarczany w stanie, zgodnie z licencją &lt;strong&gt;GPLv3&lt;/strong&gt; bez żadnych gwarancji.</string>
     <string name="error_load_database">Nie można załadować bazy danych.</string>
     <string name="error_load_database_KDF_memory">Zbyt wysokie użycie pamięci KDF.</string>
     <string name="error_string_key">Każdy ciąg musi mieć nazwę pola.</string>
@@ -126,7 +117,6 @@
     <string name="menu_file_selection_read_only">Ochrona przed zapisem</string>
     <string name="menu_open_file_read_and_write">Modyfikowalny</string>
     <string name="protection">Ochrona</string>
-    <string name="read_only">Ochrona przed zapisem</string>
     <string name="encryption_explanation">Algorytm szyfrowania bazy danych używany dla wszystkich danych</string>
     <string name="kdf_explanation">Aby wygenerować klucz dla algorytmu szyfrowania, klucz główny jest transformowany przy użyciu losowo solonej funkcji wyprowadzania klucza.</string>
     <string name="memory_usage">Użycie pamięci</string>
@@ -219,23 +209,15 @@
     <string name="education_lock_summary">Szybko zablokuj bazę danych, możesz skonfigurować aplikację tak, aby blokowała ją po pewnym czasie i po wyłączeniu ekranu.</string>
     <string name="education_sort_title">Sortowanie elementów</string>
     <string name="education_sort_summary">Wybierz sposób sortowania wpisów i grup.</string>
-    <string name="html_text_ad_free">W przeciwieństwie do wielu aplikacji do zarządzania hasłami, ta jest wolna od &lt;strong&gt;reklam&lt;/strong&gt;, &lt;strong&gt;jest wolnym oprogramowaniem objętym klauzulą copyleft&lt;/strong&gt; i nie zbiera danych osobowych na swoich serwerach, bez względu na to, jakiej wersji używasz.</string>
-    <string name="html_text_buy_pro">Kupując wersję pro, będziesz mieć dostęp do &lt;strong&gt;stylu wizualnego&lt;/strong&gt; a szczególnie pomożesz &lt;strong&gt; zrealizować projekty społecznościowe.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">Ten &lt;strong&gt;styl wizualny&lt;/strong&gt; jest dostępny dzięki Twojej hojności.</string>
-    <string name="html_text_donation">Poprzez &lt;strong&gt;wsparcie&lt;/strong&gt; projektu &lt;i&gt;(pieniężne, kodowanie, tłumaczenie)&lt;/i&gt; pomożesz mu istnieć i rozwijać się, a także uzyskasz dostęp do procedury odblokowywania &lt;strong&gt;motywów&lt;/strong&gt;.</string>
     <string name="html_text_dev_feature">Ta funkcja jest &lt;strong&gt;rozwojowa&lt;/strong&gt; i wymaga Twojego &lt;strong&gt;wkładu&lt;/strong&gt;, aby być wkrótce dostępną.</string>
     <string name="html_text_dev_feature_contibute">Przez &lt;strong&gt;przyczynianie się&lt;/strong&gt;,</string>
     <string name="html_text_dev_feature_encourage">zachęcasz programistów do tworzenia &lt;strong&gt;nowych funkcji&lt;/strong&gt; i &lt;strong&gt;naprawy błędów&lt;/strong&gt; zgodnie z Twoimi uwagami.</string>
-    <string name="html_text_dev_feature_thanks">Wielkie dzięki za Twój wkład.</string>
-    <string name="html_text_dev_feature_work_hard">Ciężko pracujemy, aby szybko udostępnić tę funkcję.</string>
-    <string name="html_text_dev_feature_upgrade">Pamiętaj, aby aktualizować swoją aplikację, instalując nowe wersje.</string>
     <string name="download">Pobieranie</string>
     <string name="contribute">Wspomóż projekt</string>
     <string name="style_choose_title">Motyw aplikacji</string>
     <string name="style_choose_summary">Motyw używany w aplikacji</string>
     <string name="icon_pack_choose_title">Pakiet ikon</string>
     <string name="icon_pack_choose_summary">Pakiet ikon używany w aplikacji</string>
-    <string name="build_label">Kompilacja %1$s</string>
     <string name="keyboard_label">Magikeyboard (KeePassPN)</string>
     <string name="keyboard_setting_label">Ustawienia Magikeyboard</string>
     <string name="keyboard_entry_timeout_title">Limit czasu</string>
@@ -274,7 +256,6 @@
     <string name="content_description_keyboard_close_fields">Zamknij pola</string>
     <string name="error_create_database_file">Nie można utworzyć bazy danych przy użyciu tego hasła i pliku klucza.</string>
     <string name="menu_device_unlock_settings">Odblokowywanie urządzenia</string>
-    <string name="biometric">Biometryczne</string>
     <string name="biometric_auto_open_prompt_title">Automatyczne otwieranie</string>
     <string name="enable">Włącz</string>
     <string name="disable">Wyłącz</string>
@@ -303,7 +284,6 @@
     <string name="settings_database_recommend_changing_master_key_title">Zalecane odnowienie</string>
     <string name="database_default_username_title">Domyślna nazwa użytkownika</string>
     <string name="database_custom_color_title">Własny kolor bazy danych</string>
-    <string name="compression">Kompresja</string>
     <string name="compression_none">Żadna</string>
     <string name="compression_gzip">Gzip</string>
     <string name="device_keyboard_setting_title">Ustawienia klawiatury urządzenia</string>
@@ -343,7 +323,6 @@
     <string name="hide_expired_entries_title">Ukryj wygasłe wpisy</string>
     <string name="hide_expired_entries_summary">Wygasłe wpisy nie są wyświetlane</string>
     <string name="contact">Kontakt</string>
-    <string name="html_about_contribution">Aby &lt;strong&gt;zachować naszą wolność&lt;/strong&gt;, &lt;strong&gt;naprawiać błędy&lt;/strong&gt;, &lt;strong&gt;dodawać funkcje&lt;/strong&gt; i &lt;strong&gt; być zawsze aktywnym&lt;/strong&gt;, liczymy na Twój &lt;strong&gt;wkład&lt;/strong&gt;.</string>
     <string name="auto_focus_search_title">Szybkie wyszukiwanie</string>
     <string name="auto_focus_search_summary">Wyszukiwanie po otwarciu bazy danych</string>
     <string name="remember_database_locations_title">Zapamiętaj lokalizacje baz danych</string>
@@ -583,9 +562,7 @@
     <string name="error_no_hardware_key">Wybierz klucz sprzętowy.</string>
     <string name="error_XML_malformed">Zniekształcony XML.</string>
     <string name="screenshot_mode_banner_text">Tryb zrzutu ekranu</string>
-    <string name="html_about_privacy">&lt;strong&gt;Żadne dane użytkownika nie są pobierane&lt;/strong&gt;, ta aplikacja nie łączy się z żadnym serwerem, działa tylko lokalnie i w pełni szanuje prywatność użytkowników.</string>
     <string name="merge_success">Scalanie zostało pomyślnie zakończone</string>
-    <string name="info">Informacje</string>
     <string name="menu_app_settings_summary">Wyszukiwanie, blokada, historia, właściwości</string>
     <string name="menu_form_filling_settings_summary">Klawiatura, automatyczne wypełnianie, schowek</string>
     <string name="menu_database_settings_summary">Metadane, kosz, szablony, historia</string>
@@ -619,7 +596,6 @@
     <string name="warning_overwrite_data_title">Nadpisać istniejące dane?</string>
     <string name="warning_overwrite_data_description">Ta czynność spowoduje zastąpienie istniejących danych we wpisie. Możesz odzyskać stare dane, jeśli historia jest włączona.</string>
     <string name="credential_provider">Dostawca poświadczeń</string>
-    <string name="passkeys">Klucze dostępu</string>
     <string name="passkeys_preference_title">Ustawienia kluczy dostępu</string>
     <string name="passkeys_close_database_title">Zamknij bazę danych</string>
     <string name="passkeys_close_database_summary">Zamknij bazę danych po wybraniu klucza dostępu</string>
@@ -736,7 +712,6 @@ Aplikacja nie zbiera danych użytkowników, nie łączy się z żadnym serwerem,
 
 Aby zachować naszą wolność, naprawiać błędy, dodawać funkcje i utrzymywać projekt przy życiu, liczymy na Twój wkład.</string>
 
-    <string name="extended_ASCII">Rozszerzone ASCII</string>
     <string name="lower_case">małe litery</string>
     <string name="style_name_classic">Klasyczny</string>
     <string name="style_name_dark">Ciemny</string>

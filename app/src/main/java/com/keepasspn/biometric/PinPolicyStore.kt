@@ -22,6 +22,7 @@ package com.keepasspn.biometric
 
 import android.content.Context
 import android.net.Uri
+import androidx.core.content.edit
 import java.security.MessageDigest
 
 /**
@@ -56,7 +57,7 @@ object PinPolicyStore {
         prefs(context).getLong(KEY_LAST_OPEN_MILLIS, 0L)
 
     fun setLastOpenMillis(context: Context, millis: Long) {
-        prefs(context).edit().putLong(KEY_LAST_OPEN_MILLIS, millis).commit()
+        prefs(context).edit(commit = true) { putLong(KEY_LAST_OPEN_MILLIS, millis) }
     }
 
     /** True after a PIN was deleted for [databaseUri] and until the master password succeeds. */
@@ -64,32 +65,32 @@ object PinPolicyStore {
         prefs(context).contains(lockoutKey(databaseUri))
 
     fun startMasterLockout(context: Context, databaseUri: Uri) {
-        prefs(context).edit().putInt(lockoutKey(databaseUri), 0).commit()
+        prefs(context).edit(commit = true) { putInt(lockoutKey(databaseUri), 0) }
     }
 
     /** Counts one wrong master password during the lockout and returns the new count. */
     fun incrementMasterFailure(context: Context, databaseUri: Uri): Int {
         val key = lockoutKey(databaseUri)
         val count = prefs(context).getInt(key, 0) + 1
-        prefs(context).edit().putInt(key, count).commit()
+        prefs(context).edit(commit = true) { putInt(key, count) }
         return count
     }
 
     fun clearMasterLockout(context: Context, databaseUri: Uri) {
-        prefs(context).edit().remove(lockoutKey(databaseUri)).commit()
+        prefs(context).edit(commit = true) { remove(lockoutKey(databaseUri)) }
     }
 
     /** Counts one wrong master password in a row for a database without a PIN. */
     fun incrementUnlockFailure(context: Context, databaseUri: Uri): Int {
         val key = uriKey(KEY_UNLOCK_FAILURES_PREFIX, databaseUri)
         val count = prefs(context).getInt(key, 0) + 1
-        prefs(context).edit().putInt(key, count).commit()
+        prefs(context).edit(commit = true) { putInt(key, count) }
         return count
     }
 
     fun clearUnlockFailures(context: Context, databaseUri: Uri) {
-        prefs(context).edit()
-            .remove(uriKey(KEY_UNLOCK_FAILURES_PREFIX, databaseUri))
-            .commit()
+        prefs(context).edit(commit = true) {
+            remove(uriKey(KEY_UNLOCK_FAILURES_PREFIX, databaseUri))
+        }
     }
 }

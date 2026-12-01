@@ -19,7 +19,6 @@
 --><resources>
     <string name="feedback">Σχόλια</string>
     <string name="homepage">Αρχική Σελίδα</string>
-    <string name="accept">Αποδοχή</string>
     <string name="add_entry">Προσθήκη καταχώρησης</string>
     <string name="add_group">Προσθήκη ομάδας</string>
     <string name="encryption_algorithm">Αλγόριθμος κρυπτογράφησης</string>
@@ -27,7 +26,6 @@
     <string name="app_timeout_summary">Χρόνος αδράνειας πριν από το κλείδωμα της βάσης δεδομένων</string>
     <string name="application">Εφαρμογή</string>
     <string name="menu_app_settings">Ρυθμίσεις εφαρμογής</string>
-    <string name="brackets">Αγκύλες</string>
     <string name="file_manager_install_description">Ένας διαχειριστής αρχείων που δέχεται τις ενέργειες δράσης ACTION_CREATE_DOCUMENT και ACTION_OPEN_DOCUMENT είναι απαραίτητος για τη δημιουργία, το άνοιγμα και την αποθήκευση αρχείων βάσης δεδομένων.</string>
     <string name="clipboard_error_title">Σφάλμα προχείρου</string>
     <string name="clipboard_timeout">Χρονικό όριο του προχείρου</string>
@@ -37,8 +35,6 @@
     <string name="decrypting_db">Αποκρυπτογράφηση περιεχομένου βάσης δεδομένων …</string>
     <string name="default_checkbox">Χρήση ως προεπιλεγμένης βάσης δεδομένων</string>
     <string name="digits">Ψηφία</string>
-    <string name="html_about_licence">Το KeePassPN © %1$d hidefbi είναι &lt;strong&gt;ανοιχτού κώδικα&lt;/strong&gt; και &lt;strong&gt;χωρίς διαφημίσεις&lt;/strong&gt;.
-\nΠαρέχεται ως έχει, με άδεια &lt;strong&gt;GPLv3&lt;/strong&gt;, χωρίς καμία εγγύηση.</string>
     <string name="select_database_file">Ανοίξτε την υπάρχον κρύπτη</string>
     <string name="entry_accessed">Πρόσβαση</string>
     <string name="entry_cancel">Άκυρο</string>
@@ -77,7 +73,6 @@
     <string name="list_size_title">Μέγεθος στοιχείου λίστας</string>
     <string name="list_size_summary">Μέγεθος κειμένου στη λίστα στοιχείων</string>
     <string name="loading_database">Φόρτωση βάσης δεδομένων…</string>
-    <string name="lowercase">Μικρά</string>
     <string name="about">Σχετικά με</string>
     <string name="menu_change_key_settings">Αλλαγή Κύριου Κλειδιού</string>
     <string name="settings">Ρυθμίσεις</string>
@@ -87,7 +82,6 @@
     <string name="menu_open">Άνοιγμα</string>
     <string name="menu_search">Αναζήτηση</string>
     <string name="menu_showpass">Εμφάνιση κωδικού</string>
-    <string name="minus">Μείον</string>
     <string name="never">Ποτέ</string>
     <string name="no_results">Δεν βρέθηκαν αποτελέσματα αναζήτησης</string>
     <string name="no_url_handler">Εγκαταστήστε ένα πρόγραμμα περιήγησης για να ανοίξετε αυτήν τη διεύθυνση URL.</string>
@@ -99,11 +93,8 @@
     <string name="saving_database">Αποθήκευση βάσης δεδομένων…</string>
     <string name="space">Κενό</string>
     <string name="sort_db">Κανονική ταξινόμηση</string>
-    <string name="special">Ειδικοί</string>
     <string name="search">Αναζήτηση</string>
-    <string name="underline">Υπογράμμιση</string>
     <string name="unsupported_db_version">Μη υποστηριζόμενη έκδοση βάσης δεδομένων.</string>
-    <string name="uppercase">Κεφαλαία</string>
     <string name="version_label">Έκδοση %1$s</string>
     <string name="education_unlock_summary">Καταχωρίστε τον κωδικό πρόσβασης και /ή το αρχείο-κλειδί για να ξεκλειδώσετε τη βάση δεδομένων σας.
 \n
@@ -115,11 +106,9 @@
     </string-array>
     <string name="encryption">Κρυπτογράφηση</string>
     <string name="key_derivation_function">Συνάρτηση παραγωγής κλειδιού</string>
-    <string name="allow">Δέχομαι</string>
     <string name="file_not_found_content">Δεν ήταν δυνατή η εύρεση αρχείου. Δοκιμάστε να το ανοίξετε ξανά από το πρόγραμμα περιήγησης αρχείων σας.</string>
     <string name="copy_field">Αντιγραφή του %1$s</string>
     <string name="menu_form_filling_settings">Γέμισμα Φόρμας</string>
-    <string name="read_only">Προστασία εγγραφής</string>
     <string name="encryption_explanation">Αλγόριθμος κρυπτογράφησης βάσης δεδομένων που χρησιμοποιείται για όλα τα δεδομένα</string>
     <string name="kdf_explanation">Για να δημιουργηθεί το κλειδί για τον αλγόριθμο κρυπτογράφησης, το κύριο κλειδί μετασχηματίζεται χρησιμοποιώντας μια τυχαία εμπλουτισμένη συνάρτηση παραγωγής κλειδιού.</string>
     <string name="memory_usage">Χρήση μνήμης</string>
@@ -194,16 +183,9 @@
     <string name="education_lock_summary">Κλείδώστε γρήγορα τη βάση δεδομένων σας, μπορείτε να ρυθμίσετε την εφαρμογή να την κλειδώνει μετά από λίγο και όταν η οθόνη σβήσει.</string>
     <string name="education_sort_title">Ταξινόμηση Στοιχείων</string>
     <string name="education_sort_summary">Επιλέξτε τον τρόπο ταξινόμησης καταχωρήσεων και ομάδων.</string>
-    <string name="html_text_ad_free">Σε αντίθεση με πολλές άλλες εφαρμογές διαχείρισης κωδικών πρόσβασης, αυτή είναι &lt;strong&gt;χωρίς διαφημίσεις&lt;/strong&gt;, &lt;strong&gt;copylefted libre λογισμικό&lt;/strong&gt; και δεν συλλέγει προσωπικά δεδομένα στους διακομιστές της, ανεξάρτητα από την έκδοση που χρησιμοποιείτε.</string>
-    <string name="html_text_buy_pro">Με την αγορά της επαγγελματικής έκδοσης, θα έχετε πρόσβαση σε αυτό το &lt;strong&gt;οπτικό στοιχείο&lt;/strong&gt; και θα βοηθήσετε ιδιαίτερα την &lt;strong&gt;υλοποίηση ιδεών της κοινότητας.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">Αυτό το &lt;strong&gt;οπτικό στυλ&lt;/strong&gt; είναι διαθέσιμο χάρη στη γενναιοδωρία σας.</string>
-    <string name="html_text_donation">Με τη &lt;strong&gt;συνεισφορά σας&lt;/strong&gt; στο έργο &lt;i&gt;(χρηματικά, κώδικα, μετάφραση)&lt;/i&gt;, θα το βοηθήσετε να συνεχίσει να ζει και να ευδοκιμεί και θα είστε επίσης επιλέξιμοι για τη διαδικασία ξεκλειδώματος &lt;strong&gt;θεμάτων &lt;/strong&gt; .</string>
     <string name="html_text_dev_feature">Αυτή η λειτουργία είναι &lt;strong&gt;υπό ανάπτυξη&lt;/strong&gt; και απαιτεί την &lt;strong&gt;συνεισφοράς&lt;/strong&gt; σας για να είναι σύντομα διαθέσιμη.</string>
     <string name="html_text_dev_feature_contibute">Με την &lt;strong&gt;συνεισφορά&lt;/strong&gt; σας,</string>
     <string name="html_text_dev_feature_encourage">ενθαρρύνετε τους προγραμματιστές να δημιουργούν &lt;strong&gt;νέες λειτουργίες&lt;/strong&gt; και να &lt;strong&gt;διορθώνουν σφάλματα&lt;/strong&gt; σύμφωνα με τις παρατηρήσεις σας.</string>
-    <string name="html_text_dev_feature_thanks">Ευχαριστούμε πολύ για τη συνεισφορά σας.</string>
-    <string name="html_text_dev_feature_work_hard">Εργαζόμαστε σκληρά για να διαθέσουμε αυτό το χαρακτηριστικό γρήγορα.</string>
-    <string name="html_text_dev_feature_upgrade">Θυμηθείτε να ενημερώνετε την εφαρμογή σας, εγκαθιστώντας νέες εκδόσεις.</string>
     <string name="download">Λήψη</string>
     <string name="contribute">Συνεισφορά</string>
     <string name="style_choose_title">Θέμα Εφαρμογής</string>
@@ -231,7 +213,6 @@
     <string name="list_entries_show_username_title">Εμφάνιση ονομάτων χρηστών</string>
     <string name="list_entries_show_username_summary">Εμφάνιση ονομάτων χρηστών σε λίστες καταχώρησης</string>
     <string name="clipboard">Πρόχειρο</string>
-    <string name="build_label">Κατασκευή %1$s</string>
     <string name="keyboard_label">Magikeybοard (KeePassPN)</string>
     <string name="keyboard_setting_label">Ρυθμίσεις Magikeyboard</string>
     <string name="keyboard_entry_timeout_title">Τέλος χρόνου</string>
@@ -273,7 +254,6 @@
     <string name="menu_device_unlock_settings">Ξεκλείδωμα συσκευής</string>
     <string name="unavailable">Μη διαθέσιμο</string>
     <string name="menu_appearance_settings">Εμφάνιση</string>
-    <string name="biometric">Βιομετρία</string>
     <string name="device_unlock">Ξεκλείδωμα συσκευής</string>
     <string name="biometric_unlock_enable_title">Βιομετρικό ξεκλείδωμα</string>
     <string name="biometric_unlock_enable_summary">Σας επιτρέπει να σαρώσετε το βιομετρικό σας για να ανοίξετε τη βάση δεδομένων</string>
@@ -321,7 +301,6 @@
     <string name="settings_database_force_changing_master_key_next_time_title">Εξαναγκαστική ανανέωση την επόμενη φορά</string>
     <string name="database_default_username_title">Προεπιλεγμένο όνομα χρήστη</string>
     <string name="database_custom_color_title">Προσαρμοσμένο χρώμα βάσης δεδομένων</string>
-    <string name="compression">Συμπίεση</string>
     <string name="compression_none">Καμιά</string>
     <string name="compression_gzip">Gzip</string>
     <string name="device_keyboard_setting_title">Ρυθμίσεις πληκτρολογίου συσκευής</string>
@@ -365,7 +344,6 @@
     <string name="remember_database_locations_summary">Παρακολουθεί πού αποθηκεύονται οι βάσεις δεδομένων</string>
     <string name="auto_focus_search_summary">Ζητήστε αναζήτηση κατά το άνοιγμα μιας βάσης δεδομένων</string>
     <string name="error_create_database">Δεν είναι δυνατή η δημιουργία αρχείου βάσης δεδομένων.</string>
-    <string name="html_about_contribution">Προκειμένου να &lt;strong&gt;διατηρήσουμε την ελευθερία μας&lt;/strong&gt;, &lt;strong&gt;να διορθώσουμε σφάλματα&lt;/strong&gt;, &lt;strong&gt;να προσθέσουμε λειτουργίες&lt;/strong&gt; και &lt;strong&gt;να είμαστε πάντα ενεργοί&lt;/strong&gt;, βασιζόμαστε στη &lt;strong&gt;συνεισφορά &lt;/strong&gt;.</string>
     <string name="discard">Απόρριψη</string>
     <string name="discard_changes">Απόρριψη αλλαγών;</string>
     <string name="validate">Επικυρώστε</string>
@@ -592,10 +570,8 @@
     <string name="error_unable_merge_database_kdb">Δεν είναι δυνατή η συγχώνευση με μια βάση δεδομένων kdb.</string>
     <string name="error_empty_key">Το κλειδί δεν μπορεί να είναι κενό.</string>
     <string name="corrupted_file">Κατεστραμμένο αρχείο.</string>
-    <string name="html_about_privacy">&lt;strong&gt;Δεν ανακτώνται δεδομένα χρήστη&lt;/strong&gt;, αυτή η εφαρμογή δεν συνδέεται με κανένα διακομιστή, λειτουργεί μόνο τοπικά και σέβεται πλήρως το απόρρητο των χρηστών.</string>
     <string name="auto_type">Αυτόματη-Πληκτρολόγηση</string>
     <string name="merge_success">Η συγχώνευση ολοκληρώθηκε με επιτυχία</string>
-    <string name="info">Πληροφορίες</string>
     <string name="menu_app_settings_summary">Αναζήτηση, κλείδωμα, ιστορικό, ιδιότητες</string>
     <string name="menu_form_filling_settings_summary">Πληκτρολόγιο, αυτόματη συμπλήρωση, πρόχειρο</string>
     <string name="menu_device_unlock_settings_summary">Βιομετρία, διαπιστευτήριο συσκευής</string>
@@ -667,7 +643,6 @@
 
 Για να διατηρήσουμε την ελευθερία μας, να διορθώνουμε σφάλματα, να προσθέτουμε λειτουργίες και να κρατάμε το έργο ενεργό, περιμένουμε τη συνεισφορά σας.</string>
 
-    <string name="extended_ASCII">Εκτεταμένο ASCII</string>
     <string name="lower_case">πεζά γράμματα</string>
     <string name="style_name_classic">Κλασσικό</string>
     <string name="style_name_dark">Σκοτεινό</string>

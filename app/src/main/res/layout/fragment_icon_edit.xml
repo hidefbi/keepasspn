@@ -2,7 +2,7 @@
 <!--
  Copyright 2021 Jeremy Jamet / Kunzisoft.
  Modified by hidefbi, 2026.
-     
+
  This file is part of KeePassPN.
 
   KeePassPN is free software: you can redistribute it and/or modify
@@ -34,7 +34,6 @@
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:layout_gravity="center"
-			android:layout_marginRight="@dimen/default_margin"
 			android:layout_marginEnd="@dimen/default_margin"
 			android:src="@drawable/ic_blank_32dp"/>
 		<com.google.android.material.textfield.TextInputLayout
@@ -45,7 +44,6 @@
 				android:id="@+id/icon_edit_name"
 				android:layout_width="match_parent"
 				android:layout_height="wrap_content"
-				android:layout_marginLeft="4dp"
 				android:layout_marginStart="4dp"
 				android:inputType="text"
 				android:maxLines="1"

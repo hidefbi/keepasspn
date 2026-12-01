@@ -2,8 +2,6 @@
 <resources>
     <string name="homepage">Meie veebisait</string>
     <string name="contact">Meie kontaktid</string>
-    <string name="info">Teave</string>
-    <string name="accept">Nõustu</string>
     <string name="add_group">Lisa grupp</string>
     <string name="master_key">Peavõti</string>
     <string name="security">Turvalisus</string>
@@ -16,8 +14,6 @@
     <string name="contribution">Toeta meid</string>
     <string name="add_entry">Lisa kirje</string>
     <string name="app_timeout">Aegumine</string>
-    <string name="brackets">Sulud</string>
-    <string name="allow">Luba</string>
     <string name="content_description_entry_icon">Kirje ikoon</string>
     <string name="content_description_database_color">Andmebaasi värv</string>
     <string name="validate">Valideeri</string>
@@ -153,14 +149,10 @@
     <string name="hint_pass">Salasõna</string>
     <string name="education_generate_password_title">Loo tugev salasõna</string>
     <string name="content_description_repeat_toggle_password_visibility">Lülita salasõna nähtavus korduvalt sisse/välja</string>
-    <string name="build_label">Kompileerimise viide: %1$s</string>
     <string name="error_load_database_KDF_memory">KDF-i mälukasutus on liiga suur.</string>
     <string name="file_manager_install_description">Andmebaasifailide loomiseks, avamiseks ja salvestamiseks on vajalik failihalduri olemasolu, mis oskaks kasutada ACTION_CREATE_DOCUMENT ja ACTION_OPEN_DOCUMENT päringuid.</string>
     <string name="navigation_drawer_open">Menüü on avatud</string>
     <string name="navigation_drawer_close">Menüü on suletud</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi on &lt;strong&gt;avatud lähtekoodiga&lt;/strong&gt; ja &lt;strong&gt;reklaamivaba&lt;/strong&gt;. \nSeda programmi levitatakse ilma igasuguse garantiita ning ta on litsentseeritud &lt;strong&gt;GPLv3&lt;/strong&gt; alusel.</string>
-    <string name="html_about_privacy">&lt;strong&gt;See rakendus ei laadi kasutajate andmeid&lt;/strong&gt;, ei loo ühendust ühegi serveriga, töötab nutiseadmes ainult kohalikus režiimis ja täies mahus austab kasutajate privaatsust.</string>
-    <string name="html_about_contribution">&lt;strong&gt;Meie vabaduse säilitamiseks&lt;/strong&gt;, &lt;strong&gt;vigade parandamiseks&lt;/strong&gt;, &lt;strong&gt;uue funktsionaalsuse lisamiseks&lt;/strong&gt; ning &lt;strong&gt;et olla alati tänapäevane&lt;/strong&gt;, me tõsiselt arvestame sinu &lt;strong&gt;kaastöö ja osalemisega&lt;/strong&gt;.</string>
     <string name="inherited">Päri</string>
     <string name="error_wrong_length">Väljale „Pikkus“ sisesta positiivne täisarv.</string>
     <string name="error_pass_gen_type">Vähemalt üks salasõna loomise tüüp peab olema valitud.</string>
@@ -207,13 +199,11 @@
     <string name="menu_restore_entry_history">Taasta ajalugu</string>
     <string name="menu_delete_entry_history">Kustuta ajalugu</string>
     <string name="menu_external_icon">Väline ikoon</string>
-    <string name="minus">Miinus</string>
     <string name="export_app_properties_summary">Rakenduse seadistuste importimiseks loo fail</string>
     <string name="list_size_title">Loendite suurus</string>
     <string name="list_size_summary">Teksti suurus loendites</string>
     <string name="creating_database">Loome salasõnade andmebaasi…</string>
     <string name="loading_database">Laadin salasõnade andmebaasi…</string>
-    <string name="lowercase">väiketähed</string>
     <string name="about">Rakenduse teave</string>
     <string name="menu_change_key_settings">Muuda peavõtit</string>
     <string name="copy_field">%1$s koopia</string>
@@ -328,7 +318,6 @@
     <string name="auto_focus_search_summary">Andmebaasi avamisel alusta otsinguga</string>
     <string name="subdomain_search_title">Alamdomeeni otsing</string>
     <string name="subdomain_search_summary">Otsi võrgudomeene alamdomeeni piiranguga</string>
-    <string name="read_only">Kirjutuskaitstud</string>
     <string name="contains_duplicate_uuid">Salasõnade andmebaasis on topelt-UUIDsd.</string>
     <string name="contains_duplicate_uuid_procedure">Selle vea saad lahendada luues topelt-UUIDde asemele uued väärtused. Kas jätkame?</string>
     <string name="search_mode">Otsinguviis</string>
@@ -336,10 +325,8 @@
     <string name="selection_mode">Valikuviis</string>
     <string name="invalid_credentials">Salasõna või võtmefaili ei õnnestunud lugeda.</string>
     <string name="protection">Kaitse</string>
-    <string name="underline">Allajoonitud</string>
     <string name="search">Otsi</string>
     <string name="unsupported_db_version">Mittetoetatud andmebaasi versioon.</string>
-    <string name="uppercase">Suurtähed</string>
     <string name="warning">Hoiatus</string>
     <string name="warning_password_encoding">Väldi tähemärke, mis pole kasutusel andmebaasifaili kooditabelis (tundmatud tähemärgid muudetakse samaks täheks).</string>
     <string name="warning_database_link_revoked">Failihaldur keelas ligipääsu failile</string>
@@ -354,7 +341,6 @@
     <string name="properties">Omadused</string>
     <string name="menu_appearance_settings">Välimus</string>
     <string name="menu_appearance_settings_summary">Välimus, värvid, ikoonid, kirjatüübid, omadused</string>
-    <string name="html_text_dev_feature_upgrade">Ära unusta paigaldada viimaseid versioone ja tagada, et rakendus on alati uuendatud.</string>
     <string name="at_least_one_char">Vähemalt üks tähemärk igast</string>
     <string name="exclude_ambiguous_chars">Välista mitmetähenduslikud tähemärgid</string>
     <string name="consider_chars_filter">Arvesta tähemärkidega</string>
@@ -366,7 +352,6 @@
     <string name="warning_permanently_delete_nodes">Kas kustutame valitud sõlmed jäädavalt? Seda toimingut ei saa tagasi võtta.</string>
     <string name="show_otp_token_title">Näita ühekordse salasõna tunnusluba</string>
     <string name="show_otp_token_summary">Vaikimisi kuvab ühekordse salasõna koode</string>
-    <string name="compression">Pakkimine</string>
     <string name="compression_gzip">Gzip</string>
     <string name="recycle_bin">Prügikast</string>
     <string name="templates">Mallid</string>
@@ -386,7 +371,6 @@
     <string name="merge_success">Mestimine õnnestus</string>
     <string name="biometric_security_update_required">Vajalik on biomeetrilise turvalisuse uuendus.</string>
     <string name="device_unlock_not_recognized">Ei õnnestunud tuvastada lukustuse eemaldamiseks vajalikku tunnust</string>
-    <string name="biometric">Biomeetriline</string>
     <string name="autofill">Automaattäide</string>
     <string name="general">Üldist</string>
     <string name="lock_database_screen_off_title">Ekraanilukustus</string>
@@ -399,14 +383,12 @@
     <string name="education_unlock_title">Eemalda oma andmebaasi lukustus</string>
     <string name="education_unlock_summary">Oma andmebaasi lukustuse eemaldamiseks sisesta oma salasõna ja/või lukufail.\n\nPeale iga muudatust tee andmebaasifailist varukoopia mõnda turvalisse kohta.</string>
     <string name="education_read_only_title">Lisa oma andmebaasile kirjutuskaitse</string>
-    <string name="html_text_dev_feature_thanks">Suur tänu kaastöö eest.</string>
     <string name="permission">Õigused</string>
     <string name="configure_biometric">Ühtegi biomeetrilist ega seadmekohast autentimist pole kasutusel.</string>
     <string name="warning_database_info_changed_options">Sa võid kas andmed mestida, kirjutada välised muudatused üle või laadida viimased välised muudatused.</string>
     <string name="unlock_and_link_biometric">Seadme lukustuse eemaldamise link</string>
     <string name="later">Hiljem</string>
     <string name="credential_before_click_device_unlock_button">Sisesta salasõna ja siis klõpsi seda nuppu.</string>
-    <string name="html_text_dev_feature_work_hard">Me näeme hoolega vaeva, et see funktsionaalsus leiduks üsna pea mõnes rakenduse järgmises versioonis.</string>
     <string name="allow_copy_password_warning">Hoiatus: süsteemiülene lõikelaud on kõikide rakenduste kasutuses. Kui sa kopeerid sinna delikaatseid andmeid, siis muu tarkvara võib seda seal näha. Kui sa kasutad KDE Connecti või muud lõikelaua jagamise teenust, siis sõltuvalt seadistustest võivad need delikaatsed andmed olla nähtavad ka muudes seadmetes.</string>
     <string name="warning_database_revoked">Failihaldur on blokeerinud ligipääsu failile. Sulge andmebaas ja ava ta uuesti oma asukohast.</string>
     <string name="autofill_sign_in_prompt">Logi sisse KeePassPN abil</string>
@@ -526,7 +508,6 @@
     <string name="warning_keyfile_integrity">Kuna Android saab seda faili lennult muuta, siis tema räsiväärtus pole garanteeritud. Korraliku andmetervikluse tagamiseks muuda .bin faili laiendiks.</string>
     <string name="warning_file_too_big">KeePassi andmebaas peaks sisaldama vaid väikseid manuseid (näiteks PGP võtmefaile).\n\nSelle faili lisamisega võib sinu andmebaas minna väga mahukaks ja sellega väheneb kasutusjõudlus ja -kiirus.</string>
     <string name="keystore_not_accessible">Võtmehoidla pole korrektselt valmendatud.</string>
-    <string name="special">Eriteave</string>
     <string name="warning_remove_unlinked_attachment">Linkimata andmete eemaldamine võib vähendada andmebaasi suurust, aga samaga võivad kaduda ka andmed, mida kasutavad KeePassi lisamoodulid.</string>
     <string name="device_unlock_prompt_extract_credential_title">Seadmekohane lukustuse avamine</string>
     <string name="device_unlock_prompt_extract_credential_message">Ava andmebaas kasutades nutiseadme-põhist autentimist</string>
@@ -568,8 +549,6 @@
     <string name="education_validate_entry_title">Kirje kontrollimine ja salvestamine</string>
     <string name="education_entry_new_field_title">Omaloodud väljade lisamine</string>
     <string name="education_entry_new_field_summary">Registreeri täiendav väli, lisa sinna sisu ning soovi korral ka kaitse seda.</string>
-    <string name="html_text_buy_pro">Kui ostaksid, Pro-versiooni, siis saad võimaluse kasutada seda &lt;strong&gt;välimust&lt;/strong&gt; ja aitad oluliselt määral &lt;strong&gt;kogukonna projekte realiseerida.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">See &lt;strong&gt;välimus &lt;/strong&gt; on saadaval tänu sinu heldusele.</string>
     <string name="html_text_dev_feature">Hetkel on see funktsionaalsus &lt;strong&gt;veel arendusjärgus&lt;/strong&gt; ja vajab lähiajal saadaval olemiseks sinu &lt;strong&gt;panust&lt;/strong&gt;.</string>
     <string name="html_text_dev_feature_contibute">või &lt;strong&gt;tehes kaastööd&lt;/strong&gt;,</string>
     <string name="html_text_dev_feature_encourage">julgustad sa arendajaid lisama &lt;strong&gt;uusi funktsionaalsusi&lt;/strong&gt; ja &lt;strong&gt;parandama vigu&lt;/strong&gt; vastavalt sinu vihjetele.</string>
@@ -577,8 +556,6 @@
     <string name="education_setup_OTP_title">Seadista ühekordne salasõna</string>
     <string name="enter">Sisestusklahv (Enter)</string>
     <string name="education_validate_entry_summary">Ära unusta kirje sisu kontrollida ja salvestada.\n\nKui automaatne lukustus käivitub ja sa unustad, et muutmine oli pooleli, siis võid kaotada oma muudatused.</string>
-    <string name="html_text_ad_free">Erinevalt paljudest teistest salasõnahalduritest, on meie oma &lt;strong&gt;reklaamivaba&lt;/strong&gt; ja &lt;strong&gt;avatud lähtekoodiga vaba tarkvara&lt;/strong&gt;, mis ei kogu kasutajate isiklikke andmeid oma serveritesse ja seda kõikide versioonide puhul.</string>
-    <string name="html_text_donation">&lt;strong&gt;Aidates kaasa&lt;/strong&gt; selle projekti tegevusele &lt;i&gt;(rahaliselt, koodi kirjutades või tõlkides)&lt;/i&gt;, aitad kogu ettevõtmisel areneda ning soovi korral võid kasutada ka &lt;strong&gt;seda kujundust&lt;/strong&gt;.</string>
     <string name="device_unlock_keystore_warning">See funktsionaalsus salvestab krüptitud salasõnad ja kasutajanimed sinu nutiseadme turvalises võtmehoidlas.\n\nSõltuvalt sinu nutiseadme operatsioonisüstemi konkreetsest implementatsioonist, ei pruugi see lahendus siiski täismahus toimida.\n\nPalun kontrolli oma seadme võtmehoidla (KeyStore) ühilduvust ja turvalisust tootjalt ja/või tarkvara loojalt.</string>
     <string name="keyboard_previous_fill_in_summary">Peale tegevust „Automaatne võtmetoiming“ lülita automaatselt tagasi eelmisele klahvistikule</string>
     <string name="education_read_only_summary">Saad juhtida sessioonil kasutatavat avamisviisi.\n\n„Kirjutuskaitstud“ tagab, et juhuslike muudatustega ei läheks andmeid kaotsi.\n„Muudetav“ võimaldab sul lisada, kustutada või muuta kõiki andmebaasi kirjeid.</string>
@@ -589,7 +566,6 @@
     <string name="warning_overwrite_data_title">Kas soovid olemasolevad andmed üle kirjutada?</string>
     <string name="warning_overwrite_data_description">Selle toiminguga asendad kirje olemasolevad andmed, aga kui ajaloo logimine on kasutusel, siis saad vanu kirjeid ka hiljem näha.</string>
     <string name="credential_provider">kasutajanime/salasõna automaattäite teenus</string>
-    <string name="passkeys">WebAuthn pääsuvõtmed</string>
     <string name="passkeys_preference_title">Pääsuvõtmete seadistused</string>
     <string name="passkeys_close_database_summary">Peale pääsuvõtme valimist sulge andmebaas</string>
     <string name="passkeys_privileged_apps_title">Eesõigustega rakendused</string>
@@ -704,7 +680,6 @@ Rakendus ei kogu kasutajaandmeid, ei ühenda ühegi serveriga, töötab ainult k
 
 Meie vabaduse säilitamiseks, vigade parandamiseks, uute funktsioonide lisamiseks ja projekti aktiivsena hoidmiseks ootame teie panust.</string>
 
-    <string name="extended_ASCII">Laiendatud ASCII</string>
     <string name="lower_case">väiketähed</string>
     <string name="style_name_classic">Klassikaline</string>
     <string name="style_name_dark">Tume kujundus</string>

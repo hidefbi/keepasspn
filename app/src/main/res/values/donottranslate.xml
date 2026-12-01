@@ -29,7 +29,6 @@
     <string name="app_name_part1" translatable="false">KeePass</string>
     <string name="app_name_part2" translatable="false">PN</string>
 
-    <string name="play_store_url" translatable="false">https://play.google.com/store/apps/details?id=%1$s</string>
     <string name="f_droid_url" translatable="false">https://f-droid.org/en/packages/%1$s</string>
     <string name="key_driver_app_id" translatable="false">com.kunzisoft.hardware.key</string>
     <string name="key_driver_url" translatable="false">https://gitlab.com/kunzisoft/android-hardware-key-driver/-/releases/</string>
@@ -45,7 +44,6 @@
     <string name="device_unlock_explanation_url" translatable="false">https://github.com/hidefbi/keepasspn/wiki/Device-Unlocking</string>
     <string name="user_verification_explanation_url" translatable="false">https://github.com/hidefbi/keepasspn/wiki/User-Verification</string>
     <string name="file_manager_explanation_url" translatable="false">https://github.com/hidefbi/keepasspn/wiki/File-Manager-and-Sync</string>
-    <string name="html_rose">--,--`--,{@</string>
 
     <!-- File Path -->
     <string name="database_default_name" translatable="false">KeePassPN Database</string>
@@ -125,7 +123,6 @@
     <string name="settings_form_filling_key" translatable="false">settings_form_filling_key</string>
 
     <string name="magic_keyboard_key" translatable="false">magic_keyboard_key</string>
-    <bool name="magic_keyboard_default" translatable="false">false</bool>
     <string name="magic_keyboard_preference_key" translatable="false">magic_keyboard_preference_key</string>
     <string name="clipboard_timeout_key" translatable="false">clip_timeout_key</string>
     <string name="clipboard_timeout_default" translatable="false">20000</string>
@@ -390,7 +387,6 @@
     <string name="education_validate_entry_key" translatable="false">education_validate_entry_key</string>
     <bool name="education_validate_entry_default" translatable="false">false</bool>
     <string name="education_screen_reclicked_key" translatable="false">education_screen_reclicked_key</string>
-    <bool name="education_screen_reclicked_default" translatable="false">false</bool>
 
 
     <!-- TimeOut -->

@@ -18,11 +18,9 @@
     along with KeePassPN.  If not, see <http://www.gnu.org/licenses/>.
 --><resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
     <string name="contact">Contact</string>
-    <string name="info">Info</string>
     <string name="contribution">Contribution</string>
     <string name="feedback">Feedback</string>
     <string name="homepage">Homepage</string>
-    <string name="accept">Accept</string>
     <string name="add_entry">Add entry</string>
     <string name="add_group">Add group</string>
     <string name="master_key">Master key</string>
@@ -33,9 +31,7 @@
     <string name="app_timeout">Timeout</string>
     <string name="app_timeout_summary">Idle time before locking the database</string>
     <string name="application">App</string>
-    <string name="brackets">Brackets</string>
     <string name="file_manager_install_description">A file manager that accepts the ACTION_CREATE_DOCUMENT and ACTION_OPEN_DOCUMENT intent action is required to create, open, and save database files.</string>
-    <string name="allow">Allow</string>
     <string name="clipboard_error_title">Clipboard error</string>
     <string name="clipboard_timeout">Clipboard timeout</string>
     <string name="clipboard_timeout_summary">Duration of storage in the clipboard (if supported by your device)</string>
@@ -75,10 +71,6 @@
     <string name="decrypting_db">Decrypting database content…</string>
     <string name="default_checkbox">Use as default database</string>
     <string name="digits">Digits</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi is &lt;strong&gt;open source&lt;/strong&gt; and &lt;strong&gt;without advertising&lt;/strong&gt;.
-\nIt is provided as is, under &lt;strong&gt;GPLv3&lt;/strong&gt; license, without any warranty.</string>
-    <string name="html_about_privacy">&lt;strong&gt;No user data is retrieved&lt;/strong&gt;, this application does not connect to any server, works only locally and fully respects the privacy of users.</string>
-    <string name="html_about_contribution">In order to &lt;strong&gt;keep our freedom&lt;/strong&gt;, &lt;strong&gt;fix bugs&lt;/strong&gt;, &lt;strong&gt;add features&lt;/strong&gt; and &lt;strong&gt;to be always active&lt;/strong&gt;, we count on your &lt;strong&gt;contribution&lt;/strong&gt;.</string>
     <string name="entry_accessed">Accessed</string>
     <string name="entry_cancel">Cancel</string>
     <string name="entry_notes">Notes</string>
@@ -172,10 +164,10 @@
     <string name="error_create_database_file">Unable to create database with this password and keyfile.</string>
     <string name="error_save_database">Could not save the database.</string>
     <string name="error_otp_secret_key">Secret key must be in Base32 format.</string>
-    <string name="error_otp_secret_length">Secret key must be at least %1$d characters.</string>
-    <string name="error_otp_counter">Counter must be between %1$d and %2$d.</string>
-    <string name="error_otp_period">Period must be between %1$d and %2$d seconds.</string>
-    <string name="error_otp_digits">Token must contain %1$d to %2$d digits.</string>
+    <string name="error_otp_secret_length" tools:ignore="PluralsCandidate">Secret key must be at least %1$d characters.</string>
+    <string name="error_otp_counter" tools:ignore="PluralsCandidate">Counter must be between %1$d and %2$d.</string>
+    <string name="error_otp_period" tools:ignore="PluralsCandidate">Period must be between %1$d and %2$d seconds.</string>
+    <string name="error_otp_digits" tools:ignore="PluralsCandidate">Token must contain %1$d to %2$d digits.</string>
     <string name="error_otp_type">The existing OTP type is not recognized by this form, and its validation may no longer correctly generate the token.</string>
     <string name="error_string_type">This text does not match the requested item.</string>
     <string name="error_registration_read_only">Saving a new item is not allowed in a read-only database.</string>
@@ -231,7 +223,6 @@
     <string name="list_size_summary">Text size in the element list</string>
     <string name="creating_database">Creating database…</string>
     <string name="loading_database">Loading database…</string>
-    <string name="lowercase">Lower-case</string>
     <string name="about">About</string>
     <string name="menu_change_key_settings">Change master key</string>
     <string name="copy_field">Copy of %1$s</string>
@@ -271,7 +262,6 @@
     <string name="menu_restore_entry_history">Restore history</string>
     <string name="menu_delete_entry_history">Delete history</string>
     <string name="menu_external_icon">External icon</string>
-    <string name="minus">Minus</string>
     <string name="never">Never</string>
     <string name="no_results">No search results</string>
     <string name="no_url_handler">Install a web browser to open this URL.</string>
@@ -282,7 +272,6 @@
     <string name="subdomain_search_title">Subdomain search</string>
     <string name="subdomain_search_summary">Search web domains with subdomains constraints</string>
     <string name="protection">Protection</string>
-    <string name="read_only">Write-protected</string>
     <string name="contains_duplicate_uuid">The database contains duplicate UUIDs.</string>
     <string name="contains_duplicate_uuid_procedure">Solve problem by generating new UUIDs for duplicates to continue?</string>
     <string name="search_mode">Search mode</string>
@@ -332,11 +321,8 @@
     <string name="sort_creation_time">Creation</string>
     <string name="sort_last_modify_time">Modification</string>
     <string name="sort_last_access_time">Access</string>
-    <string name="special">Special</string>
     <string name="search">Search</string>
-    <string name="underline">Underline</string>
     <string name="unsupported_db_version">Unsupported database version.</string>
-    <string name="uppercase">Upper-case</string>
     <string name="warning">Warning</string>
     <string name="warning_password_encoding">Avoid password characters outside of text encoding format in database file (unrecognized chars are converted to the same letter).</string>
     <string name="warning_database_link_revoked">Access to the file revoked by the file manager</string>
@@ -371,7 +357,6 @@
     <string name="reload_success">Reload successfully completed</string>
     <string name="permission">Permission</string>
     <string name="version_label">Version %1$s</string>
-    <string name="build_label">Build %1$s</string>
     <string name="configure">Configure</string>
     <string name="configure_biometric">No biometric or device credential is enrolled.</string>
     <string name="biometric_security_update_required">Biometric security update required.</string>
@@ -389,11 +374,9 @@
     <string name="properties">Properties</string>
     <string name="menu_appearance_settings">Appearance</string>
     <string name="menu_appearance_settings_summary">Themes, colors, icons, fonts, attributes</string>
-    <string name="biometric">Biometric</string>
     <string name="general">General</string>
     <string name="credential_provider">Credential provider</string>
     <string name="set_credential_provider_service_title">Credential provider service</string>
-    <string name="passkeys">Passkeys</string>
     <string name="passkeys_preference_title">Passkeys settings</string>
     <string name="passkeys_close_database_title">Close database</string>
     <string name="passkeys_close_database_summary">Close the database after a passkey selection</string>
@@ -437,7 +420,7 @@
     <string name="pin_unlock_button_description">Unlock with PIN</string>
     <string name="pin_unlock_dialog_title">Enter PIN</string>
     <string name="pin_unlock_dialog_hint">PIN</string>
-    <string name="pin_unlock_wrong_pin">Wrong PIN (%1$d attempt(s) left)</string>
+    <string name="pin_unlock_wrong_pin" tools:ignore="PluralsCandidate">Wrong PIN (%1$d attempt(s) left)</string>
     <string name="pin_unlock_wiped">Too many wrong PINs. The PIN has been deleted. Enter your master password.</string>
     <string name="pin_setup_offer_title">Enable quick PIN unlock?</string>
     <string name="pin_setup_offer_message">You can unlock this database next time with a short PIN instead of typing your full master password. This is a convenience feature: a PIN is far weaker than your master password, so only enable it if you accept that trade-off.</string>
@@ -480,9 +463,9 @@
     <string name="pin_change_old_hint">Current PIN</string>
     <string name="pin_change_new_hint">New PIN</string>
     <string name="pin_change_confirm_hint">Confirm new PIN</string>
-    <string name="pin_change_wrong_old">Wrong PIN (%1$d attempt(s) left before the PIN is deleted)</string>
+    <string name="pin_change_wrong_old" tools:ignore="PluralsCandidate">Wrong PIN (%1$d attempt(s) left before the PIN is deleted)</string>
     <string name="pin_change_done">PIN changed</string>
-    <string name="pin_master_lockout_remaining">Wrong master password (%1$d attempt(s) left before the database is removed from the app)</string>
+    <string name="pin_master_lockout_remaining" tools:ignore="PluralsCandidate">Wrong master password (%1$d attempt(s) left before the database is removed from the app)</string>
     <string name="pin_master_lockout_database_deleted">The database was removed from the app after repeated wrong master passwords. Import the .kdbx file again.</string>
     <string name="device_unlock">Device unlock</string>
     <string name="device_unlock_tap_delete">Tap to delete device unlocking keys</string>
@@ -543,7 +526,6 @@
     <string name="text_appearance">Text</string>
     <string name="application_appearance">Interface</string>
     <string name="other">Other</string>
-    <string name="compression">Compression</string>
     <string name="compression_none">None</string>
     <string name="compression_gzip">Gzip</string>
     <string name="recycle_bin">Recycle bin</string>
@@ -664,16 +646,9 @@
     <string name="education_lock_summary">Lock your database quickly, you can set up the app to lock it after a while, and when the screen turns off.</string>
     <string name="education_sort_title">Item sorting</string>
     <string name="education_sort_summary">Choose how entries and groups are sorted.</string>
-    <string name="html_text_ad_free">Unlike many password management apps, this one is &lt;strong&gt;ad-free&lt;/strong&gt;, &lt;strong&gt;copylefted libre software&lt;/strong&gt; and does not collect personal data on its servers, no matter what version you use.</string>
-    <string name="html_text_buy_pro">By buying the pro version, you will have access to this &lt;strong&gt;visual style&lt;/strong&gt; and you will especially help &lt;strong&gt;the realization of community projects.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">This &lt;strong&gt;visual style&lt;/strong&gt; is available thanks to your generosity.</string>
-    <string name="html_text_donation">By &lt;strong&gt;contributing&lt;/strong&gt; to the project &lt;i&gt;(monetarily, code, translation)&lt;/i&gt;, you will help it to continue to live and thrive, and you will also be eligible for the &lt;strong&gt;theme&lt;/strong&gt; unlocking procedure.</string>
     <string name="html_text_dev_feature">This feature is &lt;strong&gt;under development&lt;/strong&gt; and requires your &lt;strong&gt;contribution&lt;/strong&gt; to be available soon.</string>
     <string name="html_text_dev_feature_contibute">By &lt;strong&gt;contributing&lt;/strong&gt;,</string>
     <string name="html_text_dev_feature_encourage">you are encouraging developers to create &lt;strong&gt;new features&lt;/strong&gt; and to &lt;strong&gt;fix bugs&lt;/strong&gt; according to your remarks.</string>
-    <string name="html_text_dev_feature_thanks">Thanks a lot for your contribution.</string>
-    <string name="html_text_dev_feature_work_hard">We are working hard to release this feature quickly.</string>
-    <string name="html_text_dev_feature_upgrade">Remember to keep your app up to date by installing new versions.</string>
     <string name="download">Download</string>
     <string name="contribute">Contribute</string>
     <string name="download_attachment">Download %1$s</string>
@@ -771,7 +746,6 @@ It does not collect user data. The app does not connect to any server, works onl
 
 To keep our freedom, fix bugs, add features and keep the project active, we welcome your contributions.</string>
 
-    <string name="extended_ASCII">Extended ASCII</string>
     <string name="lower_case">lower case</string>
     <string name="style_name_classic">Classic</string>
     <string name="style_name_dark">Dark</string>
@@ -792,8 +766,8 @@ To keep our freedom, fix bugs, add features and keep the project active, we welc
     <string name="import_otp_title">Import codes</string>
     <string name="import_otp_scan_hint">Point the camera at a QR code. Some apps export several QR codes at once.</string>
     <string name="import_otp_status_none">No code scanned yet</string>
-    <string name="import_otp_status_batch">Scanned %1$d of %2$d QR codes</string>
-    <string name="import_otp_status_accounts">Accounts found: %1$d</string>
+    <string name="import_otp_status_batch" tools:ignore="PluralsCandidate">Scanned %1$d of %2$d QR codes</string>
+    <string name="import_otp_status_accounts" tools:ignore="PluralsCandidate">Accounts found: %1$d</string>
     <string name="import_otp_status_invalid">This QR code is not a supported one-time code, ignored</string>
     <string name="import_otp_status_other_export">This QR code belongs to another export, ignored</string>
     <string name="import_otp_done">Done</string>
@@ -801,7 +775,7 @@ To keep our freedom, fix bugs, add features and keep the project active, we welc
     <string name="import_otp_permission_denied">Camera permission is required to scan codes</string>
     <string name="import_otp_no_camera">No back camera found</string>
     <string name="import_otp_camera_error">Unable to open the camera</string>
-    <string name="import_otp_preview_skipped">%1$d accounts skipped (unsupported algorithm)</string>
+    <string name="import_otp_preview_skipped" tools:ignore="PluralsCandidate">%1$d accounts skipped (unsupported algorithm)</string>
     <string name="import_otp_select_one">Select at least one code</string>
     <string name="import_otp_imported">Codes imported to the 2FA group, duplicates skipped</string>
     <string name="import_otp_import_failed">Unable to import the codes</string>
@@ -811,7 +785,7 @@ To keep our freedom, fix bugs, add features and keep the project active, we welc
     <string name="otp_scan_prompt_message">Open the camera to scan a QR code. The scanner closes as soon as it reads the code and fills in this form. Everything stays on your device.</string>
     <string name="import_otp_prompt_start">Scan</string>
     <string name="import_otp_prompt_cancel">Cancel</string>
-    <string name="import_otp_result_title">Found %1$d account(s)</string>
+    <string name="import_otp_result_title" tools:ignore="PluralsCandidate">Found %1$d account(s)</string>
     <string name="import_otp_result_import">Import</string>
     <string name="donation_title">❤️Support this project</string>
     <string name="donation_text">Free, open-source and optional. Donations do not unlock features or imply support.</string>
@@ -848,8 +822,8 @@ To keep our freedom, fix bugs, add features and keep the project active, we welc
     <string name="import_entries_read_failed">Unable to read the file</string>
     <string name="import_entries_none">No entry can be imported from this file</string>
     <string name="import_entries_status_ready">Review the entries below before importing</string>
-    <string name="import_entries_summary_count">%1$d entries ready to import</string>
-    <string name="import_entries_removed_characters">%1$d characters will be removed because a database cannot store them</string>
+    <string name="import_entries_summary_count" tools:ignore="PluralsCandidate">%1$d entries ready to import</string>
+    <string name="import_entries_removed_characters" tools:ignore="PluralsCandidate">%1$d characters will be removed because a database cannot store them</string>
     <string name="import_entries_group_label">Name of the new group</string>
     <string name="import_entries_group_default">Import %1$s</string>
     <string name="import_entries_group_invalid">The group name is empty, too long or contains invalid characters</string>
@@ -899,7 +873,7 @@ To keep our freedom, fix bugs, add features and keep the project active, we welc
     <string name="pgp_verify">Verify</string>
     <string name="pgp_output_copy">Copy</string>
     <string name="pgp_output_save">Save as file</string>
-    <string name="pgp_binary_result">Binary result, %1$d bytes. Save it as a file.</string>
+    <string name="pgp_binary_result" tools:ignore="PluralsCandidate">Binary result, %1$d bytes. Save it as a file.</string>
     <string name="pgp_signature_title">Signature</string>
     <string name="pgp_signature_hint">Paste an armored signature</string>
     <string name="pgp_verify_good">Good signature from %1$s</string>

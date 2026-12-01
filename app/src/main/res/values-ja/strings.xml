@@ -21,7 +21,6 @@
     <string name="contribution">貢献</string>
     <string name="feedback">フィードバック</string>
     <string name="homepage">ホームページ</string>
-    <string name="accept">承認</string>
     <string name="add_entry">エントリーを追加</string>
     <string name="add_group">グループを追加</string>
     <string name="master_key">マスターキー</string>
@@ -32,9 +31,7 @@
     <string name="app_timeout">タイムアウト</string>
     <string name="app_timeout_summary">この期間アプリの操作がなかった場合、データベースをロックします</string>
     <string name="application">アプリ</string>
-    <string name="brackets">かっこ</string>
     <string name="file_manager_install_description">ACTION_CREATE_DOCUMENT と ACTION_OPEN_DOCUMENT のインテント アクションを受け入れるファイル マネージャーが、データベース ファイルの作成、オープン、保存に必要です。</string>
-    <string name="allow">許可</string>
     <string name="clipboard_error_title">クリップボードのエラー</string>
     <string name="clipboard_timeout">クリップボードのタイムアウト</string>
     <string name="clipboard_timeout_summary">クリップボード内での保存期間（デバイスが対応している場合）</string>
@@ -62,8 +59,6 @@
     <string name="decrypting_db">データベースの内容を復号しています…</string>
     <string name="default_checkbox">デフォルトのデータベースとして使用</string>
     <string name="digits">数字</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi は&lt;strong&gt;オープンソース&lt;/strong&gt;で&lt;strong&gt;広告はありません&lt;/strong&gt;。\n本ソフトウェアは&lt;strong&gt;GPLv3&lt;/strong&gt;ライセンスの下で提供されており、いかなる保証もありません。</string>
-    <string name="html_about_contribution">&lt;strong&gt;自由を維持し&lt;/strong&gt;、&lt;strong&gt;バグを修正し&lt;/strong&gt;、&lt;strong&gt;機能を追加し&lt;/strong&gt;、そして&lt;strong&gt;活発に開発し続ける&lt;/strong&gt;ために、私たちはあなたの&lt;strong&gt;貢献&lt;/strong&gt;に期待しています。</string>
     <string name="entry_accessed">最終アクセス</string>
     <string name="entry_cancel">キャンセル</string>
     <string name="entry_notes">メモ</string>
@@ -135,7 +130,6 @@
     <string name="list_size_summary">要素一覧のテキストサイズ</string>
     <string name="creating_database">データベースを作成しています…</string>
     <string name="loading_database">データベースを読み込んでいます…</string>
-    <string name="lowercase">小文字</string>
     <string name="about">概要</string>
     <string name="menu_change_key_settings">マスターキーを変更</string>
     <string name="copy_field">%1$s のコピー</string>
@@ -160,7 +154,6 @@
     <string name="menu_empty_recycle_bin">ゴミ箱を空にする</string>
     <string name="menu_restore_entry_history">履歴を復元</string>
     <string name="menu_delete_entry_history">履歴を削除</string>
-    <string name="minus">マイナス</string>
     <string name="never">なし</string>
     <string name="no_results">検索結果なし</string>
     <string name="no_url_handler">この URL を開くにはウェブブラウザをインストールしてください。</string>
@@ -171,7 +164,6 @@
     <string name="subdomain_search_title">サブドメイン検索</string>
     <string name="subdomain_search_summary">サブドメインの制約つきでウェブドメインを検索します</string>
     <string name="protection">保護</string>
-    <string name="read_only">書き込み禁止</string>
     <string name="contains_duplicate_uuid">データベースには重複する UUID が含まれています。</string>
     <string name="contains_duplicate_uuid_procedure">重複したエントリーに対する新しい UUID を生成して、問題を解決し続行しますか？</string>
     <string name="selection_mode">選択モード</string>
@@ -207,11 +199,8 @@
     <string name="sort_creation_time">作成日時</string>
     <string name="sort_last_modify_time">変更日時</string>
     <string name="sort_last_access_time">最終アクセス</string>
-    <string name="special">特殊文字</string>
     <string name="search">検索</string>
-    <string name="underline">アンダースコア</string>
     <string name="unsupported_db_version">対応していないバージョンのデータベースです。</string>
-    <string name="uppercase">大文字</string>
     <string name="warning">警告</string>
     <string name="warning_password_encoding">データベース ファイル内のテキスト エンコーディング形式以外の文字を、パスワードに使うことは避けてください（認識されない文字は同じ文字に変換されます）。</string>
     <string name="warning_database_link_revoked">ファイルへのアクセス権がファイル マネージャーによって取り消されました</string>
@@ -227,14 +216,12 @@
     <string name="warning_empty_keyfile">空のキーファイルを追加することは推奨されません。</string>
     <string name="warning_empty_keyfile_explanation">キーファイルの内容は決して変更してはいけません。また万全を期すにはランダムに生成されたデータを含んでいるべきです。</string>
     <string name="version_label">バージョン %1$s</string>
-    <string name="build_label">ビルド %1$s</string>
     <string name="configure_biometric">生体情報またはデバイス認証情報が未登録です。</string>
     <string name="biometric_security_update_required">生体認証セキュリティの更新が必要です。</string>
     <string name="keystore_not_accessible">キーストアが正しく初期化されていません。</string>
     <string name="unavailable">利用不可</string>
     <string name="database_history">履歴</string>
     <string name="menu_appearance_settings">デザイン</string>
-    <string name="biometric">生体認証</string>
     <string name="general">全般</string>
     <string name="autofill">自動入力</string>
     <string name="autofill_sign_in_prompt">KeePassPN でログイン</string>
@@ -294,7 +281,6 @@
     <string name="text_appearance">テキスト</string>
     <string name="application_appearance">インターフェース</string>
     <string name="other">その他</string>
-    <string name="compression">圧縮</string>
     <string name="compression_none">なし</string>
     <string name="compression_gzip">Gzip</string>
     <string name="recycle_bin">ゴミ箱</string>
@@ -379,16 +365,9 @@
     <string name="education_lock_summary">データベースをすばやくロックします。時間が経ったり画面がオフになったときにロックするよう、アプリを設定することもできます。</string>
     <string name="education_sort_title">項目の並べ替え</string>
     <string name="education_sort_summary">エントリーとグループの並べ替え方法を選択します。</string>
-    <string name="html_text_ad_free">多くのパスワード管理アプリとは異なり、このアプリは&lt;strong&gt;広告なし&lt;/strong&gt;かつ&lt;strong&gt;コピーレフトの自由ソフトウェア&lt;/strong&gt;です。どのバージョンを使っても、サーバー上で個人情報が収集されることはありません。</string>
-    <string name="html_text_buy_pro">Pro バージョンを購入すると、この&lt;strong&gt;ビジュアル スタイル&lt;/strong&gt;にアクセスできるようになり、また&lt;strong&gt;コミュニティ プロジェクトの実現&lt;/strong&gt;を特に支援できます。</string>
-    <string name="html_text_feature_generosity">この&lt;strong&gt;ビジュアル スタイル&lt;/strong&gt;はあなたの厚意により利用可能となります。</string>
-    <string name="html_text_donation">&lt;strong&gt;プロジェクトに貢献&lt;/strong&gt;することによって &lt;i&gt;（お金、コード、翻訳など）&lt;/i&gt;、プロジェクトは継続して成長することができ、さらに&lt;strong&gt;テーマ&lt;/strong&gt;のアンロック手続きにも参加できるようになります。</string>
     <string name="html_text_dev_feature">この機能は&lt;strong&gt;開発中&lt;/strong&gt;であり、早期に提供するにはあなたの&lt;strong&gt;貢献&lt;/strong&gt;が必要です。</string>
     <string name="html_text_dev_feature_contibute">&lt;strong&gt;貢献&lt;/strong&gt;による、</string>
     <string name="html_text_dev_feature_encourage">あなたの意見によって、デベロッパーは&lt;strong&gt;新機能&lt;/strong&gt;の開発や&lt;strong&gt;バグの修正&lt;/strong&gt;を速く進めることができます。</string>
-    <string name="html_text_dev_feature_thanks">あなたの貢献に感謝します。</string>
-    <string name="html_text_dev_feature_work_hard">この機能をすばやくリリースするために開発に勤しんでいます。</string>
-    <string name="html_text_dev_feature_upgrade">新しいバージョンをインストールして、アプリを最新の状態に保つことを忘れないでください。</string>
     <string name="download">ダウンロード</string>
     <string name="contribute">貢献</string>
     <string name="download_attachment">%1$s をダウンロード</string>
@@ -564,7 +543,6 @@
     <string name="ignore_chars_filter">文字を無視する</string>
     <string name="enable_screenshot_mode_summary">サードパーティのアプリでこのアプリのスクリーンショットを撮れるようにします</string>
     <string name="enable_screenshot_mode_title">スクリーンショット モード</string>
-    <string name="html_about_privacy">&lt;strong&gt;ユーザーからデータを取得しません&lt;/strong&gt;。このアプリケーションは特定のサーバーに接続せず、ローカルでのみ動作し、ユーザーのプライバシーを完全に尊重します。</string>
     <string name="hardware_key">ハードウェアキー</string>
     <string name="error_no_hardware_key">ハードウェアキーを選択してください。</string>
     <string name="error_XML_malformed">XMLの形式が正しくありません。</string>
@@ -600,7 +578,6 @@
     <string name="configure">設定する</string>
     <string name="menu_appearance_settings_summary">テーマ、色、アイコン、フォント、属性</string>
     <string name="unlock">ロックを解除</string>
-    <string name="info">情報</string>
     <string name="menu_app_settings_summary">検索、ロック、履歴、プロパティ</string>
     <string name="menu_form_filling_settings_summary">キーボード、自動入力、クリップボード</string>
     <string name="warning_permission">通知の表示には権限付与が必要です</string>
@@ -620,7 +597,6 @@
     <string name="warning_overwrite_data_title">既存データを上書きしますか？</string>
     <string name="warning_overwrite_data_description">この操作でエントリの既存データが上書きされ、履歴機能が有効ならば古いデータから復元できます。</string>
     <string name="credential_provider">認証プロバイダ</string>
-    <string name="passkeys">パスキー</string>
     <string name="passkeys_preference_title">パスキーの設定</string>
     <string name="passkeys_close_database_title">データベースを選択</string>
     <string name="passkeys_close_database_summary">パスキー選択後にデータベースを閉じる</string>
@@ -737,7 +713,6 @@
 
 自由を守り、バグを修正し、機能を追加し、プロジェクトを活発に保つため、皆さんのご貢献をお待ちしています。</string>
 
-    <string name="extended_ASCII">拡張 ASCII</string>
     <string name="lower_case">すべて小文字</string>
     <string name="style_name_classic">クラシック</string>
     <string name="style_name_dark">ダーク</string>

@@ -21,6 +21,7 @@ package com.keepasspn.database
 import android.content.Context
 import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties
+import androidx.core.content.edit
 import com.keepasspn.database.element.Database
 import com.keepasspn.database.element.Entry
 import com.keepasspn.database.element.Group
@@ -79,10 +80,9 @@ object SavedSitesIndex {
             rawKeys.forEach { rawKey ->
                 tokens.add(token(key, normalize(publicSuffixList, rawKey)))
             }
-            context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
-                .edit()
-                .putStringSet(PREFS_KEY_TOKENS, tokens)
-                .apply()
+            context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE).edit {
+                putStringSet(PREFS_KEY_TOKENS, tokens)
+            }
         } catch (e: Exception) {
             NoOpLog.e(TAG, "Unable to rebuild the saved sites index", e)
         }

@@ -4,7 +4,6 @@
     <string name="database_history">تاریخچه</string>
     <string name="unavailable">در این پایگاه داده هنوز اعتبار نامه ذخیره نشده است.</string>
     <string name="keystore_not_accessible">کلید اصلی به طور صحیح مقدار دهی نشده.</string>
-    <string name="build_label">%1$s را بسازید</string>
     <string name="version_label">نسخه %1$s</string>
     <string name="warning_permanently_delete_nodes">گره های انتخاب شده برای همیشه حذف شوند؟</string>
     <string name="warning_no_encryption_key">بدون کلید رمزگذاری ادامه می دهید؟</string>
@@ -12,11 +11,8 @@
     <string name="warning_database_link_revoked">دسترسی به پرونده توسط مدیر فایل لغو شده است</string>
     <string name="warning_password_encoding">از نویسه های رمز عبور خارج از قالب رمزگذاری متن در پرونده پایگاه داده خودداری کنید (کاراکترهای شناخته نشده به همان حرف تبدیل می شوند).</string>
     <string name="warning">هشدار</string>
-    <string name="uppercase">بزرگ</string>
     <string name="unsupported_db_version">نسخه پایگاه داده پشتیبانی نمی شود.</string>
-    <string name="underline">زیر خط بزنید</string>
     <string name="search">جستجو</string>
-    <string name="special">ویژه</string>
     <string name="sort_last_access_time">دسترسی</string>
     <string name="sort_last_modify_time">تغییر</string>
     <string name="sort_creation_time">ایجاد</string>
@@ -51,7 +47,6 @@
     <string name="selection_mode">حالت انتخاب</string>
     <string name="contains_duplicate_uuid_procedure">با ایجاد UUID جدید برای ادامه نسخه ها ، مشکل حل می شود؟</string>
     <string name="contains_duplicate_uuid">پایگاه داده شامل UUIDs تکراری است.</string>
-    <string name="read_only">محافظت از نوشتن</string>
     <string name="protection">حفاظت</string>
     <string name="subdomain_search_summary">جستجوی دامنه های وب با محدودیت های زیر دامنه ها</string>
     <string name="subdomain_search_title">جستجوی زیردریایی</string>
@@ -62,7 +57,6 @@
     <string name="no_url_handler">برای باز کردن این URL یک مرورگر وب نصب کنید.</string>
     <string name="no_results">بدون نتایج جستجو</string>
     <string name="never">هرگز</string>
-    <string name="minus">منهای</string>
     <string name="menu_delete_entry_history">حذف تاریخچه</string>
     <string name="menu_restore_entry_history">بازیابی تاریخ</string>
     <string name="menu_empty_recycle_bin">سطل بازیافت را خالی کن</string>
@@ -87,7 +81,6 @@
     <string name="copy_field">کپی %1$s</string>
     <string name="menu_change_key_settings">کلید اصلی را تغییر دهید</string>
     <string name="about">در باره</string>
-    <string name="lowercase">ترجمه</string>
     <string name="loading_database">بارگذاری پایگاه داده…</string>
     <string name="creating_database">درحال ایجاد پایگاه داده…</string>
     <string name="list_size_summary">اندازه متن در لیست عناصر</string>
@@ -158,9 +151,6 @@
     <string name="entry_notes">یادداشت</string>
     <string name="entry_cancel">لغو</string>
     <string name="entry_accessed">دیده</string>
-    <string name="html_about_contribution">به منظور &lt;strong&gt;نگاه آزادی ما&lt;/strong&gt; ، &lt;strong&gt;نقش های فیکسی&lt;/strong&gt; ، &lt;strong&gt;خدمات مضاعف&lt;/strong&gt; و &lt;strong&gt; همیشه فعال باشد&lt;/strong&gt; ، ما در &lt;strong&gt;مسابق&lt;/strong&gt; حساب می &lt;/strong&gt;.</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi است &lt;strong&gt;منا منبع باز&lt;/strong&gt; و &lt;strong&gt;با تبلیغات&lt;/strong&gt;.
-\nاین است که ارائه شده است، تحت &lt;strong&gt;GPLv3&lt;/strong&gt;، بدون هیچ گونه گارانتی.</string>
     <string name="digits">رقم</string>
     <string name="default_checkbox">استفاده به عنوان پایگاه داده پیش فرض</string>
     <string name="decrypting_db">رمزگشایی محتوای پایگاه داده…</string>
@@ -187,9 +177,7 @@
     <string name="clipboard_timeout_summary">مدت زمان ذخیره سازی در کلیپ بورد (در صورت پشتیبانی توسط دستگاه شما)</string>
     <string name="clipboard_timeout">تایم آوت کلیپ بورد</string>
     <string name="clipboard_error_title">خطای کلیپ بورد</string>
-    <string name="allow">اجازه</string>
     <string name="file_manager_install_description">برای ایجاد ، بازکردن و ذخیره فایل های پایگاه داده ، یک مدیر فایل که عملیات ACTION_CREATE_DOCUMENT و ACTION_OPEN_DOCUMENT را می پذیرد ، مورد نیاز است.</string>
-    <string name="brackets">براکت</string>
     <string name="application">برنامه</string>
     <string name="app_timeout_summary">زمان بیکار قبل از قفل کردن پایگاه داده</string>
     <string name="app_timeout">اتمام زمان</string>
@@ -200,7 +188,6 @@
     <string name="master_key">کلید استاد</string>
     <string name="add_group">اضافه کردن گروه</string>
     <string name="add_entry">افزودن ورودی</string>
-    <string name="accept">قبول</string>
     <string name="homepage">صفحه اصلی</string>
     <string name="feedback">بازخورد</string>
     <string name="contribution">سهم</string>
@@ -278,9 +265,7 @@
     <string name="holder">صاحب</string>
     <string name="template_group_name">الگو ها</string>
     <string name="content_description_credentials_information">اطلاعات اعتبار نامه</string>
-    <string name="info">اطلاعات</string>
     <string name="content_description_database_color">رنگ دیتابیس</string>
-    <string name="compression">فشرده سازی</string>
     <string name="biometric_unlock_enable_title">بازکردن با احراز هویت زیستی</string>
     <string name="autofill_close_database_title">بستن پایگاه داده</string>
     <string name="application_appearance">رابط کاربری</string>
@@ -337,7 +322,6 @@
 
 برای حفظ آزادی‌مان، رفع اشکال، افزودن امکانات و فعال نگه داشتن پروژه، منتظر مشارکت شما هستیم.</string>
 
-    <string name="extended_ASCII">گسترش ASCII</string>
 
     <string name="database_category_import_key">database_category_import</string>
     <string name="import_entries_key">import_entries</string>

@@ -19,7 +19,6 @@
 --><resources>
     <string name="feedback">అభిప్రాయం</string>
     <string name="homepage">హోమ్ పేజీ</string>
-    <string name="accept">ఆమోదించు</string>
     <string name="add_entry">"ఎంట్రీని జత చెయ్యండి "</string>
     <string name="add_group">"గ్రూపుని జత చెయ్యండి "</string>
     <string name="encryption">ఎన్క్రిప్షన్</string>

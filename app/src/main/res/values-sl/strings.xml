@@ -3,7 +3,6 @@
     <string name="contribution">Prispevek</string>
     <string name="feedback">Povratne informacije</string>
     <string name="homepage">Domača stran</string>
-    <string name="accept">Sprejmi</string>
     <string name="add_entry">Dodaj vnos</string>
     <string name="add_group">Dodaj skupino</string>
     <string name="master_key">Glavni ključ</string>
@@ -12,7 +11,6 @@
     <string name="encryption_algorithm">Algoritem šifriranja</string>
     <string name="key_derivation_function">Key derivation function</string>
     <string name="application">Aplikacija</string>
-    <string name="allow">Dovoli</string>
     <string name="clipboard_error_title">Napaka odložišča</string>
     <string name="content_description_add_item">Dodaj element</string>
     <string name="content_description_file_information">Informacije o datoteki</string>
@@ -94,7 +92,6 @@ Aplikacija ne zbira uporabniških podatkov, ne povezuje se z nobenim strežnikom
 
 Da bi ohranili svobodo, odpravljali napake, dodajali funkcije in ohranjali projekt aktivnega, računamo na vaš prispevek.</string>
 
-    <string name="extended_ASCII">Razširjeni ASCII</string>
 
     <string name="database_category_import_key">database_category_import</string>
     <string name="import_entries_key">import_entries</string>

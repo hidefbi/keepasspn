@@ -55,7 +55,7 @@ object PinVerificationDialog {
         onVerified: () -> Unit,
         onFailed: (Throwable?) -> Unit
     ) {
-        val view = LayoutInflater.from(activity).inflate(R.layout.dialog_pin_verify, null)
+        val view = LayoutInflater.from(activity).inflate(R.layout.dialog_pin_verify, null, false)
         val layout = view.findViewById<TextInputLayout>(R.id.pin_verify_layout)
         val edit = view.findViewById<TextInputEditText>(R.id.pin_verify_edit)
         val progress = view.findViewById<ProgressBar>(R.id.pin_verify_progress)

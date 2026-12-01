@@ -19,7 +19,6 @@
 --><resources>
     <string name="feedback">Visszajelzés</string>
     <string name="homepage">Weboldal</string>
-    <string name="accept">Elfogadás</string>
     <string name="add_entry">Bejegyzés hozzáadása</string>
     <string name="add_group">Csoport hozzáadása</string>
     <string name="encryption_algorithm">Titkosítási algoritmus</string>
@@ -27,7 +26,6 @@
     <string name="app_timeout_summary">Tétlenség az adatbázis lezárása előtt</string>
     <string name="application">Alkalmazás</string>
     <string name="menu_app_settings">Alkalmazásbeállítások</string>
-    <string name="brackets">Zárójelek</string>
     <string name="file_manager_install_description">Az adatbázisfájlok létrehozásához, megnyitásához és mentéséhez szükség van egy fájlkezelőre, amely képes fogadni az ACTION_CREATE_DOCUMENT és ACTION_OPEN_DOCUMENT intenteket.</string>
     <string name="clipboard_error_title">Vágólaphiba</string>
     <string name="clipboard_timeout">Vágólap időkorlátja</string>
@@ -37,8 +35,6 @@
     <string name="decrypting_db">Adatbázis-tartalom titkosításának feloldása…</string>
     <string name="default_checkbox">Használat alapértelmezett adatbázisként</string>
     <string name="digits">Számok</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi. A program &lt;strong&gt;nyílt forráskódú&lt;/strong&gt; és &lt;strong&gt;reklámmentes&lt;/strong&gt;.
-\nA program jelen állapotában kerül közreadásra, &lt;strong&gt;GPLv3&lt;/strong&gt; licenc alatt, bármilyen garancia nélkül.</string>
     <string name="select_database_file">Létező széf megnyitása</string>
     <string name="entry_accessed">Utolsó hozzáférés</string>
     <string name="entry_cancel">Mégse</string>
@@ -78,7 +74,6 @@
     <string name="list_size_title">Listaelemek mérete</string>
     <string name="list_size_summary">Szövegméret az elemlistában</string>
     <string name="loading_database">Adatbázis betöltése…</string>
-    <string name="lowercase">Kisbetűk</string>
     <string name="about">Névjegy</string>
     <string name="menu_change_key_settings">Mesterkulcs cseréje</string>
     <string name="settings">Beállítások</string>
@@ -88,12 +83,10 @@
     <string name="menu_open">Megnyitás</string>
     <string name="menu_search">Keresés</string>
     <string name="menu_showpass">Jelszó megjelenítése</string>
-    <string name="minus">Mínusz</string>
     <string name="never">Soha</string>
     <string name="no_results">Nincs találat</string>
     <string name="no_url_handler">Telepítsen egy webböngészőt a webcím megnyitásához.</string>
     <string name="protection">Védelem</string>
-    <string name="read_only">Írásvédett</string>
     <string name="content_description_remove_from_list">Eltávolítás</string>
     <string name="root">Gyökérkönyvár</string>
     <string name="rounds">Transzformációs körök</string>
@@ -101,11 +94,8 @@
     <string name="saving_database">Adatbázis mentése…</string>
     <string name="space">Szóköz</string>
     <string name="sort_db">Természetes rendezés</string>
-    <string name="special">Speciális</string>
     <string name="search">Keresés</string>
-    <string name="underline">Aláhúzás</string>
     <string name="unsupported_db_version">Nem támogatott adatbázis-verzió.</string>
-    <string name="uppercase">Nagybetűk</string>
     <string name="warning">Figyelmeztetés</string>
     <string name="warning_password_encoding">Kerülje a Latin-1 karakterkészlettől eltérő jelszókaraktereket az adatbázis-fájlban (a nem felismert karakterek mert ugyanarra a betűre lesznek alakítva).</string>
     <string name="version_label">Verzió: %1$s</string>
@@ -118,7 +108,6 @@
     </string-array>
     <string name="encryption">Titkosítás</string>
     <string name="key_derivation_function">Kulcs-deriváló függvény</string>
-    <string name="allow">Engedélyezés</string>
     <string name="error_load_database">Nem sikerült az adatbázis betöltése.</string>
     <string name="error_load_database_KDF_memory">A KDF memóriahasználata túl magas.</string>
     <string name="list_entries_show_username_title">Felhasználónevek megjelenítése</string>
@@ -148,7 +137,6 @@
     <string name="sort_last_access_time">Hozzáférés</string>
     <string name="warning_empty_password">Biztos, hogy jelszavas feloldási védelem nélkül folytatja\?</string>
     <string name="warning_no_encryption_key">Biztos, hogy titkosítási kulcs nélkül folytatja\?</string>
-    <string name="build_label">Összeállítás: %1$s</string>
     <string name="database_history">Előzmények</string>
     <string name="menu_appearance_settings">Megjelenés</string>
     <string name="general">Általános</string>
@@ -235,16 +223,9 @@
     <string name="education_sort_title">Elemek rendezése</string>
     <string name="education_sort_summary">Válasszon, hogy az elemek és csoportok hogyan legyenek rendezve.</string>
     <string name="education_entry_edit_summary">Szerkessze a bejegyzése egyéni mezőit. Az adatok hivatkozhatóak a különböző mezők között.</string>
-    <string name="html_text_ad_free">Számos más jelszókezelő alkalmazással ellentétben, ez egy &lt;strong&gt;reklámmentes&lt;/strong&gt;, &lt;strong&gt;copyleft licencelésű szabad szoftver&lt;/strong&gt;, amely nem gyűjt személyes adatokat a kiszolgálókon, bármelyik verziót is használja.</string>
-    <string name="html_text_buy_pro">A pro verzió megvásárlásával hozzáférést kap ehhez a &lt;strong&gt;vizuális stílushoz&lt;/strong&gt;, és segít a &lt;strong&gt;közösségi projektek megvalósulásában.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">Ez a &lt;strong&gt;vizuális stílus&lt;/strong&gt; az Ön nagylelkűségének köszönhetően érhető el.</string>
-    <string name="html_text_donation">Azzal, hogy &lt;strong&gt;hozzájárul&lt;/strong&gt; a projekthez &lt;i&gt;(pénzzel, kóddal, fordítással)&lt;/i&gt;, segít abban, hogy a projekt tovább éljen és gyarapodjon, továbbá Ön jogosulttá válik a &lt;strong&gt;téma&lt;/strong&gt;feloldásának lehetősége.</string>
     <string name="html_text_dev_feature">Ez a funkció &lt;strong&gt;fejlesztés alatt áll&lt;/strong&gt;, és az Ön &lt;strong&gt;közreműködésére&lt;/strong&gt; van szükség, hogy hamarosan elérhető legyen.</string>
     <string name="html_text_dev_feature_contibute">A &lt;strong&gt;közreműködésével&lt;/strong&gt;,</string>
     <string name="html_text_dev_feature_encourage">arra ösztönzi a fejlesztőket, hogy &lt;strong&gt;új funkciókat&lt;/strong&gt; hozzanak létre, és &lt;strong&gt;hibákat javítsanak&lt;/strong&gt; az észrevételei alapján.</string>
-    <string name="html_text_dev_feature_thanks">Köszönjük a közreműködését.</string>
-    <string name="html_text_dev_feature_work_hard">Keményen dolgozunk, hogy gyorsan kiadjuk ezt a funkciót.</string>
-    <string name="html_text_dev_feature_upgrade">Ne felejtse naprakészen tartani az alkalmazást az új verziók telepítésével.</string>
     <string name="download">Letöltés</string>
     <string name="contribute">Közreműködés</string>
     <string name="style_choose_title">Alkalmazástéma</string>
@@ -275,7 +256,6 @@
     <string name="remember_database_locations_title">Adatbázisok helyének megjegyzése</string>
     <string name="auto_focus_search_summary">Keresés kérése az adatbázis megnyitásakor</string>
     <string name="error_create_database">Az adatbázisfájl létrehozása sikertelen.</string>
-    <string name="html_about_contribution">A &lt;strong&gt;szabadságunk megtartása&lt;/strong&gt;, a &lt;strong&gt;hibák javítása&lt;/strong&gt;, a &lt;strong&gt;funkciók hozzáadása&lt;/strong&gt; és az &lt;strong&gt;állandó aktivitás&lt;/strong&gt; érdekében számítunk a &lt;strong&gt;közreműködésére&lt;/strong&gt;.</string>
     <string name="entry_add_attachment">Melléklet hozzáadása</string>
     <string name="entry_add_field">Mező hozzáadása</string>
     <string name="discard">Elvetés</string>
@@ -308,7 +288,6 @@
     <string name="device_keyboard_setting_title">Eszköz billentyűzetének beállításai</string>
     <string name="compression_gzip">Gzip</string>
     <string name="compression_none">Nincs</string>
-    <string name="compression">Tömörítés</string>
     <string name="database_custom_color_title">Egyéni adatbázisszín</string>
     <string name="database_default_username_title">Alapértelmezett felhasználónév</string>
     <string name="settings_database_force_changing_master_key_next_time_title">Legközelebbi kényszerített megújítás</string>
@@ -348,7 +327,6 @@
     <string name="enable">Engedélyezés</string>
     <string name="biometric_auto_open_prompt_summary">Automatikusan kéri az eszköz feloldását, ha az adatbázis be van állítva annak használatára</string>
     <string name="biometric_auto_open_prompt_title">Automatikus megnyitási képernyő</string>
-    <string name="biometric">Ujjlenyomat</string>
     <string name="menu_device_unlock_settings">Eszköz feloldása</string>
     <string name="content_description_keyboard_close_fields">Mezők bezárása</string>
     <string name="content_description_update_from_list">Frissítés</string>
@@ -543,7 +521,6 @@
     <string name="exclude_ambiguous_chars">Összekeverhető karakterek kihagyása</string>
     <string name="unlock">Feloldás</string>
     <string name="master_key_settings_summary">Módosítás, megújítás</string>
-    <string name="info">Információ</string>
     <string name="error_empty_key">A kulcs nem lehet üres.</string>
     <string name="custom_data">Egyéni adatok</string>
     <string name="tags">Címkék</string>
@@ -557,7 +534,6 @@
     <string name="configure">Beállítás</string>
     <string name="content_description_nav_header">Navigációs fejléc</string>
     <string name="navigation_drawer_close">A navigációs tálca bezárása</string>
-    <string name="html_about_privacy">&lt;strong&gt;Nincsenek felhasználói adatok lekérve&lt;/strong&gt;, az alkalmazás nem kapcsolódik semmilyen külső kiszolgálóhoz, csak helyben működik, és teljes mértékben tiszteletben tartja a felhasználók adatvédelmét.</string>
     <string name="enable_keep_screen_on_summary">Képernyő bekapcsolva tartása egy bejegyzés megtekintésekor vagy szerkesztésekor</string>
     <string name="navigation_drawer_open">A navigációs tálca kinyitása</string>
     <string name="content_description_hardware_key_checkbox">Hardverkulcs jelölőnégyzete</string>
@@ -623,7 +599,6 @@
     <string name="warning_overwrite_data_title">Felülírja a meglévő adatokat?</string>
     <string name="warning_overwrite_data_description">Ez a művelet felülírja a bejegyzésben található meglévő adatokat. Ha a előzmények funkció engedélyezve van, akkor a régi adatokat vissza lehet állítani.</string>
     <string name="credential_provider">Hitelesítési adatok szolgáltatója</string>
-    <string name="passkeys">Hozzáférési kulcsok</string>
     <string name="passkeys_preference_title">Hozzáférési kulcsok beállításai</string>
     <string name="passkeys_close_database_title">Adatbázis bezárása</string>
     <string name="passkeys_close_database_summary">Adatbázis bezárása a hozzáférési kulcs kiválasztása után</string>
@@ -740,7 +715,6 @@ Az alkalmazás nem gyűjt felhasználói adatokat, nem csatlakozik semmilyen sze
 
 Szabadságunk megőrzése, a hibák javítása, új funkciók hozzáadása és a projekt aktívan tartása érdekében számítunk az Ön közreműködésére.</string>
 
-    <string name="extended_ASCII">Bővített ASCII</string>
     <string name="lower_case">kisbetűk</string>
     <string name="style_name_classic">Klasszikus</string>
     <string name="style_name_dark">Sötét</string>

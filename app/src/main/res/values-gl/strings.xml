@@ -19,7 +19,6 @@
 --><resources>
     <string name="feedback">Comentarios</string>
     <string name="homepage">Páxina inicial</string>
-    <string name="accept">Aceptar</string>
     <string name="add_entry">Engadir entrada</string>
     <string name="add_group">Engadir grupo</string>
     <string name="encryption">Cifrado</string>
@@ -28,8 +27,6 @@
     <string name="app_timeout">Tempo de espera</string>
     <string name="app_timeout_summary">Tiempo de inactividad antes de bloquear la base de datos</string>
     <string name="application">Aplicación</string>
-    <string name="brackets">Parénteses</string>
-    <string name="allow">Permitir</string>
     <string name="clipboard_error_title">Erro do portapapeis</string>
     <string name="clipboard_timeout">Tempo límite para o portapapeis</string>
     <string name="clipboard_timeout_summary">Duración do almacenamento do portapapeis (se for soportado polo seu dispositivo)</string>
@@ -100,8 +97,6 @@
     <string name="decrypting_db">A descifrar o contido da base de datos…</string>
     <string name="content_description_remove_field">Remover campo</string>
     <string name="template_group_name">Modelos</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi ten o &lt;strong&gt;código fonte aberto&lt;/strong&gt; e &lt;strong&gt;sen publicidade&lt;/strong&gt;.
-\nÉ provisto como está, baixo a &lt;strong&gt;licenza GPLv3&lt;/strong&gt;, sen ningunha garantía.</string>
     <string name="entry_UUID">UUID</string>
     <string name="entry_keyfile">Ficheiro-clave</string>
     <string name="searchable">Procurábel</string>
@@ -133,7 +128,6 @@
     <string name="international_bank_account_number">IBAN</string>
     <string name="standard">Estándar</string>
     <string name="custom_data">Datos personalizados</string>
-    <string name="html_about_contribution">Para &lt;strong&gt;manter a liberdade&lt;/strong&gt;, &lt;strong&gt;corrixir erros&lt;/strong&gt;, &lt;strong&gt;engadir funcionalidades&lt;/strong&gt; e &lt;strong&gt;para estar sempre activos&lt;/strong&gt;, contamos coa súa &lt;strong&gt;contribución&lt;/strong&gt;.</string>
     <string name="otp_secret">Segredo</string>
     <string name="cryptocurrency">Carteira de criptomoedas</string>
     <string name="token">Token</string>
@@ -177,7 +171,6 @@
     <string name="menu_empty_recycle_bin">Baleirar a papeleira de reciclaxe</string>
     <string name="menu_delete_entry_history">Borrar historial</string>
     <string name="menu_external_icon">Icono externo</string>
-    <string name="minus">Menos</string>
     <string name="error_wrong_length">Introduza un número enteiro positivo no campo \"Lonxitude\".</string>
     <string name="error_remove_file">Un erro ocorreu mentres os datos do ficheiro eran borrados.</string>
     <string name="passphrase">Frase-clave</string>
@@ -201,7 +194,6 @@
     <string name="show_otp_token_title">Mostrar token OTP</string>
     <string name="list_groups_show_number_entries_title">Mostrar número de entradas</string>
     <string name="show_otp_token_summary">Mostra os tokens OTP na lista de entradas</string>
-    <string name="html_about_privacy">&lt;strong&gt;Datos do usuario non recuperados &lt;/strong&gt;, esta aplicación non se conecta a ningún servidor, só opera localmente e respecta totalmente a privacidade dos usuarios.</string>
     <string name="error_create_database_file">Non foi posíbel crear a base de datos con ese contrasinal e ficheiro clave.</string>
     <string name="error_save_database">Non foi posíbel gardar a base de datos.</string>
     <string name="error_response_already_provided">Resposta xa obtida.</string>
@@ -242,7 +234,6 @@
     <string name="hint_icon_name">Nome do icono</string>
     <string name="list_entries_show_username_title">Mostrar nomes de usuario</string>
     <string name="hint_pass">Contrasinal</string>
-    <string name="lowercase">Minúsculas</string>
     <string name="about">Sobre</string>
     <string name="copy_field">Copia de %1$s</string>
     <string name="menu_app_settings">Configuracións da aplicación</string>
@@ -262,13 +253,11 @@
     <string name="save_mode">Modo de gardado</string>
     <string name="protection">Protección</string>
     <string name="subdomain_search_title">Procurar subdominios</string>
-    <string name="read_only">Protección contra escritura</string>
     <string name="search_mode">Motor de procura</string>
     <string name="import_app_properties_title">Importar a configuración da app</string>
     <string name="remember_database_locations_summary">Mantén un rexistro de onde son almacenadas as bases de datos</string>
     <string name="show_recent_files_summary">Mostrar localizacións das bases de datos recentes</string>
     <string name="remember_keyfile_locations_title">Lembrar localizacións dos ficheiros clave</string>
-    <string name="uppercase">Maiúsculas</string>
     <string name="warning">Advertencia</string>
     <string name="success_export_app_properties">Configuraciones da app exportadas</string>
     <string name="sort_username">Nome de usuario</string>
@@ -306,7 +295,6 @@
     <string name="sort_title">Título</string>
     <string name="sort_last_modify_time">Modificación</string>
     <string name="search">Procura</string>
-    <string name="underline">Subliñado</string>
     <string name="warning_database_already_opened">Xa está aberta unha base de datos, féchea primeiro para abrir unha nova</string>
     <string name="warning_empty_password">Continuar sen protección de desbloqueo por contrasinal\?</string>
     <string name="warning_permanently_delete_nodes">Borrar os nós seleccionados permanentemente\? Esta acción non se pode desfacer.</string>
@@ -317,7 +305,6 @@
     <string name="description_app_properties">Propiedades do KeePassPN para xestionar as configuracións da aplicación</string>
     <string name="export_app_properties_title">Exportar as configuración da app</string>
     <string name="export_app_properties_summary">Crear un ficheiro para exportar a configuración da aplicación</string>
-    <string name="special">Especial</string>
     <string name="warning_database_link_revoked">O acceso ao arquivo foi revocado polo xestor de ficheiros</string>
     <string name="sort_last_access_time">Acceso</string>
     <string name="warning_password_encoding">Evite para o contrasinal caracteres fóra do formato de codificación do ficheiro da base de datos (todos os caracteres non recoñecidos son convertidos na mesma letra).</string>
@@ -328,7 +315,6 @@
     <string name="device_unlock_prompt_store_credential_title">Recoñecemento de desbloqueo avanzado</string>
     <string name="biometric_security_update_required">É necesaria unha actualización da seguranza biométrica.</string>
     <string name="device_unlock_prompt_extract_credential_title">Desbloqueo do dispositivo</string>
-    <string name="biometric">Biométrico</string>
     <string name="set_credential_provider_service_title">Estabelecer o servizo de autocompletado predefinido</string>
     <string name="lock_database_back_root_summary">Preme \'Atrás\' para bloquear a base de datos se estás na pantalla raíz da base de datos</string>
     <string name="lock_database_show_button_title">Mostrar botón de bloqueo</string>
@@ -347,7 +333,6 @@
     <string name="warning_exact_alarm">Non permitiches que a aplicación utilice unha alarma de precisión exacta. Como consecuencia, as funcións que requiren un temporizador non se executarán nun momento exacto.</string>
     <string name="warning_keyfile_integrity">O hash do ficheiro non é garantido porque o Android pode cambiar os datos sobre a marcha. Cambie a extensión a .bin para garatir a integridade.</string>
     <string name="version_label">Versión %1$s</string>
-    <string name="build_label">Compilación %1$s</string>
     <string name="configure_biometric">Non hai ningunha credencial biométrica ou do dispositivo rexistrada.</string>
     <string name="keystore_not_accessible">O almacén de claves non foi iniciado correctamente.</string>
     <string name="device_unlock_prompt_extract_credential_message">Abrir a base de datos coas credenciais do dispositivo</string>
@@ -447,7 +432,6 @@
     <string name="database_version_title">Versión da base de datos</string>
     <string name="text_appearance">Texto</string>
     <string name="other">Outros</string>
-    <string name="compression">Compresión</string>
     <string name="compression_none">Ningunha</string>
     <string name="compression_gzip">Gzip</string>
     <string name="recycle_bin">Papeleira de reciclaxe</string>
@@ -531,7 +515,6 @@
     <string name="enable_auto_save_database_summary">Gardar a base de datos após unha acción importante (en modo \"Modificábel\")</string>
     <string name="enable_keep_screen_on_summary">Manter a pantalla acendida ao ver ou editar unha entrada</string>
     <string name="enable_screenshot_mode_title">Modo captura de pantalla</string>
-    <string name="html_text_buy_pro">Ao mercar a versión pro, terá acceso ao &lt;strong&gt;estilo visual&lt;/strong&gt; e axudará especialmente a &lt;strong&gt; realizar proxectos comunitarios.&lt;/strong&gt;</string>
     <string name="html_text_dev_feature_contibute">Ao &lt;strong&gt;contribuír&lt;/strong&gt;,</string>
     <string name="unit_kibibyte">KiB</string>
     <string name="download_complete">Completado!</string>
@@ -540,7 +523,6 @@
     <string name="style_brightness_summary">Escolla temas claros ou escuros</string>
     <string name="icon_pack_choose_title">Paquete de iconas</string>
     <string name="show_entry_colors_summary">Mostrar cores de fondo e de primeiro plano nunha entrada</string>
-    <string name="html_text_dev_feature_work_hard">Estamos a traballar para lanzar esta nova funcionalidade o máis rápido posíbel.</string>
     <string name="download">Descarregar</string>
     <string name="upload_attachment">Subir %1$s</string>
     <string name="unit_byte">B</string>
@@ -549,8 +531,6 @@
     <string name="style_choose_summary">Tema usado na aplicación</string>
     <string name="style_brightness_title">Brillo do tema</string>
     <string name="hide_expired_entries_summary">Entradas expiradas non son mostradas</string>
-    <string name="html_text_feature_generosity">Este &lt;strong&gt;estilo visual&lt;/strong&gt; está dispoñíbel grazas á súa xenerosidade.</string>
-    <string name="html_text_donation">Ao &lt;strong&gt;contribuír&lt;/strong&gt; ao proxecto &lt;i&gt;(mediante achegas económicas, código ou tradución)&lt;/i&gt;, axudarás a que siga vivo e prospere, e tamén poderás acceder ao procedemento de desbloqueo do &lt;strong&gt;tema&lt;/strong&gt;.</string>
     <string name="download_attachment">Descarregar %1$s</string>
     <string name="download_initialization">A inicializar…</string>
     <string name="download_progression">En progreso: %1$d%%</string>
@@ -562,8 +542,6 @@
     <string name="education_sort_title">Ordenación de elementos</string>
     <string name="education_sort_summary">Escolla as entradas e grupos a ordenar.</string>
     <string name="html_text_dev_feature">Esta funcionalidade está &lt;strong&gt;en desenvolvemento&lt;/strong&gt; e precisa da túa &lt;strong&gt;contribución&lt;/strong&gt; para estar dispoñible en breve.</string>
-    <string name="html_text_dev_feature_thanks">Moitas grazas pola súa contribución.</string>
-    <string name="html_text_dev_feature_upgrade">Lembre manter a súa aplicación actualizada, instalando as novas versións.</string>
     <string name="contribute">Contribuír</string>
     <string name="entropy_high">Entropía: Alta</string>
     <string name="at_least_one_char">Polo menos un carácter de cada un</string>
@@ -577,7 +555,6 @@
     <string name="download_canceled">Cancelado!</string>
     <string name="education_generate_password_summary">Xere un contrasinal forte a asociar coa súa entrada, defínao facilmente segundo os criterios do formulario e non esqueza tornalo seguro.</string>
     <string name="education_add_attachment_summary">Suba un anexo á súa entrada para gardar datos externos importantes.</string>
-    <string name="html_text_ad_free">Ao contrario de moitas aplicacións de xestión de contrasinais, esta aplicación &lt;strong&gt;non ten anuncios&lt;/strong&gt;, é &lt;strong&gt;un programa de software libre \"copyleft\"&lt;/strong&gt; e non recolle datos persoais para os seus servidores, sen importar a versión a usar.</string>
     <string name="education_entry_edit_summary">Edite a entrada cos campos personalizados. Os conxuntos de datos poden ser referenciados en entradas diferentes.</string>
     <string name="consider_chars_filter">Considerar caracteres</string>
     <string name="icon_section_custom">Personalizado</string>
@@ -586,7 +563,6 @@
     <string name="icon_pack_choose_summary">Cambiar o paquete de iconos da app</string>
     <string name="html_text_dev_feature_encourage">está a incentivar os programadores a crear &lt;strong&gt;novas funcionalidades&lt;/strong&gt; e a &lt;strong&gt;corrixir erros&lt;/strong&gt; reportados.</string>
     <string name="merge_success">A fusión completouse correctamente</string>
-    <string name="info">Información</string>
     <string name="clipboard_otp_notifications_title">Notificación de OTP</string>
     <string name="clipboard_otp_notifications_summary">Abre unha notificación para copiar o OTP de campos cubertos mediante o autorrelleno ou magikeyboard</string>
     <string name="content_description_share_url">Compartir URL</string>
@@ -615,7 +591,6 @@
     <string name="unlock_and_link_biometric">Ligazón para desbloquear o dispositivo</string>
     <string name="menu_appearance_settings_summary">Temas, cores, iconas, tipos de letra, atributos</string>
     <string name="credential_provider">Provedor de credenciais</string>
-    <string name="passkeys">Chaves de acceso</string>
     <string name="passkeys_preference_title">Configuración das chaves de acceso</string>
     <string name="passkeys_close_database_title">Pechar a base de datos</string>
     <string name="passkeys_close_database_summary">Pechar a base de datos tras seleccionar a chave de acceso</string>
@@ -722,7 +697,6 @@ Non recolle datos dos usuarios, non se conecta a ningún servidor, funciona só 
 
 Para manter a nosa liberdade, corrixir erros, engadir funcións e manter o proxecto activo, contamos coa túa contribución.</string>
 
-    <string name="extended_ASCII">ASCII extendido</string>
     <string name="lower_case">minúsculas</string>
     <string name="style_name_classic">Clásico</string>
     <string name="style_name_dark">Escuro</string>

@@ -16,16 +16,9 @@
     <string name="style_choose_title">Tema da aplicação</string>
     <string name="contribute">Contribuir</string>
     <string name="download">Descarregar</string>
-    <string name="html_text_dev_feature_upgrade">Lembre-se de manter a sua aplicação atualizada, instalando novas versões.</string>
-    <string name="html_text_dev_feature_work_hard">Estamos a trabalhar para lançar esta funcionalidade o mais rápido possível.</string>
-    <string name="html_text_dev_feature_thanks">Obrigado pela sua contribuição.</string>
     <string name="html_text_dev_feature_encourage">está a incentivar os programadores a adicionar &lt;strong&gt;novas funcionalidades&lt;/strong&gt; e a &lt;strong&gt;corrigir erros&lt;/strong&gt; reportados pelos utilizadores.</string>
     <string name="html_text_dev_feature_contibute">Ao &lt;strong&gt;contribuir&lt;/strong&gt;,</string>
     <string name="html_text_dev_feature">Esta funcionalidade está &lt;strong&gt;em desenvolvimento&lt;/strong&gt; e necessita da sua &lt;strong&gt;contribuição&lt;/strong&gt; para que esteja disponível brevemente.</string>
-    <string name="html_text_donation">Ao &lt;strong&gt;contribuir&lt;/strong&gt; para o projeto &lt;i&gt;(monetariamente, código, tradução)&lt;/i&gt;, você o ajudará a continuar a viver e prosperar, e também será elegível para o &lt;strong&gt;tema &lt;/strong&gt; procedimento de desbloqueio.</string>
-    <string name="html_text_feature_generosity">Este &lt;strong&gt;estilo visual&lt;/strong&gt; está disponível graças à sua generosidade.</string>
-    <string name="html_text_buy_pro">Ao comprar a versão pro, terá acesso a este &lt;strong&gt;estilo visual&lt;/strong&gt; e ajudará especialmente a &lt;strong&gt;realizar projetos comunitários.&lt;/strong&gt;</string>
-    <string name="html_text_ad_free">Ao contrário de muitas aplicações de gestão de palavras-passe, esta aplicação &lt;strong&gt;não tem anúncios&lt;/strong&gt;, é &lt;strong&gt;um programa de código-fonte livre&lt;/strong&gt; e não recolhe dados pessoais para os servidores dela, seja qual for a versão que utiliza.</string>
     <string name="education_sort_summary">Escolha como são ordenadas as entradas e os grupos.</string>
     <string name="education_sort_title">Ordenação de itens</string>
     <string name="education_lock_summary">Bloqueie a sua base de dados rapidamente. Pode configurar a aplicação para bloqueá-la após um tempo e quando o ecrã se desliga.</string>
@@ -88,11 +81,8 @@
     <string name="warning_empty_password">Continuar sem proteção de desbloqueio por palavra-passe\?</string>
     <string name="warning_password_encoding">Evite caracteres fora do formato de codificação do ficheiro da base de dados (todos os caracteres não reconhecidos são convertidos para a mesma letra).</string>
     <string name="warning">Aviso</string>
-    <string name="uppercase">Maiúsculas</string>
     <string name="unsupported_db_version">Versão da base de dados não suportada.</string>
-    <string name="underline">Sublinhado</string>
     <string name="search">Pesquisar</string>
-    <string name="special">Especiais</string>
     <string name="sort_last_access_time">Último acesso</string>
     <string name="sort_last_modify_time">Última alteração</string>
     <string name="sort_creation_time">Data de criação</string>
@@ -114,13 +104,11 @@
     <string name="kdf_explanation">Para gerar a chave para o algoritmo de encriptação, a chave mestra é transformada usando uma função de derivação de chave com um salt aleatório.</string>
     <string name="encryption_explanation">Algoritmo de encriptação usado para todos os dados</string>
     <string name="root">Raiz</string>
-    <string name="read_only">Apenas leitura</string>
     <string name="protection">Proteção</string>
     <string name="select_database_file">Abrir o cofre existente</string>
     <string name="no_url_handler">Instale um navegador para abrir esta URL.</string>
     <string name="no_results">A pesquisa não obteve resultados</string>
     <string name="never">Nunca</string>
-    <string name="minus">Menos</string>
     <string name="menu_showpass">Mostrar palavra-passe</string>
     <string name="menu_search">Pesquisar</string>
     <string name="menu_open">Abrir</string>
@@ -130,7 +118,6 @@
     <string name="menu_app_settings">Configurações da aplicação</string>
     <string name="settings">Configurações</string>
     <string name="copy_field">Cópia de %1$s</string>
-    <string name="lowercase">Minúsculas</string>
     <string name="loading_database">A carregar a base de dados…</string>
     <string name="list_size_summary">Tamanho do texto na lista de grupos</string>
     <string name="list_size_title">Tamanho da lista de grupos</string>
@@ -180,8 +167,6 @@
     <string name="remember_database_locations_summary">Mantém um registo dos locais onde as bases de dados são armazenadas</string>
     <string name="remember_database_locations_title">Lembrar locais das bases de dados</string>
     <string name="menu_device_unlock_settings">Desbloqueio de dispositivos</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi tem o &lt;strong&gt;código-fonte aberto&lt;/strong&gt; e &lt;strong&gt;sem publicidade&lt;/strong&gt;.
-\nÉ fornecido como está, sob a &lt;strong&gt;licença GPLv3&lt;/strong&gt;, sem qualquer garantia.</string>
     <string name="content_description_file_information">Informações do ficheiro</string>
     <string name="content_description_credentials_information">Informações das credenciais</string>
     <string name="keyboard_previous_fill_in_summary">Mudar automaticamente para o teclado anterior depois de executar a \"tecla automática\"</string>
@@ -217,7 +202,6 @@
     <string name="auto_focus_search_summary">Solicitar uma pesquisa quando abrir a base de dados</string>
     <string name="auto_focus_search_title">Pesquisa rápida</string>
     <string name="about">Sobre</string>
-    <string name="html_about_contribution">Para &lt;strong&gt;manter a liberdade&lt;/strong&gt;, &lt;strong&gt;corrigir erros&lt;/strong&gt;, &lt;strong&gt;adicionar funcionalidades&lt;/strong&gt; e &lt;strong&gt;para sermos sempre ativos&lt;/strong&gt;, contamos com sua &lt;strong&gt;contribuição&lt;/strong&gt;.</string>
     <string name="homepage">Página inicial</string>
     <string name="feedback">Comentários</string>
     <string name="contribution">Contribuição</string>
@@ -245,7 +229,6 @@
     <string name="device_keyboard_setting_title">Configurações do teclado do dispositivo</string>
     <string name="compression_gzip">Gzip</string>
     <string name="compression_none">Nenhuma</string>
-    <string name="compression">Compressão</string>
     <string name="database_custom_color_title">Cor personalizada da base de dados</string>
     <string name="database_default_username_title">Nome de utilizador predefinido</string>
     <string name="settings_database_force_changing_master_key_next_time_title">Forçar renovação na próxima vez</string>
@@ -292,7 +275,6 @@
     <string name="biometric_unlock_enable_summary">Permite que leia os seus dados biométricos para abrir a base de dados</string>
     <string name="biometric_unlock_enable_title">Desbloqueio biométrico</string>
     <string name="device_unlock">Desbloqueio do dispositivo</string>
-    <string name="biometric">Biométrico</string>
     <string name="menu_appearance_settings">Aparência</string>
     <string name="unavailable">Não disponível.</string>
     <string name="menu_database_settings">Configurações da base de dados</string>
@@ -336,7 +318,6 @@
     <string name="keyboard_entry_timeout_title">Tempo limite</string>
     <string name="keyboard_setting_label">Configurações do Magikeyboard</string>
     <string name="keyboard_label">Magikeyboard (KeePassPN)</string>
-    <string name="build_label">Compilação %1$s</string>
     <string name="retrieving_db_key">A criar a chave da base de dados…</string>
     <string name="clipboard">Área de transferência</string>
     <string name="list_entries_show_username_summary">Mostra nomes de utilizador nas listas de entradas</string>
@@ -370,8 +351,6 @@
     <string name="clipboard_timeout_summary">Duração do armazenamento na área de transferência (se for suportado pelo seu dispositivo)</string>
     <string name="clipboard_timeout">Tempo de espera da área de transferência</string>
     <string name="clipboard_error_title">Erro na área de transferência</string>
-    <string name="allow">Permitir</string>
-    <string name="brackets">Parênteses</string>
     <string name="application">Aplicação</string>
     <string name="app_timeout_summary">Inatividade antes de bloquear a base de dados</string>
     <string name="app_timeout">Tempo de espera</string>
@@ -380,7 +359,6 @@
     <string name="encryption">Encriptação</string>
     <string name="add_group">Adicionar grupo</string>
     <string name="add_entry">Adicionar entrada</string>
-    <string name="accept">Aceitar</string>
     <string name="device_unlock_not_recognized">Não foi possível reconhecer a impressão de desbloqueio do dispositivo</string>
     <string name="device_unlock_invalid_key">Não é possível ler a chave de desbloqueio do dispositivo. Elimine-a e repita o procedimento de reconhecimento de desbloqueio.</string>
     <string name="device_unlock_prompt_extract_credential_message">Abrir base de dados com a credencial do dispositivo</string>
@@ -389,7 +367,7 @@
     <string name="device_unlock_prompt_store_credential_title">Ligação para o desbloqueio do dispositivo</string>
     <string name="biometric_security_update_required">É necessária uma atualização de segurança biométrica.</string>
     <string name="configure_biometric">Não está registada nenhuma credencial biométrica ou de dispositivo.</string>
-    <string name="warning_database_revoked">Acesso ao ficheiro revogado pelo gestor de ficheiros. Feche a base de dados e reabra-a a partir da sua localização.</string>
+    <string name="warning_database_revoked">Acesso ao ficheiro revogado pelo gestor de ficheiros. Feche a base de dados e reabra-a partir da sua localização.</string>
     <string name="warning_database_info_changed_options">Unir os dados, substituir as alterações externas guardado a base de dados ou recarregá-los com as últimas alterações.</string>
     <string name="warning_database_info_changed">A informação contida no seu ficheiro da base de dados foi alterada fora da aplicação.</string>
     <string name="warning_empty_recycle_bin">Eliminar permanentemente todos os nós do caixote da reciclagem\? Esta ação não pode ser anulada.</string>
@@ -570,10 +548,8 @@
     <string name="enable_screenshot_mode_title">Modo de captura de ecrã</string>
     <string name="enable_screenshot_mode_summary">Permitir que aplicações de terceiros registem ou fotografem os ecrãs da aplicação</string>
     <string name="screenshot_mode_banner_text">Modo de captura de ecrã</string>
-    <string name="html_about_privacy">&lt;strong&gt;Nenhum dado de utilizador é recuperado&lt;/strong&gt;, esta aplicação não se liga a nenhum servidor, funciona apenas localmente e respeita plenamente a privacidade dos utilizadores.</string>
     <string name="auto_type">Preenchimento automático</string>
     <string name="merge_success">Fusão concluída com sucesso</string>
-    <string name="info">Informação</string>
     <string name="menu_app_settings_summary">Pesquisar, bloquear, histórico, propriedades</string>
     <string name="menu_form_filling_settings_summary">Teclado, preenchimento automático, área de transferência</string>
     <string name="menu_device_unlock_settings_summary">Biometria, credencial do dispositivo</string>
@@ -610,7 +586,6 @@
     <string name="warning_overwrite_data_title">Sobrescrever dados existentes?</string>
     <string name="warning_overwrite_data_description">Esta ação substituirá os dados existentes. Pode recuperar os dados antigos se o histórico estiver ativado.</string>
     <string name="credential_provider">Fornecedor de credenciais</string>
-    <string name="passkeys">Passkeys</string>
     <string name="passkeys_preference_title">Configurações das passkeys</string>
     <string name="passkeys_close_database_title">Fechar base de dados</string>
     <string name="passkeys_close_database_summary">Feche a base de dados após a seleção da passkey</string>
@@ -710,7 +685,6 @@ Não coleta dados dos usuários, não se conecta a nenhum servidor, funciona ape
 
 Para manter a nossa liberdade, corrigir bugs, adicionar funcionalidades e manter o projeto ativo, contamos com a sua contribuição.</string>
 
-    <string name="extended_ASCII">ASCII estendido</string>
     <string name="lower_case">minúsculas</string>
     <string name="style_name_classic">Clássico</string>
     <string name="style_name_dark">Escuro</string>

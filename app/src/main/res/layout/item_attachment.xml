@@ -60,9 +60,7 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:layout_toStartOf="@+id/item_attachment_size_container"
-            android:layout_toLeftOf="@+id/item_attachment_size_container"
             android:layout_toEndOf="@+id/item_attachment_broken"
-            android:layout_toRightOf="@+id/item_attachment_broken"
             android:ellipsize="end"
             android:gravity="center_vertical"
             android:maxLines="2"
@@ -74,7 +72,6 @@
             android:layout_height="match_parent"
             android:gravity="center_vertical|end"
             android:orientation="vertical"
-            android:layout_toLeftOf="@+id/item_attachment_action_container"
             android:layout_toStartOf="@+id/item_attachment_action_container">
 
             <androidx.appcompat.widget.AppCompatTextView
@@ -94,8 +91,6 @@
                 android:includeFontPadding="false"
                 android:paddingStart="8dp"
                 android:paddingEnd="8dp"
-                android:paddingLeft="8dp"
-                android:paddingRight="8dp"
                 tools:text="GZip" />
         </LinearLayout>
 
@@ -104,7 +99,7 @@
             android:layout_width="wrap_content"
             android:layout_height="match_parent"
             android:layout_alignParentEnd="true"
-            android:layout_alignParentRight="true">
+           >
 
             <androidx.appcompat.widget.AppCompatImageButton
                 android:id="@+id/item_attachment_delete_button"

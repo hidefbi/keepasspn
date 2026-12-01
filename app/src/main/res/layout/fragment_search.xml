@@ -54,7 +54,6 @@
             app:layout_constraintTop_toTopOf="parent"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintStart_toEndOf="@+id/search_close"
-            app:layout_constraintLeft_toRightOf="@+id/search_close"
             tools:text="3" />
         <androidx.appcompat.widget.SearchView
             android:id="@+id/search_view"

@@ -1,11 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="contact">Контакт</string>
-    <string name="info">Инфо:</string>
     <string name="contribution">Придонес</string>
     <string name="feedback">Повратни информации</string>
     <string name="homepage">Дома</string>
-    <string name="accept">Прифати</string>
     <string name="add_group">Додади група</string>
     <string name="master_key">Главен клуч</string>
     <string name="security">Безбедност</string>
@@ -15,9 +13,7 @@
     <string name="app_timeout">Истекување на времето</string>
     <string name="app_timeout_summary">Време на мирување пред заклучување на базата</string>
     <string name="application">Апликација</string>
-    <string name="brackets">Загради</string>
     <string name="file_manager_install_description">За креирање, отворање и зачувување на датотеки од базата е потребен менаџер на датотеки што ги прифаќа ACTION_CREATE_DOCUMENT и ACTION_OPEN_DOCUMENT.</string>
-    <string name="allow">Дозволи</string>
     <string name="clipboard_error_title">Clipboard проблем</string>
     <string name="clipboard_timeout">Clipboard тајмаут</string>
     <string name="clipboard_timeout_summary">Времетраење на складирањето во clipboard (доколку е поддржано од вашиот уред)</string>
@@ -71,7 +67,6 @@
 
 За да ја зачуваме нашата слобода, да поправаме грешки, да додаваме функции и проектот да остане активен, очекуваме вашиот придонес.</string>
 
-    <string name="extended_ASCII">Проширен ASCII</string>
 
     <string name="database_category_import_key">database_category_import</string>
     <string name="import_entries_key">import_entries</string>

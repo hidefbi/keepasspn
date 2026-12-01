@@ -28,6 +28,7 @@ import android.content.Context
 import android.content.Intent
 import android.os.Build
 import android.os.PersistableBundle
+import androidx.core.content.edit
 import java.util.UUID
 import com.keepasspn.utils.NoOpLog
 import android.widget.Toast
@@ -87,7 +88,9 @@ private fun Context.scheduleClipboardClean(delayMillis: Long) {
     val copyToken = UUID.randomUUID().toString()
     applicationContext.getSharedPreferences(
         ClipboardCleanReceiver.PREFS_NAME, Context.MODE_PRIVATE
-    ).edit().putString(ClipboardCleanReceiver.KEY_LATEST_TOKEN, copyToken).apply()
+    ).edit {
+        putString(ClipboardCleanReceiver.KEY_LATEST_TOKEN, copyToken)
+    }
     val pendingIntent = PendingIntent.getBroadcast(
         applicationContext,
         CLIPBOARD_CLEAN_REQUEST_CODE,

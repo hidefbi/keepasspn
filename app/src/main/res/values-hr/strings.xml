@@ -17,7 +17,6 @@
     You should have received a copy of the GNU General Public License
     along with KeePassPN.  If not, see <http://www.gnu.org/licenses/>.
 --><resources>
-    <string name="accept">Prihvati</string>
     <string name="add_entry">Dodaj unos</string>
     <string name="add_group">Dodaj grupu</string>
     <string name="master_key">Glavni ključ</string>
@@ -27,9 +26,7 @@
     <string name="key_derivation_function">Funkcija derivacije ključa</string>
     <string name="app_timeout_summary">Vrijeme neaktivnosti prije zaključavanja baze podataka</string>
     <string name="application">Aplikacija</string>
-    <string name="brackets">Zagrade</string>
     <string name="file_manager_install_description">Za stvaranje, otvaranje i spremanje datoteka baze podataka potreban je upravljač datoteka koji prihvaća zahtjeve ACTION_CREATE_DOCUMENT i ACTION_OPEN_DOCUMENT.</string>
-    <string name="allow">Dozvoli</string>
     <string name="clipboard_error_title">Greška međuspremnika</string>
     <string name="clipboard_timeout_summary">Trajanje pohrane u međuspremniku (ukoliko uređaj to podržava)</string>
     <string name="content_description_add_node">Dodaj čvor</string>
@@ -116,7 +113,6 @@
     <string name="menu_empty_recycle_bin">Isprazni koš za smeće</string>
     <string name="menu_restore_entry_history">Vrati povijest</string>
     <string name="menu_delete_entry_history">Izbriši povijest</string>
-    <string name="minus">Minus</string>
     <string name="never">Nikada</string>
     <string name="no_results">Nema rezultata pretraživanja</string>
     <string name="no_url_handler">Instalirajte web preglednik da bi ste otvorili ovaj URL.</string>
@@ -148,7 +144,6 @@
     <string name="warning_no_encryption_key">Nastaviti bez ključa šifriranja\?</string>
     <string name="warning_permanently_delete_nodes">Trajno izbrisati odabrane čvorove\? Ovo se ne može poništiti.</string>
     <string name="version_label">Verzija %1$s</string>
-    <string name="build_label">Izgradnja %1$s</string>
     <string name="database_history">Povijest</string>
     <string name="menu_appearance_settings">Izgled</string>
     <string name="general">Opće</string>
@@ -187,7 +182,6 @@
     <string name="text_appearance">Tekst</string>
     <string name="application_appearance">Sučelje</string>
     <string name="other">Ostalo</string>
-    <string name="compression">Komprimiranje</string>
     <string name="compression_none">Bez</string>
     <string name="compression_gzip">Gzip</string>
     <string name="recycle_bin">Koš za smeće</string>
@@ -211,22 +205,16 @@
     <string name="invalid_credentials">Nije moguće čitati podatke za prijavu.</string>
     <string name="list_size_title">Veličina elemenata popisa</string>
     <string name="list_size_summary">Veličina teksta u popisu elemenata</string>
-    <string name="lowercase">Mala slova</string>
     <string name="about">O aplikaciji</string>
     <string name="copy_field">Kopija od %1$s</string>
     <string name="menu_move">Premjesti</string>
     <string name="menu_file_selection_read_only">Zaštićeno od pisanja</string>
-    <string name="read_only">Zaštićeno od pisanja</string>
     <string name="contains_duplicate_uuid_procedure">Riješiti problem generiranjem novih UUID-ova za duplikate\?</string>
     <string name="root">Korijen</string>
     <string name="memory_usage_explanation">Količina memorije koju će koristiti funkcija za generiranje ključeva.</string>
     <string name="do_not_kill_app">Ne zatvaraj aplikaciju …</string>
     <string name="sort_last_access_time">Zadnji pristup</string>
-    <string name="special">Posebni znakovi</string>
-    <string name="underline">Podcrtaj</string>
-    <string name="uppercase">Velika slova</string>
     <string name="unavailable">Nedostupno</string>
-    <string name="biometric">Biometrija</string>
     <string name="autofill_sign_in_prompt">Prijavi se s KeePassPN</string>
     <string name="lock">Zaključavanje</string>
     <string name="lock_database_screen_off_title">Zaključavanje ekrana</string>
@@ -271,8 +259,6 @@
     <string name="auto_focus_search_title">Brza pretraga</string>
     <string name="error_create_database">Nije moguće stvoriti datoteku baze podataka.</string>
     <string name="error_rounds_too_large">Previše „transformacijskih prolaza”. Postavlja se na %1$s.</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi je softver &lt;strong&gt;otvorenog koda&lt;/strong&gt; i &lt;strong&gt;ne sadrži oglase&lt;/strong&gt;.
-\nNudi se kakav je, pod &lt;strong&gt;GPLv3&lt;/strong&gt; licencom, bez jamstva.</string>
     <string name="entry_add_attachment">Dodaj privitak</string>
     <string name="discard">Odbaci</string>
     <string name="discard_changes">Odbaciti promjene\?</string>
@@ -289,10 +275,8 @@
     <string name="autofill_application_id_blocklist_title">Popis blokiranja aplikacija</string>
     <string name="validate">Provjeri valjanost</string>
     <string name="education_entry_edit_title">Uredi unos</string>
-    <string name="html_text_dev_feature_work_hard">Trudimo se brzo izdati ovu funkciju.</string>
     <string name="html_text_dev_feature_encourage">potičeš programere da stvore &lt;strong&gt;nove funkcije&lt;/strong&gt; i &lt;strong&gt;isprave greške&lt;/strong&gt; na osnovi tvojih napomena.</string>
     <string name="keyboard_auto_go_action_summary">Radnja tipke „Idi” nakon pritiskanja tipke „Polje”</string>
-    <string name="html_about_contribution">Kako bismo &lt;strong&gt;zadržali našu slobodu&lt;/strong&gt;, &lt;strong&gt;ispravljali greške&lt;/strong&gt;, &lt;strong&gt;dodavali funkcije&lt;/strong&gt; i &lt;strong&gt;uvijek bili aktivni&lt;/strong&gt;, računamo na tvoj &lt;strong&gt;doprinos&lt;/strong&gt;.</string>
     <string name="autofill_web_domain_blocklist_summary">Popis blokiranja koja sprečavaju automatsko ispunjavanje web domena</string>
     <string name="feedback">Povratne informacije</string>
     <string name="autofill_preference_title">Postavke automatskog ispunjavanja</string>
@@ -307,7 +291,6 @@
     <string name="warning_password_encoding">Izbjegni u lozinkama koristiti znakove koji su izvan formata kodiranja teksta u datoteci baze podataka (neprepoznati znakovi pretvaraju se u isto slovo).</string>
     <string name="rounds_explanation">Dodatni prolazi šifriranja pružaju veću zaštitu od brutalnih napada, ali stvarno mogu usporiti učitavanje i spremanje.</string>
     <string name="subdomain_search_summary">Traži web domene s ograničenjima poddomena</string>
-    <string name="html_text_dev_feature_upgrade">Redovito aktualiziraj aplikaciju instaliranjem najnovijih verzija.</string>
     <string name="autofill_block_restart">Za aktiviranje blokiranja, ponovo pokreni aplikaciju koja sadrži obrazac.</string>
     <string name="education_sort_summary">Odaberi način razvrstavanja unosa i grupa.</string>
     <string name="warning_database_link_revoked">Pristup datoteci opozvan od upravljača datoteka</string>
@@ -326,7 +309,6 @@
     <string name="education_lock_summary">Zaključaj bazu podataka brzo, aplikaciju možeš postaviti tako da bazu nakon nekog vremena zaključa i kad se ekran isključi.</string>
     <string name="show_recent_files_summary">Prikaži mjesto nedavnih baza podataka</string>
     <string name="education_device_unlock_summary">Za brzo otključavanje baze podataka, poveži lozinku sa skeniranom biometrijom ili podacima za prijavu uređaja.</string>
-    <string name="html_text_donation">&lt;strong&gt;Doprinosom&lt;/strong&gt; projektu &lt;i&gt;(novčano, kodom, prijevodom)&lt;/i&gt; pomažeš mu da živi i napreduje, a također stječeš pravo na postupak otključavanja &lt;strong&gt;tema&lt;/strong&gt;.</string>
     <string name="kdf_explanation">Za stvaranje ključa za algoritam šifriranja, glavni ključ se transformira pomoću funkcije za generiranje ključeva koja sadrži slučajnu komponentu.</string>
     <string name="lock_database_back_root_summary">Zaključaj bazu podataka kad korisnik pritisne gumb za natrag na glavnom ekranu</string>
     <string name="hide_broken_locations_title">Sakrij pokvarene poveznice baze podataka</string>
@@ -344,12 +326,10 @@
     <string name="education_field_copy_title">Kopiraj jedno polje</string>
     <string name="icon_pack_choose_title">Paket ikona</string>
     <string name="contribute">Doprinesi</string>
-    <string name="html_text_dev_feature_thanks">Zahvaljujemo na doprinosu.</string>
     <string name="education_setup_OTP_title">Postavi jednokratnu lozinku</string>
     <string name="content_description_add_item">Dodaj element</string>
     <string name="education_new_node_title">Dodaj elemente u bazu podataka</string>
     <string name="error_string_type">Ovaj se tekst ne poklapa sa zatraženim elementom.</string>
-    <string name="html_text_buy_pro">Kupnjom pro verzije imat ćaš pristup ovom &lt;strong&gt;vizualnom stilu&lt;/strong&gt; i k tome ćeš pomoći &lt;strong&gt;u realizaciji projekata zajednice.&lt;/strong&gt;</string>
     <string name="keyboard_auto_go_action_title">Automatska radnja tipke</string>
     <string name="education_sort_title">Razvrstavanje elemenata</string>
     <string name="autofill_application_id_blocklist_summary">Popis blokiranja koja sprečavaju automatsko ispunjavanje aplikacija</string>
@@ -358,7 +338,6 @@
 \n„Zaštićeno od pisanja” sprečava nenamjerne promjene u bazi podataka.
 \n„Promjenjivo” omogućuje dodavanje, brisanje ili mijenjanje svih elemenata.</string>
     <string name="education_search_summary">Upiši naslov, korisničko ime ili sadržaj drugih polja za pronalaženje lozinki.</string>
-    <string name="html_text_feature_generosity">Ovaj &lt;strong&gt;visualni stil&lt;/strong&gt; dostupan je zahvaljujući tvojoj darežljivosti.</string>
     <string name="education_unlock_summary">Upiši lozinku i/ili datoteku ključa za otključavanje baze podataka.
 \n
 \nSpremi sigurnosnu kopiju datoteke baze podataka na sigurno mjesto nakon svake promjene.</string>
@@ -369,7 +348,6 @@
     <string name="download">Preuzimanje</string>
     <string name="lock_database_show_button_summary">Prikazuje gumb za zaključavanje u korisničkom sučelju</string>
     <string name="remember_keyfile_locations_summary">Pamti mjesto spremanja datoteka ključeva</string>
-    <string name="html_text_ad_free">Za razliku od mnogih aplikacija za upravljanje lozinkama, ova je &lt;strong&gt;bez oglasa&lt;/strong&gt;, &lt;strong&gt;copylefted slobodan softver&lt;/strong&gt; i ne prikuplja osobne podatke na svojim poslužiteljima, bez obzira na korištenu verziju.</string>
     <string name="rounds">Transformacijski prolazi</string>
     <string name="download_initialization">Inicijaliziranje …</string>
     <string name="education_new_node_summary">Unosi pomažu u upravljanju digitalnim identitetom.
@@ -582,7 +560,6 @@
     <string name="content_description_hardware_key_checkbox">Potvrdni okvir hardverskog ključa</string>
     <string name="remember_hardware_key_title">Zapamti hardverske ključeve</string>
     <string name="enable_screenshot_mode_summary">Dopusti stranim aplikacijama snimanje ili slikanje ekrana aplikacije</string>
-    <string name="html_about_privacy">&lt;strong&gt;Korisnički podaci se ne dohvaćaju&lt;/strong&gt;, ova aplikacija se ne povezuje ni s jednim poslužiteljem, radi samo lokalno i u potpunosti poštuje privatnost korisnika.</string>
     <string name="error_no_response_from_challenge">Nije moguće dobiti odgovor na izazov.</string>
     <string name="content_description_nav_header">Zaglavlje navigacije</string>
     <string name="waiting_challenge_response">Čeka se odgovor za izazov …</string>
@@ -605,7 +582,6 @@
     <string name="menu_appearance_settings_summary">Teme, boje, atributi</string>
     <string name="unlock">Otključaj</string>
     <string name="menu_device_unlock_settings_summary">Biometrija, podatak za prijavu uređaja</string>
-    <string name="info">Informacije</string>
     <string name="master_key_settings_summary">Promjena, obnova</string>
     <string name="education_validate_entry_title">Potvrdi unos</string>
     <string name="education_validate_entry_summary">Nemoj zaboraviti potvrditi svoj unos i spremiti svoju bazu podataka.
@@ -662,7 +638,6 @@ Aplikacija ne prikuplja korisničke podatke, ne povezuje se ni na jedan posluži
 
 Kako bismo očuvali slobodu, ispravljali greške, dodavali značajke i održavali projekt aktivnim, računamo na vaš doprinos.</string>
 
-    <string name="extended_ASCII">Prošireni ASCII</string>
     <string name="lower_case">mala slova</string>
     <string name="style_name_classic">Klasično</string>
     <string name="style_name_dark">Tamna</string>

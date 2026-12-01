@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="file_manager_install_description">Za kreiranje, otvaranje i čuvanje datoteka baze podataka potreban je menadžer datoteka koji prihvata Intent akcije ACTION_CREATE_DOCUMENT i ACTION_OPEN_DOCUMENT.</string>
-    <string name="brackets">Zagrade</string>
     <string name="application">Aplikacija</string>
     <string name="app_timeout_summary">Neaktivno vreme pre zaključavanja baze podataka</string>
     <string name="key_derivation_function">Funkcija za generisanje ključa</string>
@@ -13,9 +12,7 @@
     <string name="feedback">Povratne informacije</string>
     <string name="contribution">Doprinos</string>
     <string name="add_group">Dodaj grupu</string>
-    <string name="accept">Prihvati</string>
     <string name="never">Nikada</string>
-    <string name="minus">Minus</string>
     <string name="menu_delete_entry_history">Izbriši istoriju</string>
     <string name="menu_restore_entry_history">Vrati istoriju u prethodno stanje</string>
     <string name="menu_empty_recycle_bin">Isprazni korpu za otpatke</string>
@@ -40,7 +37,6 @@
     <string name="copy_field">Kopija od %1$s</string>
     <string name="menu_change_key_settings">Promeni glavni ključ</string>
     <string name="about">O aplikaciji</string>
-    <string name="lowercase">Mala slova</string>
     <string name="loading_database">Učitavanje baze podataka…</string>
     <string name="creating_database">Kreiranje baze podataka…</string>
     <string name="list_size_summary">Veličina teksta u listi elemenata</string>
@@ -122,7 +118,6 @@
     <string name="recycle_bin">Korpa za otpatke</string>
     <string name="compression_gzip">Gzip</string>
     <string name="compression_none">Bez kompresije</string>
-    <string name="compression">Kompresija</string>
     <string name="other">Ostalo</string>
     <string name="application_appearance">Aplikacija</string>
     <string name="text_appearance">Tekst</string>
@@ -187,9 +182,6 @@
     <string name="entry_notes">Napomene</string>
     <string name="entry_cancel">Otkaži</string>
     <string name="entry_accessed">Pristupljeno</string>
-    <string name="html_about_contribution">Kako bismo &lt;strong&gt;zadržali našu slobodu&lt;/strong&gt;, &lt;strong&gt;ispravljali greške&lt;/strong&gt;, &lt;strong&gt;dodavali nove opcije&lt;/strong&gt; i &lt;strong&gt;uvek bili aktivni&lt;/strong&gt;, računamo na Vaš &lt;strong&gt;doprinos&lt;/strong&gt;.</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi je &lt;strong&gt;otvorenog koda&lt;/strong&gt; i &lt;strong&gt;ne sadrži reklame&lt;/strong&gt;.
-\nPonuđen je onakav kakav jeste, pod &lt;strong&gt;GPLv3&lt;/strong&gt; licencom, bez ikakvih garancija.</string>
     <string name="digits">Znamenke</string>
     <string name="default_checkbox">Koristi kao podrazumevanu bazu podataka</string>
     <string name="decrypting_db">Dešifrovanje sadržaja baze podataka…</string>
@@ -215,7 +207,6 @@
     <string name="clipboard_timeout_summary">Trajanje pohrane u međuspremniku ( ako je podržano od strane uređaja )</string>
     <string name="clipboard_timeout">Vreme isteka međuspremnika</string>
     <string name="clipboard_error_title">Greška međuspremnika</string>
-    <string name="allow">Dozvoli</string>
     <string name="add_entry">Dodaj stavku</string>
     <string name="contact">Kontakt</string>
     <string name="biometric_security_update_required">Neophodno je ažurirati biometriju.</string>
@@ -257,7 +248,6 @@
     <string name="memory_usage">Korišćenje memorije</string>
     <string name="show_recent_files_title">Prikaži nedavne datoteke</string>
     <string name="show_uuid_title">Prikaži UUID</string>
-    <string name="html_about_privacy">&lt;strong&gt;Ne preuzimaju se nikakvi korisnički podaci&lt;/strong&gt;, ova aplikacija se ne povezuje ni na jedan server, radi samo lokalno i u potpunosti poštuje privatnost korisnika.</string>
     <string name="expired">Isteklo</string>
     <string name="hardware_key">Hardverski ključ</string>
     <string name="bank">Banka</string>
@@ -315,7 +305,6 @@
     <string name="sort_menu">Sortiraj</string>
     <string name="auto_type">Automatski unos</string>
     <string name="save_mode">Režim čuvanja</string>
-    <string name="info">Informacije</string>
     <string name="waiting_challenge_request">Čeka se zahtev za izazov…</string>
     <string name="waiting_challenge_response">Čeka se odgovor na izazov…</string>
     <string name="template_group_name">Predlošci</string>
@@ -349,7 +338,6 @@
     <string name="create_keepass_file">Napravite novi trezor</string>
     <string name="auto_focus_search_summary">Zatražite pretragu prilikom otvaranja baze podataka</string>
     <string name="subdomain_search_title">Pretraga poddomena</string>
-    <string name="read_only">Zaštićeno od pisanja</string>
     <string name="error_export_app_properties">Greška tokom izvoza podešavanja aplikacije.</string>
     <string name="contains_duplicate_uuid">Baza podataka sadrži duplirane UUID-ove.</string>
     <string name="contains_duplicate_uuid_procedure">Rešiti problem generisanjem novih UUID-ova za nastavak duplikata?</string>
@@ -400,7 +388,6 @@ Aplikacija ne prikuplja podatke korisnika, ne povezuje se ni na jedan server, ra
 
 Da bismo sačuvali našu slobodu, ispravljali greške, dodavali funkcije i održavali projekat aktivnim, očekujemo vaš doprinos.</string>
 
-    <string name="extended_ASCII">Prošireni ASCII</string>
 
     <string name="database_category_import_key">database_category_import</string>
     <string name="import_entries_key">import_entries</string>

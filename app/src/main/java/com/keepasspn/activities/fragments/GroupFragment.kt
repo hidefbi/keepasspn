@@ -132,7 +132,7 @@ class GroupFragment : DatabaseFragment() {
 
         override fun getMovementFlags(recyclerView: RecyclerView, viewHolder: RecyclerView.ViewHolder): Int {
             val adapter = mAdapter ?: return 0
-            val position = viewHolder.adapterPosition
+            val position = viewHolder.bindingAdapterPosition
             if (position == RecyclerView.NO_POSITION) return 0
             return if (canReorder(adapter.nodeAt(position))) {
                 makeMovementFlags(ItemTouchHelper.UP or ItemTouchHelper.DOWN, 0)
@@ -147,8 +147,8 @@ class GroupFragment : DatabaseFragment() {
             target: RecyclerView.ViewHolder
         ): Boolean {
             val adapter = mAdapter ?: return false
-            val from = viewHolder.adapterPosition
-            val to = target.adapterPosition
+            val from = viewHolder.bindingAdapterPosition
+            val to = target.bindingAdapterPosition
             if (from == RecyclerView.NO_POSITION || to == RecyclerView.NO_POSITION) return false
             val other = adapter.nodeAt(to)
             // Only neighbours of the same kind are swapped, pinned nodes are never passed
@@ -166,7 +166,7 @@ class GroupFragment : DatabaseFragment() {
         override fun onSelectedChanged(viewHolder: RecyclerView.ViewHolder?, actionState: Int) {
             super.onSelectedChanged(viewHolder, actionState)
             if (actionState == ItemTouchHelper.ACTION_STATE_DRAG && viewHolder != null) {
-                mDragStartPosition = viewHolder.adapterPosition
+                mDragStartPosition = viewHolder.bindingAdapterPosition
                 mAdapter?.beginDisplayOrder()
             }
         }
@@ -177,7 +177,7 @@ class GroupFragment : DatabaseFragment() {
             val adapter = mAdapter ?: return
             val startPosition = mDragStartPosition
             mDragStartPosition = RecyclerView.NO_POSITION
-            val finalPosition = viewHolder.adapterPosition
+            val finalPosition = viewHolder.bindingAdapterPosition
             val reorder = if (startPosition == RecyclerView.NO_POSITION
                 || finalPosition == RecyclerView.NO_POSITION
                 || finalPosition == startPosition) {

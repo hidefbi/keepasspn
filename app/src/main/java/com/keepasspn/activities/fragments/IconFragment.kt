@@ -20,6 +20,7 @@
  */
 package com.keepasspn.activities.fragments
 
+import android.annotation.SuppressLint
 import android.graphics.Color
 import android.os.Bundle
 import android.view.LayoutInflater
@@ -72,6 +73,8 @@ abstract class IconFragment<T: IconImageDraw> : DatabaseFragment(),
         resetAppTimeoutWhenViewFocusedOrChanged(view)
     }
 
+    // full refresh kept for now, finer notify calls would need a diff
+    @SuppressLint("NotifyDataSetChanged")
     override fun onDatabaseRetrieved(database: ContextualDatabase) {
         iconPickerAdapter.iconDrawableFactory = database.iconDrawableFactory
 

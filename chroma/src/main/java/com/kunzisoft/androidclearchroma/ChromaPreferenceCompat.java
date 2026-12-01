@@ -1,6 +1,6 @@
 package com.kunzisoft.androidclearchroma;
 
-import android.annotation.TargetApi;
+import androidx.annotation.RequiresApi;
 import android.content.Context;
 import android.content.res.TypedArray;
 import android.graphics.Bitmap;
@@ -47,7 +47,7 @@ public class ChromaPreferenceCompat extends DialogPreference {
     private ShapePreviewPreference shapePreviewPreference;
     private CharSequence summaryPreference;
 
-    @TargetApi(Build.VERSION_CODES.LOLLIPOP)
+    @RequiresApi(Build.VERSION_CODES.LOLLIPOP)
     public ChromaPreferenceCompat(Context context, AttributeSet attrs, int defStyleAttr, int defStyleRes) {
         super(context, attrs, defStyleAttr, defStyleRes);
         init(attrs);

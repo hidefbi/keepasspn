@@ -19,14 +19,12 @@
 --><resources>
     <string name="feedback">Tilbakemelding</string>
     <string name="homepage">Heimeside</string>
-    <string name="accept">Godta</string>
     <string name="add_entry">Legg til oppføring</string>
     <string name="add_group">Legg til gruppe</string>
     <string name="encryption_algorithm">Krypteringsalgoritme</string>
     <string name="app_timeout">Tidsavbrot</string>
     <string name="application">App</string>
     <string name="menu_app_settings">Programinnstillingar</string>
-    <string name="brackets">Parentesar</string>
     <string name="file_manager_install_description">Ein filbehandlar som godtar handlingane ACTION_CREATE_DOCUMENT og ACTION_OPEN_DOCUMENT, er naudsynt for å opprette, opne og lagre databasefiler.</string>
     <string name="clipboard_timeout">Tidsavbrot for utklippstavla</string>
     <string name="clipboard_timeout_summary">Tid før utklippstavla blir tømt etter at data er kopiert (viss eininga di støtter det)</string>
@@ -35,7 +33,6 @@
     <string name="decrypting_db">Dekrypterer databasen …</string>
     <string name="default_checkbox">Bruk som forvalt database</string>
     <string name="digits">Tal</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi kjem med ingen som helst garanti. Dette er eit fritt program. Du er velkomen til å redistribuera det i samsvar med vilkåra til GPL utgåve 3 eller nyare.</string>
     <string name="select_database_file">Skriv filnamnet til databasen</string>
     <string name="entry_accessed">Brukt</string>
     <string name="entry_cancel">Avbryt</string>
@@ -71,7 +68,6 @@
     <string name="list_size_title">Gruppelistestorleik</string>
     <string name="list_size_summary">Tekststorleik i gruppelista</string>
     <string name="loading_database">Lastar databasen …</string>
-    <string name="lowercase">Små bokstavar</string>
     <string name="about">Om</string>
     <string name="menu_change_key_settings">Endra hovudnøkkelen</string>
     <string name="settings">Innstillingar</string>
@@ -81,7 +77,6 @@
     <string name="menu_open">Opne</string>
     <string name="menu_search">Søk</string>
     <string name="menu_showpass">Syn passordet</string>
-    <string name="minus">Minus</string>
     <string name="never">Aldri</string>
     <string name="no_results">Ingen søkjeresultat</string>
     <string name="no_url_handler">Ingen behandlar for denne adressa.</string>
@@ -92,11 +87,8 @@
     <string name="saving_database">Lagrar databasen …</string>
     <string name="space">Mellomrom</string>
     <string name="sort_db">DB-sortering</string>
-    <string name="special">Spesial</string>
     <string name="search">Oppføringa sin tittel/skildring</string>
-    <string name="underline">Understreking</string>
     <string name="unsupported_db_version">Kan ikkje bruka databaseutgåva.</string>
-    <string name="uppercase">Store bokstavar</string>
     <string name="version_label">Utgåve %1$s</string>
     <string name="education_unlock_summary">Skriv inn passordet og/eller nøkkelfil for å låsa opp databasen.</string>
     <string-array name="list_size_options">
@@ -124,7 +116,6 @@
     <string name="content_description_file_information">Filinfo</string>
     <string name="content_description_add_item">Legg til gjenstand</string>
     <string name="clipboard_error_title">Det oppstod ein feil med utklippstavla</string>
-    <string name="allow">TIllat</string>
     <string name="app_timeout_summary">Daudtid før databasen blir låst</string>
     <string name="content_description_nav_header">Navigasjonsoverskrift</string>
     <string name="navigation_drawer_open">Navigasjonsskuff open</string>
@@ -152,7 +143,6 @@
     <string name="public_key">Offentleg nøkkel</string>
     <string name="private_key">Privat nøkkel</string>
     <string name="inherited">Arve</string>
-    <string name="info">Info</string>
     <string name="content_description_password_length">Passordlengde</string>
     <string name="entry_add_field">Legg til felt</string>
     <string name="otp_digits">Tal</string>
@@ -179,7 +169,6 @@
     <string name="menu_delete_entry_history">Slett historikk</string>
     <string name="error_load_database">Kunne ikkje laste inn databasen.</string>
     <string name="error_upload_file">Det oppstod ein feil under opplasting av fildataen.</string>
-    <string name="html_about_contribution">For å kunne &lt;strong&gt; behalde fridomen vår&lt;/strong&gt;, &lt;strong&gt; fikse feil&lt;/strong&gt;, legge til funksjonar&lt;/strong&gt; og &lt;strong&gt;alltid vere aktiv&lt;/strong&gt;, er me avhengig av &lt;strong&gt;donasjonar&lt;/strong&gt; frå dykk.</string>
     <string name="error_XML_malformed">Feil i XML-format.</string>
     <string name="error_create_database">Kunne ikkje opprette databasefil.</string>
     <string name="error_cancel_by_user">Avbrote av brukar.</string>
@@ -240,14 +229,12 @@
     <string name="download_canceled">Avbrote!</string>
     <string name="upload_attachment">Last opp %1$s</string>
     <string name="hardware_key">Maskinvarenøkkel</string>
-    <string name="html_about_privacy">&lt;strong&gt;Ingen brukardata blir mottatt,&lt;/strong&gt; sidan dette programmet ikkje kopler opp til ein server, fungerer berre lokalt, og respekterer personvernet til brukarane.</string>
     <string name="list_entries_show_username_title">Vis brukarnamn</string>
     <string name="error_hardware_key_unsupported">Maskinvarenøkkelen er ikkje støtta.</string>
     <string name="autofill_select_entry">Vel oppføring…</string>
     <string name="download_attachment">Last ned %1$s</string>
     <string name="content_description_keyfile_checkbox">Avmerkingsboks for nøkkelfil</string>
     <string name="warning_database_info_reloaded">Ved å laste inn databasen på nytt, vil det slette data som har blitt endra lokalt.</string>
-    <string name="biometric">Biometrisk</string>
     <string name="menu_appearance_settings">Utsjånad</string>
     <string name="autofill_sign_in_prompt">Logg inn med KeePassPN</string>
     <string name="content_description_hardware_key_checkbox">Avmerkingsboks for maskinvarenøkkel</string>
@@ -329,7 +316,6 @@ Appen samlar ikkje inn brukardata, koplar seg ikkje til nokon server, fungerer b
 
 For å halde fridomen vår, rette feil, leggje til funksjonar og halde prosjektet aktivt, ser vi fram til bidraget ditt.</string>
 
-    <string name="extended_ASCII">Utvida ASCII</string>
     <string name="lower_case">små bokstavar</string>
     <string name="style_name_classic">Klassisk</string>
     <string name="style_name_dark">Mørkt</string>

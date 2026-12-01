@@ -20,14 +20,12 @@
     <string name="invalid_credentials">Nepavyko perskaityti prisijungimo duomenų.</string>
     <string name="feedback">Atsiliepimai</string>
     <string name="homepage">Pagrindinis puslapis</string>
-    <string name="accept">Priimti</string>
     <string name="add_entry">Pridėti įrašą</string>
     <string name="add_group">Pridėti grupę</string>
     <string name="encryption_algorithm">Šifravimo algoritmas</string>
     <string name="app_timeout_summary">Neveiklumo trukmė prieš duomenų bazės užrakinimą</string>
     <string name="application">Programėlė</string>
     <string name="menu_app_settings">Programėlės nustatymai</string>
-    <string name="brackets">Skliaustai</string>
     <string name="database">Duomenų bazė</string>
     <string name="digits">Skaitmenys</string>
     <string name="entry_cancel">Atšaukti</string>
@@ -67,7 +65,6 @@
     <string name="error_wrong_length">Įveskite teigiamą sveikąjį skaičių „Ilgio“ lauke.</string>
     <string name="content_description_remove_from_list">Pašalinti</string>
     <string name="root">Šaknis</string>
-    <string name="read_only">Apsaugota nuo redagavimo</string>
     <string name="error_pass_match">Slaptažodžiai nesutampa.</string>
     <string name="clipboard_timeout">Iškarpinės trukmė</string>
     <string name="clipboard_error_title">Iškarpinės klaida</string>
@@ -80,17 +77,11 @@
     <string name="menu_change_key_settings">Pakeisti pagrindinį raktą</string>
     <string name="entry_accessed">Naudota</string>
     <string name="space">Tarpas</string>
-    <string name="special">Specialus</string>
-    <string name="uppercase">Didžiosios raidės</string>
-    <string name="lowercase">Mažosios raidės</string>
-    <string name="minus">Minusas</string>
-    <string name="underline">Pabraukimas</string>
     <string name="default_checkbox">Naudoti šią duomenų bazę kaip numatytąją</string>
     <string name="invalid_algorithm">Neteisingas algoritmas.</string>
     <string name="education_unlock_summary">Įveskite slaptažodį ir/ar rakto failą, kad atrakintumėte savo duomenų bazę.
 \n
 \nSukurkite atsarginę duomenų bazės failo kopiją saugioje vietoje po kiekvieno pakeitimo.</string>
-    <string name="allow">Leisti</string>
     <string name="encryption">Šifravimas</string>
     <string name="security">Saugumas</string>
     <string name="master_key">Pagrindinis raktas</string>
@@ -189,8 +180,6 @@
     <string name="name">Vardas</string>
     <string name="error_field_name_already_exists">Įrašo pavadinimas jau egzistuoja.</string>
     <string name="key_derivation_function">Rakto išvedimo funkcija</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi yra &lt;strong&gt;atviro kodo&lt;/strong&gt; ir &lt;strong&gt;be reklamų&lt;/strong&gt;.
-\nJis teikiamas toks, koks yra, pagal &lt;strong&gt;GPLv3&lt;/strong&gt; licenciją, be jokių garantijų.</string>
     <string name="private_key">Privatus raktas</string>
     <string name="date_of_issue">Išdavimo data</string>
     <string name="email_address">El. pašto adresas</string>
@@ -205,7 +194,6 @@
     <string name="error_string_type">Šis tekstas neatitinka prašomo elemento.</string>
     <string name="error_file_to_big">Failas, kurį bandote įkelti, yra per didelis.</string>
     <string name="error_otp_type">Ši forma neatpažįsta esamo OTP tipo, jos patvirtinimas gali nebegeneruoti teisingo žetono.</string>
-    <string name="html_about_privacy">&lt;strong&gt;Jokie naudotojo duomenys nerenkami&lt;/strong&gt;, ši programa neprisijungia prie jokio serverio, veikia tik vietoje ir visiškai nepažeidžia naudotojų privatumo.</string>
     <string name="debit_credit_card">Debeto / Kreditinė kortelė</string>
     <string name="holder">Savininkas</string>
     <string name="email">El. paštas</string>
@@ -324,11 +312,9 @@
     <string name="biometric_unlock_enable_title">Biometrinis atrakinimas</string>
     <string name="show_uuid_title">Rodyti UUID</string>
     <string name="menu_appearance_settings">Išvaizda</string>
-    <string name="biometric">Biometriniai duomenys</string>
     <string name="lock_database_back_root_title">Paspauskite \"Atgal\", kad užrakintumėte</string>
     <string name="lock_database_show_button_summary">Naudotojo sąsajoje rodomas užrakto mygtukas</string>
     <string name="device_unlock">Įrenginio atrakinimas</string>
-    <string name="info">Informacija</string>
     <string name="error_unable_merge_database_kdb">Neįmanoma apjungti su duomenų baze V1.</string>
     <string name="error_location_unknown">Duomenų bazės vieta nežinoma, duomenų bazės veiksmo atlikti negalima.</string>
     <string name="error_empty_key">Raktas negali būti tuščias.</string>
@@ -400,7 +386,6 @@
     <string name="warning_permission">Reikalingas pranešimo leidimas iškarpinės pranešimo funkcijos naudojimui.</string>
     <string name="warning_overwrite_data_title">Perrašyti esamus duomenis?</string>
     <string name="warning_overwrite_data_description">Šis veiksmas pakeis esamus duomenis įraše, senus duomenis galite atgauti jei įjungta istorija.</string>
-    <string name="build_label">Sukurta %1$s</string>
     <string name="keystore_not_accessible">Raktinė nėra tinkamai inicializuota.</string>
     <string name="unlock_and_link_biometric">Prietaiso atrakinimo nuoroda</string>
     <string name="device_unlock_prompt_store_credential_title">Nuoroda į prietaiso atrakinimą</string>
@@ -409,7 +394,6 @@
     <string name="device_unlock_not_recognized">Nepavyko atpažinti prietaiso atrakinimo pėdsako</string>
     <string name="unavailable">Neprieinama</string>
     <string name="credential_provider">Kredencialo teikėjas</string>
-    <string name="passkeys">Raktų sistemos</string>
     <string name="passkeys_preference_title">Raktų sistemų nustatymai</string>
     <string name="passkeys_close_database_title">Uždaryti duomenų bazę</string>
     <string name="passkeys_close_database_summary">Uždaryti duomenų bazę po raktų sistemos pasirinkimo</string>
@@ -476,7 +460,6 @@
     <string name="text_appearance">Tekstas</string>
     <string name="application_appearance">Sąsaja</string>
     <string name="other">Kita</string>
-    <string name="compression">Suspaudimas</string>
     <string name="compression_none">Nėra</string>
     <string name="compression_gzip">Gzip</string>
     <string name="recycle_bin">Šiukšliadėžė</string>
@@ -579,9 +562,6 @@
     <string name="education_lock_summary">Greitai užrakinkite savo duomenų bazę, galite nustatyti programą, kad ji užsirakintų po kurio laiko ir kai ekranas išsijungia.</string>
     <string name="education_sort_title">Elementų rikiavimas</string>
     <string name="education_sort_summary">Pasirinkite kaip rikiuojami įrašai ir grupės.</string>
-    <string name="html_text_dev_feature_thanks">Labai dėkojame už jūsų indėlį.</string>
-    <string name="html_text_dev_feature_work_hard">Mes sunkiai dirbame, kad greitai išleistume šią funkciją.</string>
-    <string name="html_text_dev_feature_upgrade">Prisiminkite laikyti savo programą atnaujintą įdiegiant naujas versijas.</string>
     <string name="download">Parsisiųsti</string>
     <string name="contribute">Prisidėti</string>
     <string name="download_attachment">Parsisiųsti %1$s</string>
@@ -634,12 +614,7 @@
     <string name="passkey_backup_eligibility">Prieigos rakto atsarginės kopijos tinkamumas</string>
     <string name="passkey_backup_state">Prieigos rakto atsarginės kopijos būsena</string>
     <string name="error_passkey_result">Nepavyko grąžinti prieigos rakto</string>
-    <string name="html_about_contribution">Kad &lt;strong&gt;išlaikytume savo laisvę&lt;/strong&gt;, &lt;strong&gt;ištaisytume klaidas&lt;/strong&gt;, &lt;strong&gt;pridėtume funkcijų&lt;/strong&gt; ir &lt;strong&gt;būtume visada aktyvūs&lt;/strong&gt;, mes pasikliaujame jūsų &lt;strong&gt;indėliu&lt;/strong&gt;.</string>
     <string name="education_read_only_summary">Pakeiskite atidarymo režimą sesijai.\n\n\"Rašymo apsauga\" apsaugo duomenų bazę nuo atsitiktinių pakeitimų.\n\"Modifikuojamas\" leidžia pridėti, ištrinti arba modifikuoti visus elementus kaip norite.</string>
-    <string name="html_text_ad_free">Skirtingai nuo daugelio slaptažodžių valdymo programų, ši yra &lt;strong&gt;be reklamų&lt;/strong&gt;, &lt;strong&gt;copylefted libre programinė įranga&lt;/strong&gt; ir nerenka asmeninių duomenų savo serveriuose, nesvarbu kokią versiją naudojate.</string>
-    <string name="html_text_buy_pro">Perkant pro versiją, turėsite prieigą prie šio &lt;strong&gt;vizualinio stiliaus&lt;/strong&gt; ir ypač padėsite &lt;strong&gt;bendruomenės projektų realizacijai.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">Šis &lt;strong&gt;vizualinis stilius&lt;/strong&gt; yra prieinamas dėka jūsų dosnumo.</string>
-    <string name="html_text_donation">&lt;strong&gt;Prisidėdami&lt;/strong&gt; prie projekto &lt;i&gt;(pinigais, kodu, vertimu)&lt;/i&gt;, padėsite jam gyventi ir klestėti, ir taip pat turėsite teisę į &lt;strong&gt;temos&lt;/strong&gt; atrakinimo procedūrą.</string>
     <string name="html_text_dev_feature">Ši funkcija yra &lt;strong&gt;kūrimo stadijoje&lt;/strong&gt; ir reikalauja jūsų &lt;strong&gt;indėlio&lt;/strong&gt;, kad būtų prieinama greitai.</string>
     <string name="html_text_dev_feature_contibute">&lt;strong&gt;Prisidėdami&lt;/strong&gt;,</string>
     <string name="html_text_dev_feature_encourage">skatiname kūrėjus kurti &lt;strong&gt;naujas funkcijas&lt;/strong&gt; ir &lt;strong&gt;ištaisyti klaidas&lt;/strong&gt; pagal jūsų pastabas.</string>
@@ -685,7 +660,6 @@ Programa nerenka naudotojų duomenų, neprisijungia prie jokio serverio, veikia 
 
 Siekdami išsaugoti laisvę, taisyti klaidas, pridėti funkcijų ir palaikyti projektą aktyvų, tikimės jūsų indėlio.</string>
 
-    <string name="extended_ASCII">Išplėstas ASCII</string>
     <string name="lower_case">mažosios raidės</string>
     <string name="style_name_classic">Klasikinis</string>
     <string name="style_name_dark">Tamsi</string>

@@ -16,6 +16,7 @@
 
 package com.keepasspn.credentialprovider.magikeyboard;
 
+import android.annotation.SuppressLint;
 import static com.keepasspn.credentialprovider.magikeyboard.MagikeyboardService.KEY_BACK_KEYBOARD;
 import static com.keepasspn.credentialprovider.magikeyboard.MagikeyboardService.KEY_CHANGE_KEYBOARD;
 import static com.keepasspn.credentialprovider.magikeyboard.MagikeyboardService.KEY_ENTRY;
@@ -54,6 +55,7 @@ import com.keepasspn.credentialprovider.magikeyboard.Keyboard.Key;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 
 /**
@@ -322,12 +324,13 @@ public class KeyboardView extends View implements View.OnClickListener {
                 mShadowRadius = a.getFloat(attr, 0f);
             }
         }
+        a.recycle();
 
         mBackgroundDimAmount = 0.6f;
 
         mPreviewPopup = new PopupWindow(context);
         if (previewLayout != 0) {
-            mPreviewText = (TextView) inflate.inflate(previewLayout, null);
+            mPreviewText = (TextView) inflate.inflate(previewLayout, null, false);
             mPreviewTextSizeLarge = (int) mPreviewText.getTextSize();
             mPreviewPopup.setContentView(mPreviewText);
             mPreviewPopup.setBackgroundDrawable(null);
@@ -592,7 +595,7 @@ public class KeyboardView extends View implements View.OnClickListener {
     private CharSequence adjustCase(CharSequence label) {
         if (mKeyboard.isShifted() && label != null && label.length() < 3
                 && Character.isLowerCase(label.charAt(0))) {
-            label = label.toString().toUpperCase();
+            label = label.toString().toUpperCase(Locale.ROOT);
         }
         return label;
     }
@@ -1061,7 +1064,7 @@ public class KeyboardView extends View implements View.OnClickListener {
                 if (mMiniKeyboardContainer == null) {
                     LayoutInflater inflater = (LayoutInflater) getContext().getSystemService(
                             Context.LAYOUT_INFLATER_SERVICE);
-                    mMiniKeyboardContainer = inflater.inflate(mPopupLayout, null);
+                    mMiniKeyboardContainer = inflater.inflate(mPopupLayout, null, false);
                     mMiniKeyboard = mMiniKeyboardContainer.findViewById(R.id.magikeyboard_view);
                     View closeButton = mMiniKeyboardContainer.findViewById(R.id.keyboard_popup_close);
                     if (closeButton != null) closeButton.setOnClickListener(this);
@@ -1134,6 +1137,13 @@ public class KeyboardView extends View implements View.OnClickListener {
         return false;
     }
 
+    @Override
+    public boolean performClick() {
+        return super.performClick();
+    }
+
+    // performClick is handled in the touch path below, lint does not see it
+    @SuppressLint("ClickableViewAccessibility")
     @Override
     public boolean onTouchEvent(MotionEvent me) {
         // Convert multi-pointer up/down events to single up/down events to

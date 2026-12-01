@@ -22,6 +22,7 @@ package com.keepasspn.app.database
 
 import android.content.Context
 import android.net.Uri
+import androidx.core.net.toUri
 import com.keepasspn.utils.NoOpLog
 import com.keepasspn.hardware.HardwareKey
 import com.keepasspn.model.DatabaseFile
@@ -93,7 +94,7 @@ class FileDatabaseHistoryAction(private val applicationContext: Context) {
                     val fileDatabaseInfo = FileDatabaseInfo(
                         applicationContext,
                         resolvedDatabaseUri ?: logicalDatabaseUri
-                            ?: Uri.parse(fileDatabaseHistoryEntity.databaseUri),
+                            ?: fileDatabaseHistoryEntity.databaseUri.toUri(),
                     )
                     if (hideBrokenLocations && fileDatabaseInfo.exists
                         || !hideBrokenLocations

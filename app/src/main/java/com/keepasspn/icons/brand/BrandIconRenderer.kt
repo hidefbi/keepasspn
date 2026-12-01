@@ -27,6 +27,8 @@ import android.graphics.Paint
 import android.graphics.Path
 import androidx.core.graphics.ColorUtils
 import androidx.core.graphics.PathParser
+import androidx.core.graphics.createBitmap
+import androidx.core.graphics.toColorInt
 
 object BrandIconRenderer {
 
@@ -49,7 +51,7 @@ object BrandIconRenderer {
             return null
         }
         val brandColor = try {
-            Color.parseColor("#" + icon.hexColor)
+            ("#" + icon.hexColor).toColorInt()
         } catch (e: IllegalArgumentException) {
             Color.BLACK
         }
@@ -59,7 +61,7 @@ object BrandIconRenderer {
         } else {
             brandColor
         }
-        val bitmap = Bitmap.createBitmap(sizePx, sizePx, Bitmap.Config.ARGB_8888)
+        val bitmap = createBitmap(sizePx, sizePx, Bitmap.Config.ARGB_8888)
         val canvas = Canvas(bitmap)
         val scale = sizePx / VIEW_BOX
         val matrix = Matrix().apply { setScale(scale, scale) }

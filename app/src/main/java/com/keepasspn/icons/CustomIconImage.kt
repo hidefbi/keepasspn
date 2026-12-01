@@ -26,6 +26,8 @@ import android.graphics.Paint
 import android.graphics.PorterDuff
 import android.graphics.PorterDuffXfermode
 import android.graphics.RectF
+import androidx.core.graphics.createBitmap
+import androidx.core.graphics.scale
 
 /**
  * Turns a picture chosen by the user into the icon stored in the database.
@@ -52,8 +54,8 @@ object CustomIconImage {
             side,
             side
         )
-        val scaled = Bitmap.createScaledBitmap(square, STORED_SIZE_PX, STORED_SIZE_PX, true)
-        val output = Bitmap.createBitmap(STORED_SIZE_PX, STORED_SIZE_PX, Bitmap.Config.ARGB_8888)
+        val scaled = square.scale(STORED_SIZE_PX, STORED_SIZE_PX, true)
+        val output = createBitmap(STORED_SIZE_PX, STORED_SIZE_PX, Bitmap.Config.ARGB_8888)
         val canvas = Canvas(output)
         val circlePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.BLACK }
         val bounds = RectF(0f, 0f, STORED_SIZE_PX.toFloat(), STORED_SIZE_PX.toFloat())

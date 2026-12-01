@@ -103,9 +103,7 @@
             app:chipSpacingVertical="16dp"
             android:paddingTop="@dimen/margin_vertical_tags"
             android:paddingStart="@dimen/default_margin"
-            android:paddingLeft="@dimen/default_margin"
             android:paddingEnd="@dimen/default_margin"
-            android:paddingRight="@dimen/default_margin"
             android:paddingBottom="@dimen/margin_vertical_tags">
             <com.google.android.material.chip.Chip
                 android:id="@+id/search_chip_title"
@@ -177,9 +175,7 @@
             app:chipSpacingVertical="16dp"
             android:paddingTop="@dimen/margin_vertical_tags"
             android:paddingStart="@dimen/default_margin"
-            android:paddingLeft="@dimen/default_margin"
             android:paddingEnd="@dimen/default_margin"
-            android:paddingRight="@dimen/default_margin"
             android:paddingBottom="@dimen/margin_vertical_tags">
             <com.google.android.material.chip.Chip
                 android:id="@+id/search_chip_group_searchable"
@@ -214,9 +210,7 @@
             app:chipSpacingVertical="16dp"
             android:paddingTop="@dimen/margin_vertical_tags"
             android:paddingStart="@dimen/default_margin"
-            android:paddingLeft="@dimen/default_margin"
             android:paddingEnd="@dimen/default_margin"
-            android:paddingRight="@dimen/default_margin"
             android:paddingBottom="@dimen/margin_vertical_tags">
             <com.google.android.material.chip.Chip
                 android:id="@+id/search_chip_case_sensitive"

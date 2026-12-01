@@ -20,6 +20,7 @@
  */
 package com.keepasspn.activities.dialogs
 
+import android.annotation.SuppressLint
 import android.app.Dialog
 import android.content.DialogInterface
 import android.net.Uri
@@ -139,6 +140,8 @@ class SetMainCredentialDialogFragment : DatabaseDialogFragment() {
         }
     }
 
+    // null root is on purpose here, layout params of the root are not needed
+    @SuppressLint("InflateParams")
     override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
         activity?.let { activity ->
 

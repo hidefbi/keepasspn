@@ -20,7 +20,6 @@
 --><resources>
     <string name="feedback">משוב</string>
     <string name="homepage">דף הבית</string>
-    <string name="accept">קבל</string>
     <string name="add_entry">הוסף ערך</string>
     <string name="add_group">הוסף קבוצה</string>
     <string name="encryption_algorithm">אלגוריתם הצפנה</string>
@@ -28,7 +27,6 @@
     <string name="app_timeout_summary">זמן לפני נעילת מסד הנתונים כאשר היישום לא פעיל</string>
     <string name="application">יישום</string>
     <string name="menu_app_settings">הגדרות יישום</string>
-    <string name="brackets">סוגריים</string>
     <string name="file_manager_install_description">נדרש מנהל קבצים שמקבל פעולות intent מסוג ACTION_CREATE_DOCUMENT ו־ACTION_OPEN_DOCUMENT כדי ליצור, לפתוח, ולשמור קבצי מסד נתונים.</string>
     <string name="clipboard_error_title">שגיאת לוח העתקה</string>
     <string name="clipboard_timeout">פסק זמן של לוח העתקה</string>
@@ -75,7 +73,6 @@
     <string name="list_size_title">גודל רשימת פריטים</string>
     <string name="list_size_summary">גודל טקסט ברשימת הרכיבים</string>
     <string name="loading_database">טוען מסד נתונים…</string>
-    <string name="lowercase">אות קטנה</string>
     <string name="about">אודות</string>
     <string name="menu_change_key_settings">שנה מפתח ראשי</string>
     <string name="settings">העדפות</string>
@@ -85,7 +82,6 @@
     <string name="menu_open">פתח</string>
     <string name="menu_search">חיפוש</string>
     <string name="menu_showpass">הצג סיסמה</string>
-    <string name="minus">מינוס</string>
     <string name="never">אף פעם</string>
     <string name="no_results">אין תוצאות חיפוש</string>
     <string name="no_url_handler">התקן דפדפן אינטרנט כדי לפתוח כתובת URL זו.</string>
@@ -96,10 +92,7 @@
     <string name="saving_database">שומר מסד נתונים…</string>
     <string name="space">רווח</string>
     <string name="sort_db">סדר טבעי</string>
-    <string name="special">מיוחד</string>
-    <string name="underline">קו תחתון</string>
     <string name="unsupported_db_version">גרסת מסד נתונים לא נתמכת.</string>
-    <string name="uppercase">רישית</string>
     <string name="version_label">גרסה %1$s</string>
     <string name="education_unlock_summary">הזן סיסמה ו/או קובץ מפתח כדי לפתוח את מסד הנתונים שלך.\n\nגבה את קובץ מסד הנתונים שלך במקום בטוח לאחר כל שינוי.</string>
     <string-array name="list_size_options">
@@ -108,7 +101,6 @@
         <item>גדול</item>
     </string-array>
     <string name="encryption">הצפנה</string>
-    <string name="allow">אפשר</string>
     <string name="entry_url">URL</string>
     <string name="error_load_database">לא ניתן לטעון את מסד הנתונים.</string>
     <string name="expired">פג תוקף</string>
@@ -145,7 +137,6 @@
     <string name="error_file_to_big">הקובץ שאתה מנסה להעלות גדול מדי.</string>
     <string name="error_otp_type">סוג הסיסמה החד־פעמית (OTP) הקיים אינו מזוהה על ידי טופס זה, ייתכן שהאימות שלו לא ייצור עוד את האסימון כראוי.</string>
     <string name="hint_icon_name">שם סמל</string>
-    <string name="html_about_privacy">&lt;strong&gt;אין אחזור של נתוני משתמש&lt;/strong&gt;, יישום זה אינו מתחבר לשום שרת, פועל באופן מקומי בלבד ומכבד באופן מלא את פרטיות המשתמשים.</string>
     <string name="hardware_key">מפתח חומרה</string>
     <string name="custom_data">נתונים מותאמים אישית</string>
     <string name="otp_type">סוג סיסמה חד־פעמית</string>
@@ -196,9 +187,6 @@
     <string name="content_description_nav_header">כותרת ניווט</string>
     <string name="navigation_drawer_open">פתיחת מגירת ניווט</string>
     <string name="navigation_drawer_close">סגירת מגירת ניווט</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi הוא יישום &lt;strong&gt;קוד פתוח&lt;/strong&gt; ו&lt;strong&gt;בלי פרסום&lt;/strong&gt;.
-\nהוא ניתן כפי שהוא, תחת רישיון &lt;strong&gt;GPLv3&lt;/strong&gt;, ללא כל אחריות.</string>
-    <string name="html_about_contribution">בכדי &lt;strong&gt;לשמור על החופש שלנו&lt;/strong&gt;, &lt;strong&gt;לתקן באגים&lt;/strong&gt;, &lt;strong&gt;להוסיף תכונות&lt;/strong&gt; &lt;strong&gt;ולהיות תמיד פעילים&lt;/strong&gt;, אנו סומכים על &lt;strong&gt;תרומתך&lt;/strong&gt;.</string>
     <string name="searchable">ניתן לחיפוש</string>
     <string name="inherited">ירושה</string>
     <string name="auto_type_sequence">רצף הקלדה אוטומטית</string>
@@ -263,7 +251,6 @@
     <string name="menu_restore_entry_history">שחזר היסטוריה</string>
     <string name="menu_delete_entry_history">מחק היסטוריה</string>
     <string name="subdomain_search_summary">חיפוש דומיינים של אינטרנט עם הגבלות תת־דומיינים</string>
-    <string name="read_only">מוגן מפני כתיבה</string>
     <string name="menu_master_key_settings">הגדרות מפתח ראשי</string>
     <string name="list_entries_show_username_title">הצג שמות משתמש</string>
     <string name="menu_security_settings">הגדרות אבטחה</string>
@@ -275,7 +262,6 @@
     <string name="menu_keystore_remove_key">מחק מפתח ביטול נעילת מכשיר</string>
     <string name="invalid_db_same_uuid">%1$s עם אותו UUID %2$s כבר קיים.</string>
     <string name="master_key_settings_summary">שינוי, חידוש</string>
-    <string name="info">מידע</string>
     <string name="menu_form_filling_settings_summary">מקלדת, מילוי אוטומטי, לוח העתקה</string>
     <string name="search_mode">מצב חיפוש</string>
     <string name="remember_database_locations_title">זכור מיקומי מסדי הנתונים</string>
@@ -300,9 +286,6 @@
     <string name="reset_education_screens_title">אפס רמזים לימודיים</string>
     <string name="education_entry_edit_title">ערוך את הרשומה</string>
     <string name="education_generate_password_title">צור סיסמה חזקה</string>
-    <string name="html_text_dev_feature_thanks">תודה רבה על תרומתך.</string>
-    <string name="html_text_dev_feature_upgrade">זכור לשמור על היישום מעודכן על ידי התקנת גרסאות חדשות.</string>
-    <string name="html_text_dev_feature_work_hard">אנו עובדים קשה כדי לשחרר את התכונה הזאת במהירות.</string>
     <string name="download_initialization">מאתחל…</string>
     <string name="remember_database_locations_summary">עוקב אחר המיקום שבו מאוחסנים מסדי הנתונים</string>
     <string name="remember_keyfile_locations_title">זכור מיקומי קובץ מפתח</string>
@@ -339,7 +322,6 @@
     <string name="other">אחר</string>
     <string name="education_sort_title">מיון פריטים</string>
     <string name="education_sort_summary">בחר כיצד רשומות וקבוצות ממוינות.</string>
-    <string name="html_text_ad_free">שלא כמו יישומי ניהול סיסמאות רבים, היישום הזה הוא &lt;strong&gt;נטול פרסומות&lt;/strong&gt;, &lt;strong&gt;תוכנה חופשית עם רישיון לא מגביל&lt;/strong&gt; ואינו אוסף מידע פרטי בשרתים שלו, לא משנה באיזו גרסה אתה משתמש.</string>
     <string name="enable">הפעל</string>
     <string name="compression_gzip">Gzip</string>
     <string name="enable_auto_save_database_title">שמירה אוטומטית של מסד הנתונים</string>
@@ -348,7 +330,6 @@
     <string name="database_data_compression_title">דחיסת נתונים</string>
     <string name="path">נתיב</string>
     <string name="database_data_compression_summary">דחיסת נתונים מקטינה את גודל מסד הנתונים</string>
-    <string name="biometric">ביומטרי</string>
     <string name="menu_security_settings_summary">הצפנה, מפתח פונקציית גזרה</string>
     <string name="remember_hardware_key_title">זכור מפתחות חומרה</string>
     <string name="remember_hardware_key_summary">עקוב אחר מפתחות החומרה שנעשה בהם שימוש</string>
@@ -394,7 +375,6 @@
     <string name="recycle_bin">סל מחזור</string>
     <string name="database_default_username_title">שם משתמש ברירת מחדל</string>
     <string name="database_custom_color_title">צבע מסד נתונים מותאם אישית</string>
-    <string name="compression">דחיסה</string>
     <string name="compression_none">ללא</string>
     <string name="keyboard">מקלדת</string>
     <string name="magic_keyboard_title">Magikeyboard</string>
@@ -514,7 +494,6 @@
     <string name="description_app_properties">מאפייני KeePassPN לניהול הגדרות יישום</string>
     <string name="error_import_app_properties">שגיאה במהלך ייבוא הגדרות יישום.</string>
     <string name="warning_database_revoked">סייר קבצים שלל את הגישה לקובץ, סגור את מסד הנתונים ופתח מחדש מהמיקום שלו.</string>
-    <string name="build_label">בנייה %1$s</string>
     <string name="success_export_app_properties">הגדרות יישום יוצאו</string>
     <string name="at_least_one_char">לפחות תו אחד מכל סוג</string>
     <string name="warning_database_already_opened">מסד נתונים כבר פתוח, סגור אותו תחילה כדי לפתוח את החדש</string>
@@ -558,7 +537,6 @@
     <string name="export_app_properties_title">ייצוא הגדרות יישום</string>
     <string name="export_app_properties_summary">צור קובץ כדי לייצא הגדרות יישום</string>
     <string name="error_export_app_properties">שגיאה במהלך ייצוא הגדרות יישום.</string>
-    <string name="html_text_feature_generosity">&lt;strong&gt;הסגנון החזותי&lt;/strong&gt; הזה זמין הודות לנדיבות שלך.</string>
     <string name="html_text_dev_feature_contibute">על ידי &lt;strong&gt;תרומה&lt;/strong&gt;,</string>
     <string name="hide_templates_title">הסתר תבניות</string>
     <string name="html_text_dev_feature_encourage">אתה מעודד מפתחים ליצור &lt;strong&gt;תכונות חדשות&lt;/strong&gt; ול&lt;strong&gt;תקן באגים&lt;/strong&gt; לפי דבריך.</string>
@@ -572,7 +550,6 @@
     <string name="recursive_number_entries_summary">מחשב באופן רקורסיבי את מספר הרשומות בקבוצה</string>
     <string name="autofill_manual_selection_summary">הצג אפשרות לאפשר למשתמש לבחור ערך מסד נתונים</string>
     <string name="education_read_only_title">הגן על מסד הנתונים שלך מפני כתיבה</string>
-    <string name="html_text_donation">על ידי &lt;strong&gt;תרומה&lt;/strong&gt; לפרויקט &lt;i&gt;(כספית, קוד, תרגום)&lt;/i&gt;, אתה תעזור לו להמשיך לחיות ולשגשג, ואתה גם תהיה זכאי להליך פתיחת &lt;strong&gt;ערכת נושא&lt;/strong&gt;.</string>
     <string name="warning_empty_password">להמשיך ללא הגנת ביטול נעילה באמצעות סיסמה?</string>
     <string name="warning_file_too_big">מסד נתונים של KeePass אמור להכיל רק קבצי שירות קטנים (כגון קבצי מפתח PGP).\n\nמסד הנתונים שלך עשוי להפוך לגדול מאד ולהפחית ביצועים עם העלאה זו.</string>
     <string name="warning_exact_alarm">לא אפשרת ליישום להשתמש בהתראה מדויקת. כתוצאה מכך, התכונות שדורשות קוצב זמן לא יתבצעו עם זמן מדויק.</string>
@@ -605,12 +582,10 @@
     <string name="education_validate_entry_summary">זכור לאמת את הרשומה שלך ולשמור את מסד הנתונים שלך.\n\nאם נעילה אוטומטית מופעלת ואתה שוכח שעשית שינוי, אתה מסתכן באיבוד הנתונים שלך.</string>
     <string name="education_entry_new_field_summary">רשום שדה נוסף, הוסף ערך והגן עליו באופן אופציונלי.</string>
     <string name="education_setup_OTP_summary">הגדרת ניהול סיסמה חד־פעמית (HOTP / TOTP) כדי לייצר אסימון המבוקש עבור אימות דו־גורמי (2FA).</string>
-    <string name="html_text_buy_pro">על ידי קניית גרסת הפרו, תהיה לך גישה ל&lt;strong&gt;סגנון החזותי&lt;/strong&gt; הזה ותעזור במיוחד עם &lt;strong&gt;ההגשמה של פרויקטים קהילתיים.&lt;/strong&gt;</string>
     <string name="error_otp_secret_length">מפתח סודי חייב להיות לפחות %1$d תווים.</string>
     <string name="entry_application_id">מזהה אפליקציה</string>
     <string name="warning_overwrite_data_title">להחליף נתונים קיימים?</string>
     <string name="warning_overwrite_data_description">פעולה זו תחליף את הנתונים הקיימים בערך, ניתן לאחזר את הנתונים הישנים אם ההיסטוריה מופעלת.</string>
-    <string name="passkeys">מפתחות גישה</string>
     <string name="passkeys_preference_title">הגדרות מפתחות גישה</string>
     <string name="passkeys_close_database_title">סגור מסד נתונים</string>
     <string name="passkeys_close_database_summary">סגור את מסד הנתונים לאחר בחירת מפתח גישה</string>
@@ -717,7 +692,6 @@
 
 כדי לשמור על החופש שלנו, לתקן באגים, להוסיף תכונות ולשמור על הפרויקט פעיל, אנו מצפים לתרומתכם.</string>
 
-    <string name="extended_ASCII">ASCII מורחב</string>
     <string name="lower_case">אותיות קטנות</string>
     <string name="style_name_classic">קלאסי</string>
     <string name="style_name_dark">כהה</string>

@@ -21,7 +21,6 @@
 --><resources>
     <string name="feedback">Feedback</string>
     <string name="homepage">Startpagina</string>
-    <string name="accept">Accepteren</string>
     <string name="add_entry">Item toevoegen</string>
     <string name="add_group">Groep toevoegen</string>
     <string name="encryption_algorithm">Versleutelingsalgoritme</string>
@@ -29,7 +28,6 @@
     <string name="app_timeout_summary">Inactieve tijd waarna de database vergrendeld wordt</string>
     <string name="application">App</string>
     <string name="menu_app_settings">App-instellingen</string>
-    <string name="brackets">Haakjes</string>
     <string name="file_manager_install_description">Een bestandsbeheerder die de actie ACTION_CREATE_DOCUMENT en ACTION_OPEN_DOCUMENT accepteert, is vereist om databasebestanden te maken, openen en opslaan.</string>
     <string name="clipboard_timeout">Time-out van het klembord</string>
     <string name="clipboard_timeout_summary">Duur van opslag op het klembord (indien ondersteund op dit apparaat)</string>
@@ -38,8 +36,6 @@
     <string name="decrypting_db">Database-inhoud decoderen …</string>
     <string name="default_checkbox">Als standaarddatabase gebruiken</string>
     <string name="digits">Cijfers</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi is &lt;strong&gt;open source&lt;/strong&gt; en &lt;strong&gt;zonder reclame&lt;/strong&gt;.
-\nHet wordt geleverd zoals het is, onder &lt;strong&gt;GPLv3&lt;/strong&gt; -licentie, zonder enige garantie.</string>
     <string name="select_database_file">Bestaande kluis openen</string>
     <string name="entry_accessed">Laatst geopend</string>
     <string name="entry_cancel">Annuleren</string>
@@ -75,7 +71,6 @@
     <string name="list_size_title">Grootte van lijstitems</string>
     <string name="list_size_summary">Tekstgrootte in de itemslijst</string>
     <string name="loading_database">Database laden…</string>
-    <string name="lowercase">Kleine letters</string>
     <string name="about">Over</string>
     <string name="menu_change_key_settings">Hoofdsleutel wijzigen</string>
     <string name="settings">Instellingen</string>
@@ -85,7 +80,6 @@
     <string name="menu_open">Openen</string>
     <string name="menu_search">Zoeken</string>
     <string name="menu_showpass">Wachtwoord tonen</string>
-    <string name="minus">Minus</string>
     <string name="never">Nooit</string>
     <string name="no_results">Geen zoekresultaten</string>
     <string name="no_url_handler">Installeer een webbrowser om deze URL te openen.</string>
@@ -96,11 +90,8 @@
     <string name="saving_database">Database opslaan…</string>
     <string name="space">Spatie</string>
     <string name="sort_db">Natuurlijke volgorde</string>
-    <string name="special">Speciaal</string>
     <string name="search">Zoeken</string>
-    <string name="underline">Onderstrepen</string>
     <string name="unsupported_db_version">Niet-ondersteunde databaseversie.</string>
-    <string name="uppercase">Hoofdletters</string>
     <string name="version_label">Versie %1$s</string>
     <string name="education_unlock_summary">Voer het wachtwoord en/of sleutelbestand in om je database te ontgrendelen. 
 \n 
@@ -112,7 +103,6 @@
     </string-array>
     <string name="encryption">Versleuteling</string>
     <string name="key_derivation_function">Sleutelafleidingsfunctie</string>
-    <string name="allow">Toestaan</string>
     <string name="clipboard_error_title">Fout met klembord</string>
     <string name="error_load_database">De database is niet geladen.</string>
     <string name="error_load_database_KDF_memory">KDF-geheugengebruik te hoog.</string>
@@ -130,7 +120,6 @@
     <string name="menu_file_selection_read_only">Alleen-lezen</string>
     <string name="menu_open_file_read_and_write">Lezen en schrijven</string>
     <string name="protection">Beveiliging</string>
-    <string name="read_only">Alleen-lezen</string>
     <string name="show_recent_files_title">Bestandsgeschiedenis</string>
     <string name="show_recent_files_summary">Locaties van recente databases tonen</string>
     <string name="encryption_explanation">Database-versleutelingsalgoritme voor alle gegevens</string>
@@ -227,23 +216,15 @@
     <string name="education_lock_summary">Database snel vergrendelen. Je kunt de app zo instellen dat deze na een tijdje wordt vergrendeld en wanneer het scherm wordt uitgeschakeld.</string>
     <string name="education_sort_title">Items sorteren</string>
     <string name="education_sort_summary">Kies hoe items en groepen worden gesorteerd.</string>
-    <string name="html_text_ad_free">In tegenstelling tot veel apps voor wachtwoordbeheer, is deze &lt;strong&gt; reclamevrij&lt;/strong&gt;, &lt;strong&gt; vrije software &lt;/strong&gt; en verzamelt het geen persoonlijke gegevens op haar servers, ongeacht de versie die je gebruikt.</string>
-    <string name="html_text_buy_pro">Door de pro-versie te kopen krijg je toegang tot dit &lt;strong&gt;visuele thema&lt;/strong&gt; en draag je bij aan het &lt;strong&gt;realiseren van gemeenschapsprojecten.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">Dit &lt;strong&gt;visuele thema&lt;/strong&gt; is beschikbaar gemaakt dankzij jouw vrijgevigheid.</string>
-    <string name="html_text_donation">Door &lt;strong&gt;bij te dragen&lt;/strong&gt; aan het project &lt;i&gt;(financieel, code, vertaling)&lt;/i&gt;, help je het om te blijven leven en bloeien en kom je bovendien in aanmerking voor het &lt;strong&gt;thema&lt;/strong&gt; ontgrendelingsprocedure.</string>
     <string name="html_text_dev_feature">Deze functie &lt;strong&gt;wordt momenteel ontwikkeld&lt;/strong&gt; en kan alleen beschikbaar komen middels jouw &lt;strong&gt;bijdrage&lt;/strong&gt;.</string>
     <string name="html_text_dev_feature_contibute">Door &lt;strong&gt;bij te dragen&lt;/strong&gt;,</string>
     <string name="html_text_dev_feature_encourage">motiveer je ontwikkelaars om &lt;strong&gt;nieuwe functies&lt;/strong&gt; te creëren en &lt;strong&gt;problemen op te lossen&lt;/strong&gt;.</string>
-    <string name="html_text_dev_feature_thanks">Hartelijk bedankt voor je bijdrage.</string>
-    <string name="html_text_dev_feature_work_hard">We zijn druk bezig om deze functie snel beschikbaar te stellen.</string>
-    <string name="html_text_dev_feature_upgrade">Vergeet niet je app up-to-date te houden door nieuwe versies te installeren.</string>
     <string name="download">Downloaden</string>
     <string name="contribute">Bijdragen</string>
     <string name="style_choose_title">App-thema</string>
     <string name="style_choose_summary">Thema gebruikt in de app</string>
     <string name="icon_pack_choose_title">Pictogrammenpakket</string>
     <string name="icon_pack_choose_summary">Gebruikt pictogrammenpakket</string>
-    <string name="build_label">Editie %1$s</string>
     <string name="keyboard_label">Magikeyboard (KeePassPN)</string>
     <string name="keyboard_setting_label">Instellingen Magikeyboard</string>
     <string name="keyboard_entry_timeout_title">Time-out</string>
@@ -283,7 +264,6 @@
     <string name="content_description_keyboard_close_fields">Velden sluiten</string>
     <string name="error_create_database_file">Kan geen database aanmaken met dit wachtwoord en sleutelbestand.</string>
     <string name="menu_device_unlock_settings">Apparaatontgrendeling</string>
-    <string name="biometric">Biometrie</string>
     <string name="biometric_auto_open_prompt_title">Auto-open suggestie</string>
     <string name="biometric_auto_open_prompt_summary">Automatisch om apparaatontgrendeling vragen als een database hiervoor is ingesteld</string>
     <string name="enable">Inschakelen</string>
@@ -325,7 +305,6 @@
     <string name="settings_database_force_changing_master_key_next_time_title">Volgende keer verplicht vernieuwen</string>
     <string name="database_default_username_title">Standaard gebruikersnaam</string>
     <string name="database_custom_color_title">Aangepaste databasekleur</string>
-    <string name="compression">Compressie</string>
     <string name="compression_none">Geen</string>
     <string name="compression_gzip">Gzip</string>
     <string name="device_keyboard_setting_title">Toetsenbordinstellingen</string>
@@ -363,7 +342,6 @@
     <string name="error_save_database">De database is niet opgeslagen.</string>
     <string name="error_create_database">Databasebestand is niet aangemaakt.</string>
     <string name="entry_attachments">Bijlagen</string>
-    <string name="html_about_contribution">Om &lt;strong&gt;onze vrijheid te behouden&lt;/strong&gt;, &lt;strong&gt;fouten te verhelpen&lt;/strong&gt;, &lt;strong&gt;functies toe te voegen&lt;/strong&gt; en &lt;strong&gt;altijd actief te blijven&lt;/strong&gt;, rekenen wij op jouw &lt;strong&gt;bijdrage&lt;/strong&gt;.</string>
     <string name="entry_add_attachment">Bijlage toevoegen</string>
     <string name="discard">Weggooien</string>
     <string name="discard_changes">Wijzigingen weggooien\?</string>
@@ -590,7 +568,6 @@
     <string name="error_unable_merge_database_kdb">Het is niet mogelijk je database samen te voegen met een kdb database.</string>
     <string name="error_no_hardware_key">Kies een fysieke sleutel.</string>
     <string name="remember_hardware_key_summary">Houdt de gebruikte fysieke sleutels bij</string>
-    <string name="html_about_privacy">&lt;strong&gt;Er worden geen gebruikersgegevens opgehaald&lt;/strong&gt;, deze applicatie maakt geen verbinding met een server, werkt alleen lokaal en respecteert volledig de privacy van gebruikers.</string>
     <string name="error_location_unknown">Locatie van database is onbekend, actie kan niet worden uitgevoerd.</string>
     <string name="content_description_hardware_key_checkbox">Fysieke sleutel-selectievak</string>
     <string name="waiting_challenge_request">In afwachting van de reactietest-vraag…</string>
@@ -607,7 +584,6 @@
     <string name="menu_appearance_settings_summary">Thema\'s, kleuren, pictogrammen, lettertypen, attributen</string>
     <string name="menu_app_settings_summary">Zoeken, vergrendelen, geschiedenis, eigenschappen</string>
     <string name="menu_form_filling_settings_summary">Toetsenbord, automatisch aanvullen, klembord</string>
-    <string name="info">Informatie</string>
     <string name="menu_security_settings_summary">Versleuteling, sleutelafleidingsfunctie</string>
     <string name="warning_database_notification_permission">Met de meldingstoestemming kunt u de status van de database weergeven en vergrendelen met een gemakkelijk toegankelijke knop.
 \n
@@ -633,7 +609,6 @@
     <string name="credential_provider">Dienst Automatisch aanvullen</string>
     <string name="credential_provider_service_subtitle">Passkeys, Dienst Automatisch aanvullen</string>
     <string name="credential_provider_service_name">KeePassPN Dienst Automatisch aanvullen</string>
-    <string name="passkeys">Passkeys</string>
     <string name="passkeys_preference_title">Instellingen voor passkeys</string>
     <string name="passkeys_close_database_title">Database sluiten</string>
     <string name="passkeys_close_database_summary">Database sluiten na selectie van passkey</string>
@@ -748,7 +723,6 @@ Er worden geen gebruikersgegevens verzameld, de app maakt geen verbinding met se
 
 Om onze vrijheid te behouden, bugs te verhelpen, functies toe te voegen en het project actief te houden, rekenen we op jouw bijdrage.</string>
 
-    <string name="extended_ASCII">Uitgebreide ASCII</string>
     <string name="lower_case">kleine letters</string>
     <string name="style_name_classic">Klassiek</string>
     <string name="style_name_dark">Donker</string>

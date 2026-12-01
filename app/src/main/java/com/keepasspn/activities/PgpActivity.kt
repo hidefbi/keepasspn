@@ -530,7 +530,7 @@ class PgpActivity : DatabaseLockActivity() {
     }
 
     private fun showGenerateDialog() {
-        val view = LayoutInflater.from(this).inflate(R.layout.dialog_pgp_generate, null)
+        val view = LayoutInflater.from(this).inflate(R.layout.dialog_pgp_generate, null, false)
         val nameEdit: EditText = view.findViewById(R.id.pgp_generate_name)
         val passEdit: EditText = view.findViewById(R.id.pgp_generate_passphrase)
         val repeatEdit: EditText = view.findViewById(R.id.pgp_generate_passphrase_repeat)
@@ -693,7 +693,7 @@ class PgpActivity : DatabaseLockActivity() {
             Toast.makeText(this, R.string.pgp_key_known, Toast.LENGTH_SHORT).show()
             return
         }
-        val view = LayoutInflater.from(this).inflate(R.layout.dialog_pgp_import_confirm, null)
+        val view = LayoutInflater.from(this).inflate(R.layout.dialog_pgp_import_confirm, null, false)
         view.findViewById<TextView>(R.id.pgp_import_confirm_user).text = info.userIds.firstOrNull() ?: info.fingerprint
         view.findViewById<TextView>(R.id.pgp_import_confirm_fingerprint).text =
             info.fingerprint.chunked(4).joinToString(" ")

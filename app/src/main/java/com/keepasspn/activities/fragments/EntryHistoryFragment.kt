@@ -1,5 +1,6 @@
 package com.keepasspn.activities.fragments
 
+import android.annotation.SuppressLint
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
@@ -62,6 +63,8 @@ class EntryHistoryFragment: Fragment() {
      * History
      * -------------
      */
+    // full refresh kept for now, finer notify calls would need a diff
+    @SuppressLint("NotifyDataSetChanged")
     private fun assignHistory(history: List<EntryInfo>?) {
         historyAdapter?.clear()
         history?.let {

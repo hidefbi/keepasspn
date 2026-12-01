@@ -3,9 +3,10 @@ package com.keepasspn.credentialprovider.autofill
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
-import android.net.Uri
 import android.os.Build
 import androidx.annotation.RequiresApi
+import androidx.core.content.edit
+import androidx.core.net.toUri
 import com.keepasspn.encrypt.Signature.getAllFingerprints
 
 /**
@@ -54,7 +55,7 @@ object TrustedBrowsers {
      * and Google Play services is not a browser either.
      */
     fun candidatePackages(context: Context): List<String> {
-        val intent = Intent(Intent.ACTION_VIEW, Uri.parse("https://example.com"))
+        val intent = Intent(Intent.ACTION_VIEW, "https://example.com".toUri())
             .addCategory(Intent.CATEGORY_BROWSABLE)
         val packageManager = context.packageManager
         val resolveInfos = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
@@ -98,7 +99,7 @@ object TrustedBrowsers {
     }
 
     fun removeUserBrowser(context: Context, packageName: String) {
-        prefs(context).edit().remove(packageName).apply()
+        prefs(context).edit { remove(packageName) }
     }
 
     /**

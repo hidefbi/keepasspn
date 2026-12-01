@@ -66,6 +66,8 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:name="com.keepasspn.app.App"
         android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="false"
         android:largeHeap="true"
         android:resizeableActivity="true"
         android:supportsRtl="true"
@@ -177,7 +179,8 @@
         <activity
             android:name="com.keepasspn.activities.ImportOtpScannerActivity"
             android:configChanges="keyboardHidden|orientation|screenSize"
-            android:screenOrientation="portrait" />
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity,DiscouragedApi" />
         <activity
             android:name="com.keepasspn.activities.KeyGeneratorActivity"
             android:configChanges="keyboardHidden" />

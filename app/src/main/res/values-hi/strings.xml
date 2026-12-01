@@ -19,7 +19,6 @@
 --><resources>
     <string name="feedback">प्रतिक्रिया</string>
     <string name="homepage">होमपेज</string>
-    <string name="accept">स्वीकार करें</string>
     <string name="add_entry">रिकॉर्ड जोड़ें</string>
     <string name="add_group">समूह जोड़ें</string>
     <string name="encryption">एन्क्रिप्शन</string>
@@ -28,8 +27,6 @@
     <string name="app_timeout">समय समाप्त</string>
     <string name="app_timeout_summary">डाटाबेस के बन्द होने से पहले तक का समय</string>
     <string name="application">ऐप</string>
-    <string name="brackets">कोष्ठक</string>
-    <string name="allow">अनुमति दें</string>
     <string name="clipboard_error_title">क्लिपबोर्ड एरर</string>
     <string name="clipboard_timeout">क्लिपबोर्ड टाइमआउट</string>
     <string name="clipboard_timeout_summary">क्लिपबोर्ड में भंडारण की अवधि (यदि आपके डिवाइस द्वारा समर्थित है)</string>
@@ -38,8 +35,6 @@
     <string name="decrypting_db">डेटाबेस सामग्री डिक्रिप्ट कर रहे है…</string>
     <string name="default_checkbox">डिफ़ॉल्ट डेटाबेस के रूप में उपयोग करें</string>
     <string name="digits">अंक</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi &lt;strong&gt;ओपन सोर्स&lt;/strong&gt; है और &lt;strong&gt;बिना किसी विज्ञापन&lt;/strong&gt; के उपलब्ध है।
-\nइसे &lt;strong&gt;GPLv3&lt;/strong&gt; लाइसेंस के अन्तर्गत बिना किसी वारन्टि के प्रदान किया गया है।</string>
     <string name="entry_accessed">एक्सेस किया गया</string>
     <string name="entry_cancel">रद्द करें</string>
     <string name="entry_notes">टिप्पणियाँ</string>
@@ -145,7 +140,6 @@
     <string name="error_field_name_already_exists">फ़ील्ड का नाम पहले से मौजूद है।</string>
     <string name="error_upload_file">फ़ाइल डेटा को अपलोड करते समय एक त्रुटि हुई।</string>
     <string name="error_duplicate_file">फ़ाइल डेटा पहले से उपलब्ध है।</string>
-    <string name="info">जानकारी</string>
     <string name="clipboard_otp_notifications_title">ओटीपी सूचना</string>
     <string name="content_description_add_item">आइटम जोड़ें</string>
     <string name="content_description_hardware_key_checkbox">हार्डवेयर कुंजी चेकबॉक्स</string>
@@ -191,7 +185,6 @@
 
 अपनी स्वतंत्रता बनाए रखने, बग ठीक करने, सुविधाएँ जोड़ने और परियोजना को सक्रिय रखने के लिए, हम आपके योगदान की प्रतीक्षा कर रहे हैं।</string>
 
-    <string name="extended_ASCII">विस्तारित ASCII</string>
 
     <string name="database_category_import_key">database_category_import</string>
     <string name="import_entries_key">import_entries</string>

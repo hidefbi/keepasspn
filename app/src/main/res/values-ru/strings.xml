@@ -19,7 +19,6 @@
 --><resources>
     <string name="feedback">Отзыв</string>
     <string name="homepage">Сайт</string>
-    <string name="accept">Принять</string>
     <string name="add_entry">Новая запись</string>
     <string name="add_group">Новая группа</string>
     <string name="encryption_algorithm">Алгоритм шифрования</string>
@@ -27,7 +26,6 @@
     <string name="app_timeout_summary">Время неактивности до блокировки базы</string>
     <string name="application">Приложение</string>
     <string name="menu_app_settings">Настройки приложения</string>
-    <string name="brackets">{[(Скобки)]}</string>
     <string name="file_manager_install_description">Создание, открытие и сохранение файла базы требует установки файлового менеджера, который принимает действия Intent ACTION_CREATE_DOCUMENT и ACTION_OPEN_DOCUMENT.</string>
     <string name="clipboard_error_title">Ошибка буфера обмена</string>
     <string name="clipboard_timeout">Задержка очистки буфера обмена</string>
@@ -37,8 +35,6 @@
     <string name="decrypting_db">Расшифровка базы…</string>
     <string name="default_checkbox">База по умолчанию</string>
     <string name="digits">Цифры</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi — это программное обеспечение &lt;strong&gt;с открытым исходным кодом&lt;/strong&gt; и &lt;strong&gt;без рекламы&lt;/strong&gt;.
-\nРаспространяется под лицензией &lt;strong&gt;GPLv3&lt;/strong&gt; без каких-либо гарантий.</string>
     <string name="select_database_file">Открыть базу паролей</string>
     <string name="entry_accessed">Доступ</string>
     <string name="entry_cancel">Назад</string>
@@ -78,7 +74,6 @@
     <string name="list_size_title">Размер списка</string>
     <string name="list_size_summary">Размер текста элементов списка</string>
     <string name="loading_database">Загрузка базы…</string>
-    <string name="lowercase">Строчные</string>
     <string name="about">О программе</string>
     <string name="menu_change_key_settings">Изменить главный пароль</string>
     <string name="settings">Настройки</string>
@@ -88,12 +83,10 @@
     <string name="menu_open">Открыть</string>
     <string name="menu_search">Поиск</string>
     <string name="menu_showpass">Показать пароль</string>
-    <string name="minus">-Дефис-</string>
     <string name="never">Никогда</string>
     <string name="no_results">Совпадения не найдены</string>
     <string name="no_url_handler">Установите браузер, чтобы открыть эту ссылку.</string>
     <string name="protection">Защита</string>
-    <string name="read_only">Только чтение</string>
     <string name="content_description_remove_from_list">Убрать из списка</string>
     <string name="root">Корень</string>
     <string name="rounds">Раунды шифрования</string>
@@ -101,11 +94,8 @@
     <string name="saving_database">Сохранение базы…</string>
     <string name="space">П р о б е л</string>
     <string name="sort_db">Естественный порядок</string>
-    <string name="special">$пеци@льные</string>
     <string name="search">Поиск</string>
-    <string name="underline">_Подчёркивание_</string>
     <string name="unsupported_db_version">Неподдерживаемая версия базы.</string>
-    <string name="uppercase">ЗАГЛАВНЫЕ</string>
     <string name="warning">Внимание</string>
     <string name="warning_password_encoding">Избегайте использования в пароле символов вне кодировки текста в файле базы, так как эти символы будут преобразованы в одинаковый символ.</string>
     <string name="version_label">Версия %1$s</string>
@@ -134,7 +124,6 @@
     <string name="sort_creation_time">Время создания</string>
     <string name="sort_last_modify_time">Время изменения</string>
     <string name="sort_last_access_time">Время последнего доступа</string>
-    <string name="allow">Разрешить</string>
     <string name="error_load_database">Невозможно загрузить базу.</string>
     <string name="error_load_database_KDF_memory">Использование памяти функцией формирования ключа (KDF) слишком велико.</string>
     <string name="list_entries_show_username_title">Показывать имя</string>
@@ -223,16 +212,9 @@
     <string name="education_lock_summary">Быстро блокируйте вашу базу. Вы можете настроить приложение так, чтобы заблокировать её через некоторое время и при выключении экрана.</string>
     <string name="education_sort_title">Сортировка записей</string>
     <string name="education_sort_summary">Выберите критерий сортировки записей и групп.</string>
-    <string name="html_text_ad_free">В отличие от многих других приложений управления паролями, здесь &lt;strong&gt;нет рекламы&lt;/strong&gt;, и оно &lt;strong&gt;свободно от лицензирования&lt;/strong&gt;. Приложение не собирает ваши личные данные на своих серверах независимо от версии, которую вы используете.</string>
-    <string name="html_text_buy_pro">Купите pro–версию и откройте доступ к этой &lt;strong&gt;теме&lt;/strong&gt;. Покупая pro-версию, вы помогаете &lt;strong&gt;разработчикам открытого ПО.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">Эти &lt;strong&gt;визуальные стили&lt;/strong&gt; доступны благодаря вашей щедрости.</string>
-    <string name="html_text_donation">Произведя &lt;strong&gt;вклад&lt;/strong&gt; в проект &lt;i&gt;(в денежном выражении, программным кодом или переводом)&lt;/i&gt;, вы поможете ему жить и процветать, а также получите право на разблокировку &lt;strong&gt;тем оформления&lt;/strong&gt;.</string>
     <string name="html_text_dev_feature">Эта функция находится &lt;strong&gt;в разработке&lt;/strong&gt; и требует вашего &lt;strong&gt;участия&lt;/strong&gt;, чтобы стать доступной в ближайшее время.</string>
     <string name="html_text_dev_feature_contibute">&lt;strong&gt;Участвуя в проекте&lt;/strong&gt;,</string>
     <string name="html_text_dev_feature_encourage">вы поощряете разработчиков добавлять &lt;strong&gt;новые возможности&lt;/strong&gt; и &lt;strong&gt;исправлять ошибки&lt;/strong&gt; в соответствии с вашими замечаниями.</string>
-    <string name="html_text_dev_feature_thanks">Большое спасибо за поддержку.</string>
-    <string name="html_text_dev_feature_work_hard">Мы прилагаем все усилия, чтобы быстро выпустить эту функцию.</string>
-    <string name="html_text_dev_feature_upgrade">Не забывайте обновлять приложение.</string>
     <string name="download">Скачать</string>
     <string name="contribute">Помочь проекту</string>
     <string name="style_choose_title">Тема приложения</string>
@@ -241,7 +223,6 @@
     <string name="icon_pack_choose_summary">Набор значков, используемый в приложении</string>
     <string name="keyboard_label">Magikeyboard (KeePassPN)</string>
     <string name="keyboard_setting_label">Настройки Magikeyboard</string>
-    <string name="build_label">Сборка %1$s</string>
     <string name="keyboard_entry_timeout_title">Задержка</string>
     <string name="keyboard_entry_timeout_summary">Время до очистки вводимой записи</string>
     <string name="keyboard_notification_entry_title">Информационное уведомление</string>
@@ -278,7 +259,6 @@
     <string name="content_description_keyboard_close_fields">Закрыть поля</string>
     <string name="error_create_database_file">Невозможно создать базу с этим паролем и ключевым файлом.</string>
     <string name="menu_device_unlock_settings">Разблокировка устройства</string>
-    <string name="biometric">Биометрический ключ</string>
     <string name="biometric_auto_open_prompt_title">Автозапрос ключа</string>
     <string name="biometric_auto_open_prompt_summary">Автоматически запрашивать разблокировку устройства, если она установлена для базы</string>
     <string name="enable">Включить</string>
@@ -321,7 +301,6 @@
     <string name="settings_database_force_changing_master_key_next_time_title">Принудительная смена в следующий раз</string>
     <string name="database_default_username_title">Имя по умолчанию</string>
     <string name="database_custom_color_title">Произвольный цвет базы</string>
-    <string name="compression">Сжатие</string>
     <string name="compression_none">Нет</string>
     <string name="compression_gzip">Gzip</string>
     <string name="device_keyboard_setting_title">Настройки клавиатур устройства</string>
@@ -348,7 +327,6 @@
     <string name="hide_expired_entries_summary">Не показывать записи с истёкшим сроком действия</string>
     <string name="contact">Контактная информация</string>
     <string name="contribution">Помощь проекту</string>
-    <string name="html_about_contribution">Для &lt;strong&gt;сохранения нашей независимости&lt;/strong&gt;, &lt;strong&gt;исправления ошибок&lt;/strong&gt;, &lt;strong&gt;добавления новых функций&lt;/strong&gt; и &lt;strong&gt;поддержания разработки в активном состоянии&lt;/strong&gt;, мы рассчитываем на вашу &lt;strong&gt;поддержку&lt;/strong&gt;.</string>
     <string name="auto_focus_search_title">Быстрый поиск</string>
     <string name="auto_focus_search_summary">Открывать поисковый запрос при открытии базы</string>
     <string name="remember_database_locations_title">Помнить расположение баз</string>
@@ -592,7 +570,6 @@
     <string name="enable_screenshot_mode_summary">Разрешать сторонним приложениям делать снимки или запись экрана приложения</string>
     <string name="waiting_challenge_request">Ожидание запроса на вызов…</string>
     <string name="waiting_challenge_response">Ожидание ответа на вызов…</string>
-    <string name="html_about_privacy">&lt;strong&gt;Никакие пользовательские данные не собираются&lt;/strong&gt;, это приложение не подключается ни к одному серверу, работает исключительно локально и полностью соблюдает конфиденциальность пользователей.</string>
     <string name="auto_type">Автонабор</string>
     <string name="merge_success">Объединение выполнено</string>
     <string name="later">Позже</string>
@@ -606,7 +583,6 @@
     <string name="education_validate_entry_summary">Не забывайте проверять введённые данные и сохранять базу.
 \n
 \nЕсли сработает автоматическая блокировка, а вы забудете, что вносили изменения, то рискуете потерять данные.</string>
-    <string name="info">Информация</string>
     <string name="master_key_settings_summary">Изменение, обновление</string>
     <string name="warning_permission">Разрешение необходимо для отображения уведомлений</string>
     <string name="menu_appearance_settings_summary">Темы, цвета, значки, шрифты, атрибуты</string>
@@ -629,7 +605,6 @@
     <string name="warning_overwrite_data_title">Перезаписать существующие данные?</string>
     <string name="warning_overwrite_data_description">Будут заменены существующие данные в записи. Если включена история, там могут оказаться старые данные.</string>
     <string name="credential_provider">Поставщик учётных данных</string>
-    <string name="passkeys">Ключи доступа</string>
     <string name="passkeys_preference_title">Настройки ключей доступа</string>
     <string name="passkeys_close_database_title">Закрывать базу</string>
     <string name="passkeys_close_database_summary">Закрывать базу после выбора ключа доступа</string>
@@ -746,7 +721,6 @@
 
 Чтобы сохранить нашу свободу, исправлять ошибки, добавлять новые функции и поддерживать проект в активном состоянии, мы рассчитываем на ваш вклад.</string>
 
-    <string name="extended_ASCII">Расширенный набор ASCII</string>
     <string name="lower_case">нижний регистр</string>
     <string name="style_name_classic">Классическая</string>
     <string name="style_name_dark">Тёмная</string>

@@ -19,7 +19,6 @@
 --><resources>
     <string name="feedback">反馈</string>
     <string name="homepage">主页</string>
-    <string name="accept">接受</string>
     <string name="add_entry">添加条目</string>
     <string name="add_group">添加分组</string>
     <string name="encryption_algorithm">加密算法</string>
@@ -27,7 +26,6 @@
     <string name="app_timeout_summary">锁定数据库前的空闲时间</string>
     <string name="application">应用</string>
     <string name="menu_app_settings">应用设置</string>
-    <string name="brackets">括号</string>
     <string name="file_manager_install_description">需要一款接受意图操作 ACTION_CREATE_DOCUMENT 和 ACTION_OPEN_DOCUMENT 的文件管理器来创建、打开和保存数据库文件。</string>
     <string name="clipboard_timeout">剪贴板超时设置</string>
     <string name="clipboard_timeout_summary">剪贴板存储时长（如果您的设备支持）</string>
@@ -36,7 +34,6 @@
     <string name="decrypting_db">正在解密数据库内容…</string>
     <string name="default_checkbox">设为默认数据库</string>
     <string name="digits">数字</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi 是一个&lt;strong&gt;不含广告&lt;/strong&gt;的&lt;strong&gt;开源软件&lt;/strong&gt;。\n它是以 &lt;strong&gt;GPLv3&lt;/strong&gt; 许可证依原样提供，不含任何形式的担保。</string>
     <string name="select_database_file">打开现有密码库</string>
     <string name="entry_accessed">访问时间</string>
     <string name="entry_cancel">取消</string>
@@ -72,7 +69,6 @@
     <string name="list_size_title">列表项目大小</string>
     <string name="list_size_summary">列表文字大小</string>
     <string name="loading_database">正在加载数据库…</string>
-    <string name="lowercase">小写</string>
     <string name="about">关于</string>
     <string name="menu_change_key_settings">更改主密钥</string>
     <string name="settings">设置</string>
@@ -81,7 +77,6 @@
     <string name="menu_edit">编辑</string>
     <string name="menu_open">打开</string>
     <string name="menu_search">搜索</string>
-    <string name="minus">减号</string>
     <string name="never">从不</string>
     <string name="no_results">没有搜索结果</string>
     <string name="no_url_handler">需要安装网络浏览器才能打开这个网址。</string>
@@ -92,11 +87,8 @@
     <string name="saving_database">正在保存数据库…</string>
     <string name="space">空格</string>
     <string name="sort_db">自然排序</string>
-    <string name="special">特殊符号</string>
     <string name="search">搜索</string>
-    <string name="underline">下划线</string>
     <string name="unsupported_db_version">不支持的数据库版本。</string>
-    <string name="uppercase">大写</string>
     <string name="education_unlock_summary">输入密码和/或密钥文件来解锁你的数据库。
 \n 
 \n记得在每次做出更改后，将数据库文件备份至安全的地方。</string>
@@ -106,7 +98,6 @@
         <item>大</item>
     </string-array>
     <string name="encryption">加密</string>
-    <string name="allow">允许</string>
     <string name="clipboard_error_title">剪贴板错误</string>
     <string name="style_choose_title">应用主题</string>
     <string name="icon_pack_choose_title">图标包</string>
@@ -126,7 +117,6 @@
     <string name="menu_file_selection_read_only">写保护</string>
     <string name="menu_open_file_read_and_write">可修改</string>
     <string name="protection">保护</string>
-    <string name="read_only">写保护</string>
     <string name="show_recent_files_title">显示最近打开的文件</string>
     <string name="show_recent_files_summary">显示最近打开数据库的位置</string>
     <string name="encryption_explanation">用于所有数据的数据库加密算法</string>
@@ -173,7 +163,6 @@
     <string name="sort_recycle_bin_bottom">回收站在末尾</string>
     <string name="warning_empty_password">确定不使用密码保护？</string>
     <string name="warning_no_encryption_key">确认不使用加密密钥吗？</string>
-    <string name="build_label">构建 %1$s</string>
     <string name="unavailable">不可用</string>
     <string name="set_credential_provider_service_title">凭据提供程序服务</string>
     <string name="clipboard_warning">如果自动删除剪贴板失败，请手动删除其历史记录。</string>
@@ -244,16 +233,9 @@
     <string name="education_lock_summary">可以设置在无操作和屏幕关闭的时候，锁定数据库。</string>
     <string name="education_sort_title">条目排序</string>
     <string name="education_sort_summary">选择条目和分组的排序依据。</string>
-    <string name="html_text_ad_free">不同于许多密码管理应用，免费和付费版本的 KeePassPN 均&lt;strong&gt;没有广告&lt;/strong&gt;，&lt;strong&gt;基于 copylefted 版权协议&lt;/strong&gt;，不在服务器上收集个人信息。</string>
-    <string name="html_text_buy_pro">通过购买高级版本，您将解锁全部&lt;strong&gt;主题样式&lt;/strong&gt;，重要的是，您会为&lt;strong&gt;社区项目的进行&lt;/strong&gt;提供帮助</string>
-    <string name="html_text_feature_generosity">此&lt;strong&gt;主题样式&lt;/strong&gt;已可用，感谢您的慷慨相助。</string>
-    <string name="html_text_donation">通过多方面向本项目&lt;strong&gt;作贡献&lt;/strong&gt;，可以是&lt;i&gt;（金钱、代码、翻译等）&lt;/i&gt;，你将帮助本项目继续走下去并茁壮成长，并获得&lt;strong&gt;主题&lt;/strong&gt;解锁步骤资格。</string>
     <string name="html_text_dev_feature">此功能目前&lt;strong&gt;仍在开发中&lt;/strong&gt;，&lt;strong&gt;捐助&lt;/strong&gt;将使该功能很快变得可用。</string>
     <string name="html_text_dev_feature_contibute">通过&lt;strong&gt;做贡献&lt;/strong&gt;，</string>
     <string name="html_text_dev_feature_encourage">您的留言，是对开发人员添加&lt;strong&gt;新功能&lt;/strong&gt;及&lt;strong&gt;修复 bugs&lt;/strong&gt; 的鼓励。</string>
-    <string name="html_text_dev_feature_thanks">非常感谢您的捐助和贡献。</string>
-    <string name="html_text_dev_feature_work_hard">我们正在努力的研发并尽快发布新特性。</string>
-    <string name="html_text_dev_feature_upgrade">别忘了通过安装新版本来保持你的应用是最新的。</string>
     <string name="selection_mode">选择模式</string>
     <string name="do_not_kill_app">不要终止应用…</string>
     <string name="lock_database_back_root_title">按“返回”锁定</string>
@@ -280,7 +262,6 @@
     <string name="content_description_keyboard_close_fields">关闭字段</string>
     <string name="error_create_database_file">无法使用此密码和密钥文件创建数据库。</string>
     <string name="menu_device_unlock_settings">设备解锁</string>
-    <string name="biometric">生物识别</string>
     <string name="biometric_auto_open_prompt_title">自动打开提示</string>
     <string name="biometric_auto_open_prompt_summary">如数据库设置为使用设备解锁，自动请求使用它</string>
     <string name="enable">启用</string>
@@ -322,7 +303,6 @@
     <string name="settings_database_force_changing_master_key_next_time_title">下次强制更新修改</string>
     <string name="database_default_username_title">默认用户名</string>
     <string name="database_custom_color_title">自定义数据库颜色</string>
-    <string name="compression">压缩</string>
     <string name="compression_none">无</string>
     <string name="compression_gzip">Gzip压缩</string>
     <string name="device_keyboard_setting_title">设备键盘设置</string>
@@ -349,7 +329,6 @@
     <string name="hide_expired_entries_summary">过期条目将被隐藏</string>
     <string name="contact">联系我们</string>
     <string name="contribution">贡献</string>
-    <string name="html_about_contribution">为了&lt;strong&gt;维持我们的自由&lt;/strong&gt;、&lt;strong&gt;修复 bugs&lt;/strong&gt;、&lt;strong&gt;添加更多功能&lt;/strong&gt;以及&lt;strong&gt;始终保持项目活跃&lt;/strong&gt;，我们期待您的&lt;strong&gt;贡献&lt;/strong&gt;。</string>
     <string name="auto_focus_search_title">快速搜索</string>
     <string name="auto_focus_search_summary">打开数据库时询问是否进行搜索</string>
     <string name="remember_database_locations_title">记住数据库位置</string>
@@ -592,7 +571,6 @@
     <string name="enable_screenshot_mode_title">截屏模式</string>
     <string name="enable_screenshot_mode_summary">允许第三方应用对 KeePassPN 屏幕进行录制或截图</string>
     <string name="screenshot_mode_banner_text">截屏模式</string>
-    <string name="html_about_privacy">&lt;strong&gt;不获取用户数据&lt;/strong&gt;，此应用不连接任何服务器，仅在本地运行，并充分尊重用户的隐私。</string>
     <string name="merge_success">合并成功完成</string>
     <string name="menu_app_settings_summary">搜索、锁定、历史记录、属性</string>
     <string name="menu_form_filling_settings_summary">键盘、自动填充、剪贴板</string>
@@ -606,7 +584,6 @@
     <string name="menu_appearance_settings_summary">主题、颜色、图标、字体、属性</string>
     <string name="unlock">解锁</string>
     <string name="education_validate_entry_title">验证条目</string>
-    <string name="info">信息</string>
     <string name="warning_database_notification_permission">通知权限允许展示数据库状态并通过可以轻松访问的按钮锁定它。
 \n
 \n如未授予此权限，那么在前台存在另一个程序情况下，后台打开的数据库将不可见。</string>
@@ -628,7 +605,6 @@
     <string name="entry_application_id">应用 ID</string>
     <string name="warning_overwrite_data_title">覆盖现有数据？</string>
     <string name="warning_overwrite_data_description">此操作将替换条目中的现有数据，如果启用了历史记录，您可以检索旧数据。</string>
-    <string name="passkeys">通行密钥</string>
     <string name="passkeys_preference_title">通行密钥设置</string>
     <string name="passkeys_close_database_title">关闭数据库</string>
     <string name="passkeys_close_database_summary">在选择通行密钥后关闭数据库</string>
@@ -745,7 +721,6 @@
 
 为了维持我们的自由、修复 bug、添加更多功能以及始终保持项目活跃，我们期待您的贡献。</string>
 
-    <string name="extended_ASCII">ASCII拓展区字符</string>
     <string name="lower_case">小写</string>
     <string name="style_name_classic">Classic</string>
     <string name="style_name_dark">深色</string>

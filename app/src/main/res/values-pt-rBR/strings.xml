@@ -19,7 +19,6 @@
 --><resources>
     <string name="feedback">Comentários</string>
     <string name="homepage">Página inicial</string>
-    <string name="accept">Aceitar</string>
     <string name="add_entry">Adicionar entrada</string>
     <string name="add_group">Adicionar grupo</string>
     <string name="encryption_algorithm">Algoritmo de criptografia</string>
@@ -27,7 +26,6 @@
     <string name="app_timeout_summary">Inatividade até que o banco de dados seja bloqueado</string>
     <string name="application">Aplicativo</string>
     <string name="menu_app_settings">Configurações do aplicativo</string>
-    <string name="brackets">Parênteses</string>
     <string name="file_manager_install_description">Um gerenciador de arquivos que aceita a ação de intenção ACTION_CREATE_DOCUMENT e ACTION_OPEN_DOCUMENT é necessário para criar, abrir e salvar arquivos de banco de dados.</string>
     <string name="clipboard_timeout">Tempo limite para a área de transferência</string>
     <string name="clipboard_timeout_summary">Duração do armazenamento na área de transferência (se suportado pelo seu dispositivo)</string>
@@ -36,8 +34,6 @@
     <string name="decrypting_db">Descriptografando conteúdo do banco de dados…</string>
     <string name="default_checkbox">Usar como banco de dados padrão</string>
     <string name="digits">Dígitos</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi é de &lt;strong&gt;código aberto&lt;/strong&gt; e &lt;strong&gt;sem propagandas&lt;/strong&gt;.
-\nÉ fornecido no estado em que se encontra, sob licença &lt;strong&gt;GPLv3&lt;/strong&gt;, sem qualquer garantia.</string>
     <string name="select_database_file">Abrir cofre existente</string>
     <string name="entry_accessed">Acessado</string>
     <string name="entry_cancel">Cancelar</string>
@@ -73,7 +69,6 @@
     <string name="list_size_title">Tamanho da lista de grupos</string>
     <string name="list_size_summary">Tamanho do texto na lista de grupos</string>
     <string name="loading_database">Carregando banco de dados…</string>
-    <string name="lowercase">Letras minúsculas</string>
     <string name="about">Sobre</string>
     <string name="menu_change_key_settings">Modificar a chave-mestra</string>
     <string name="settings">Configurações</string>
@@ -83,7 +78,6 @@
     <string name="menu_open">Abrir</string>
     <string name="menu_search">Buscar</string>
     <string name="menu_showpass">Mostrar senha</string>
-    <string name="minus">Menos</string>
     <string name="never">Nunca</string>
     <string name="no_results">Sem resultados na busca</string>
     <string name="no_url_handler">Instale um navegador para abrir esta URL.</string>
@@ -94,11 +88,8 @@
     <string name="saving_database">Salvando banco de dados…</string>
     <string name="space">Espaço</string>
     <string name="sort_db">Ordenação natural</string>
-    <string name="special">Especial</string>
     <string name="search">Buscar</string>
-    <string name="underline">Sublinhado</string>
     <string name="unsupported_db_version">Versão de banco de dados não suportada.</string>
-    <string name="uppercase">Letras maiúsculas</string>
     <string name="version_label">Versão %1$s</string>
     <string name="education_unlock_summary">Entre com a senha e/ou com o caminho para o arquivo-chave do banco de dados.
 \n
@@ -110,7 +101,6 @@
     </string-array>
     <string name="encryption">Criptografia</string>
     <string name="key_derivation_function">Função de derivação de chave</string>
-    <string name="allow">Permitir</string>
     <string name="clipboard_error_title">Erro na área de transferência</string>
     <string name="error_string_key">Um nome do campo é necessário para cada string.</string>
     <string name="field_name">Nome do campo</string>
@@ -124,7 +114,6 @@
     <string name="menu_file_selection_read_only">Somente leitura</string>
     <string name="menu_open_file_read_and_write">Modificável</string>
     <string name="protection">Proteção</string>
-    <string name="read_only">Somente leitura</string>
     <string name="show_recent_files_title">Exibir arquivos recentes</string>
     <string name="show_recent_files_summary">Exibir locais de bancos de dados recentes</string>
     <string name="encryption_explanation">Algoritmo de criptografia usado para todos os dados</string>
@@ -220,16 +209,9 @@
     <string name="education_lock_summary">Bloqueie seu banco de dados rapidamente, você pode parametrizar o aplicativo para bloqueá-lo depois de um tempo, e quando a tela se apaga.</string>
     <string name="education_sort_title">Ordenação de itens</string>
     <string name="education_sort_summary">Escolha como entradas e grupos são ordenados.</string>
-    <string name="html_text_ad_free">Ao contrário de muitos aplicativos de gerenciamento de senhas, este aplicativo é &lt;strong&gt;livre de anúncios&lt;/strong&gt;, &lt;strong&gt;livre de direitos autorais&lt;/strong&gt; e não coleta dados pessoais em seus servidores, mesmo em sua versão gratuita.</string>
-    <string name="html_text_buy_pro">Ao comprar a versão Pro, você terá acesso a este &lt;strong&gt;recurso visual&lt;/strong&gt; e ajudará especialmente a &lt;strong&gt;realização de projetos comunitários.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">Este &lt;strong&gt;recurso visual&lt;/strong&gt; está disponível graças à sua generosidade.</string>
-    <string name="html_text_donation">Ao &lt;strong&gt;contribuir&lt;/strong&gt; com o projeto &lt;i&gt;(monetariamente, código, tradução)&lt;/i&gt;, você o ajudará a continuar vivo e a prosperar, e também estará qualificado para o procedimento de desbloqueio do &lt;strong&gt;tema&lt;/strong&gt;.</string>
     <string name="html_text_dev_feature">Esse recurso está &lt;strong&gt;em desenvolvimento&lt;/strong&gt; e exige que sua &lt;strong&gt;contribuição&lt;/strong&gt; para que esteja disponível em breve.</string>
     <string name="html_text_dev_feature_contibute">&lt;strong&gt;Contribuindo &lt;/strong&gt;,</string>
     <string name="html_text_dev_feature_encourage">Você está incentivando os desenvolvedores a criar &lt;strong&gt;novos recursos&lt;/strong&gt; e a &lt;strong&gt;corrigir erros &lt;/strong&gt; de acordo com suas observações.</string>
-    <string name="html_text_dev_feature_thanks">Obrigado por sua contribuição.</string>
-    <string name="html_text_dev_feature_work_hard">Estamos trabalhando duro para lançar esse recurso o mais rápido possível.</string>
-    <string name="html_text_dev_feature_upgrade">Não se esqueça de instalar as novas versões para manter seu aplicativo atualizado.</string>
     <string name="download">Baixar</string>
     <string name="contribute">Contribuir</string>
     <string name="style_choose_title">Tema do aplicativo</string>
@@ -241,7 +223,6 @@
     <string name="list_entries_show_username_title">Mostrar nomes de usuário</string>
     <string name="list_entries_show_username_summary">Exibe nomes de usuário em listas de entrada</string>
     <string name="clipboard">Área de transferência</string>
-    <string name="build_label">Compilação %1$s</string>
     <string name="keyboard_label">Magikeyboard (KeePassPN)</string>
     <string name="keyboard_setting_label">Configurações do Magikeyboard</string>
     <string name="keyboard_entry_timeout_title">Tempo limite</string>
@@ -281,7 +262,6 @@
     <string name="content_description_keyboard_close_fields">Campos fechados</string>
     <string name="error_create_database_file">Impossibilitado de criar um banco de dados com essa senha e arquivo-chave.</string>
     <string name="menu_device_unlock_settings">Desbloqueio do dispositivo</string>
-    <string name="biometric">Biometria</string>
     <string name="biometric_auto_open_prompt_title">Abrir automaticamente o prompt</string>
     <string name="biometric_auto_open_prompt_summary">Solicitar automaticamente o desbloqueio do dispositivo se o banco de dados estiver configurado para usá-lo</string>
     <string name="enable">Habilitado</string>
@@ -323,7 +303,6 @@
     <string name="settings_database_force_changing_master_key_next_time_title">Forçar renovação na próxima vez</string>
     <string name="database_default_username_title">Usuário padrão</string>
     <string name="database_custom_color_title">Cor personalizada do banco de dados</string>
-    <string name="compression">Compressão</string>
     <string name="compression_none">Nada</string>
     <string name="compression_gzip">Gzip</string>
     <string name="device_keyboard_setting_title">Configurações do teclado do aparelho</string>
@@ -365,7 +344,6 @@
     <string name="auto_focus_search_summary">Solicitar uma busca ao abrir um banco de dados</string>
     <string name="error_create_database">Não foi possível criar o arquivo do banco de dados.</string>
     <string name="entry_attachments">Anexos</string>
-    <string name="html_about_contribution">Para &lt;strong&gt;manter nossa liberdade&lt;/strong&gt;, &lt;strong&gt;consertar erros&lt;/strong&gt;, &lt;strong&gt;adicionar recursos&lt;/strong&gt; e &lt;strong&gt;para estar sempre ativo&lt;/strong&gt;, contamos com sua &lt;strong&gt;contribuição&lt;/strong&gt;.</string>
     <string name="entry_add_attachment">Adicionar anexo</string>
     <string name="discard_changes">Descartar mudanças\?</string>
     <string name="validate">Validar</string>
@@ -579,7 +557,6 @@
     <string name="error_unable_merge_database_kdb">Não é possível mesclar a partir de um arquivo de banco de dados kbd.</string>
     <string name="error_location_unknown">Localização do banco de dados desconhecida, a ação do banco de dados não pode ser executada.</string>
     <string name="error_empty_key">A chave não pode estar vazia.</string>
-    <string name="html_about_privacy">&lt;strong&gt;Nenhum dado do usuário é coletado&lt;/strong&gt;, este aplicativo não se conecta a nenhum servidor, funciona apenas localmente e respeita totalmente a privacidade dos usuários.</string>
     <string name="hardware_key">Chave física</string>
     <string name="error_no_hardware_key">Selecione uma chave física.</string>
     <string name="error_XML_malformed">XML malformado.</string>
@@ -595,7 +572,6 @@
     <string name="auto_type">Digitação automática</string>
     <string name="content_description_hardware_key_checkbox">Caixa de verificação da chave física</string>
     <string name="merge_success">Merge concluído com sucesso</string>
-    <string name="info">Informação</string>
     <string name="menu_device_unlock_settings_summary">Biometria, credencial do dispositivo</string>
     <string name="menu_database_settings_summary">Metadados, lixeira, modelos, histórico</string>
     <string name="menu_security_settings_summary">Criptografia, função de derivação chave</string>
@@ -644,7 +620,6 @@
     <string name="passkeys_backup_state_title">Estado do Backup</string>
     <string name="passkey">Chave de acesso</string>
     <string name="credential_provider_service_name">Provedor de Credenciais KeePassPN</string>
-    <string name="passkeys">Chaves de acesso</string>
     <string name="passkeys_preference_title">Configurações de chaves de acesso</string>
     <string name="passkeys_close_database_title">Fechar banco de dados</string>
     <string name="passkeys_close_database_summary">Fechar o banco de dados após selecionar uma chave de acesso</string>
@@ -746,7 +721,6 @@ Não coleta dados dos usuários, não se conecta a nenhum servidor, funciona ape
 
 Para manter a nossa liberdade, corrigir bugs, adicionar funcionalidades e manter o projeto ativo, contamos com a sua contribuição.</string>
 
-    <string name="extended_ASCII">ASCII estendido</string>
     <string name="lower_case">minúsculas</string>
     <string name="style_name_classic">Clássico</string>
     <string name="style_name_dark">Escuro</string>

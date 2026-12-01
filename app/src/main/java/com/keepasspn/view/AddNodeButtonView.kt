@@ -23,6 +23,7 @@ package com.keepasspn.view
 import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.Rect
+import androidx.core.view.isVisible
 import com.google.android.material.floatingactionbutton.FloatingActionButton
 import androidx.core.view.ViewCompat
 import androidx.core.view.ViewPropertyAnimatorListener
@@ -69,7 +70,7 @@ class AddNodeButtonView @JvmOverloads constructor(context: Context,
     private var animationDuration: Long = 0
 
     val isEnable: Boolean
-        get() = visibility == View.VISIBLE
+        get() = isVisible
 
     private enum class State {
         OPEN, CLOSE
@@ -365,7 +366,7 @@ class AddNodeButtonView @JvmOverloads constructor(context: Context,
 
         fun startAnimation() {
             view?.let { view ->
-               if (view.visibility == View.VISIBLE) {
+               if (view.isVisible) {
                     // In
                     wasInvisible = false
                     ViewCompat.animate(view)

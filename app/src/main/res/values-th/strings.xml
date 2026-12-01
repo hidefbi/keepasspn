@@ -4,12 +4,9 @@
     <string name="encryption">การเข้ารหัส</string>
     <string name="contribution">ร่วมพัฒนา</string>
     <string name="feedback">ข้อเสนอแนะ</string>
-    <string name="accept">ยอมรับ</string>
     <string name="add_group">เพิ่มกลุ่ม</string>
     <string name="master_key">รหัสผ่านหลัก</string>
     <string name="application">แอป</string>
-    <string name="brackets">วงเล็บ</string>
-    <string name="allow">อนุญาต</string>
     <string name="clipboard_error_title">มีข้อผิดพลาดในคลิปบอร์ด</string>
     <string name="entry_password">รหัสผ่าน</string>
     <string name="entry_setup_otp">ตั้งค่ารหัสแบบใช้ครั้งเดียว</string>
@@ -77,7 +74,6 @@
     <string name="loading_database">กำลังเปิดฐานข้อมูล…</string>
     <string name="device_unlock_prompt_extract_credential_title">เปิดฐานข้อมูลด้วยการปลดล็อกด้วยอุปกรณ์</string>
     <string name="waiting_challenge_response">กำลังรอการตอบกลับจากกุญแจฮาร์ดแวร์…</string>
-    <string name="html_about_licence">แอป คียพาสดีเอ็กซ์ © %1$d คุนซีซอฟต์ เป็นแอป &lt;strong&gt;โอเพนซอร์ซ&lt;/strong&gt; และ &lt;strong&gt;ไม่มีโฆษณา&lt;/strong&gt;.  \nจัดให้ตามสภาพที่เป็นอยู่ ภายใต้เงื่อนไข&lt;strong&gt;จีพีเอลรุ่น3&lt;/strong&gt; ลิขสิทธิ์, ปราศจากการรับประกันใดๆ.</string>
     <string name="ssid">SSID</string>
     <string name="account">บัญชี</string>
     <string name="bank">ธนาคาร</string>
@@ -122,11 +118,9 @@
     <string name="encryption_explanation">อัลกอริทึมการเข้ารหัสฐานข้อมูลใช้สำหรับข้อมูลทั้งหมด</string>
     <string name="memory_usage">การใช้หน่วยความจำ</string>
     <string name="parallelism">การทำงานแบบขนาน</string>
-    <string name="uppercase">ตัวพิมพ์ใหญ่</string>
     <string name="warning">คำเตือน</string>
     <string name="warning_sure_remove_data">ลบข้อมูลนี้ต่อไปหรือไม่?</string>
     <string name="version_label">รุ่น: %1$s</string>
-    <string name="build_label">รุ่น %1$s</string>
     <string name="autofill_sign_in_prompt">เข้าสู่ระบบด้วย คียพาสดีเอ็กซ์</string>
     <string name="database_opened">เปิดฐานข้อมูลแล้ว</string>
     <string name="clipboard">คลิปบอร์ด</string>
@@ -163,11 +157,7 @@
     <string name="education_lock_summary">ล็อกฐานข้อมูลอย่างรวดเร็ว คุณสามารถตั้งค่าการล็อกมันหลังจากผ่านไปสักพัก และเมื่อปิดหน้าจอ</string>
     <string name="education_sort_title">จัดเรียงรายการ</string>
     <string name="education_sort_summary">เลือกรายการและกลุ่มที่จะถูกจัดเรียง</string>
-    <string name="html_text_donation">การ&lt;strong&gt;สนับสนุน&lt;/strong&gt;โครงการ &lt;i&gt;(ทางการเงิน รหัสโปรเเกรม หรือการแปล)&lt;/i&gt; จะช่วยให้โครงการนี้ดำเนินต่อไปและเติบโตได้ และคุณยังมีสิทธิ์เข้าร่วมขั้นตอนการปลดล็อก&lt;strong&gt;ลักษณะ&lt;/strong&gt;อีกด้วย</string>
     <string name="html_text_dev_feature_encourage">คุณกำลังสนับสนุนให้นักพัฒนาสร้าง&lt;strong&gt;ฟีเจอร์ใหม่&lt;/strong&gt;และ&lt;strong&gt;แก้ไขข้อบกพร่อง&lt;/strong&gt;ตามที่คุณกล่าวไว้</string>
-    <string name="html_text_dev_feature_thanks">ขอขอบคุณสำหรับการร่วมแก้ไขของคุณเป็นอย่างมาก</string>
-    <string name="html_text_dev_feature_work_hard">เรากำลังทำงานหนักเพื่อปล่อยให้ใด้ใช้งานฟีเจอร์นี้โดยเร็วที่สุด</string>
-    <string name="html_text_dev_feature_upgrade">อย่าลืมปรับปรุงแอปให้ทันสมัยล่าสุดอยู่เสมอด้วยการติดตั้งรุ่นใหม่</string>
     <string name="download">ดาวน์โหลด</string>
     <string name="contribute">ร่วมพัฒนา</string>
     <string name="download_attachment">ดาวน์โหลด %1$s</string>
@@ -224,7 +214,6 @@
     <string name="colorize_password_summary">ทำสีอักขระรหัสผ่านตามประเภท</string>
     <string name="list_entries_show_username_title">แสดงชื่อผู้ใช้</string>
     <string name="show_otp_token_summary">แสดงโทเค็น รหัสเเบบใช้ครั้งเดียว ในรายการ</string>
-    <string name="lowercase">ตัวพิมพ์เล็ก</string>
     <string name="list_groups_show_number_entries_summary">แสดงจำนวนรายการในกลุ่ม</string>
     <string name="list_size_title">ขนาดของรายการ</string>
     <string name="creating_database">กําลังสร้างฐานข้อมูล…</string>
@@ -240,7 +229,6 @@
     <string name="menu_open">เปิด</string>
     <string name="menu_file_selection_read_only">ป้องกันการเขียนทับ</string>
     <string name="menu_empty_recycle_bin">ล้างถังขยะ</string>
-    <string name="minus">ลบ</string>
     <string name="no_results">ไม่มีผลการค้นหา</string>
     <string name="menu_restore_entry_history">กู้คืนประวัติ</string>
     <string name="menu_delete_entry_history">ลบประวัติ</string>
@@ -249,7 +237,6 @@
     <string name="no_url_handler">ติดตั้งเว็บเบราว์เซอร์เพื่อเปิด URL นี้</string>
     <string name="auto_focus_search_summary">ขอการค้นหาเมื่อเปิดฐานข้อมูล</string>
     <string name="protection">การป้องกัน</string>
-    <string name="read_only">ป้องกันการเขียนทับไว้</string>
     <string name="contains_duplicate_uuid">ฐานข้อมูลมี UUID ที่ซ้ำกัน</string>
     <string name="contains_duplicate_uuid_procedure">แก้ปัญหาด้วยการสร้าง UUID ใหม่เพื่อรายการที่ซ้ำกัน ดําเนินการต่อหรือไม่?</string>
     <string name="remember_keyfile_locations_summary">ติดตามตำแหน่งที่เก็บ คีย์ไฟล์</string>
@@ -272,8 +259,6 @@
     <string name="sort_last_modify_time">วันที่เปลี่ยนแปลงล่าสุด</string>
     <string name="search">ค้นหา</string>
     <string name="sort_last_access_time">เข้าถึง</string>
-    <string name="special">พิเศษ</string>
-    <string name="underline">ขีดเส้นใต้</string>
     <string name="warning_empty_password">ดำเนินการต่อโดยไม่มีการป้องกันด้วยรหัสผ่าน?</string>
     <string name="warning_permanently_delete_nodes">ลบโหนดที่เลือกอย่างถาวรหรือไม่? ไม่สามารถยกเลิกการดำเนินการนี้ได้</string>
     <string name="warning_no_encryption_key">ดําเนินการต่อโดยไม่มีกุญแจการเข้ารหัส?</string>
@@ -334,7 +319,6 @@
     <string name="database_description_title">คำอธิบายฐานข้อมูล</string>
     <string name="other">อื่นๆ</string>
     <string name="compression_none">ไม่มี</string>
-    <string name="compression">การบีบอัดข้อมูล</string>
     <string name="keyboard">คีย์บอร์ด</string>
     <string name="magic_keyboard_title">เมจิคีย์บอร์ด</string>
     <string name="device_keyboard_setting_title">การตั้งค่าแป้นพิมพ์</string>
@@ -367,7 +351,6 @@
     <string name="education_read_only_title">ปกป้องฐานข้อมูลของคุณ</string>
     <string name="warning_database_info_reloaded">การเปิดฐานข้อมูลซ้ำจะลบข้อมูลที่ถูกแก้ไขภายในเครื่อง</string>
     <string name="default_checkbox">ใช้เป็นฐานข้อมูลค่าเริ่มต้น</string>
-    <string name="html_about_privacy">&lt;strong&gt;ไม่มีการรวบรวมข้อมูลผู้ใช้งาน&lt;/strong&gt;, แอปพลิเคชั่นนี้ไม่ได้ติดต่อกับเซิร์ฟเวอร์ใดๆ ทำงานจำเพาะในอุปกรณ์เท่านั้น และเคารพความเป็นส่วนตัวของผู้ใช้งานอย่างเต็มที่</string>
     <string name="entry_created">ถูกสร้างแล้ว</string>
     <string name="date_of_issue">วันที่ออก</string>
     <string name="entry_notes">โน้ต</string>
@@ -436,7 +419,6 @@
     <string name="error_otp_period">ระยะเวลาต้องอยู่ระหว่าง %1$d และ %2$d วินาที</string>
     <string name="sort_title">หัวข้อ</string>
     <string name="warning_empty_keyfile">ไม่แนะนำให้เพิ่ม คีย์ไฟล์ ว่างเปล่า</string>
-    <string name="html_about_contribution">เพื่อที่จะ &lt;strong&gt;คงความเป็นอิสระ&lt;/strong&gt;, &lt;strong&gt;แก้ไขข้อผิดพลาด&lt;/strong&gt;, &lt;strong&gt;เพิ่มฟีเจอร์&lt;/strong&gt; และ &lt;strong&gt;ทำให้ยังพัฒนาอยู่เสมอ&lt;/strong&gt;, เรารอคุณมา&lt;strong&gt;ร่วมแก้ไข&lt;/strong&gt;อยู่</string>
     <string name="warning_database_info_changed">ข้อมูลที่อยู่ในไฟล์ฐานข้อมูลของคุณถูกแก้ไขจากภายนอกแอป</string>
     <string name="description_app_properties">คุณสมบัติของ คียพาสดีเอ็กซ์ เพื่อจัดการการตั้งค่าแอป</string>
     <string name="parallelism_explanation">ระดับของการทำงานแบบขนาน (เช่น จำนวนเธรด) ที่ใช้โดยอนุพันธ์ของฟังก์ชั่นหลัก</string>
@@ -461,7 +443,6 @@
     <string name="set_credential_provider_service_title">บริการจัดการข้อมูลประจำตัว</string>
     <string name="error_export_app_properties">เกิดข้อผิดพลาดระหว่างการส่งออกการตั้งค่าของแอป</string>
     <string name="menu_appearance_settings">คุณลักษณะ</string>
-    <string name="biometric">ไบโอเมตริก</string>
     <string name="general">ทั่วไป</string>
     <string name="autofill">การกรอกอัตโนมัติ</string>
     <string name="lock_database_screen_off_title">หน้าจอล็อก</string>
@@ -552,9 +533,6 @@
     <string name="education_add_attachment_summary">อัปโหลดไฟล์แนบไปยังรายการของคุณเพื่อบันทึกข้อมูลภายนอกเพิ่มเติม</string>
     <string name="education_setup_OTP_summary">ตั้งค่ารหัสผ่านแบบใช้ครั้งเดียว (HOTP/TOTP) เพื่อสร้างโทเค็นสำหรับการตรวจสอบสิทธิ์สองปัจจัย (2FA)</string>
     <string name="education_field_copy_title">คัดลอกเขตข้อมูล</string>
-    <string name="html_text_ad_free">ไม่เหมือนแอปจัดการรหัสผ่านอื่นๆ แอปนี้&lt;strong&gt;เป็นซอฟท์แวร์แบบเสรี&lt;/strong&gt;, &lt;strong&gt;ปลอดโฆษณา&lt;/strong&gt; และไม่เก็บข้อมูลผู้ใช้ไว้บนเซิฟเวอร์ ไม่ว่าจะใช้เวอร์ชั่นอะไรก็ตาม</string>
-    <string name="html_text_buy_pro">โดยการซื้อรุ่นโปร คุณจะได้เข้าถึง &lt;strong&gt;ลักษณะของแอปที่มากขึ้น&lt;/strong&gt; และยังมีส่วนช่วย &lt;strong&gt;พัฒนาโครงการโดยชุมชนนี้ต่อไป&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">&lt;strong&gt;ลักษณะของแอป&lt;/strong&gt; นี้ใช้งานได้ ขอขอบคุณการสนับสนุนของคุณ</string>
     <string name="html_text_dev_feature">ฟีเจอร์นี้ &lt;strong&gt;อยู่ในระหว่างการพัฒนา&lt;/strong&gt; และต้องการ &lt;strong&gt;ร่วมแก้ไข&lt;/strong&gt;ของคุณ และเปิดให้ใช้งานเร็วๆนี้</string>
     <string name="merge_success">การควบรวมเสร็จสมบูรณ์</string>
     <string name="warning_database_notification_permission">การอนุญาตสิทธิ์แจ้งเตือนจะทำให้คุณเห็นสถานะของฐานข้อมูลและล็อกมันด้วยปุ่มที่เข้าถืงง่าย \n \nหากคุณไม่อนุญาตสิทธิ์นี้ ฐานข้อมูลที่เปิดในพื้นหลังจะไม่สามารถมองเห็นได้หากมีอีกแอปพลิเคชั่นอยู่ในพื้นหน้า</string>
@@ -564,7 +542,6 @@
     <string name="later">ภายหลัง</string>
     <string name="unlock">ปลดล็อก</string>
     <string name="master_key_settings_summary">เปลี่ยน, รอบการเปลี่ยน</string>
-    <string name="info">ข้อมูล</string>
     <string name="education_validate_entry_title">ตรวจสอบรายการ</string>
     <string name="menu_form_filling_settings_summary">คีย์บอร์ด, การกรอกข้อมูลอัตโนมัติ, คลิปบอร์ด</string>
     <string name="configure">การกำหนดค่า</string>
@@ -593,7 +570,6 @@
     <string name="recursive_number_entries_summary">คำนวณจำนวนรายการในกลุ่มแบบเรียกซ้ำ</string>
     <string name="warning_overwrite_data_title">เขียนทับข้อมูลที่มีอยู่?</string>
     <string name="warning_overwrite_data_description">การดำเนินการนี้จะแทนที่ข้อมูลที่มีอยู่เดิมในรายการ คุณสามารถเรียกดูข้อมูลเดิมได้หากเปิดใช้งานประวัติไว้</string>
-    <string name="passkeys">พาสคีย์</string>
     <string name="passkeys_privileged_apps_title">เเอปที่มีสิทธิ์พิเศษ</string>
     <string name="passkeys_privileged_apps_summary">จัดการเบราว์เซอร์ในรายการแอปที่มีสิทธิ์พิเศษที่กำหนดเอง</string>
     <string name="passkeys_privileged_apps_explanation">คำเตือน: แอปพลิเคชันที่มีสิทธิ์พิเศษทำหน้าที่เป็นช่องทางในการดึงข้อมูลแหล่งที่มาของการตรวจสอบสิทธิ์ โปรดตรวจสอบความถูกต้องของแอปพลิเคชันดังกล่าวเพื่อหลีกเลี่ยงปัญหาด้านความปลอดภัย</string>
@@ -687,7 +663,6 @@
 
 เพื่อรักษาอิสรภาพของเรา แก้ไขข้อบกพร่อง เพิ่มฟีเจอร์ และให้โครงการยังคงมีชีวิตชีวา เราหวังการมีส่วนร่วมของคุณ</string>
 
-    <string name="extended_ASCII">อักขระ เเอสกี เพิ่มเติม</string>
     <string name="lower_case">ตัวพิมพ์เล็ก</string>
     <string name="style_name_classic">คลาสสิก</string>
     <string name="style_name_dark">มืด</string>

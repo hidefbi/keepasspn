@@ -24,6 +24,7 @@ import android.app.Activity
 import android.content.Context
 import android.content.SharedPreferences
 import android.graphics.Color
+import androidx.core.content.edit
 import com.keepasspn.utils.NoOpLog
 import androidx.preference.PreferenceManager
 import com.getkeepsafe.taptargetview.TapTarget
@@ -91,11 +92,11 @@ open class Education(val activity: Activity) {
      */
     private fun saveEducationPreference(context: Context, vararg educationKeys: Int) {
         val sharedPreferences = getEducationSharedPreferences(context)
-        val editor = sharedPreferences.edit()
-        for (key in educationKeys) {
-            editor.putBoolean(context.getString(key), true)
+        sharedPreferences.edit {
+            for (key in educationKeys) {
+                putBoolean(context.getString(key), true)
+            }
         }
-        editor.apply()
     }
 
     protected fun getCircleColor(): Int {
@@ -388,10 +389,9 @@ open class Education(val activity: Activity) {
         }
 
         fun setEducationScreenReclickedPerformed(context: Context) {
-            getEducationSharedPreferences(context)
-                .edit()
-                .putBoolean(context.getString(R.string.education_screen_reclicked_key), true)
-                .apply()
+            getEducationSharedPreferences(context).edit {
+                putBoolean(context.getString(R.string.education_screen_reclicked_key), true)
+            }
         }
 
     }

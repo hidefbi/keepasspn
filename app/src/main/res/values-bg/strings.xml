@@ -7,15 +7,12 @@
     <string name="master_key">Главна парола</string>
     <string name="add_group">Нова група</string>
     <string name="add_entry">Нов запис</string>
-    <string name="accept">Приемане</string>
     <string name="biometric_delete_all_key_title">Изтриване на шифроващите ключове</string>
     <string name="digits">Цифри</string>
     <string name="contact">За контакт</string>
     <string name="app_timeout">Време за изчакване</string>
     <string name="application">Приложение</string>
-    <string name="brackets">Скоби</string>
     <string name="about">Относно</string>
-    <string name="info">Информация</string>
     <string name="clipboard_timeout_summary">Продължителност на съхранение в клипборда (ако се поддържа от вашето устройство)</string>
     <string name="entry_title">Заглавие</string>
     <string name="save">Запазване</string>
@@ -46,7 +43,6 @@
     <string name="entry_otp">OTP</string>
     <string name="entry_notes">Бележка</string>
     <string name="otp_counter">Брояч</string>
-    <string name="allow">Разрешаване</string>
     <string name="allow_copy_password_warning">Внимание: Междинната памет се споделя от всички приложения. Ако бъде копирана чувствителна информация, друго приложение може да ги използва.</string>
     <string name="entry_modified">Променен</string>
     <string name="otp_secret">Таен ключ</string>
@@ -121,7 +117,6 @@
     <string name="menu_form_filling_settings">Попълване на формуляри</string>
     <string name="menu_delete_entry_history">Премахване на история</string>
     <string name="menu_restore_entry_history">Възстановяване на история</string>
-    <string name="minus">Дефис</string>
     <string name="no_results">Няма съвпадения</string>
     <string name="do_not_kill_app">Не затваряйте приложението…</string>
     <string name="menu_appearance_settings">Външен вид</string>
@@ -141,7 +136,6 @@
     <string name="content_description_entry_icon">Пиктограма на запис</string>
     <string name="inherited">Наследено</string>
     <string name="menu_empty_recycle_bin">Изпразване на кошчето</string>
-    <string name="html_about_privacy">&lt;strong&gt;Не се събират никакви потребителски данни&lt;/strong&gt;, приложението не се свързва с никакви сървъри, работи изцяло локално и напълно уважава поверителността на потребителите.</string>
     <string name="searchable">Достъпно за търсене</string>
     <string name="menu_external_icon">Външна пиктограма</string>
     <string name="autofill_select_entry">Избиране на запис…</string>
@@ -204,7 +198,6 @@
     <string name="menu_appearance_settings_summary">Теми, цветове, икони, шрифтове, атрибути</string>
     <string name="download_initialization">Подготвяне…</string>
     <string name="content_description_entry_background_color">Цвят на фона на запис</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi е приложение с &lt;strong&gt;отворен код&lt;/strong&gt; и &lt;strong&gt;без реклами&lt;/strong&gt;. \nРазпространява се под лиценза &lt;strong&gt;GPLv3&lt;/strong&gt; без каквато и да е гаранция.</string>
     <string name="menu_device_unlock_settings_summary">Биометрия, отключване на устройството</string>
     <string name="menu_security_settings_summary">Шифроване, функция за извличане на ключ</string>
     <string name="menu_master_key_settings">Настройки на главната парола</string>
@@ -251,12 +244,9 @@
     <string name="file_not_found_content">Файлът не е намерен</string>
     <string name="unit_byte">Б</string>
     <string name="search">Търсене</string>
-    <string name="uppercase">Горен регистър</string>
     <string name="warning">Внимание</string>
     <string name="lock_database_back_root_summary">Бутонът „Назад“ в кореновата папка заключва хранилището</string>
-    <string name="read_only">Само за четене</string>
     <string name="contains_duplicate_uuid">Хранилището съдържа повтарящ се идентификатор.</string>
-    <string name="biometric">Биометричен ключ</string>
     <string name="set_credential_provider_service_title">Услуга за автоматично попълване на регистрации</string>
     <string name="lock_database_back_root_title">Заключване при „Назад“</string>
     <string name="content">Съдържание</string>
@@ -287,13 +277,10 @@
     <string name="style_choose_title">Тема на приложението</string>
     <string name="education_search_title">Търсете елементи</string>
     <string name="corrupted_file">Файлът е повреден.</string>
-    <string name="lowercase">Долен регистър</string>
     <string name="protection">Защита</string>
     <string name="space">Интервал</string>
     <string name="sort_creation_time">Дата на създаване</string>
     <string name="sort_last_access_time">Дата на последен достъп</string>
-    <string name="special">Специални</string>
-    <string name="underline">Подчертаване</string>
     <string name="unsupported_db_version">Неподдържана версия на хранилището.</string>
     <string name="database_history">История</string>
     <string name="general">Общи</string>
@@ -306,7 +293,6 @@
     <string name="database_data_compression_title">Компресия на данните</string>
     <string name="database_data_compression_summary">Компресията на данните намалява размера на хранилището</string>
     <string name="database_version_title">Версия на хранилището</string>
-    <string name="compression">Компресия</string>
     <string name="compression_none">Няма</string>
     <string name="compression_gzip">Gzip</string>
     <string name="templates">Шаблони</string>
@@ -354,7 +340,6 @@
 \n
 \nИзползвайте групите (подобно на папки), за да групирате записите в хранилището.</string>
     <string name="education_search_summary">Търсете по заглавие, потребител или съдържание на други полета, за да намерите своите пароли.</string>
-    <string name="html_about_contribution">За &lt;strong&gt;запазване на нашата независимост&lt;/strong&gt;, &lt;strong&gt;отстраняване на дефекти&lt;/strong&gt;, &lt;strong&gt;добавяне на нови възможности&lt;/strong&gt; и &lt;strong&gt;поддържане на активна разработка&lt;/strong&gt;, разчитаме на вашата &lt;strong&gt;поддръжка&lt;/strong&gt;.</string>
     <string name="lock_database_show_button_title">Бутон за заключване</string>
     <string name="properties">Свойства</string>
     <string name="education_validate_entry_summary">Не забравяйте да потвърдите записа и да го запазите в хранилището.
@@ -373,7 +358,6 @@
     <string name="show_uuid_title">Идентификатор</string>
     <string name="html_text_dev_feature_contibute">&lt;strong&gt;Участвайки в проекта&lt;/strong&gt;,</string>
     <string name="html_text_dev_feature">Тази възможност е &lt;strong&gt;в разработка&lt;/strong&gt; и изисква вашето &lt;strong&gt;участие&lt;/strong&gt;, за да бъде достъпна скоро.</string>
-    <string name="html_text_feature_generosity">Тази &lt;strong&gt;тема&lt;/strong&gt; е достъпна, благодарение на вашата щедрост.</string>
     <string name="invalid_db_sig">Форматът на хранилището не може да бъде определен.</string>
     <string name="list_entries_show_username_summary">Показват се потребителските имена в списъка със записите</string>
     <string name="list_entries_show_username_title">Потребители</string>
@@ -386,8 +370,6 @@
     <string name="colorize_password_summary">Оцветяване на паролите според вида на знаците</string>
     <string name="export_app_properties_title">Изнасяне на настройки</string>
     <string name="enable_screenshot_mode_summary">Разрешава на други приложения да записват и правят снимки на екрана</string>
-    <string name="html_text_dev_feature_thanks">Много благодарим за поддръжката.</string>
-    <string name="html_text_dev_feature_work_hard">Работим усърдно, за да добавим бързо тази възможност.</string>
     <string name="invalid_credentials">Неправилна главна парола или файл с ключ.</string>
     <string name="show_otp_token_summary">Показване се кодовете за достъп от OTP по подразбиране</string>
     <string name="show_otp_token_title">Кодове от OTP</string>
@@ -399,11 +381,7 @@
     <string name="enable_keep_screen_on_title">Екранът винаги включен</string>
     <string name="enable_keep_screen_on_summary">Поддържа екрана включен при преглед или промяна на запис</string>
     <string name="enable_auto_save_database_summary">Запазва хранилището при важни действия (в режим „четене и запис“)</string>
-    <string name="html_text_ad_free">За разлика от много други приложения за управление на пароли това е &lt;strong&gt;без реклами&lt;/strong&gt;, &lt;strong&gt;свободно от лицензи&lt;/strong&gt; и не събира лични данни на сървърите си без значение каква версия използвате.</string>
-    <string name="html_text_dev_feature_upgrade">Не забравяйте да обновявате приложението.</string>
     <string name="html_text_dev_feature_encourage">вие поощрявате разработчиците да добавят &lt;strong&gt;нови възможности&lt;/strong&gt; и да &lt;strong&gt;отстраняват дефекти&lt;/strong&gt; според вашите отзиви.</string>
-    <string name="html_text_buy_pro">Купувайки версията Pro ще имате достъп до тази &lt;strong&gt;тема&lt;/strong&gt; и особено ще помогнете за &lt;strong&gt;изпълнението на проекти на общността&lt;/strong&gt;.</string>
-    <string name="html_text_donation">Като &lt;strong&gt;допринасяте&lt;/strong&gt; за проекта &lt;i&gt;(финансово, с код или преводи)&lt;/i&gt; му помагате да живее и процъвтява, а също получавате процедурата за отключване на &lt;strong&gt;темите&lt;/strong&gt;.</string>
     <string name="invalid_algorithm">Грешен алгоритъм.</string>
     <string name="description_app_properties">Свойства за управление на настройките на KeePassPN</string>
     <string name="success_export_app_properties">Настройките на приложението са изнесени</string>
@@ -428,7 +406,6 @@
     <string name="hide_broken_locations_title">Скриване на липсващи хранилища</string>
     <string name="rounds_explanation">По-големият брой преобразувания дава по-добра устойчивост срещу атаки с груба сила, но може сериозно да забави зареждането изапазването.</string>
     <string name="warning_sure_remove_data">Премахване на данните въпреки това?</string>
-    <string name="build_label">Компилация %1$s</string>
     <string name="warning_permanently_delete_nodes">Безвъзвратно премахване на избраните възли? Това действие не може да бъде отменено.</string>
     <string name="warning_database_link_revoked">Достъпът до файла е оттеглен от приложението за управление на файлове</string>
     <string name="warning_empty_password">Продължаване без парола за защита на хранилището?</string>
@@ -606,7 +583,6 @@
     <string name="warning_overwrite_data_title">Презаписване на информация?</string>
     <string name="warning_overwrite_data_description">Чрез това действие ще бъде презаоисана информация на записа. Може да намерите старите данни ако историята е включена.</string>
     <string name="credential_provider">Доставчик на регистрации</string>
-    <string name="passkeys">Ключове за достъп</string>
     <string name="passkeys_preference_title">Настройки на ключове за достъп</string>
     <string name="passkeys_close_database_title">Затваряне на хранилище</string>
     <string name="passkeys_close_database_summary">Затваряне на хранилището след избор на ключ за достъп</string>
@@ -722,7 +698,6 @@
 
 За да запазим нашата свобода, да отстраняваме грешки, да добавяме функции и проектът да остане активен, разчитаме на вашия принос.</string>
 
-    <string name="extended_ASCII">Разширен набор от ASCII</string>
     <string name="lower_case">долен регистър</string>
     <string name="style_name_classic">Класическа</string>
     <string name="style_name_dark">Тъмна</string>

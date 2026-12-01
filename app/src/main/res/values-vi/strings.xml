@@ -18,11 +18,9 @@
     along with KeePassPN.  If not, see <http://www.gnu.org/licenses/>.
 --><resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
     <string name="contact">Liên hệ</string>
-    <string name="info">Thông tin</string>
     <string name="contribution">Đóng góp</string>
     <string name="feedback">Phản hồi</string>
     <string name="homepage">Trang chủ</string>
-    <string name="accept">Chấp nhận</string>
     <string name="add_entry">Thêm đề mục</string>
     <string name="add_group">Thêm nhóm</string>
     <string name="master_key">Khóa bảo mật</string>
@@ -33,9 +31,7 @@
     <string name="app_timeout">Giới hạn thời gian</string>
     <string name="app_timeout_summary">Đếm ngược thời gian trước khi khóa kho dữ liệu lại</string>
     <string name="application">Ứng dụng</string>
-    <string name="brackets">Dấu ngoặc</string>
     <string name="file_manager_install_description">Cần trình quản lý tệp có thể dùng ACTION_CREATE_DOCUMENT và ACTION_OPEN_DOCUMENT để tạo, mở và lưu tệp chứa kho dữ liệu.</string>
-    <string name="allow">Cho phép</string>
     <string name="clipboard_error_title">Lỗi bảng nhớ tạm</string>
     <string name="clipboard_timeout">Thời gian lưu giữ trong bảng nhớ tạm</string>
     <string name="clipboard_timeout_summary">Thời gian lưu giữ trước khi xóa trong bảng nhớ tạm (nếu được thiết bị của bạn hỗ trợ)</string>
@@ -72,9 +68,6 @@
     <string name="decrypting_db">Đang giải mã nội dung có trong kho dữ liệu…</string>
     <string name="default_checkbox">Đặt làm kho dữ liệu mặc định</string>
     <string name="digits">Chữ số</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi là &lt;strong&gt;phần mềm mã nguồn mở&lt;/strong&gt; và &lt;strong&gt;không có quảng cáo&lt;/strong&gt;.\nNó được cung cấp nguyên trạng theo giấy phép &lt;strong&gt;GPLv3&lt;/strong&gt;, không có bất kỳ sự can thiệp nào.</string>
-    <string name="html_about_privacy">&lt;strong&gt;Không có dữ liệu người dùng nào được truy xuất&lt;/strong&gt;, ứng dụng này không kết nối với bất kỳ máy chủ nào, chỉ hoạt động cục bộ và hoàn toàn tôn trọng quyền riêng tư của người dùng.</string>
-    <string name="html_about_contribution">Để &lt;strong&gt;giữ quyền tự do của chúng ta&lt;/strong&gt;, &lt;strong&gt;sửa lỗi&lt;/strong&gt;, &lt;strong&gt;thêm tính năng&lt;/strong&gt; và &lt;strong&gt;để luôn hoạt động&lt;/strong&gt;, chúng tôi tin tưởng vào &lt;strong&gt;đóng góp của bạn&lt;/strong&gt;.</string>
     <string name="entry_accessed">Đã truy cập</string>
     <string name="entry_cancel">Hủy</string>
     <string name="entry_notes">Ghi chú</string>
@@ -214,7 +207,6 @@
     <string name="list_size_summary">Kích thước văn bản trong danh sách thành phần</string>
     <string name="creating_database">Đang tạo dữ liệu…</string>
     <string name="loading_database">Đang tải dữ liệu…</string>
-    <string name="lowercase">Chữ thường</string>
     <string name="about">Giới thiệu</string>
     <string name="menu_change_key_settings">Thay đổi khóa chính</string>
     <string name="copy_field">Bản sao của %1$s</string>
@@ -251,7 +243,6 @@
     <string name="menu_restore_entry_history">Khôi phục lịch sử</string>
     <string name="menu_delete_entry_history">Xóa lịch sử</string>
     <string name="menu_external_icon">Biểu tượng bên ngoài</string>
-    <string name="minus">Dấu trừ</string>
     <string name="never">Không bao giờ</string>
     <string name="no_results">Không có kết quả tìm kiếm</string>
     <string name="no_url_handler">Cài đặt trình duyệt web để mở URL này.</string>
@@ -262,7 +253,6 @@
     <string name="subdomain_search_title">Tìm kiếm tên miền phụ</string>
     <string name="subdomain_search_summary">Tìm kiếm tên miền web với các ràng buộc tên miền phụ</string>
     <string name="protection">Bảo vệ</string>
-    <string name="read_only">Bảo vệ chống ghi</string>
     <string name="contains_duplicate_uuid">Dữ liệu chứa các UUID trùng lặp.</string>
     <string name="contains_duplicate_uuid_procedure">Giải quyết vấn đề bằng cách tạo UUID mới để tiếp tục sao chép?</string>
     <string name="search_mode">Chế độ tìm kiếm</string>
@@ -311,11 +301,8 @@
     <string name="sort_creation_time">Thời điểm tạo</string>
     <string name="sort_last_modify_time">Thời điểm sửa đổi</string>
     <string name="sort_last_access_time">Truy cập</string>
-    <string name="special">Đặc biệt</string>
     <string name="search">Tìm kiếm</string>
-    <string name="underline">Gạch chân</string>
     <string name="unsupported_db_version">Phiên bản dữ liệu không được hỗ trợ.</string>
-    <string name="uppercase">Chữ hoa</string>
     <string name="warning">Cảnh báo</string>
     <string name="warning_password_encoding">Tránh các ký tự mật khẩu nằm ngoài định dạng mã hóa văn bản trong tệp dữ liệu (các ký tự không được nhận dạng sẽ được chuyển đổi thành cùng một chữ cái).</string>
     <string name="warning_database_link_revoked">Quyền truy cập vào tệp đã bị trình quản lý tệp thu hồi</string>
@@ -344,7 +331,6 @@
     <string name="merge_success">Hợp nhất thành công</string>
     <string name="permission">Quyền</string>
     <string name="version_label">Phiên bản %1$s</string>
-    <string name="build_label">Bản dựng %1$s</string>
     <string name="configure">Định cấu hình</string>
     <string name="configure_biometric">Không có thông tin xác thực sinh trắc học hoặc thiết bị nào được đăng ký.</string>
     <string name="biometric_security_update_required">Cần cập nhật bảo mật sinh trắc học.</string>
@@ -362,7 +348,6 @@
     <string name="properties">Thuộc tính</string>
     <string name="menu_appearance_settings">Ngoại hình</string>
     <string name="menu_appearance_settings_summary">Chủ đề, màu sắc, biểu tượng, bố cục</string>
-    <string name="biometric">Sinh trắc học</string>
     <string name="general">Tổng quan</string>
     <string name="autofill">Tự động điền</string>
     <string name="autofill_sign_in_prompt">Đăng nhập bằng KeePassPN</string>
@@ -438,7 +423,6 @@
     <string name="text_appearance">Văn bản</string>
     <string name="application_appearance">Giao diện</string>
     <string name="other">Khác</string>
-    <string name="compression">Nén</string>
     <string name="compression_none">Không có</string>
     <string name="compression_gzip">Gzip</string>
     <string name="recycle_bin">Thùng rác</string>
@@ -544,16 +528,9 @@
     <string name="education_lock_summary">Khóa dữ liệu của bạn một cách nhanh chóng, bạn có thể thiết lập ứng dụng để khóa nó sau một thời gian và khi màn hình tắt.</string>
     <string name="education_sort_title">Sắp xếp mục</string>
     <string name="education_sort_summary">Chọn cách sắp xếp các mục và nhóm.</string>
-    <string name="html_text_ad_free">Không giống như nhiều ứng dụng quản lý mật khẩu, ứng dụng này &lt;strong&gt;không có quảng cáo&lt;/strong&gt;, &lt;strong&gt;phần mềm tự do được sao chép&lt;/strong&gt; và không thu thập dữ liệu cá nhân trên máy chủ của nó, bất kể bạn sử dụng phiên bản nào.</string>
-    <string name="html_text_buy_pro">Bằng cách mua phiên bản chuyên nghiệp, bạn sẽ có quyền truy cập vào &lt;strong&gt;phong cách trực quan&lt;/strong&gt; và bạn sẽ đặc biệt giúp &lt;strong&gt;thực hiện các dự án cộng đồng.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">&lt;strong&gt;phong cách trực quan&lt;/strong&gt; có sẵn nhờ vào sự hào phóng của bạn.</string>
-    <string name="html_text_donation">Để &lt;strong&gt;đóng góp&lt;/strong&gt; cho dự án &lt;i&gt;( về mặt tài chính, mã nguồn, phiên dịch)&lt;/i&gt;, bạn sẽ giúp nó tiếp tục phát triển lớn mạnh, và bạn cũng sẽ được tiếp cận quy trình mở khóa &lt;strong&gt;các giao diện&lt;/strong&gt;.</string>
     <string name="html_text_dev_feature">Tính năng này &lt;strong&gt;đang được phát triển&lt;/strong&gt; và yêu cầu &lt;strong&gt;sự đóng góp của bạn&lt;/strong&gt; để sớm được khả dụng.</string>
     <string name="html_text_dev_feature_contibute">Bằng cách &lt;strong&gt;đóng góp&lt;/strong&gt;,</string>
     <string name="html_text_dev_feature_encourage">bạn đang khuyến khích các nhà phát triển tạo &lt;strong&gt;các tính năng mới&lt;/strong&gt; và &lt;strong&gt;sửa lỗi&lt;/strong&gt; theo nhận xét của bạn.</string>
-    <string name="html_text_dev_feature_thanks">Cảm ơn rất nhiều vì sự đóng góp của bạn.</string>
-    <string name="html_text_dev_feature_work_hard">Chúng tôi đang nỗ lực để phát hành tính năng này một cách nhanh chóng.</string>
-    <string name="html_text_dev_feature_upgrade">Hãy nhớ cập nhật ứng dụng của bạn bằng cách cài đặt các phiên bản mới.</string>
     <string name="download">Tải xuống</string>
     <string name="contribute">Đóng góp</string>
     <string name="download_attachment">Tải xuống %1$s</string>
@@ -645,7 +622,6 @@
     <string name="show_tags_summary">Hiện các thẻ trong danh sách đề mục</string>
     <string name="warning_overwrite_data_title">Ghi đè dữ liệu có sẵn?</string>
     <string name="credential_provider">Nhà cung cấp thông tin</string>
-    <string name="passkeys">Khóa truy cập</string>
     <string name="passkeys_privileged_apps_title">Ứng dụng có quyền hạn cao</string>
     <string name="passkeys_privileged_apps_summary">Quản lý trình duyệt trong danh sách các ứng dụng có quyền hạn cao</string>
     <string name="passkeys_privileged_apps_explanation">CẢNH BÁO: Một ứng dụng có quyền hạn cao đóng vai trò như một vật thể có thể ghi chép nguồn gốc của một bộ xác thực. Hãy đảm bảo rằng chúng đáng tin để tránh các rủi ro bảo mật.</string>
@@ -727,7 +703,6 @@
 
 Để giữ gìn tự do, sửa lỗi, bổ sung tính năng và giữ cho dự án luôn hoạt động, chúng tôi mong nhận được đóng góp của bạn.</string>
 
-    <string name="extended_ASCII">Tranh ASCII mở rộng</string>
     <string name="lower_case">chữ thường</string>
     <string name="style_name_classic">Cổ điển</string>
     <string name="style_name_dark">Tối</string>

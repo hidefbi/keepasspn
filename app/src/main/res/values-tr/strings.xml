@@ -19,7 +19,6 @@
 --><resources>
     <string name="feedback">Geri bildirim</string>
     <string name="homepage">Ana Sayfa</string>
-    <string name="accept">Kabul et</string>
     <string name="add_entry">Girdi ekle</string>
     <string name="add_group">Grup ekle</string>
     <string name="encryption">Şifreleme</string>
@@ -28,9 +27,7 @@
     <string name="app_timeout">Zaman aşımı</string>
     <string name="app_timeout_summary">Veri tabanını kilitlemeden önceki boşta kalma süresi</string>
     <string name="application">Uygulama</string>
-    <string name="brackets">Parantez</string>
     <string name="file_manager_install_description">Veri tabanı dosyalarını oluşturmak, açmak ve kaydetmek için ACTION_CREATE_DOCUMENT (Dosya oluşturma) ve ACTION_OPEN_DOCUMENT (Dosya açma) yetkilerini kabul eden bir dosya yöneticisi gereklidir.</string>
-    <string name="allow">İzin ver</string>
     <string name="clipboard_error_title">Pano hatası</string>
     <string name="clipboard_timeout">Pano zaman aşımı</string>
     <string name="clipboard_timeout_summary">Panodaki depolama süresi (eğer aygıtınız tarafından destekleniyorsa)</string>
@@ -51,8 +48,6 @@
     <string name="decrypting_db">Veri tabanı içeriğinin şifresi çözülüyor…</string>
     <string name="default_checkbox">Öntanımlı veri tabanı olarak kullan</string>
     <string name="digits">Rakamlar</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi &lt;strong&gt;açık kaynaklıdır&lt;/strong&gt; ve &lt;strong&gt;reklam içermez&lt;/strong&gt;.
-\n&lt;strong&gt;GPLv3&lt;/strong&gt; lisansı altında sağlanmaktadır, herhangi bir garanti vermez.</string>
     <string name="entry_expires">Süre sonu</string>
     <string name="entry_keyfile">Anahtar dosya</string>
     <string name="error_nokeyfile">Bir anahtar dosyası seçin.</string>
@@ -83,7 +78,6 @@
     <string name="list_size_title">Liste ögelerinin boyutu</string>
     <string name="list_size_summary">Öge listesindeki metin boyutu</string>
     <string name="loading_database">Veri tabanı yükleniyor…</string>
-    <string name="lowercase">Küçük harf</string>
     <string name="about">Hakkında</string>
     <string name="menu_change_key_settings">Ana anahtarı değiştir</string>
     <string name="copy_field">%1$s kopyalandı</string>
@@ -107,7 +101,6 @@
     <string name="select_database_file">Mevcut kasayı aç</string>
     <string name="create_keepass_file">Yeni kasa oluştur</string>
     <string name="protection">Koruma</string>
-    <string name="read_only">Yazma korumalı</string>
     <string name="content_description_remove_from_list">Kaldır</string>
     <string name="root">Kök</string>
     <string name="encryption_explanation">Tüm veriler için kullanılan veri tabanı şifreleme algoritması</string>
@@ -130,18 +123,13 @@
     <string name="sort_creation_time">Oluşturma</string>
     <string name="sort_last_modify_time">Değişiklik</string>
     <string name="sort_last_access_time">Erişim</string>
-    <string name="special">Özel</string>
     <string name="search">Ara</string>
-    <string name="minus">Eksi</string>
-    <string name="underline">Altı çizili</string>
     <string name="unsupported_db_version">Desteklenmeyen veri tabanı sürümü.</string>
-    <string name="uppercase">Büyük harf</string>
     <string name="warning">Uyarı</string>
     <string name="warning_password_encoding">Veri tabanı dosyasındaki metin kodlama biçiminin dışındaki parola karakterlerinden kaçın (tanınmayan karakterler aynı harfe dönüştürülür).</string>
     <string name="warning_empty_password">Şifre koruması olmadan devam edilsin mi\?</string>
     <string name="warning_no_encryption_key">Şifreleme anahtarı olmadan devam edilsin mi\?</string>
     <string name="version_label">Sürüm %1$s</string>
-    <string name="build_label">Yapı %1$s</string>
     <string name="database_history">Geçmiş</string>
     <string name="menu_appearance_settings">Görünüm</string>
     <string name="general">Genel</string>
@@ -231,16 +219,9 @@
     <string name="education_lock_summary">Veri tabanınızı hızlıca kilitleyin, belirli bir süre sonra ve ekran kapandığında kilitlenmesi için uygulamayı ayarlayabilirsiniz.</string>
     <string name="education_sort_title">Ögeleri sıralayın</string>
     <string name="education_sort_summary">Girdilerin ve grupların nasıl sıralandığını seçin.</string>
-    <string name="html_text_ad_free">Birçok parola yönetimi uygulamasının aksine, bu uygulama &lt;strong&gt;reklam içermez&lt;/strong&gt;, &lt;strong&gt; copyleft lisanslı özgür yazılımdır&lt;/strong&gt; ve hangi sürümü kullanırsanız kullanın, sunucularında kişisel veri toplamaz.</string>
-    <string name="html_text_buy_pro">Pro sürümü satın alarak, bu &lt;strong&gt;görsel stile&lt;/strong&gt; erişebilecek ve özellikle &lt;strong&gt;topluluk projelerinin gerçekleştirilmesine yardımcı olacaksınız.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">Bu &lt;strong&gt;görsel stil&lt;/strong&gt;, cömertliğiniz sayesinde kullanılabilir.</string>
-    <string name="html_text_donation">Projeye &lt;i&gt;(parasal, kod, çeviri)&lt;/i&gt; &lt;strong&gt;katkıda bulunarak&lt;/strong&gt;, projenin yaşamaya ve gelişmeye devam etmesine yardımcı olacaksınız ve ayrıca &lt;strong&gt;tema&lt;/strong&gt; kilidini açmaya da hak kazanacaksınız.</string>
     <string name="html_text_dev_feature">Bu özellik &lt;strong&gt;geliştirme aşamasındadır&lt;/strong&gt; ve &lt;strong&gt;katkılarınızın&lt;/strong&gt; yakında kullanıma sunulmasını gerektirir.</string>
     <string name="html_text_dev_feature_contibute">&lt;strong&gt;Katkıda&lt;/strong&gt; bulunarak,</string>
     <string name="html_text_dev_feature_encourage">geliştiricilerin &lt;strong&gt;yeni özellikler&lt;/strong&gt; oluşturmasını ve söz konusu hatalara göre &lt;strong&gt;hataları düzeltmesini&lt;/strong&gt; teşvik ediyorsunuz.</string>
-    <string name="html_text_dev_feature_thanks">Katkıda bulunduğunuz için çok teşekkür ederim.</string>
-    <string name="html_text_dev_feature_work_hard">Bu özelliği çabucak yayınlamak için çok çalışıyoruz.</string>
-    <string name="html_text_dev_feature_upgrade">Yeni sürümleri yükleyerek uygulamanızı güncel tutmayı unutmayın.</string>
     <string name="download">İndir</string>
     <string name="contribute">Katkıda bulun</string>
     <string name="style_choose_title">Uygulama teması</string>
@@ -273,7 +254,6 @@
     <string name="content_description_keyboard_close_fields">Alanları kapat</string>
     <string name="error_create_database_file">Bu parola ve anahtar dosyası ile veri tabanı oluşturulamıyor.</string>
     <string name="menu_device_unlock_settings">Aygıt kilidini aç</string>
-    <string name="biometric">Biyometrik</string>
     <string name="biometric_auto_open_prompt_title">Otomatik açma istemi</string>
     <string name="biometric_auto_open_prompt_summary">Veri tabanı onu kullanacak şekilde ayarlanmışsa aygıt kilidini otomatik olarak talep et</string>
     <string name="enable">Etkinleştir</string>
@@ -315,7 +295,6 @@
     <string name="settings_database_force_changing_master_key_next_time_title">Bir dahaki sefere yenilemeye zorla</string>
     <string name="database_default_username_title">Öntanımlı kullanıcı adı</string>
     <string name="database_custom_color_title">Özel veri tabanı rengi</string>
-    <string name="compression">Sıkıştırma</string>
     <string name="compression_none">Yok</string>
     <string name="compression_gzip">Gzip</string>
     <string name="device_keyboard_setting_title">Aygıt klavye ayarları</string>
@@ -355,7 +334,6 @@
     <string name="education_setup_OTP_summary">İki ögeli kimlik doğrulaması (2FA) için istenen bir belirteç oluşturmak için bir kerelik parola yönetimini (HOTP / TOTP) ayarlayın.</string>
     <string name="education_setup_OTP_title">Bir kerelik parola (OTP) ayarlayın</string>
     <string name="error_create_database">Veri tabanı dosyası oluşturulamıyor.</string>
-    <string name="html_about_contribution">&lt;strong&gt;Özgürlüğümüzü korumak&lt;/strong&gt;, &lt;strong&gt;hataları düzeltmek&lt;/strong&gt;, &lt;strong&gt;özellikler eklemek&lt;/strong&gt; ve &lt;strong&gt;her zaman etkin olmak&lt;/strong&gt; için, &lt;strong&gt;desteğinize&lt;/strong&gt; güveniyoruz.</string>
     <string name="entry_add_attachment">Ek ekle</string>
     <string name="discard">Vazgeç</string>
     <string name="discard_changes">Değişikliklerden vazgeç\?</string>
@@ -567,7 +545,6 @@
     <string name="character_count">Karakter sayısı: %1$d</string>
     <string name="entropy_calculate">Entropi: Hesapla…</string>
     <string name="word_separator">Ayırıcı</string>
-    <string name="html_about_privacy">&lt;strong&gt;Hiçbir kullanıcı verisi alınmaz&lt;/strong&gt;, bu uygulama herhangi bir sunucuya bağlanmaz, yalnızca yerel olarak çalışır ve kullanıcıların gizliliğine tamamen saygı duyar.</string>
     <string name="error_empty_key">Anahtar boş olamaz.</string>
     <string name="remember_hardware_key_title">Donanım anahtarlarını hatırla</string>
     <string name="error_unable_merge_database_kdb">kdb veri tabanı dosyasıyla birleştirme yapılamıyor.</string>
@@ -592,7 +569,6 @@
     <string name="merge_success">Birleştirme başarıyla tamamlandı</string>
     <string name="unlock">Kilidi aç</string>
     <string name="master_key_settings_summary">Değişim, yenilenme</string>
-    <string name="info">Bilgi</string>
     <string name="education_validate_entry_title">Girdiyi doğrula</string>
     <string name="ask">Sor</string>
     <string name="menu_form_filling_settings_summary">Klavye, otomatik doldur, pano</string>
@@ -634,7 +610,6 @@
     <string name="credential_provider_service_name">KeePassPN Kimlik Bilgisi Sağlayıcısı</string>
     <string name="credential_provider_database_username">KeePassPN Veri Tabanı</string>
     <string name="credential_provider_locked_database_description">Kilidini açmak için seçin</string>
-    <string name="passkeys">Geçiş anahtarları</string>
     <string name="passkeys_preference_title">Geçiş anahtarı ayarları</string>
     <string name="passkeys_close_database_summary">Geçiş anahtarı seçildikten sonra veri tabanını kapatın</string>
     <string name="passkeys_privileged_apps_ask_message">%1$s, geçiş anahtarı eylemi gerçekleştirmeye çalışıyor.\n\nAyrıcalıklı uygulamalar listesine eklemek ister misiniz?</string>
@@ -737,7 +712,6 @@ Uygulama kullanıcı verilerini toplamaz, hiçbir sunucuya bağlanmaz, yalnızca
 
 Özgürlüğümüzü korumak, hataları düzeltmek, yeni özellikler eklemek ve projeyi aktif tutmak için katkınızı bekliyoruz.</string>
 
-    <string name="extended_ASCII">Genişletilmiş ASCII</string>
     <string name="lower_case">küçük harf</string>
     <string name="style_name_classic">Klasik</string>
     <string name="style_name_dark">Koyu</string>

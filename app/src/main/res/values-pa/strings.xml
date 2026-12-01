@@ -29,15 +29,11 @@
     <string name="autofill_sign_in_prompt">KeePassPN ਨਾਲ ਸਾਇਨ ਇਨ ਕਰੋ</string>
     <string name="autofill">ਆਪੇ-ਭਰਨ</string>
     <string name="general">ਸਧਾਰਨ</string>
-    <string name="biometric">ਬਾਇਓਮੈਟਰਿਕ</string>
     <string name="menu_appearance_settings">ਦਿੱਖ</string>
     <string name="database_history">ਅਤੀਤ</string>
     <string name="warning">ਚੇਤਾਵਨੀ</string>
-    <string name="uppercase">ਵੱਡੇ ਅੱਖਰ (ਅੰਗਰੇਜ਼ੀ)</string>
     <string name="unsupported_db_version">ਗ਼ੈਰ-ਸਹਾਇਕ ਡਾਟਾਬੇਸ ਵਰਜ਼ਨ ਹੈ।</string>
-    <string name="underline">ਹੇਠਾਂ ਲਾਈਨ</string>
     <string name="search">ਖੋਜ</string>
-    <string name="special">ਖਾਸ</string>
     <string name="sort_last_access_time">ਪਹੁੰਚ</string>
     <string name="sort_last_modify_time">ਸੋਧ</string>
     <string name="sort_creation_time">ਨਿਰਮਾਣ</string>
@@ -59,7 +55,6 @@
     <string name="remember_database_locations_summary">ਧਿਆਨ ਰੱਖੋ ਕਿ ਡਾਟਾਬੇਸ ਕਿੱਥੇ ਸੰਭਾਲੇ ਗਏ ਹਨ</string>
     <string name="selection_mode">ਚੋਣ ਦਾ ਢੰਗ</string>
     <string name="contains_duplicate_uuid">ਡਾਟਾਬੇਸ ਵਿੱਚ ਡੁਪਲੀਕੇਟ UUID ਹਨ।</string>
-    <string name="read_only">ਲਿਖਣ-ਤੋਂ-ਬਚਾਅ</string>
     <string name="protection">ਸੁਰੱਖਿਆ</string>
     <string name="subdomain_search_title">ਅਧੀਨ-ਡੋਮੇਨ ਖੋਜ</string>
     <string name="auto_focus_search_summary">ਜਦੋਂ ਡਾਟਾਬੇਸ ਖੋਲ੍ਹਣਾ ਹੋਵੇ ਤਾਂ ਖੋਜ ਦੀ ਮੰਗ ਕਰੋ</string>
@@ -69,7 +64,6 @@
     <string name="no_url_handler">ਇਹ URL ਖੋਲ੍ਹਣ ਲਈ ਵੈੱਬ ਬਰਾਊਜ਼ਰ ਇੰਸਟਾਲ ਕਰੋ।</string>
     <string name="no_results">ਕੋਈ ਖੋਜ ਨਤੀਜੇ ਨਹੀਂ</string>
     <string name="never">ਕਦੇ ਵੀ ਨਹੀਂ</string>
-    <string name="minus">ਘਟਾਓ</string>
     <string name="menu_delete_entry_history">ਅਤੀਤ ਨੂੰ ਹਟਾਓ</string>
     <string name="menu_restore_entry_history">ਅਤੀਤ ਨੂੰ ਬਹਾਲ ਕਰੋ</string>
     <string name="menu_empty_recycle_bin">ਰੱਦੀ ਨੂੰ ਖਾਲੀ ਕਰੋ</string>
@@ -94,7 +88,6 @@
     <string name="copy_field">%1$s ਦੀ ਕਾਪੀ</string>
     <string name="menu_change_key_settings">ਮਾਸਟਰ ਕੁੰਜੀ ਬਦਲੋ</string>
     <string name="about">ਇਸ ਬਾਰੇ</string>
-    <string name="lowercase">ਛੋਟੇ ਅੱਖਰ (ਅੰਗਰੇਜ਼ੀ)</string>
     <string name="loading_database">…ਡਾਟਾਬੇਸ ਲੋਡ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ</string>
     <string name="creating_database">…ਡਾਟਾਬੇਸ ਬਣਾਇਆ ਜਾ ਰਿਹਾ ਹੈ</string>
     <string name="list_size_summary">ਭਾਗ ਸੂਚੀ ਵਿੱਚ ਲਿਖਤ ਦਾ ਆਕਾਰ</string>
@@ -157,9 +150,6 @@
     <string name="entry_notes">ਨੋਟਿਸ</string>
     <string name="entry_cancel">ਰੱਦ ਕਰੋ</string>
     <string name="entry_accessed">ਅਸੈਸ ਕੀਤਾ</string>
-    <string name="html_about_contribution">&lt;strong&gt;ਸਾਡੀ ਆਜ਼ਾਦੀ ਬਣਾਈ ਰੱਖਣ&lt;/strong&gt;, &lt;strong&gt;ਬੱਗ ਠੀਕ ਕਰਨ&lt;/strong&gt;, &lt;strong&gt;ਹੋਰ ਫ਼ੀਚਰ ਜੋੜਨ&lt;/strong&gt; ਅਤੇ &lt;strong&gt;ਹਮੇਸ਼ਾਂ ਸਰਗਰਮ ਰਹਿਣ&lt;/strong&gt; ਵਾਸਤੇ ਅਸੀਂ ਤੁਹਾਡੇ &lt;strong&gt;ਯੋਗਦਾਨ&lt;/strong&gt; ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੇ ਹਾਂ।</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi &lt;strong&gt;ਆਜ਼ਾਦ ਸਰੋਤ&lt;/strong&gt; ਅਤੇ &lt;strong&gt;ਬਿਨਾਂ ਇਸ਼ਤਿਹਾਰਾਂ&lt;/strong&gt; ਤੋਂ ਹੈ।
-\nਇਸ ਨੂੰ &lt;strong&gt;GPLv3&lt;/strong&gt; ਲਸੰਸ ਦੇ ਅਧੀਨ ਬਿਨਾਂ ਕਿਸੇ ਵਾਰੰਟੀ ਦੇ ਦਿੱਤਾ ਜਾ ਰਿਹਾ ਹੈ।</string>
     <string name="digits">ਅੰਕ</string>
     <string name="default_checkbox">ਮੂਲ ਡਾਟਾਬੇਸ ਵਜੋਂ ਵਰਤੋਂ</string>
     <string name="decrypting_db">…ਡਾਟਾਬੇਸ ਸਮੱਗਰੀ ਡਿਕ੍ਰਿਪਟ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ</string>
@@ -186,8 +176,6 @@
     <string name="clipboard_timeout_summary">ਕਲਿੱਪਬੋਰਡ ਵਿੱਚ ਸਟੋਰ ਕਰਕੇ ਰੱਖਣ ਦੀ ਮਿਆਦ (ਜੇ ਤੁਹਾਡੇ ਡਿਵਾਈਸ ਵਲੋਂ ਸਹਾਇਕ ਹੈ)</string>
     <string name="clipboard_timeout">ਕਲਿੱਪਬੋਰਡ ਲਈ ਸਮਾਂ-ਮਿਆਦ</string>
     <string name="clipboard_error_title">ਕਲਿੱਪਬੋਰਡ ਗ਼ਲਤੀ</string>
-    <string name="allow">ਮਨਜ਼ੂਰ</string>
-    <string name="brackets">ਬਰੈਕਟਾਂ</string>
     <string name="application">ਐਪ</string>
     <string name="app_timeout_summary">ਡਾਟਾਬੇਸ ਲਾਕ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਨਾ ਵਰਤਣ ਦਾ ਸਮਾਂ</string>
     <string name="app_timeout">ਐਪ ਸਮਾਂ-ਮਿਆਦ</string>
@@ -198,7 +186,6 @@
     <string name="master_key">ਮਾਸਟਰ ਕੁੰਜੀ</string>
     <string name="add_group">ਗਰੁੱਪ ਜੋੜੋ</string>
     <string name="add_entry">ਐਂਟਰੀ ਜੋੜੋ</string>
-    <string name="accept">ਮਨਜ਼ੂਰ</string>
     <string name="homepage">ਮੁੱਖ-ਸਫ਼ਾ</string>
     <string name="feedback">ਸੁਝਾਅ</string>
     <string name="contribution">ਯੋਗਦਾਨ</string>
@@ -207,7 +194,6 @@
     <string name="error_copy_group_here">ਤੁਸੀਂ ਗਰੁੱਪ ਨੂੰ ਇੱਥੇ ਕਾਪੀ ਨਹੀਂ ਕਰ ਸਕਦੇ ਹੋ।</string>
     <string name="error_copy_entry_here">ਤੁਸੀੰ ਇਸ ਐੰਟਰੀ ਨੂੰ ਇੱਥੇ ਕਾਪੀ ਨਹੀਂ ਕਰ ਸਕਦੇ ਹੋ।</string>
     <string name="autofill_preference_title">ਆਪੇ-ਭਰਨ ਲਈ ਸੈਟਿੰਗਾਂ</string>
-    <string name="build_label">ਬਿਲਡ %1$s</string>
     <string name="version_label">ਵਰਜ਼ਨ %1$s</string>
     <string name="warning_permanently_delete_nodes">ਚੁਣੀਆਂ ਨੋਡਾਂ ਨੂੰ ਪੱਕੇ ਤੌਰ ਉੱਤੇ ਹਟਾਉਣਾ ਹੈ\?</string>
     <string name="warning_no_encryption_key">ਇੰਕ੍ਰਿਪਸ਼ਨ ਕੁੰਜੀ ਬਿਨਾਂ ਜਾਰੀ ਰੱਖਣਾ ਹੈ\?</string>
@@ -232,7 +218,7 @@
     <string name="warning_replace_file">ਇਸ ਫ਼ਾਇਲ ਨੂੰ ਅੱਪਲੋਡ ਕਰਨ ਨਾਲ ਮੌਜੂਦਾ ਫ਼ਾਇਲ ਬਦਲ ਦਿੱਤੀ ਜਾਵੇਗੀ।</string>
     <string name="sort_recycle_bin_bottom">ਰੱਦੀ ਦੀ ਟੋਕਰੀ ਹੇਠਲੇ ਪਾਸੇ</string>
     <string name="do_not_kill_app">ਐਪ ਨੂੰ ਬੰਦ ਹੋਣ ਲਈ ਮਜ਼ਬੂਰ ਨਾ ਕਰੋ…</string>
-    <string name="command_execution">...ਕਮਾਂਡ ਚਲਾਈ ਜਾ ਰਹੀ ਹੈ</string>
+    <string name="command_execution">…ਕਮਾਂਡ ਚਲਾਈ ਜਾ ਰਹੀ ਹੈ</string>
     <string name="content_description_credentials_information">ਸਨਦ ਜਾਣਕਾਰੀ</string>
     <string name="autofill_block">ਆਪੇ-ਭਰਨ ਤੋਂ ਰੋਕ</string>
     <string name="autofill_web_domain_blocklist_summary">ਪਾਬੰਦੀ-ਸੂਚੀ, ਜੋ ਕਿ ਵੈੱਬ ਡੋਮੇਨ ਲਈ ਆਪੇ ਭਰੇ ਜਾਣ ਤੋਂ ਰੋਕਦੀ ਹੈ</string>
@@ -272,7 +258,6 @@
     <string name="keyboard">ਕੀਬੋਰਡ</string>
     <string name="recycle_bin">ਰੱਦੀ</string>
     <string name="compression_gzip">Gzip</string>
-    <string name="compression">ਨਪੀੜਨ</string>
     <string name="other">ਹੋਰ</string>
     <string name="application_appearance">ਐਪ</string>
     <string name="text_appearance">ਲਿਖਤ</string>
@@ -289,13 +274,12 @@
     <string name="education_entry_edit_title">ਐਂਟਰੀ ਨੂੰ ਸੋਧੋ</string>
     <string name="education_add_attachment_title">ਅਟੈਚਮੈਂਟ ਜੋੜੋ</string>
     <string name="education_add_attachment_summary">ਖ਼ਾਸ ਬਾਹਰੀ ਡਾਟਾ ਸੰਭਾਲਣ ਲਈ ਤੁਹਾਡੀ ਐਂਟਰੀ ਲਈ ਅਟੈਚਮੈਂਟ ਅੱਪਲੋਡ ਕਰੋ।</string>
-    <string name="education_unlock_summary">ਆਪਣੇ ਡਾਟਾਬੇਸ ਨੂੰ ਅਣ--ਲਾਕ ਕਰਨ ਲਈ ਆਪਣਾ ਪਾਸਵਰਡ ਅਤੇ/ਜਾਂ ਕੁੰਜੀ-ਫ਼ਾਇਲ ਦਿਓ।
+    <string name="education_unlock_summary">ਆਪਣੇ ਡਾਟਾਬੇਸ ਨੂੰ ਅਣ-ਲਾਕ ਕਰਨ ਲਈ ਆਪਣਾ ਪਾਸਵਰਡ ਅਤੇ/ਜਾਂ ਕੁੰਜੀ-ਫ਼ਾਇਲ ਦਿਓ।
 \n
 \nਹਰ ਵਾਰ ਬਦਲਾਅ ਕਰਨ ਦੇ ਆਪਣੀ ਡਾਟਾਬੇਸ ਫ਼ਾਇਲ ਨੂੰ ਸੁਰੱਖਿਅਤ ਥਾਂ ਉੱਤੇ ਬੈਕਅਪ ਲਵੋ।</string>
     <string name="education_read_only_title">ਆਪਣੇ ਡਾਟਾਬੇਸ ਨੂੰ ਲਿਖਣ ਤੋਂ ਸੁਰੱਖਿਅਤ ਕਰੋ</string>
     <string name="education_sort_title">ਚੀਜ਼ਾਂ ਲੜੀਬੱਧ ਕਰੋ</string>
     <string name="html_text_dev_feature_contibute">&lt;strong&gt;ਹਿੱਸਾ ਪਾ ਕੇ&lt;/strong&gt;,</string>
-    <string name="html_text_dev_feature_thanks">ਤੁਹਾਡੇ ਹਿੱਸਾ ਪਾਉਣ ਲਈ ਬਹੁਤ ਧੰਨਵਾਦ ਹੈ।</string>
     <string name="show_uuid_title">UUID ਵੇਖਾਓ</string>
     <string name="pin_unlock_wiped">ਗਲਤ PIN ਬਹੁਤ ਵਾਰ ਦਾਖਲ ਕੀਤਾ ਗਿਆ। PIN ਮਿਟਾ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਆਪਣਾ ਮਾਸਟਰ ਪਾਸਵਰਡ ਦਾਖਲ ਕਰੋ।</string>
     <string name="copy_protected_verification_title">ਕਾਪੀ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਤਸਦੀਕ ਕਰੋ</string>
@@ -339,7 +323,6 @@
 
 ਸਾਡੀ ਆਜ਼ਾਦੀ ਬਣਾਈ ਰੱਖਣ, ਬੱਗ ਠੀਕ ਕਰਨ, ਨਵੇਂ ਫੀਚਰ ਜੋੜਨ ਅਤੇ ਪ੍ਰੋਜੈਕਟ ਨੂੰ ਸਰਗਰਮ ਰੱਖਣ ਲਈ, ਅਸੀਂ ਤੁਹਾਡੇ ਯੋਗਦਾਨ ਦੀ ਉਡੀਕ ਕਰਦੇ ਹਾਂ।</string>
 
-    <string name="extended_ASCII">ASCII ਵਾਧਰਾ</string>
 
     <string name="database_category_import_key">database_category_import</string>
     <string name="import_entries_key">import_entries</string>

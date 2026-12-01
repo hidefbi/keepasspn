@@ -17,6 +17,10 @@
  *  along with KeePassPN.  If not, see <http://www.gnu.org/licenses/>.
  *
  */
+
+// BouncyCastle PGP API is deprecated, the replacement needs PGP tests first
+@file:Suppress("DEPRECATION")
+
 package com.keepasspn.encrypt.pgp
 
 import org.bouncycastle.bcpg.ArmoredOutputStream

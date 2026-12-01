@@ -19,7 +19,6 @@
 --><resources>
     <string name="feedback">Відгук</string>
     <string name="homepage">Домашня сторінка</string>
-    <string name="accept">Прийняти</string>
     <string name="add_entry">Додати запис</string>
     <string name="add_group">Додати групу</string>
     <string name="encryption_algorithm">Алгоритм шифрування</string>
@@ -27,7 +26,6 @@
     <string name="app_timeout_summary">Час бездіяльності перед блокуванням бази даних</string>
     <string name="application">Застосунок</string>
     <string name="menu_app_settings">Налаштування застосунку</string>
-    <string name="brackets">Дужки</string>
     <string name="file_manager_install_description">Для створення, відкриття й збереження файлів бази даних потрібен файловий менеджер, що підтримує дії ACTION_CREATE_DOCUMENT і ACTION_OPEN_DOCUMENT.</string>
     <string name="clipboard_timeout">Час до очищення буфера обміну</string>
     <string name="clipboard_timeout_summary">Тривалість зберігання в буфері обміну (якщо пристрій підтримує)</string>
@@ -36,7 +34,6 @@
     <string name="decrypting_db">Розшифрування вмісту бази даних…</string>
     <string name="default_checkbox">Використовувати як типову базу даних</string>
     <string name="digits">Цифри</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi — це застосунок з &lt;strong&gt;відкритим вихідним кодом&lt;/strong&gt; та &lt;strong&gt;без реклами&lt;/strong&gt;. \nВона надається «як є», на умовах ліцензії &lt;strong&gt;GPLv3&lt;/strong&gt;, без жодних гарантій.</string>
     <string name="select_database_file">Відкрити наявне сховище</string>
     <string name="entry_accessed">Останній доступ</string>
     <string name="entry_cancel">Скасувати</string>
@@ -72,7 +69,6 @@
     <string name="list_size_title">Розмір елементів списку</string>
     <string name="list_size_summary">Розмір тексту в списку елементів</string>
     <string name="loading_database">Завантаження бази даних…</string>
-    <string name="lowercase">Малі літери</string>
     <string name="about">Про KeePassPN</string>
     <string name="menu_change_key_settings">Змінити головний ключ</string>
     <string name="settings">Налаштування</string>
@@ -82,7 +78,6 @@
     <string name="menu_open">Відкрити</string>
     <string name="menu_search">Пошук</string>
     <string name="menu_showpass">Показати пароль</string>
-    <string name="minus">Мінус</string>
     <string name="never">Ніколи</string>
     <string name="no_results">Нічого не знайдено</string>
     <string name="no_url_handler">Щоб відкрити цю URL-адресу, установіть веббраузер.</string>
@@ -93,11 +88,8 @@
     <string name="saving_database">Збереження бази даних…</string>
     <string name="space">Пробіл</string>
     <string name="sort_db">Природний порядок</string>
-    <string name="special">Спеціальні</string>
     <string name="search">Пошук</string>
-    <string name="underline">Підкреслення</string>
     <string name="unsupported_db_version">Непідтримувана версія бази даних.</string>
-    <string name="uppercase">Великі літери</string>
     <string name="version_label">Версія %1$s</string>
     <string name="education_unlock_summary">Введіть пароль та/або файл ключа, щоб розблокувати базу даних.\n\nПісля кожної зміни створюйте резервну копію файлу бази даних і зберігайте її в безпечному місці.</string>
     <string-array name="list_size_options">
@@ -111,7 +103,6 @@
     <string name="content_description_update_from_list">Оновити</string>
     <string name="keyboard">Клавіатура</string>
     <string name="compression_gzip">Gzip</string>
-    <string name="compression">Стиснення</string>
     <string name="other">Інше</string>
     <string name="application_appearance">Інтерфейс</string>
     <string name="text_appearance">Текст</string>
@@ -125,7 +116,6 @@
     <string name="allow_copy_password_summary">Дозволити копіювати пароль запису й захищені поля до буфера обміну</string>
     <string name="content_description_file_information">Відомості про файл</string>
     <string name="clipboard_error_title">Помилка буфера обміну</string>
-    <string name="allow">Дозволити</string>
     <string name="key_derivation_function">Функція формування ключа</string>
     <string name="encryption">Шифрування</string>
     <string name="security">Безпека</string>
@@ -141,7 +131,6 @@
     <string name="selection_mode">Режим вибору</string>
     <string name="contains_duplicate_uuid">База даних містить дублікати UUID.</string>
     <string name="contains_duplicate_uuid_procedure">Згенерувати нові UUID для дублікатів і продовжити?</string>
-    <string name="read_only">Лише читання</string>
     <string name="protection">Захист</string>
     <string name="auto_focus_search_summary">Відкривати пошук під час відкриття бази даних</string>
     <string name="auto_focus_search_title">Швидкий пошук</string>
@@ -196,7 +185,6 @@
     <string name="entry_attachments">Вкладення</string>
     <string name="entry_history">Історія</string>
     <string name="entry_UUID">UUID</string>
-    <string name="html_about_contribution">Щоб &lt;strong&gt;зберігати нашу свободу&lt;/strong&gt;, &lt;strong&gt;виправляти помилки&lt;/strong&gt;, &lt;strong&gt;додавати нові функції&lt;/strong&gt; та &lt;strong&gt;завжди залишатися активними&lt;/strong&gt;, ми розраховуємо на ваш &lt;strong&gt;внесок&lt;/strong&gt;.</string>
     <string name="content_description_keyboard_close_fields">Закрити поля</string>
     <string name="content_description_remove_field">Вилучити поле</string>
     <string name="entry_add_attachment">Додати вкладення</string>
@@ -223,16 +211,9 @@
     <string name="download_attachment">Завантажити %1$s</string>
     <string name="contribute">Допомогти</string>
     <string name="download">Завантажити</string>
-    <string name="html_text_dev_feature_upgrade">Не забувайте оновлювати застосунок, установлюючи нові версії.</string>
-    <string name="html_text_dev_feature_work_hard">Ми докладаємо всіх зусиль, щоб якнайшвидше випустити цю функцію.</string>
-    <string name="html_text_dev_feature_thanks">Щиро дякуємо за вашу підтримку.</string>
     <string name="html_text_dev_feature_encourage">ви заохочуєте розробників створювати &lt;strong&gt;нові функції&lt;/strong&gt; та &lt;strong&gt;виправляти помилки&lt;/strong&gt; відповідно до ваших зауважень.</string>
     <string name="html_text_dev_feature_contibute">&lt;strong&gt;Допомагаючи&lt;/strong&gt;,</string>
     <string name="html_text_dev_feature">Ця функція ще &lt;strong&gt;розробляється&lt;/strong&gt; та потребує вашого &lt;strong&gt;внеску&lt;/strong&gt;, щоб незабаром стати доступною.</string>
-    <string name="html_text_donation">&lt;strong&gt;Допомагаючи&lt;/strong&gt; проєкту &lt;i&gt;(фінансово, кодом, перекладами)&lt;/i&gt;, ви допоможете йому продовжувати існувати та процвітати, а також матимете право на процедуру розблокування &lt;strong&gt;теми&lt;/strong&gt;.</string>
-    <string name="html_text_feature_generosity">Цей &lt;strong&gt;стиль оформлення&lt;/strong&gt; став можливим завдяки вашій щедрості.</string>
-    <string name="html_text_buy_pro">Купуючи версію Pro, ви отримуєте доступ до цих &lt;strong&gt;стилів оформлення&lt;/strong&gt; та дуже допомагаєте &lt;strong&gt;розробці вільних проєктів.&lt;/strong&gt;</string>
-    <string name="html_text_ad_free">На відміну від багатьох менеджерів паролів, цей є &lt;strong&gt;вільним від реклами&lt;/strong&gt;, &lt;strong&gt;вільним програмним забезпеченням з copyleft&lt;/strong&gt; та не збирає персональні дані на своїх серверах, незалежно від версії, якою ви користуєтесь.</string>
     <string name="education_sort_summary">Виберіть порядок сортування записів і груп.</string>
     <string name="education_sort_title">Сортування елементів</string>
     <string name="education_lock_summary">Швидко блокуйте базу даних. Також можна налаштувати автоматичне блокування через певний час або після вимкнення екрана.</string>
@@ -331,12 +312,10 @@
     <string name="autofill_sign_in_prompt">Увійти через KeePassPN</string>
     <string name="autofill">Автозаповнення</string>
     <string name="general">Загальні</string>
-    <string name="biometric">Біометрія</string>
     <string name="menu_appearance_settings">Вигляд</string>
     <string name="database_history">Історія</string>
     <string name="unavailable">Недоступно</string>
     <string name="keystore_not_accessible">Сховище ключів ініціалізовано неправильно.</string>
-    <string name="build_label">Збірка %1$s</string>
     <string name="warning_permanently_delete_nodes">Остаточно видалити вибрані вузли? Цю дію не можна скасувати.</string>
     <string name="warning_no_encryption_key">Продовжити без ключа шифрування\?</string>
     <string name="warning_empty_password">Продовжити без захисту паролем для розблокування?</string>
@@ -576,7 +555,6 @@
     <string name="error_location_unknown">Розташування бази даних невідоме, тому дію неможливо виконати.</string>
     <string name="error_empty_key">Ключ не може бути порожнім.</string>
     <string name="corrupted_file">Пошкоджений файл.</string>
-    <string name="html_about_privacy">&lt;strong&gt;Жодні дані користувача не збираються&lt;/strong&gt;, цей застосунок не підключається до жодного сервера, працює лише локально та повністю поважає конфіденційність користувачів.</string>
     <string name="auto_type">Автовведення</string>
     <string name="merge_success">Об’єднання успішно завершено</string>
     <string name="menu_app_settings_summary">Пошук, блокування, історія, властивості</string>
@@ -594,7 +572,6 @@
     <string name="unlock">Розблокувати</string>
     <string name="education_validate_entry_title">Підтвердьте запис</string>
     <string name="education_validate_entry_summary">Не забудьте підтвердити запис і зберегти базу даних.\n\nЯкщо ввімкнено автоматичне блокування й ви забудете, що вносили зміни, дані можуть бути втрачені.</string>
-    <string name="info">Відомості</string>
     <string name="warning_database_notification_permission">Дозвіл на сповіщення дає змогу показувати стан бази даних і блокувати її зручною кнопкою.\n\nЯкщо не надати цей дозвіл, відкриту у фоновому режимі базу даних не буде видно, коли на передньому плані інший застосунок.</string>
     <string name="warning_database_info_changed_options_read_only">Перезавантажте базу даних із найновішими змінами.</string>
     <string name="generate_keyfile">Згенерувати файл ключа</string>
@@ -609,7 +586,6 @@
     <string name="warning_overwrite_data_title">Перезаписати наявні дані?</string>
     <string name="warning_overwrite_data_description">Ця дія замінить наявні дані в записі. Старі дані можна відновити, якщо ввімкнено історію.</string>
     <string name="credential_provider">Постачальник облікових даних</string>
-    <string name="passkeys">Ключі доступу</string>
     <string name="passkeys_preference_title">Налаштування ключів доступу</string>
     <string name="passkeys_close_database_title">Закривати базу даних</string>
     <string name="passkeys_close_database_summary">Закривати базу даних після вибору ключа доступу</string>
@@ -726,7 +702,6 @@
 
 Щоб зберегти нашу свободу, виправляти помилки, додавати функції та підтримувати проєкт активним, ми розраховуємо на ваш внесок.</string>
 
-    <string name="extended_ASCII">Розширений ASCII</string>
     <string name="lower_case">нижній регістр</string>
     <string name="style_name_classic">Класична</string>
     <string name="style_name_dark">Темна</string>

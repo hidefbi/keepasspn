@@ -20,7 +20,6 @@
 --><resources>
     <string name="feedback">Synpunkter</string>
     <string name="homepage">Hemsida</string>
-    <string name="accept">Acceptera</string>
     <string name="add_entry">Ny post</string>
     <string name="add_group">Ny grupp</string>
     <string name="encryption_algorithm">Krypteringsalgoritm</string>
@@ -28,7 +27,6 @@
     <string name="app_timeout_summary">Inaktivitet innan databasen låses</string>
     <string name="application">App</string>
     <string name="menu_app_settings">Appinställningar</string>
-    <string name="brackets">Parenteser</string>
     <string name="file_manager_install_description">För att skapa, öppna och spara databasfiler krävs en filhanterare som stöder Android-åtgärderna ACTION_CREATE_DOCUMENT och ACTION_OPEN_DOCUMENT.</string>
     <string name="clipboard_error_title">Urklippsfel</string>
     <string name="clipboard_timeout">Tidsgräns för urklippet</string>
@@ -38,7 +36,6 @@
     <string name="decrypting_db">Dekrypterar databasinnehållet…</string>
     <string name="default_checkbox">Använd som standarddatabas</string>
     <string name="digits">Siffror</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi är &lt;strong&gt;programvara med öppen källkod&lt;/strong&gt; och &lt;strong&gt;reklamfri&lt;/strong&gt;. \nDen tillhandahålls i befintligt skick enligt &lt;strong&gt;GPLv3-licensen&lt;/strong&gt; och utan garantier.</string>
     <string name="select_database_file">Öppna befintligt valv</string>
     <string name="entry_accessed">Senast åtkommen</string>
     <string name="entry_cancel">Avbryt</string>
@@ -77,7 +74,6 @@
     <string name="list_size_title">Storlek på listobjekt</string>
     <string name="list_size_summary">Textstorlek i listan</string>
     <string name="loading_database">Laddar databasen…</string>
-    <string name="lowercase">Gemener</string>
     <string name="about">Om</string>
     <string name="menu_change_key_settings">Byt huvudnyckel</string>
     <string name="settings">Inställningar</string>
@@ -87,7 +83,6 @@
     <string name="menu_open">Öppna</string>
     <string name="menu_search">Sök</string>
     <string name="menu_showpass">Visa lösenord</string>
-    <string name="minus">Minustecken</string>
     <string name="never">Aldrig</string>
     <string name="no_results">Inga sökresultat</string>
     <string name="no_url_handler">Installera en webbläsare för att öppna denna URL.</string>
@@ -99,11 +94,8 @@
     <string name="saving_database">Sparar databasen…</string>
     <string name="space">Mellanslag</string>
     <string name="sort_db">Naturlig ordning</string>
-    <string name="special">Specialtecken</string>
     <string name="search">Sök</string>
-    <string name="underline">Understreck</string>
     <string name="unsupported_db_version">Databasversionen stöds inte.</string>
-    <string name="uppercase">Versaler</string>
     <string name="version_label">Version %1$s</string>
     <string name="education_unlock_summary">Ange lösenord och/eller nyckelfil för att låsa upp databasen.\n\nSäkerhetskopiera databasfilen på ett säkert ställe efter varje ändring.</string>
     <string-array name="list_size_options">
@@ -113,7 +105,6 @@
     </string-array>
     <string name="encryption">Kryptering</string>
     <string name="key_derivation_function">Nyckelhärledningsfunktion</string>
-    <string name="allow">Tillåt</string>
     <string name="content_description_add_node">Lägg till nod</string>
     <string name="content_description_file_information">Filinformation</string>
     <string name="content_description_password_checkbox">Kryssruta för lösenord</string>
@@ -130,7 +121,6 @@
     <string name="file_not_found_content">Kunde inte hitta filen</string>
     <string name="copy_field">Kopia av %1$s</string>
     <string name="menu_form_filling_settings">Formulärfyllning</string>
-    <string name="read_only">Skrivskyddad</string>
     <string name="encryption_explanation">Krypteringsalgoritm som används för all data i databasen</string>
     <string name="kdf_explanation">För att generera nyckeln till krypteringsalgoritmen transformeras huvudnyckeln med en slumpmässigt saltad nyckelhärledningsfunktion.</string>
     <string name="memory_usage">Minnesanvändning</string>
@@ -201,16 +191,9 @@
     <string name="education_lock_summary">Lås databasen snabbt. Du kan ställa in att appen låser den efter en stund eller när skärmen släcks.</string>
     <string name="education_sort_title">Objektsortering</string>
     <string name="education_sort_summary">Välj hur poster och grupper sorteras.</string>
-    <string name="html_text_ad_free">Till skillnad från många andra lösenordshanterare är den här appen &lt;strong&gt;reklamfri&lt;/strong&gt;, &lt;strong&gt;fri programvara med copyleft&lt;/strong&gt; och samlar inte in några personuppgifter, oavsett vilken version du använder.</string>
-    <string name="html_text_buy_pro">Genom att köpa Pro-versionen får du tillgång till den här &lt;strong&gt;visuella stilen&lt;/strong&gt; och bidrar särskilt till &lt;strong&gt;projekt som drivs av gemenskapen.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">Den här &lt;strong&gt;visuella stilen&lt;/strong&gt; är tillgänglig tack vare din generositet.</string>
-    <string name="html_text_donation">Genom att &lt;strong&gt;bidra&lt;/strong&gt; till projektet &lt;i&gt;(ekonomiskt, med kod eller genom översättning)&lt;/i&gt; hjälper du det att fortsätta leva och utvecklas och får också möjlighet att låsa upp &lt;strong&gt;temat&lt;/strong&gt;.</string>
     <string name="html_text_dev_feature">Den här funktionen är under &lt;strong&gt;utveckling&lt;/strong&gt; och behöver ditt &lt;strong&gt;bidrag&lt;/strong&gt; för att kunna lanseras snart.</string>
     <string name="html_text_dev_feature_contibute">Genom att &lt;strong&gt;bidra&lt;/strong&gt;,</string>
     <string name="html_text_dev_feature_encourage">så uppmuntrar du utvecklare att skapa &lt;strong&gt;nya funktioner&lt;/strong&gt; och att &lt;strong&gt;rätta fel&lt;/strong&gt; utifrån din återkoppling.</string>
-    <string name="html_text_dev_feature_thanks">Stort tack för ditt bidrag.</string>
-    <string name="html_text_dev_feature_work_hard">Vi arbetar hårt för att snart lansera den här funktionen.</string>
-    <string name="html_text_dev_feature_upgrade">Kom ihåg att hålla din app uppdaterad genom att installera nya versioner.</string>
     <string name="download">Ladda ner</string>
     <string name="contribute">Bidra</string>
     <string name="style_choose_title">Apptema</string>
@@ -235,7 +218,6 @@
     <string name="list_entries_show_username_title">Visa användarnamn</string>
     <string name="list_entries_show_username_summary">Visa användarnamn i postlistor</string>
     <string name="clipboard">Urklipp</string>
-    <string name="build_label">Byggversion %1$s</string>
     <string name="keyboard_label">Magikeyboard (KeePassPN)</string>
     <string name="keyboard_setting_label">Inställningar för Magikeyboard</string>
     <string name="keyboard_entry_timeout_title">Tidsgräns</string>
@@ -266,7 +248,6 @@
     <string name="menu_device_unlock_settings">Enhetsupplåsning</string>
     <string name="unavailable">Inte tillgängligt</string>
     <string name="menu_appearance_settings">Utseende</string>
-    <string name="biometric">Biometri</string>
     <string name="device_unlock">Enhetsupplåsning</string>
     <string name="biometric_unlock_enable_title">Biometrisk upplåsning</string>
     <string name="biometric_unlock_enable_summary">Låter dig använda biometri för att låsa upp databasen</string>
@@ -312,7 +293,6 @@
     <string name="settings_database_force_changing_master_key_next_time_title">Kräv byte nästa gång</string>
     <string name="database_default_username_title">Standardanvändarnamn</string>
     <string name="database_custom_color_title">Anpassad databasfärg</string>
-    <string name="compression">Komprimering</string>
     <string name="compression_none">Ingen</string>
     <string name="compression_gzip">Gzip</string>
     <string name="device_keyboard_setting_title">Inställningar för enhetens tangentbord</string>
@@ -356,7 +336,6 @@
     <string name="show_recent_files_summary">Visa platserna för senast använda databaser</string>
     <string name="remember_database_locations_title">Kom ihåg databasplatser</string>
     <string name="entry_attachments">Bilagor</string>
-    <string name="html_about_contribution">För att &lt;strong&gt;behålla vår frihet&lt;/strong&gt;, &lt;strong&gt;rätta fel&lt;/strong&gt;, &lt;strong&gt;lägga till funktioner&lt;/strong&gt; och &lt;strong&gt;hålla projektet aktivt&lt;/strong&gt; behöver vi ditt &lt;strong&gt;bidrag&lt;/strong&gt;.</string>
     <string name="entry_add_attachment">Bifoga fil</string>
     <string name="discard_changes">Förkasta ändringarna?</string>
     <string name="validate">Bekräfta</string>
@@ -382,7 +361,6 @@
     <string name="account">Konto</string>
     <string name="membership">Medlemskap</string>
     <string name="error_move_group_here">Du kan inte flytta en grupp hit.</string>
-    <string name="html_about_privacy">&lt;strong&gt;Inga användardata samlas in.&lt;/strong&gt; Appen ansluter inte till någon server, fungerar endast lokalt och respekterar användarnas integritet fullt ut.</string>
     <string name="cryptocurrency">Kryptovalutaplånbok</string>
     <string name="version">Version</string>
     <string name="tags">Taggar</string>
@@ -396,7 +374,6 @@
     <string name="error_no_hardware_key">Välj hårdvarunyckel.</string>
     <string name="content_description_add_item">Lägg till objekt</string>
     <string name="content_description_credentials_information">Information om inloggningsuppgifter</string>
-    <string name="info">Information</string>
     <string name="type">Typ</string>
     <string name="public_key">Offentlig nyckel</string>
     <string name="private_key">Privat nyckel</string>
@@ -522,7 +499,6 @@
     <string name="properties">Egenskaper</string>
     <string name="menu_appearance_settings_summary">Teman, färger, ikoner, teckensnitt, attribut</string>
     <string name="credential_provider">Autentiseringsleverantör</string>
-    <string name="passkeys">Lösenordsnycklar</string>
     <string name="passkeys_preference_title">Inställningar för lösenordsnycklar</string>
     <string name="passkeys_close_database_title">Stäng databasen</string>
     <string name="passkeys_close_database_summary">Stäng databasen efter att en lösenordsnyckel har valts</string>
@@ -716,7 +692,6 @@ Appen samlar inte in någon användardata, ansluter inte till någon server, fun
 
 För att bevara vår frihet, rätta buggar, lägga till funktioner och hålla projektet aktivt ser vi fram emot ditt bidrag.</string>
 
-    <string name="extended_ASCII">Utökad ASCII</string>
     <string name="lower_case">gemener</string>
     <string name="style_name_classic">Klassisk</string>
     <string name="style_name_dark">Mörkt</string>

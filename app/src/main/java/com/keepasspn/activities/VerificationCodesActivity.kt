@@ -20,6 +20,7 @@
  */
 package com.keepasspn.activities
 
+import android.annotation.SuppressLint
 import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.Menu
@@ -73,6 +74,8 @@ class VerificationCodesActivity : DatabaseLockActivity() {
 
     override fun finishActivityIfReloadRequested(): Boolean = true
 
+// Full list reload, a range update would need the old and new positions
+    @SuppressLint("NotifyDataSetChanged")
     override fun onDatabaseRetrieved(database: ContextualDatabase) {
         super.onDatabaseRetrieved(database)
         entries = database.getEntryInfosWithOtpAndGroup()

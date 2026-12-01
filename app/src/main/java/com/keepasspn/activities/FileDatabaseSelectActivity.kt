@@ -423,7 +423,7 @@ class FileDatabaseSelectActivity : DatabaseModeActivity() {
         // If no recent files
         val createDatabaseEducationPerformed =
                 createDatabaseButtonView != null
-                && createDatabaseButtonView!!.visibility == View.VISIBLE
+                && createDatabaseButtonView!!.isVisible
                 && mFileDatabaseSelectActivityEducation.checkAndPerformedCreateDatabaseEducation(
                         createDatabaseButtonView!!,
                 {

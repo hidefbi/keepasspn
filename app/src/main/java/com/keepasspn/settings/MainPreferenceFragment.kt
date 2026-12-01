@@ -24,10 +24,10 @@ import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
-import android.net.Uri
 import android.widget.Toast
 import android.os.Bundle
 import androidx.appcompat.app.AlertDialog
+import androidx.core.net.toUri
 import androidx.fragment.app.activityViewModels
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
@@ -161,7 +161,7 @@ class MainPreferenceFragment : PreferenceFragmentCompat() {
     }
 
     private fun openReleasesPage() {
-        val intent = Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.releases_url)))
+        val intent = Intent(Intent.ACTION_VIEW, getString(R.string.releases_url).toUri())
         try {
             startActivity(intent)
         } catch (e: ActivityNotFoundException) {

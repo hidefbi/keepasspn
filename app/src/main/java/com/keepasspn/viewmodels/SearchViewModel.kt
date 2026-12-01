@@ -20,6 +20,7 @@
  */
 package com.keepasspn.viewmodels
 
+import android.annotation.SuppressLint
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
@@ -171,6 +172,8 @@ class SearchViewModel(application: Application): AndroidViewModel(application) {
         }
     }
 
+    // trim { it <= ' ' } also drops control chars, trim() would not
+    @SuppressLint("TrimLambda")
     fun processSearchData(
         searchInfo: SearchInfo?,
         searchQuery: String?

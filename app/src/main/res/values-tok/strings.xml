@@ -90,7 +90,7 @@
     <string name="pgp_error_name_empty">o pana e nimi</string>
     <string name="pgp_error_passphrase_empty">o pana e nimi pi lawa</string>
     <string name="pgp_error_passphrase_mismatch">nimi pi lawa li sama ala</string>
-    <string name="pgp_generating">ilo lawa li pali...</string>
+    <string name="pgp_generating">ilo lawa li pali…</string>
     <string name="pgp_key_created">ilo lawa li pali</string>
     <string name="pgp_import_title">kama jo e ilo lawa pi ale</string>
     <string name="pgp_import_hint">o pana e ilo lawa ASCII</string>

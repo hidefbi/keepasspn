@@ -19,7 +19,6 @@
     Danish translation by Frederik Svarre (fsvarre@gmail.com)
 --><resources>
     <string name="homepage">Hjemmeside</string>
-    <string name="accept">Accepter</string>
     <string name="add_entry">Tilføj post</string>
     <string name="add_group">Tilføj gruppe</string>
     <string name="encryption_algorithm">Krypteringsalgoritme</string>
@@ -27,7 +26,6 @@
     <string name="app_timeout_summary">Inaktiv tid før databasen låses</string>
     <string name="application">App</string>
     <string name="menu_app_settings">App-indstillinger</string>
-    <string name="brackets">Parenteser</string>
     <string name="file_manager_install_description">En filhåndtering, der accepterer intensionshandlingen ACTION_CREATE_DOCUMENT og ACTION_OPEN_DOCUMENT, er nødvendig for at oprette, åbne og gemme databasefiler.</string>
     <string name="clipboard_error_title">Udklipsholderfejl</string>
     <string name="clipboard_timeout">Udklipsholder tidsudløb</string>
@@ -74,7 +72,6 @@
     <string name="list_size_title">Størrelse på listeelementer</string>
     <string name="list_size_summary">Tekststørrelse i elementlisten</string>
     <string name="loading_database">Indlæser database…</string>
-    <string name="lowercase">Små bogstaver</string>
     <string name="about">Om</string>
     <string name="menu_change_key_settings">Skift hovednøgle</string>
     <string name="settings">Indstillinger</string>
@@ -84,7 +81,6 @@
     <string name="menu_open">Åbn</string>
     <string name="menu_search">Søg</string>
     <string name="menu_showpass">Vis adgangskode</string>
-    <string name="minus">Bindestreg</string>
     <string name="never">Aldrig</string>
     <string name="no_results">Ingen søgeresultater</string>
     <string name="no_url_handler">Installer en web-browser for at åbne denne URL.</string>
@@ -96,11 +92,8 @@
     <string name="saving_database">Gemmer database…</string>
     <string name="space">Mellemrum</string>
     <string name="sort_db">Naturlig rækkefølge</string>
-    <string name="special">Speciel</string>
     <string name="search">Søg</string>
-    <string name="underline">Understregning</string>
     <string name="unsupported_db_version">Database-version ikke understøttet.</string>
-    <string name="uppercase">Store bogstaver</string>
     <string name="version_label">Version %1$s</string>
     <string name="education_unlock_summary">Angiv en adgangskode og/eller en nøglefil til at låse databasen op.
 \n
@@ -112,7 +105,6 @@
     </string-array>
     <string name="encryption">Kryptering</string>
     <string name="key_derivation_function">Nøgleafledningsfunktion</string>
-    <string name="allow">Tillad</string>
     <string name="error_load_database">Databasen kunne ikke indlæses.</string>
     <string name="error_load_database_KDF_memory">Kunne ikke indlæse nøglen. Prøv at reducere KDF \"hukommelsesforbrug\".</string>
     <string name="file_not_found_content">Kunne ikke finde filen. Prøv at åbne den fra filhåndtering.</string>
@@ -125,7 +117,6 @@
     <string name="menu_paste">Indsæt</string>
     <string name="menu_file_selection_read_only">Skrivebeskyttet</string>
     <string name="menu_open_file_read_and_write">Kan ændres</string>
-    <string name="read_only">Skrivebeskyttet</string>
     <string name="encryption_explanation">Databasekrypteringsalgoritme anvendt for alle data</string>
     <string name="kdf_explanation">For at generere nøglen til krypteringsalgoritmen, omdannes hovednøglen ved hjælp af en tilfældigt saltet nøgleafledningsfunktion.</string>
     <string name="memory_usage">Hukommelsesforbrug</string>
@@ -220,16 +211,9 @@
     <string name="education_lock_summary">Lås hurtigt databasen, indstil til at låse efter et stykke tid, og når skærmen slukkes.</string>
     <string name="education_sort_title">Sortering af elementer</string>
     <string name="education_sort_summary">Vælg hvordan poster og grupper er sorteret.</string>
-    <string name="html_text_ad_free">I modsætning til andre apps til adgangskodeadministration er denne &lt;strong&gt;reklamefri&lt;/strong&gt;, &lt;strong&gt;copyleft fri software&lt;/strong&gt;, og indsamler ikke personlige data, uanset hvilken version der bruges.</string>
-    <string name="html_text_buy_pro">Ved at købe pro-versionen får du adgang til &lt;strong&gt;visuel stil&lt;/strong&gt;, og du vil især hjælpe med &lt;strong&gt;gennemførelsen af fællesskabets projekter.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">Denne &lt;strong&gt;visuelle stil&lt;/strong&gt; er tilgængelig takket være din generøsitet.</string>
-    <string name="html_text_donation">For at vi kan bevare vores frihed og altid være aktive, er vi afhængige af dit &lt;strong&gt;bidrag.&lt;/strong&gt;</string>
     <string name="html_text_dev_feature">Funktionen er &lt;strong&gt;under udvikling&lt;/strong&gt;, og det kræver &lt;strong&gt;bidrag&lt;/strong&gt;, for snart at være tilgængelig.</string>
     <string name="html_text_dev_feature_contibute">Ved at &lt;strong&gt;bidrage&lt;/strong&gt;,</string>
     <string name="html_text_dev_feature_encourage">tilskyndes udviklerne til at lave &lt;strong&gt;nye funktioner&lt;/strong&gt; og &lt;strong&gt;rette fejl&lt;/strong&gt; i henhold dine bemærkninger.</string>
-    <string name="html_text_dev_feature_thanks">Mange tak for dit bidrag.</string>
-    <string name="html_text_dev_feature_work_hard">Vi arbejder hårdt på hurtigt at frigive denne funktion.</string>
-    <string name="html_text_dev_feature_upgrade">Husk at holde din app opdateret ved at installere den nyeste version.</string>
     <string name="download">Hent</string>
     <string name="contribute">Bidrag</string>
     <string name="style_choose_title">App-tema</string>
@@ -248,7 +232,6 @@
     <string name="keyboard_keys_category">Taster</string>
     <string name="keyboard_key_vibrate_title">Vibrerende tastetryk</string>
     <string name="keyboard_key_sound_title">Hørbare tastetryk</string>
-    <string name="build_label">Byg %1$s</string>
     <string name="keyboard_entry_timeout_summary">Tidsudløb for at rydde indtastning</string>
     <string name="entry_notes">Noter</string>
     <string name="selection_mode">Valgstilstand</string>
@@ -277,7 +260,6 @@
     <string name="content_description_keyboard_close_fields">Luk felter</string>
     <string name="error_create_database_file">Kan ikke oprette database med denne adgangskode og nøglefil.</string>
     <string name="menu_device_unlock_settings">Oplåsning af enhed</string>
-    <string name="biometric">Biometrisk</string>
     <string name="biometric_auto_open_prompt_title">Prompt til automatisk åbning</string>
     <string name="biometric_auto_open_prompt_summary">Anmod automatisk om oplåsning af enheden, hvis databasen er konfigureret til at bruge den</string>
     <string name="enable">Aktivér</string>
@@ -319,7 +301,6 @@
     <string name="settings_database_force_changing_master_key_next_time_title">Gennemtving fornyelse næste gang</string>
     <string name="database_default_username_title">Standard brugernavn</string>
     <string name="database_custom_color_title">Brugerdefineret databasefarve</string>
-    <string name="compression">Komprimering</string>
     <string name="compression_none">Ingen</string>
     <string name="compression_gzip">Gzip</string>
     <string name="device_keyboard_setting_title">Indstillinger for enhedens tastatur</string>
@@ -347,9 +328,6 @@
     <string name="contact">Kontakt</string>
     <string name="contribution">Bidrag</string>
     <string name="feedback">Tilbagemelding</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi er &lt;strong&gt;open source&lt;/strong&gt; og &lt;strong&gt;uden reklamer&lt;/strong&gt;.
-\nDen leveres som den er, under &lt;strong&gt;GPLv3&lt;/strong&gt; licens, uden nogen form for garanti.</string>
-    <string name="html_about_contribution">For at &lt;strong&gt;vi kan bevare vores frihed&lt;/strong&gt;, &lt;strong&gt;rette fejl&lt;/strong&gt;, &lt;strong&gt;tilføje funktioner&lt;/strong&gt; og &lt;strong&gt;altid være aktive&lt;/strong&gt;, er vi afhængige af &lt;strong&gt;bidrag&lt;/strong&gt;.</string>
     <string name="auto_focus_search_title">Hurtig søgning</string>
     <string name="auto_focus_search_summary">Anmod om søgning ved åbning af en database</string>
     <string name="remember_database_locations_title">Husk placeringer af databaser</string>
@@ -577,7 +555,6 @@
 \nKontroller kompatibiliteten og sikkerheden af KeyStore med producenten af din enhed og skaberen af den ROM, du bruger.</string>
     <string name="entropy">Entropi: %1$s bit</string>
     <string name="consider_chars_filter">Overvej tegn</string>
-    <string name="html_about_privacy">&lt;strong&gt;Der hentes ingen brugerdata&lt;/strong&gt;, denne applikation opretter ikke forbindelse til nogen server, kører kun lokalt og respekterer fuldt ud brugernes privatliv.</string>
     <string name="navigation_drawer_open">Navigationsskuffe åben</string>
     <string name="content_description_nav_header">Navigationsoverskrift</string>
     <string name="navigation_drawer_close">Navigationsskuffe lukke</string>
@@ -596,7 +573,6 @@
     <string name="show_entry_colors_title">Postfarver</string>
     <string name="unlock">Lås op</string>
     <string name="master_key_settings_summary">Ændring, fornyelse</string>
-    <string name="info">Info</string>
     <string name="ask">Spørg</string>
     <string name="menu_form_filling_settings_summary">Tastatur, autofyld, udklipsholder</string>
     <string name="configure">Konfigurér</string>
@@ -659,7 +635,6 @@ Appen indsamler ingen brugerdata, opretter ingen forbindelse til servere, funger
 
 For at bevare vores frihed, rette fejl, tilføje funktioner og holde projektet aktivt, ser vi frem til dit bidrag.</string>
 
-    <string name="extended_ASCII">Udvidet ASCII</string>
     <string name="lower_case">små bogstaver</string>
     <string name="style_name_classic">Klassisk</string>
     <string name="style_name_dark">Mørk</string>

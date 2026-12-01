@@ -20,6 +20,7 @@
  */
 package com.keepasspn.settings.preferencedialogfragment.adapter
 
+import android.annotation.SuppressLint
 import android.content.Context
 import android.view.LayoutInflater
 import android.view.View
@@ -66,6 +67,8 @@ class ListRadioItemAdapter<T>(private val context: Context)
 
     private inner class OnItemClickListener(private val itemClicked: T) : View.OnClickListener {
 
+// Full list reload, a range update would need the old and new positions
+        @SuppressLint("NotifyDataSetChanged")
         override fun onClick(view: View) {
             radioItemSelectedCallback?.onItemSelected(itemClicked)
             setRadioItemUsed(itemClicked)

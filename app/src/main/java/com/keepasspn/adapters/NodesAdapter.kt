@@ -20,6 +20,7 @@
  */
 package com.keepasspn.adapters
 
+import android.annotation.SuppressLint
 import android.content.Context
 import android.content.res.ColorStateList
 import android.graphics.Bitmap
@@ -339,6 +340,8 @@ class NodesAdapter(
         }
     }
 
+    // The drag handle only starts a drag on touch, the click opens the menu
+    @SuppressLint("ClickableViewAccessibility")
     override fun onBindViewHolder(holder: NodeViewHolder, position: Int) {
         val node = displayedAt(position)
 
@@ -589,6 +592,8 @@ class NodesAdapter(
     /**
      * Drop the drag order and show the sorted list again.
      */
+// Full list reload, a range update would need the old and new positions
+    @SuppressLint("NotifyDataSetChanged")
     fun cancelDisplayOrder() {
         if (mDisplayOrder == null) return
         val moved = mDisplayMoved

@@ -61,6 +61,7 @@ import com.keepasspn.utils.AppUtil.randomRequestCode
 import com.keepasspn.utils.getParcelableCompat
 import com.keepasspn.utils.getParcelableExtraCompat
 import java.io.IOException
+import java.util.Locale
 import kotlin.math.min
 
 
@@ -122,7 +123,7 @@ object AutofillHelper {
 
     private fun makeEntryTitle(entryInfo: EntryInfo): String {
         if (entryInfo.title.isNotEmpty() && entryInfo.username.isNotEmpty())
-            return String.format("%s (%s)", entryInfo.title, entryInfo.username)
+            return String.format(Locale.ROOT, "%s (%s)", entryInfo.title, entryInfo.username)
         if (entryInfo.title.isNotEmpty())
             return entryInfo.title
         if (entryInfo.url.isNotEmpty())

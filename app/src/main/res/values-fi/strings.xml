@@ -19,7 +19,6 @@
 --><resources>
     <string name="feedback">Palaute</string>
     <string name="homepage">Kotisivu</string>
-    <string name="accept">Hyväksy</string>
     <string name="add_entry">Lisää uusi salasanatietue</string>
     <string name="add_group">Lisää ryhmä</string>
     <string name="encryption_algorithm">Salausalgoritmi</string>
@@ -27,7 +26,6 @@
     <string name="app_timeout_summary">Joutoaika ennen tietokannan lukkiutumista</string>
     <string name="application">Sovellus</string>
     <string name="menu_app_settings">Sovelluksen asetukset</string>
-    <string name="brackets">Hakasulkeet</string>
     <string name="file_manager_install_description">Tietokantojen avaamista, luomista ja tallentamista varten tarvitaan tiedostonhallintaohjelma, joka tukee ACTION_CREATE_DOCUMENT ja ACTION_OPEN_DOCUMENT intent-toimintoja.</string>
     <string name="clipboard_error_title">Leikepöytävirhe</string>
     <string name="clipboard_timeout">Leikepöydän aikakatkaisu</string>
@@ -37,8 +35,6 @@
     <string name="decrypting_db">Puretaan tietokannan sisältöä…</string>
     <string name="default_checkbox">Käytä tätä oletustietokantana</string>
     <string name="digits">Numerot</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi on &lt;strong&gt;avointa lähdekoodia&lt;/strong&gt; ja &lt;strong&gt;mainokseton&lt;/strong&gt;.
-\nSe tarjotaan sellaisenaan &lt;strong&gt;GPLv3&lt;/strong&gt; lisenssillä ja ilman takuuta.</string>
     <string name="select_database_file">Avaa olemassaoleva holvi</string>
     <string name="entry_accessed">Käytetty</string>
     <string name="entry_cancel">Peruuta</string>
@@ -77,7 +73,6 @@
     <string name="list_size_title">Listan esineiden koko</string>
     <string name="list_size_summary">Tekstin koko elementtilistassa</string>
     <string name="loading_database">Ladataan tietokantaa…</string>
-    <string name="lowercase">Pienet kirjaimet</string>
     <string name="about">Tietoa</string>
     <string name="menu_change_key_settings">Vaihda pääsalasanaa</string>
     <string name="settings">Asetukset</string>
@@ -87,7 +82,6 @@
     <string name="menu_open">Avaa</string>
     <string name="menu_search">Etsi</string>
     <string name="menu_showpass">Näytä salasana</string>
-    <string name="minus">Miinus</string>
     <string name="never">Ei koskaan</string>
     <string name="no_results">Ei hakutuloksia</string>
     <string name="no_url_handler">Asenna web-selain avataksesi URL:n.</string>
@@ -99,11 +93,8 @@
     <string name="saving_database">Tallennetaan tietokantaa…</string>
     <string name="space">Tila</string>
     <string name="sort_db">Luonnollinen järjestys</string>
-    <string name="special">Erityistä</string>
     <string name="search">Tietueen otsikko/kuvaus</string>
-    <string name="underline">Alleviivattu</string>
     <string name="unsupported_db_version">Ei-tuettu salasanatietokannan versio.</string>
-    <string name="uppercase">Isot kirjaimet</string>
     <string name="version_label">Versio %1$s</string>
     <string name="education_unlock_summary">Syötä salasana ja/tai avaintiedosto avataksesi tietokantasi.\n\nVarmuuskopioi tietokantasi turvalliseen paikkaan jokaisen muutoksen jälkeen.</string>
     <string-array name="list_size_options">
@@ -111,7 +102,6 @@
         <item>Keskikokoinen</item>
         <item>Suuri</item>
     </string-array>
-    <string name="allow">Salli</string>
     <string name="key_derivation_function">Avaimen derivointifunktio</string>
     <string name="master_key">Pääavain</string>
     <string name="contribution">Avustus</string>
@@ -133,7 +123,6 @@
     <string name="entry_attachments">Liitetiedostot</string>
     <string name="entry_history">Historia</string>
     <string name="entry_UUID">UUID</string>
-    <string name="html_about_contribution">Pitääksemme &lt;strong&gt;vapautemme&lt;/strong&gt;, &lt;strong&gt;korjataksemme bugeja&lt;/strong&gt;, &lt;strong&gt;lisätäksemme ominaisuuksia&lt;/strong&gt; ja &lt;strong&gt;ollaksemme aina ajantasalla&lt;/strong&gt;, luotamme teidän &lt;strong&gt;apuunne&lt;/strong&gt;.</string>
     <string name="content_description_keyboard_close_fields">Sulje kenttä</string>
     <string name="content_description_update_from_list">Päivitä</string>
     <string name="entry_add_field">Lisää kenttä</string>
@@ -160,10 +149,8 @@
     <string name="autofill_preference_title">Automaattisen täytön asetukset</string>
     <string name="menu_appearance_settings">Ulkonäkö</string>
     <string name="database_history">Historia</string>
-    <string name="biometric">Biometrinen</string>
     <string name="unavailable">Ei saatavilla</string>
     <string name="keystore_not_accessible">Avainsäilöä ei ole kunnolla alustettu.</string>
-    <string name="build_label">Koontiversio %1$s</string>
     <string name="warning_database_link_revoked">Tiedostoon pääsy evätty</string>
     <string name="do_not_kill_app">Älä sammuta sovellusta…</string>
     <string name="command_execution">Suoritetaan komentoa…</string>
@@ -224,7 +211,6 @@
     <string name="selection_mode">Valintatila</string>
     <string name="contains_duplicate_uuid_procedure">Ratkaise ongelma generoimalla uudet UUID:t kaksoiskappaleilla jatkaaksesi\?</string>
     <string name="contains_duplicate_uuid">Tietokanta sisältää päällekkäisiä UUID-tunnuksia.</string>
-    <string name="read_only">Kirjoitussuojattu</string>
     <string name="subdomain_search_summary">Hae verkkodomaineja alidomainrajoituksilla</string>
     <string name="subdomain_search_title">Alidomainhaku</string>
     <string name="auto_focus_search_summary">Pyydä haku tietokantaa avattaessa</string>
@@ -262,9 +248,7 @@
     <string name="error_copy_entry_here">Et voi kopioida tietuetta tänne.</string>
     <string name="error_move_entry_here">Et voi siirtää tietuetta tänne.</string>
     <string name="content_description_node_children">Solmun lapset</string>
-    <string name="info">Tietoja</string>
     <string name="content_description_database_color">Tietokannan väri</string>
-    <string name="html_about_privacy">&lt;strong&gt;Käyttäjätietoja ei haeta&lt;/strong&gt;, tämä sovellus ei muodosta yhteyttä mihinkään palvelimeen, toimii vain paikallisesti ja kunnioittaa täysin käyttäjien yksityisyyttä.</string>
     <string name="regex">Säännöllinen lauseke</string>
     <string name="template_group_name">Mallit</string>
     <string name="navigation_drawer_open">Navigointivedin auki</string>
@@ -415,7 +399,6 @@
     <string name="warning_overwrite_data_description">Tämä toiminto korvaa tietueessa jo olemassa olevan datan, mutta voit palauttaa vanhan datan jos historia on otettu käyttöön.</string>
     <string name="configure_biometric">Biometrisiä tunnistetietoja tai laitteen lukitusta ei ole otettu käyttöön.</string>
     <string name="credential_provider">Tunnistetietojen tarjoaja</string>
-    <string name="passkeys">Pääsyavaimet</string>
     <string name="passkeys_preference_title">Pääsyavainten asetukset</string>
     <string name="passkeys_close_database_title">Sulje tietokanta</string>
     <string name="passkeys_close_database_summary">Sulje tietokanta pääsyavaimen valitsemisen jälkeen</string>
@@ -474,7 +457,6 @@ Sovellus ei kerää käyttäjien tietoja, ei yhdistä mihinkään palvelimeen, t
 
 Jotta säilyttäisimme vapautemme, korjaisimme virheitä, lisäisimme ominaisuuksia ja pitäisimme projektin aktiivisena, odotamme sinun panostasi.</string>
 
-    <string name="extended_ASCII">Laajennettu ASCII</string>
 
     <string name="database_category_import_key">database_category_import</string>
     <string name="import_entries_key">import_entries</string>

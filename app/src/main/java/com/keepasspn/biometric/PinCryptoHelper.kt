@@ -26,6 +26,7 @@ import android.os.Build
 import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties
 import android.util.Base64
+import androidx.core.net.toUri
 import com.keepasspn.encrypt.argon2.Argon2Transformer
 import com.keepasspn.encrypt.argon2.Argon2Type
 import com.keepasspn.app.database.AppDatabase
@@ -258,7 +259,7 @@ object PinCryptoHelper {
         if (state.wiped) {
             // The PIN is gone: the master password is required, with a short allowance
             // before the database itself is removed from the app.
-            PinPolicyStore.startMasterLockout(context, Uri.parse(databaseUri))
+            PinPolicyStore.startMasterLockout(context, databaseUri.toUri())
             throw PinWipedException()
         }
         throw WrongPinException(PinPolicy.MAX_PIN_FAILURES - state.failedAttempts)
@@ -431,7 +432,7 @@ object PinCryptoHelper {
     }
 
     suspend fun listPinDatabaseUris(context: Context): List<Uri> = withContext(Dispatchers.IO) {
-        dao(context).getAll().map { Uri.parse(it.databaseUri) }
+        dao(context).getAll().map { it.databaseUri.toUri() }
     }
 
     suspend fun removePin(context: Context, databaseUri: Uri) = withContext(Dispatchers.IO) {

@@ -19,7 +19,6 @@
 --><resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
     <string name="feedback">Commentaires</string>
     <string name="homepage">Page d’accueil</string>
-    <string name="accept">Accepter</string>
     <string name="add_entry">Ajouter une entrée</string>
     <string name="add_group">Ajouter un groupe</string>
     <string name="encryption">Chiffrement</string>
@@ -30,9 +29,7 @@
     <string name="application">Application</string>
     <string name="menu_app_settings">Paramètres de l’application</string>
     <string name="menu_form_filling_settings">Remplissage de formulaire</string>
-    <string name="brackets">Parenthèses (ou autres)</string>
     <string name="file_manager_install_description">Un gestionnaire de fichiers qui accepte l’action d’intention ACTION_CREATE_DOCUMENT et ACTION_OPEN_DOCUMENT est nécessaire pour créer, ouvrir et enregistrer des fichiers de base de données.</string>
-    <string name="allow">Autoriser</string>
     <string name="clipboard_error_title">Erreur de presse-papier</string>
     <string name="clipboard_timeout">Expiration du presse-papier</string>
     <string name="clipboard_timeout_summary">Durée de stockage dans le presse-papier (si supporté par votre appareil)</string>
@@ -41,8 +38,6 @@
     <string name="decrypting_db">Déchiffrement du contenu de la base de données…</string>
     <string name="default_checkbox">Utiliser comme base de données par défaut</string>
     <string name="digits">Chiffres</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi est &lt;strong&gt;open source&lt;/strong&gt; et &lt;strong&gt;sans publicité&lt;/strong&gt;.
-\nIl est fourni tel quel, sous licence &lt;strong&gt;GPLv3&lt;/strong&gt;, sans aucune garantie.</string>
     <string name="entry_accessed">Dernier accès</string>
     <string name="entry_cancel">Annuler</string>
     <string name="entry_notes">Notes</string>
@@ -81,7 +76,6 @@
     <string name="list_size_title">Taille des éléments de liste</string>
     <string name="list_size_summary">Taille du texte dans les éléments de liste</string>
     <string name="loading_database">Chargement de la base de données…</string>
-    <string name="lowercase">Minuscules</string>
     <string name="about">À propos</string>
     <string name="menu_change_key_settings">Modifier la clé principale</string>
     <string name="copy_field">%1$s copié</string>
@@ -92,13 +86,11 @@
     <string name="menu_open">Ouvrir</string>
     <string name="menu_search">Rechercher</string>
     <string name="menu_showpass">Afficher le mot de passe</string>
-    <string name="minus">Moins</string>
     <string name="never">Jamais</string>
     <string name="no_results">Aucun résultat</string>
     <string name="no_url_handler">Installer un navigateur Web pour ouvrir cette URL.</string>
     <string name="select_database_file">Ouvrir un coffre-fort existant</string>
     <string name="protection">Protection</string>
-    <string name="read_only">Protéger en écriture</string>
     <string name="content_description_remove_from_list">Supprimer</string>
     <string name="root">Racine</string>
     <string name="encryption_explanation">Algorithme de chiffrement de la base de données utilisé pour toutes les données</string>
@@ -122,11 +114,8 @@
     <string name="sort_creation_time">Création</string>
     <string name="sort_last_modify_time">Modification</string>
     <string name="sort_last_access_time">Accès</string>en
-    <string name="special">Spéciaux</string>
     <string name="search">Rechercher</string>
-    <string name="underline">Souligné</string>
     <string name="unsupported_db_version">Version de la base de données non prise en charge.</string>
-    <string name="uppercase">Majuscules</string>
     <string name="warning">Alerte</string>
     <string name="warning_password_encoding">Éviter les caractères en dehors du format de codage de caractères du fichier de base de données (les caractères non reconnus sont convertis en une même lettre).</string>
     <string name="warning_empty_password">Continuer sans protection de déverrouillage par mot de passe \?</string>
@@ -205,16 +194,9 @@
     <string name="education_lock_summary">Verrouillez votre base de données rapidement. Vous pouvez configurer l’application pour qu’elle la verrouille après un délai et lorsque l’écran s’éteint.</string>
     <string name="education_sort_title">Tri des éléments</string>
     <string name="education_sort_summary">Choisissez comment les entrées et les groupes sont triés.</string>
-    <string name="html_text_ad_free">Contrairement à beaucoup d’applications de gestion de mots de passe, cette application est &lt;strong&gt;sans publicité&lt;/strong&gt;, &lt;strong&gt;libre sous licence copyleft&lt;/strong&gt; et ne collecte pas de données personnelles sur ses serveurs, peu importe la version que vous utilisez.</string>
-    <string name="html_text_buy_pro">En achetant la version pro, vous aurez accès à ce &lt;strong&gt;style visuelle&lt;/strong&gt; et vous aiderez notamment &lt;strong&gt;la réalisation de projets communautaires.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">Ce &lt;strong&gt;style visuel&lt;/strong&gt; est disponible grâce à votre générosité.</string>
-    <string name="html_text_donation">En &lt;strong&gt;contribuant&lt;/strong&gt; au projet &lt;i&gt;(financièrement, code, traduction)&lt;/i&gt;, vous l\'aiderez à continuer à vivre et à prospérer, et vous serez également éligible à la procédure de déblocage du &lt;strong&gt;theme&lt;/strong&gt;.</string>
     <string name="html_text_dev_feature">Cette fonctionnalité est &lt;strong&gt;en cours de développement&lt;/strong&gt; et nécessite votre &lt;strong&gt;contribution&lt;/strong&gt; pour être bientôt disponible.</string>
     <string name="html_text_dev_feature_contibute">En &lt;strong&gt;contribuant&lt;/strong&gt;,</string>
     <string name="html_text_dev_feature_encourage">vous encouragez les développeurs à créer de &lt;strong&gt;nouvelles fonctionnalités&lt;/strong&gt; et à &lt;strong&gt;corriger des bogues&lt;/strong&gt; en fonction de vos remarques.</string>
-    <string name="html_text_dev_feature_thanks">Merci beaucoup pour votre contribution.</string>
-    <string name="html_text_dev_feature_work_hard">Nous travaillons dur pour livrer cette fonctionnalité rapidement.</string>
-    <string name="html_text_dev_feature_upgrade">N’oubliez pas de garder votre application à jour en installant les nouvelles versions.</string>
     <string name="download">Télécharger</string>
     <string name="contribute">Contribuer</string>
     <string-array name="list_size_options">
@@ -242,7 +224,6 @@
     <string name="error_load_database_KDF_memory">La mémoire d\'utilisation KDF est trop élevée.</string>
     <string name="list_entries_show_username_title">Afficher les noms d’utilisateur</string>
     <string name="list_entries_show_username_summary">Affiche les noms d’utilisateur dans les listes d’entrées</string>
-    <string name="build_label">Compilation %1$s</string>
     <string name="keyboard_label">Magiclavier (KeePassPN)</string>
     <string name="keyboard_setting_label">Paramètres Magiclavier</string>
     <string name="keyboard_entry_timeout_title">Délai d’expiration</string>
@@ -289,7 +270,6 @@
     <string name="menu_device_unlock_settings">Déverrouillage de l\'appareil</string>
     <string name="enable">Activer</string>
     <string name="disable">Désactiver</string>
-    <string name="biometric">Biométrie</string>
     <string name="biometric_auto_open_prompt_title">Ouvrir automatiquement l’invite biométrique</string>
     <string name="biometric_auto_open_prompt_summary">Demande automatiquement le déverouillage de l\'appareil si la base de données est configurée pour l\'utiliser</string>
     <string name="master_key">Clé principale</string>
@@ -333,7 +313,6 @@
     <string name="settings_database_force_changing_master_key_next_time_title">Forcer le renouvellement la prochaine fois</string>
     <string name="database_default_username_title">Nom d’utilisateur par défaut</string>
     <string name="database_custom_color_title">Couleur customisée de la base de données</string>
-    <string name="compression">Compression</string>
     <string name="compression_none">Aucune</string>
     <string name="compression_gzip">Gzip</string>
     <string name="device_keyboard_setting_title">Paramètres du clavier de l’appareil</string>
@@ -360,7 +339,6 @@
     <string name="hide_expired_entries_summary">Les entrées expirées ne sont pas affichées</string>
     <string name="contact">Contact</string>
     <string name="contribution">Contribution</string>
-    <string name="html_about_contribution">Afin de &lt;strong&gt;garder notre liberté&lt;/strong&gt;, &lt;strong&gt;corriger les bugs&lt;/strong&gt;, &lt;strong&gt;ajouter des fonctionnalités&lt;/strong&gt; et &lt;strong&gt;être toujours actif&lt;/strong&gt;, nous comptons sur votre &lt;strong&gt;contribution&lt;/strong&gt;.</string>
     <string name="auto_focus_search_title">Recherche rapide</string>
     <string name="auto_focus_search_summary">Demande une recherche lors de l’ouverture d’une base de données</string>
     <string name="remember_database_locations_title">Mémoriser l’emplacement des bases de données</string>
@@ -580,7 +558,6 @@
     <string name="auto_type">Auto-Type</string>
     <string name="error_empty_key">La clé ne peut pas être vide.</string>
     <string name="remember_hardware_key_title">Mémoriser les clés matérielles</string>
-    <string name="html_about_privacy">&lt;strong&gt;Aucune donnée utilisateur n\'est récupérée&lt;/strong&gt;, cette application ne se connecte à aucun serveur, ne fonctionne que localement et respecte totalement la vie privée des utilisateurs.</string>
     <string name="screenshot_mode_banner_text">Mode capture d\'écran</string>
     <string name="hardware_key">Clé matérielle</string>
     <string name="error_location_unknown">L\'emplacement de la base de données est inconnu, l\'action sur la base de données ne peut pas être exécutée.</string>
@@ -600,7 +577,6 @@
     <string name="error_driver_required">Le pilote pour %1$s est nécessaire.</string>
     <string name="error_unable_merge_database_kdb">Impossible de fusionner à partir d\'un fichier de base de données kdb.</string>
     <string name="merge_success">Fusion terminée avec succès</string>
-    <string name="info">Info</string>
     <string name="menu_app_settings_summary">Recherche, verrouillage, historique, propriétés</string>
     <string name="menu_form_filling_settings_summary">Clavier, remplissage automatique, presse-papiers</string>
     <string name="master_key_settings_summary">Changement, renouvellement</string>
@@ -627,7 +603,6 @@
     <string name="entry_application_id">ID d\'Application</string>
     <string name="warning_overwrite_data_title">Écraser les données existantes ?</string>
     <string name="warning_overwrite_data_description">Cette action va remplacer la donnée existante de cette entrée, vous pourrez récupérer l\'ancienne donnée si l\'historique est activé.</string>
-    <string name="passkeys">Clé d\'accès</string>
     <string name="passkeys_preference_title">Paramètres des clés d\'accès</string>
     <string name="passkeys_close_database_title">Fermer la base de données</string>
     <string name="credential_provider">Fournisseur d\'authentification</string>
@@ -744,7 +719,6 @@ Aucune donnée utilisateur n\'est collectée, l\'application ne se connecte à a
 
 Pour préserver notre liberté, corriger les bugs, ajouter des fonctionnalités et maintenir le projet actif, nous comptons sur votre contribution.</string>
 
-    <string name="extended_ASCII">ASCII étendu</string>
     <string name="lower_case">minuscule</string>
     <string name="style_name_classic">Classique</string>
     <string name="style_name_dark">Ombre</string>

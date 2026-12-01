@@ -21,7 +21,6 @@
 --><resources>
     <string name="feedback">Commenti</string>
     <string name="homepage">Pagina web</string>
-    <string name="accept">Accetto</string>
     <string name="add_entry">Aggiungi elemento</string>
     <string name="add_group">Aggiungi gruppo</string>
     <string name="encryption_algorithm">Algoritmo di cifratura</string>
@@ -29,7 +28,6 @@
     <string name="app_timeout_summary">Tempo di inattività prima del blocco del database</string>
     <string name="application">App</string>
     <string name="menu_app_settings">Impostazioni app</string>
-    <string name="brackets">Parentesi</string>
     <string name="file_manager_install_description">Un file manager che accetta intent action ACTION_CREATE_DOCUMENT e ACTION_OPEN_DOCUMENT è necessario creare, aprire e salvare i file del database.</string>
     <string name="clipboard_error_title">Errore negli appunti</string>
     <string name="clipboard_timeout">Scadenza appunti</string>
@@ -39,8 +37,6 @@
     <string name="decrypting_db">Decodifica contenuto database…</string>
     <string name="default_checkbox">Usa come database predefinito</string>
     <string name="digits">Numeri</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi è un programma &lt;strong&gt;open-source&lt;/strong&gt; e &lt;strong&gt;senza pubblicità&lt;/strong&gt;.
-\nViene distribuito sotto le condizioni della licenza &lt;strong&gt;GPL versione 3&lt;/strong&gt; o successiva, senza alcuna garanzia.</string>
     <string name="entry_notes">Note</string>
     <string name="select_database_file">Apri una cassaforte esistente</string>
     <string name="entry_accessed">Ultimo accesso</string>
@@ -79,7 +75,6 @@
     <string name="list_size_title">Dimensione elenco elementi</string>
     <string name="list_size_summary">Dimensione del testo nell\'elenco del gruppo</string>
     <string name="loading_database">Caricamento del database…</string>
-    <string name="lowercase">Minuscole</string>
     <string name="about">Informazioni</string>
     <string name="menu_change_key_settings">Modifica chiave principale</string>
     <string name="settings">Impostazioni</string>
@@ -89,12 +84,10 @@
     <string name="menu_open">Apri</string>
     <string name="menu_search">Cerca</string>
     <string name="menu_showpass">Mostra password</string>
-    <string name="minus">Meno</string>
     <string name="never">Mai</string>
     <string name="no_results">Nessun risultato di ricerca</string>
     <string name="no_url_handler">Installa un browser web per aprire questo URL.</string>
     <string name="protection">Protezione</string>
-    <string name="read_only">Sola lettura</string>
     <string name="content_description_remove_from_list">Elimina</string>
     <string name="root">Root</string>
     <string name="rounds">Livello cifratura</string>
@@ -102,11 +95,8 @@
     <string name="saving_database">Salvataggio del database…</string>
     <string name="space">Spazio</string>
     <string name="sort_db">Ordine naturale</string>
-    <string name="special">Speciali</string>
     <string name="search">Cerca</string>
-    <string name="underline">Trattino basso</string>
     <string name="unsupported_db_version">Versione del database non supportata.</string>
-    <string name="uppercase">Maiuscole</string>
     <string name="warning">Attenzione</string>
     <string name="warning_password_encoding">Evita password con caratteri al di fuori del formato di codifica del testo nel file del database (i caratteri non riconosciuti vengono convertiti nella stessa lettera).</string>
     <string name="version_label">Versione %1$s</string>
@@ -119,7 +109,6 @@
         <item>Medio</item>
         <item>Grande</item>
     </string-array>
-    <string name="allow">Consenti</string>
     <string name="copy_field">Copia di %1$s</string>
     <string name="encryption">Cifratura</string>
     <string name="key_derivation_function">Funzione di derivazione chiave</string>
@@ -220,17 +209,10 @@
     <string name="education_lock_summary">Blocca velocemente il database, puoi impostare l\'applicazione per bloccarsi dopo un certo periodo e quando lo schermo si spegne.</string>
     <string name="education_sort_title">Ordine elementi</string>
     <string name="education_sort_summary">Scegli l\'ordine di elementi e gruppi.</string>
-    <string name="html_text_ad_free">Diversamente da molte app di gestione password, questa è &lt;strong&gt;senza pubblicità&lt;/strong&gt;, &lt;strong&gt;software libero (copyleft)&lt;/strong&gt; e non raccoglie dati personali nei suoi server, non importa quale versione usi.</string>
-    <string name="html_text_buy_pro">Acquistando la versione pro, avrai accesso a questo &lt;strong&gt;stile visivo&lt;/strong&gt; e soprattutto aiuterai nella &lt;strong&gt;realizzazione dei progetti della comunità.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">Questo &lt;strong&gt;stile visivo&lt;/strong&gt; è disponibile grazie alla tua generosità.</string>
-    <string name="html_text_donation">Se &lt;strong&gt;contribuirai&lt;/strong&gt;al progretto &lt;i&gt;(tramite una donazione, del codice, una traduzione)&lt;/i&gt;, lo aiuterai a vivere e a prosperare, e avrai a disposizione anche la procedura di sblocco del &lt;strong&gt;tema&lt;/strong&gt;.</string>
     <string name="html_text_dev_feature">Questa funzione è &lt;strong&gt;in sviluppo&lt;/strong&gt; e richiede il tuo &lt;strong&gt;contributo&lt;/strong&gt; per essere disponibile a breve.</string>
     <string name="html_text_dev_feature_contibute">
         &lt;strong&gt;Contribuendo&lt;/strong&gt;,</string>
     <string name="html_text_dev_feature_encourage">stai incoraggiando gli sviluppatori a creare &lt;strong&gt;nuove funzionalità&lt;/strong&gt; e a &lt;strong&gt;correggere errori&lt;/strong&gt; in base alle tue osservazioni.</string>
-    <string name="html_text_dev_feature_thanks">Grazie mille per il tuo contributo.</string>
-    <string name="html_text_dev_feature_work_hard">Stiamo lavorando sodo per rilasciare questa funzione a breve.</string>
-    <string name="html_text_dev_feature_upgrade">Ricorda di tenere aggiornata l\'app installando le nuove versioni.</string>
     <string name="download">Scarica</string>
     <string name="contribute">Contribuisci</string>
     <string name="style_choose_title">Tema dell\'app</string>
@@ -242,7 +224,6 @@
     <string name="list_entries_show_username_title">Mostra nomi utente</string>
     <string name="list_entries_show_username_summary">Mostra i nomi utente negli elenchi</string>
     <string name="clipboard">Appunti</string>
-    <string name="build_label">Versione %1$s</string>
     <string name="keyboard_label">Magitastiera (KeePassPN)</string>
     <string name="keyboard_setting_label">Impostazioni Magitastiera</string>
     <string name="keyboard_entry_timeout_title">Scadenza</string>
@@ -313,7 +294,6 @@
     <string name="auto_focus_search_title">Ricerca rapida</string>
     <string name="menu_delete_entry_history">Cancella cronologia</string>
     <string name="menu_restore_entry_history">Ripristina cronologia</string>
-    <string name="html_about_contribution">Per poter &lt;strong&gt;mantenere la nostra libertà&lt;/strong&gt;, &lt;strong&gt;correggere errori&lt;/strong&gt;, &lt;strong&gt;aggiungere funzionalità&lt;/strong&gt; ed &lt;strong&gt;essere sempre attivi&lt;/strong&gt;, facciamo affidamento sul tuo &lt;strong&gt;contributo&lt;/strong&gt;.</string>
     <string name="contact">Contatto</string>
     <string name="keystore_not_accessible">Il keystore non è inizializzato correttamente.</string>
     <string name="menu_master_key_settings">Impostazioni della chiave principale</string>
@@ -343,7 +323,6 @@
     <string name="biometric_auto_open_prompt_summary">Richiedi automaticamente lo sblocco con dispositivo se il database è impostato per usarlo</string>
     <string name="device_unlock_explanation_summary">Utilizza lo sblocco con dispositivo per aprire un database più facilmente</string>
     <string name="database_opened">Database aperto</string>
-    <string name="biometric">Biometrico</string>
     <string name="settings_database_force_changing_master_key_title">Forza rinnovo</string>
     <string name="settings_database_recommend_changing_master_key_title">Rinnovo raccomandato</string>
     <string name="hide_expired_entries_summary">Le voci scadute non sono mostrate</string>
@@ -362,7 +341,6 @@
     <string name="device_keyboard_setting_title">Impostazioni della tastiera del dispositivo</string>
     <string name="compression_gzip">Gzip</string>
     <string name="compression_none">Nessuna</string>
-    <string name="compression">Compressione</string>
     <string name="database_custom_color_title">Colore personalizzato del database</string>
     <string name="database_default_username_title">Nome utente predefinito</string>
     <string name="disable">Disabilita</string>
@@ -595,10 +573,8 @@
     <string name="error_empty_key">La chiave non può essere vuota.</string>
     <string name="enable_screenshot_mode_title">Modalità di cattura schermo</string>
     <string name="screenshot_mode_banner_text">Modalità di cattura schermo</string>
-    <string name="html_about_privacy">&lt;strong&gt;Nessun dato dell\'utente viene prelevato&lt;/strong&gt;, questa applicazione non si connette ad alcun server, funziona solo in locale e rispetta pienamente la privacy degli utenti.</string>
     <string name="auto_type">Auto-digita</string>
     <string name="merge_success">Unione completata correttamente</string>
-    <string name="info">Info</string>
     <string name="menu_app_settings_summary">Ricerca, blocco, cronologia, proprietà</string>
     <string name="menu_form_filling_settings_summary">Tastiera, riempimento automatico, appunti</string>
     <string name="menu_device_unlock_settings_summary">Biometria, credenziali del dispositivo</string>
@@ -632,7 +608,6 @@
     <string name="warning_overwrite_data_title">Sovrascrivere i dati esistenti?</string>
     <string name="warning_overwrite_data_description">Questa azione sostituirà i dati esistenti nella voce, puoi recuperare i vecchi dati se la cronologia è attiva.</string>
     <string name="credential_provider">Fornitore di credenziali</string>
-    <string name="passkeys">Passkey</string>
     <string name="passkeys_preference_title">Impostazioni passkey</string>
     <string name="passkeys_close_database_title">Chiudi database</string>
     <string name="passkeys_close_database_summary">Chiudi il database dopo la selezione di una passkey</string>
@@ -749,7 +724,6 @@ Non raccoglie dati degli utenti, non si connette ad alcun server, funziona solo 
 
 Per mantenere la nostra libertà, correggere i bug, aggiungere funzionalità e mantenere il progetto attivo, contiamo sul tuo contributo.</string>
 
-    <string name="extended_ASCII">ASCII esteso</string>
     <string name="lower_case">minuscolo</string>
     <string name="style_name_classic">Classico</string>
     <string name="style_name_dark">Scuro</string>

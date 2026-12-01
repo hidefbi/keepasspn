@@ -26,6 +26,7 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Build
+import androidx.core.net.toUri
 import com.keepasspn.utils.NoOpLog
 import android.widget.Toast
 import androidx.documentfile.provider.DocumentFile
@@ -190,7 +191,7 @@ object UriUtil {
                 } else {
                     url
                 }
-                this.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(newUrl)))
+                this.startActivity(Intent(Intent.ACTION_VIEW, newUrl.toUri()))
             }
         } catch (e: Exception) {
             Toast.makeText(this, R.string.no_url_handler, Toast.LENGTH_LONG).show()

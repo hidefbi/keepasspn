@@ -20,6 +20,7 @@
  */
 package com.keepasspn.settings.preferencedialogfragment
 
+import android.annotation.SuppressLint
 import android.app.Dialog
 import android.graphics.Color
 import android.os.Bundle
@@ -45,10 +46,12 @@ class DatabaseColorPreferenceDialogFragmentCompat : DatabaseSavePreferenceDialog
     private var mDefaultColor = Color.WHITE
     private var mActivated = false
 
+    // null root is on purpose here, layout params of the root are not needed
+    @SuppressLint("InflateParams")
     override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
         val alertDialogBuilder = AlertDialog.Builder(requireActivity())
 
-        rootView = requireActivity().layoutInflater.inflate(R.layout.fragment_color_picker, null)
+        rootView = requireActivity().layoutInflater.inflate(R.layout.fragment_color_picker, null, false)
         enableSwitchView = rootView.findViewById(R.id.switch_element)
         chromaColorView = rootView.findViewById(R.id.chroma_color_view)
 

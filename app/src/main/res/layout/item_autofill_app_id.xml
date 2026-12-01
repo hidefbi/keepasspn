@@ -27,7 +27,6 @@
         android:layout_height="18dp"
         android:layout_gravity="center"
         android:layout_marginStart="12dp"
-        android:layout_marginLeft="12dp"
         android:contentDescription="@string/about"
         app:srcCompat="@drawable/ic_apps_white_24dp"/>
     <TextView
@@ -37,8 +36,6 @@
         android:gravity="center_vertical"
         android:textColor="@color/white"
         android:layout_gravity="center"
-        android:paddingRight="12dp"
         android:paddingEnd="12dp"
-        android:paddingLeft="12dp"
         android:paddingStart="12dp" />
 </LinearLayout>

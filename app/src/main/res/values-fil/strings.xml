@@ -1,9 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="info">Impormasyon</string>
     <string name="feedback">Pagpuna</string>
     <string name="homepage">Homepage</string>
-    <string name="accept">Tanggapin</string>
     <string name="add_group">Magdagdag ng grupo</string>
     <string name="master_key">Master key</string>
     <string name="security">Seguridad</string>
@@ -36,9 +34,7 @@
     <string name="add_entry">Magdagdag ng entry</string>
     <string name="encryption_algorithm">Algorithm ng pag-encrypt</string>
     <string name="application">App</string>
-    <string name="brackets">Mga bracket</string>
     <string name="file_manager_install_description">Ang isang file manager na tinatanggap ang ACTION_CREATE_DOCUMENT at ACTION_OPEN_DOCUMENT intent action ay kinakailangan para gumawa, magbukas, at mag-save ng mga data ase file.</string>
-    <string name="allow">Payagan</string>
     <string name="clipboard_timeout">Timeout ng clipboard</string>
     <string name="clipboard_timeout_summary">Oras ng storage sa clipboard (kapag sinusuportahan ng iyong device)</string>
     <string name="content_description_node_children">Children ng node</string>
@@ -59,9 +55,6 @@
     <string name="default_checkbox">Gamitin bilang default database</string>
     <string name="content_description_update_from_list">I-update</string>
     <string name="content_description_keyboard_close_fields">Isara ang mga field</string>
-    <string name="html_about_licence">Ang KeePassPN © %1$d hidefbi ay open source at walang kasamang patalastas.\nIbinibigay ito nang buo sa ilalim ng lisensiyang GPLv3, nang walang anumang garantiya.</string>
-    <string name="html_about_privacy">&lt;strong&gt;Walang user data ay kinukuha&lt;/strong&gt;, ang aplikasyon na ito ay hindi kumokonekta sa anumang server, gumanagana ng lokal at ganap na ginagalang ang pagkapribado ng mga gumagamit.</string>
-    <string name="html_about_contribution">Para &lt;strong&gt;panatilihin ang aming kalayaan&lt;/strong&gt;, &lt;strong&gt;ayusin ang mga bug&lt;/strong&gt;, &lt;strong&gt;magdagdag ng mga feature&lt;/strong&gt; at &lt;strong&gt;maging palaging aktibo&lt;/strong&gt;, umaasa kami sa iyong &lt;strong&gt;kontribusyon&lt;/strong&gt;.</string>
     <string name="entry_accessed">Na-access</string>
     <string name="hardware_key">Hardware key</string>
     <string name="entry_cancel">Kanselahin</string>
@@ -93,7 +86,6 @@
     <string name="menu_empty_recycle_bin">I-empty ang recycle bin</string>
     <string name="menu_restore_entry_history">I-restore ang history</string>
     <string name="menu_delete_entry_history">Burahin ang history</string>
-    <string name="minus">Minus</string>
     <string name="never">Hindi kailanman</string>
     <string name="entry_title">Paksa</string>
     <string name="entry_setup_otp">Mag-set up ng one-time password</string>
@@ -202,7 +194,6 @@
     <string name="list_size_summary">Laki ng text sa listahan ng element</string>
     <string name="creating_database">Ginagawa ang database…</string>
     <string name="loading_database">Nilo-load ang database…</string>
-    <string name="lowercase">Lower-case</string>
     <string name="about">Tungkol sa</string>
     <string name="menu_change_key_settings">Palitan ang master key</string>
     <string name="copy_field">Kinopya ang %1$s</string>
@@ -244,7 +235,6 @@
     <string name="auto_focus_search_summary">Humiling ng paghahanap kapag bumubukas ng database</string>
     <string name="subdomain_search_title">Subdomain na paghahanap</string>
     <string name="subdomain_search_summary">Maghanap ng mga web domain gamit ang mga constraint ng subdomain</string>
-    <string name="read_only">Naka-write protect</string>
     <string name="contains_duplicate_uuid">Nalalaman ng mga duplicate na UUID ang database.</string>
     <string name="contains_duplicate_uuid_procedure">Lutasin ang problema sa pamamagitan ng pag-generate ng mga bagong UUID sa mga duplicate para magpatuloy?</string>
     <string name="save_mode">Mode ng pag-save</string>
@@ -311,7 +301,6 @@ Hindi nangangalap ang app ng datos ng user, hindi kumokonekta sa anumang server,
 
 Upang mapanatili ang aming kalayaan, ayusin ang mga bug, magdagdag ng mga feature, at panatilihing aktibo ang proyekto, umaasa kami sa iyong kontribusyon.</string>
 
-    <string name="extended_ASCII">Napalawak na ASCII</string>
 
     <string name="database_category_import_key">database_category_import</string>
     <string name="import_entries_key">import_entries</string>

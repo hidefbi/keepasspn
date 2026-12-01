@@ -70,7 +70,7 @@ object BinaryDatabaseManager {
                          update: ((percent: Int)->Unit)? = null,
                          canceled: ()-> Boolean = { false },
                          bufferSize: Int = DEFAULT_BUFFER_SIZE) {
-        val fileSize = contentResolver.openFileDescriptor(attachmentFromDownloadUri, "r")?.statSize ?: 0
+        val fileSize = contentResolver.openFileDescriptor(attachmentFromDownloadUri, "r")?.use { it.statSize } ?: 0
         contentResolver.getUriInputStream(attachmentFromDownloadUri)?.use { inputStream ->
             uploadToDatabase(database.binaryCache, inputStream, fileSize, binaryData, update, canceled, bufferSize)
         }

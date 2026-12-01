@@ -4,7 +4,6 @@
     <string name="menu_appearance_settings">രൂപം</string>
     <string name="version_label">പതിപ്പ്%1$s</string>
     <string name="warning">മുന്നറിയിപ്പ്</string>
-    <string name="underline">അടിവരയിടുക</string>
     <string name="sort_last_access_time">പ്രവേശനം</string>
     <string name="sort_title">ശീർഷകം</string>
     <string name="sort_username">ഉപയോക്തൃനാമം</string>
@@ -76,7 +75,6 @@
     <string name="discard">ഉപേക്ഷിക്കുക</string>
     <string name="discard_changes">മാറ്റങ്ങൾ ഉപേക്ഷിക്കുക\?</string>
     <string name="content_description_add_node">നോഡ് ചേർക്കുക</string>
-    <string name="allow">അനുവദിക്കുക</string>
     <string name="encryption">എൻക്രിപ്ഷൻ</string>
     <string name="add_group">ഗ്രൂപ്പ് ചേർക്കുക</string>
     <string name="add_entry">എൻ‌ട്രി ചേർക്കുക</string>
@@ -102,11 +100,9 @@
     <string name="homepage">ഹോം പേജ്</string>
     <string name="feedback">അഭിപ്രായം</string>
     <string name="contribution">സംഭാവന</string>
-    <string name="accept">അംഗീകരിക്കുക</string>
     <string name="error_wrong_length">\"ദൈർഘ്യം\" ഫീൽഡിൽ ഒരു പോസിറ്റീവ് നമ്പർ നൽകുക.</string>
     <string name="error_pass_gen_type">ഒരു പാസ്‌വേഡ് ജനറേഷൻ തരമെങ്കിലും തിരഞ്ഞെടുക്കണം.</string>
     <string name="otp_counter">കൌണ്ടർ</string>
-    <string name="html_about_contribution">ഞങ്ങളുടെ &lt;strong&gt;സ്വാതന്ത്ര്യം നിലനിർത്തുന്നതിനും&lt;/strong&gt;, &lt;strong&gt; ബഗുകൾ പരിഹരിക്കുന്നതിനും&lt;/strong&gt;, &lt;strong&gt;സവിശേഷതകൾ ചേർക്കുന്നതിനും &lt;/strong&gt;, എല്ലായ്പ്പോഴും&lt;strong&gt;സജീവമായിരിക്കുന്നതിനും&lt;/strong&gt;, നിങ്ങളുടെ &lt;strong&gt;സംഭാവന&lt;/strong&gt; ഞങ്ങൾ കണക്കാക്കുന്നു.</string>
     <string name="error_create_database_file">ഈ പാസ്‌വേഡും കീഫയലും ഉപയോഗിച്ച് ഡാറ്റാബേസ് സൃഷ്ടിക്കാൻ കഴിയില്ല.</string>
     <string name="error_copy_group_here">നിങ്ങൾക്ക് ഇവിടെ ഒരു ഗ്രൂപ്പ് പകർത്താൻ കഴിയില്ല.</string>
     <string name="error_copy_entry_here">നിങ്ങൾക്ക് ഇവിടെ ഒരു എൻ‌ട്രി പകർ‌ത്താൻ‌ കഴിയില്ല.</string>
@@ -136,7 +132,6 @@
     <string name="recycle_bin_title">റീസൈക്കിൾ ബിനിൻ്റെ ഉപയോഗം</string>
     <string name="biometric_delete_all_key_title">എൻക്രിപ്ഷൻ കീ ഇല്ലാതാക്കുക</string>
     <string name="autofill">സ്വയം പൂരിപ്പിക്കൽ</string>
-    <string name="build_label">ബിൽഡ് %1$s</string>
     <string name="warning_permanently_delete_nodes">തിരഞ്ഞെടുത്ത നോഡുകൾ ശാശ്വതമായി ഇല്ലാതാക്കുക\?</string>
     <string name="no_url_handler">URL തുറക്കാൻ ഒരു വെബ് ബ്രൌസർ ഇൻസ്റ്റാൾ ചെയ്യുക.</string>
     <string name="menu_delete_entry_history">നാൾവഴി ഇല്ലാതാക്കുക</string>
@@ -144,21 +139,16 @@
     <string name="hint_group_name">ഗ്രൂപ്പിൻ്റെ പേര്</string>
     <string name="error_otp_secret_key">രഹസ്യ കീ Base32 ഫോർമാറ്റിൽ ആയിരിക്കണം.</string>
     <string name="content_description_file_information">ഫയലിനെക്കുറിച്ചുള്ള വിവരം</string>
-    <string name="brackets">ബ്രാക്കറ്റുകൾ</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi is &lt;strong&gt;ഓപ്പൺ സോഴ്‌സും&lt;/strong&gt; and &lt;strong&gt;പരസ്യം ഇല്ലാത്ത&lt;/strong&gt;.
-\nIt is provided as is, under &lt;strong&gt;GPLv3&lt;/strong&gt; license, without any warranty.</string>
     <string name="warning_empty_password">പാസ്‌വേഡ് അൺലോക്കുചെയ്യൽ പരിരക്ഷയില്ലാതെ തുടരുക\?</string>
     <string name="icon_pack_choose_title">ഐക്കൺ സമാഹാരം</string>
     <string name="magic_keyboard_title">Magikeyboard</string>
     <string name="database_history">നാൾവഴി</string>
-    <string name="special">പ്രത്യേക</string>
     <string name="download_progression">പുരോഗതിയിൽ: %1$d%%</string>
     <string name="database_description_title">ഡാറ്റാബേസിനെ കുറിച്ചുള്ള വിവരണം</string>
     <string name="education_field_copy_title">ഏതെങ്കിലും ഒരു ഫീൽഡ് പകർത്തുക</string>
     <string name="icon_pack_choose_summary">ആപ്പിൽ ഉപയോഗിച്ചിരിക്കുന്ന ഐക്കൺ പാക്ക്</string>
     <string name="style_choose_title">അപ്പ്ലിക്കേഷന്റെ തീം</string>
     <string name="download_finalization">അന്തിമമാക്കുന്നു. . .</string>
-    <string name="html_text_dev_feature_thanks">നിങ്ങളുടെ സംഭാവനയ്ക്ക് ഒരുപാട് നന്ദി.</string>
     <string name="education_unlock_title">ഡാറ്റാബേസ് തുറക്കുക</string>
     <string name="education_setup_OTP_title">OTP സജ്ജമാക്കുക</string>
     <string name="education_entry_new_field_title">ഇഷ്‌ടാനുസൃത ഫീൽഡുകൾ ചേർക്കുക</string>
@@ -185,7 +175,6 @@
     <string name="subdomain_search_title">ഉപഡൊമെയ്ൻ തിരയുക</string>
     <string name="menu_master_key_settings">മാസ്റ്റർകീയുടെ ക്രമീകരണങ്ങൾ</string>
     <string name="about">ഇതിനെ കുറിച്ച്</string>
-    <string name="lowercase">ചെറിയക്ഷരം</string>
     <string name="list_size_summary">ഘടക പട്ടികയിലെ വാചക വലുപ്പം</string>
     <string name="error_move_entry_here">ഇവിടെ ഒരു എൻട്രി നീക്കാൻ കഴിയില്ല.</string>
     <string name="clipboard_timeout">ക്ലിപ്പ്ബോർഡ് ടൈംഔട്ട്</string>
@@ -197,7 +186,6 @@
     <string name="filter">ഫിൽട്ടർ</string>
     <string name="enable">പ്രവർത്തനക്ഷമമാക്കുക</string>
     <string name="default_checkbox">സ്ഥിരസ്ഥിതി ഡാറ്റാബേസായി ഉപയോഗിക്കുക</string>
-    <string name="uppercase">വലിയക്ഷരം</string>
     <string name="text_appearance">വാചകം</string>
     <string name="device_unlock">വിപുലമായ അൺലോക്ക്</string>
     <string name="compression_none">ഒന്നുമില്ല</string>
@@ -229,7 +217,6 @@
     <string name="menu_empty_recycle_bin">റീസൈക്കിൾ ബിൻ ശൂന്യമാക്കുക</string>
     <string name="enable_auto_save_database_title">ഓട്ടോസേവ് ഡാറ്റാബേസ്</string>
     <string name="other">മറ്റുള്ളവ</string>
-    <string name="read_only">റൈറ്റ്-പരിരക്ഷിത</string>
     <string name="auto_focus_search_title">ദ്രുത തിരയൽ</string>
     <string name="never">ഒരിക്കലും</string>
     <string name="list_entries_show_username_summary">എൻട്രി ലിസ്റ്റുകളിൽ ഉപയോക്തൃനാമങ്ങൾ കാണിക്കുക</string>
@@ -240,7 +227,6 @@
     <string name="error_string_type">ഈ വാചകം അഭ്യർത്ഥിച്ച ഇനവുമായി പൊരുത്തപ്പെടുന്നില്ല.</string>
     <string name="error_otp_counter">%1$dന്റെയും %2$dന്റെയും ഇടയിൽ ആയിരിക്കണം കൌണ്ടർ.</string>
     <string name="file_manager_install_description">ഉദ്ദേശിക്കുന്ന പ്രവര്‍ത്തനം സ്വീകരിക്കുന്ന ഒരു ഫയല്‍ മാനേജര്‍. ഡാറ്റാബേസ് ഫയലുകള്‍ നിര്‍മ്മിക്കാനും തുറക്കാനും സൂക്ഷിക്കാനും ACTION_CREATE_DOCUMENT നോടൊപ്പം ACTION_OPEN_DOCUMENT കൂടെ ആവശ്യമുണ്ട്.</string>
-    <string name="biometric">ബയോമെട്രിക്</string>
     <string name="unavailable">ഈ ഡാറ്റാബേസിൽ ഇതുവരെ ക്രെഡൻഷ്യൽ സംഭരിച്ചിട്ടില്ല.</string>
     <string name="warning_sure_add_file">എന്തായാലും ഫയൽ ചേർക്കണോ\?</string>
     <string name="warning_replace_file">ഈ ഫയൽ അപ്‌ലോഡുചെയ്യുന്നത് നിലവിലുള്ള ഫയലിനെ മാറ്റിസ്ഥാപിക്കും.</string>
@@ -267,20 +253,16 @@
     <string name="keyboard_previous_database_credentials_title">ഡാറ്റാബേസ് ക്രെഡൻഷ്യലുകൾ സ്ക്രീൻ</string>
     <string name="autofill_application_id_blocklist_title">അപ്ലിക്കേഷൻ ബ്ലോക്ക്ലിസ്റ്റ്</string>
     <string name="autofill_web_domain_blocklist_title">വെബ് ഡൊമെയ്ൻ ബ്ലോക്ക്ലിസ്റ്റ്</string>
-    <string name="html_text_feature_generosity">ഞങ്ങളുടെ സ്വാതന്ത്ര്യം നിലനിർത്തുന്നതിനും എല്ലായ്പ്പോഴും സജീവമായിരിക്കുന്നതിനും, നിങ്ങളുടെ&lt;strong&gt;സംഭാവനയെ ഞങ്ങൾ ആശ്രയിക്കുന്നു&lt;/strong&gt;.</string>
     <string name="html_text_dev_feature">ഈ സവിശേഷത&lt;strong&gt;വികസിച്ചുകൊണ്ടിരിക്കുന്നു&lt;/strong&gt;കൂടാതെ നിങ്ങളുടെ&lt;strong&gt;സംഭാവന&lt;/strong&gt;ഉടൻ ലഭ്യമാകേണ്ടതുണ്ട്.</string>
     <string name="html_text_dev_feature_contibute">&lt;strong&gt;സംഭാവന ചെയ്യുന്നതിലൂടെ&lt;/strong&gt;,</string>
     <string name="upload_attachment">%1$s അപ്‌ലോഡുചെയ്യുക</string>
     <string name="hide_expired_entries_title">കാലഹരണപ്പെട്ട എൻ‌ട്രികൾ‌ മറയ്‌ക്കുക</string>
     <string name="contribute">സംഭാവന ചെയ്യുക</string>
-    <string name="html_text_dev_feature_upgrade">പുതിയ പതിപ്പ് ഇൻസ്റ്റാളുചെയ്യുന്നതിലൂടെ നിങ്ങളുടെ അപ്ലിക്കേഷൻ നിലനിർത്താൻ മറക്കരുത്.</string>
-    <string name="html_text_dev_feature_work_hard">ഈ സവിശേഷത വേഗത്തിൽ പുറത്തിറക്കാൻ ഞങ്ങൾ കഠിനമായി പരിശ്രമിക്കുന്നു.</string>
     <string name="education_add_attachment_title">അറ്റാച്ചുമെന്റ് ചേർക്കുക</string>
     <string name="education_search_title">എൻ‌ട്രികളിലൂടെ തിരയുക</string>
     <string name="reset_education_screens_title">വിദ്യാഭ്യാസ സൂചനകൾ പുനഃസജ്ജമാക്കുക</string>
     <string name="keyboard_notification_entry_content_title_text">എൻട്രി</string>
     <string name="keyboard_notification_entry_clear_close_summary">അറിയിപ്പ് അടയ്‌ക്കുമ്പോൾ ഡാറ്റാബേസ് അടയ്‌ക്കുക</string>
-    <string name="compression">കംപ്രഷൻ</string>
     <string name="database_default_username_title">സ്ഥിരസ്ഥിതി ഉപയോക്തൃനാമം</string>
     <string name="database_data_compression_summary">ഡാറ്റ കംപ്രഷൻ ഡാറ്റാബേസിന്റെ വലുപ്പം കുറയ്ക്കുന്നു</string>
     <string name="database_data_compression_title">ഡാറ്റ കംപ്രഷൻ</string>
@@ -292,7 +274,6 @@
     <string name="keystore_not_accessible">കീസ്റ്റോർ ശരിയായി സമാരംഭിച്ചിട്ടില്ല.</string>
     <string name="sort_recycle_bin_bottom">റീസൈക്കിൾ ബിൻ ചുവടെയുണ്ട്</string>
     <string name="root">റൂട്ട്</string>
-    <string name="minus">മൈനസ് ചിഹ്നം</string>
     <string name="hide_expired_entries_summary">കാലാവധി കഴിഞ്ഞ എൻട്രികൾ കാണിക്കുന്നില്ല</string>
     <string name="warning_empty_keyfile">ഒരു ശൂന്യ കീ ഫയൽ ചേർക്കാൻ ശുപാർശ ചെയ്യുന്നില്ല.</string>
     <string name="lock_database_back_root_summary">ഉപയോക്താവ് റൂട്ട് സ്ക്രീനിലെ ബാക്ക് ബട്ടൺ ക്ലിക്കുചെയ്യുമ്പോൾ ഡാറ്റാബേസ് ലോക്കുചെയ്യുക</string>
@@ -390,7 +371,6 @@
 
 നമ്മുടെ സ്വാതന്ത്ര്യം നിലനിർത്താനും ബഗുകൾ പരിഹരിക്കാനും ഫീച്ചറുകൾ ചേർക്കാനും പ്രോജക്റ്റ് സജീവമായി നിലനിർത്താനും നിങ്ങളുടെ സംഭാവനയ്ക്കായി ഞങ്ങൾ കാത്തിരിക്കുന്നു.</string>
 
-    <string name="extended_ASCII">വിപുലീകരിച്ച ASCII</string>
 
     <string name="database_category_import_key">database_category_import</string>
     <string name="import_entries_key">import_entries</string>

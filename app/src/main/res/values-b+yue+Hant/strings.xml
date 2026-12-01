@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="accept">接受</string>
     <string name="add_entry">新增項目</string>
     <string name="add_group">新增群組</string>
     <string name="master_key">主密鑰</string>
@@ -10,8 +9,6 @@
     <string name="key_derivation_function">密鑰推算函數</string>
     <string name="app_timeout">超時</string>
     <string name="application">應用程式</string>
-    <string name="brackets">括弧</string>
-    <string name="allow">允許</string>
     <string name="clipboard_error_title">剪貼簿錯誤</string>
     <string name="app_timeout_summary">鎖定資料庫前嘅閒置時間</string>
     <string name="clipboard_timeout">剪貼簿超時</string>
@@ -38,9 +35,6 @@
     <string name="discard">放棄</string>
     <string name="default_checkbox">用作預設資料庫</string>
     <string name="digits">數字</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi 係 &lt;strong&gt;開源&lt;/strong&gt; 同 &lt;strong&gt;無廣告&lt;/strong&gt; 嘅。\n佢係按 &lt;strong&gt;GPLv3&lt;/strong&gt; 授權提供，並唔包含任何保證。</string>
-    <string name="html_about_privacy">&lt;strong&gt;唔收集用戶資料。&lt;/strong&gt;，呢個應用程式唔會連接任何伺服器，只會喺裝置上運作，完全尊重用戶私穩。</string>
-    <string name="html_about_contribution">為咗&lt;strong&gt;保持我哋嘅自由&lt;/strong&gt;、&lt;strong&gt;修復漏洞&lt;/strong&gt;、&lt;strong&gt;增加功能&lt;/strong&gt;同埋&lt;strong&gt;保持活躍&lt;/strong&gt;，我哋依賴你嘅&lt;strong&gt;貢獻&lt;/strong&gt;。</string>
     <string name="entry_expires">失效時間</string>
     <string name="expired">過期</string>
     <string name="entry_UUID">UUID</string>
@@ -75,7 +69,6 @@
     <string name="error_invalid_OTP">無效 OTP 密鑰。</string>
     <string name="error_no_name">請輸入用戶名。</string>
     <string name="contact">聯絡方法</string>
-    <string name="info">資訊</string>
     <string name="contribution">貢獻</string>
     <string name="homepage">首頁</string>
     <string name="feedback">反映意見</string>
@@ -170,7 +163,6 @@
 
 為咗維持我哋嘅自由、修正 bug、加入更多功能，同埋令項目保持活躍，我哋期待你嘅貢獻。</string>
 
-    <string name="extended_ASCII">延伸ASCII</string>
 
     <string name="database_category_import_key">database_category_import</string>
     <string name="import_entries_key">import_entries</string>

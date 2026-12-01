@@ -20,7 +20,6 @@
 --><resources>
     <string name="feedback">Atzeraelikadura</string>
     <string name="homepage">Hasiera orria</string>
-    <string name="accept">Onartu</string>
     <string name="add_entry">Sarrera gehitu</string>
     <string name="add_group">Taldea gehitu</string>
     <string name="encryption_algorithm">Zifratze algoritmoa</string>
@@ -28,7 +27,6 @@
     <string name="app_timeout_summary">Jardun gabeko denbora datu-basea blokeatu aurretik</string>
     <string name="application">Aplikazio</string>
     <string name="menu_app_settings">Aplikazio ezarpenak</string>
-    <string name="brackets">Kortxete</string>
     <string name="file_manager_install_description">Datu-basea sortu, ireki eta gordetzeko ACTION_CREATE_DOCUMENT eta ACTION_OPEN_DOCUMENT akzioak onartzen dituen fitxategi kudeatzailea behar da.</string>
     <string name="clipboard_error_title">Arbelean errorea</string>
     <string name="clipboard_timeout">Arbela denbora pasatu da</string>
@@ -38,8 +36,6 @@
     <string name="decrypting_db">Datu-basearen edukia deszifratzen…</string>
     <string name="default_checkbox">Erabili lehenetsitako datu-base gisa</string>
     <string name="digits">Digituak</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi &lt;strong&gt;kode irekiko&lt;/strong&gt; eta &lt;strong&gt;iragarki gabekoa da&lt;/strong&gt;.
-\n&lt;strong&gt;GPLv3&lt;/strong&gt; lizentziapean banatu da, hori dela eta ez dakar inolako bermerik.</string>
     <string name="select_database_file">Ireki aurrez sortutako kutxa gotorra</string>
     <string name="entry_accessed">Atzituta</string>
     <string name="entry_cancel">Utzi</string>
@@ -78,7 +74,6 @@
     <string name="list_size_title">Talde listaren tamaina</string>
     <string name="list_size_summary">Testuaren tamaina taldearen listan</string>
     <string name="loading_database">Datubasea kargatzen…</string>
-    <string name="lowercase">minuskulak</string>
     <string name="about">Honi buruz</string>
     <string name="menu_change_key_settings">Gako nagusia aldatu</string>
     <string name="settings">Ezarpenak</string>
@@ -88,7 +83,6 @@
     <string name="menu_open">Ireki</string>
     <string name="menu_search">Bilatu</string>
     <string name="menu_showpass">Pasahitza erakutsi</string>
-    <string name="minus">Minus</string>
     <string name="never">Inoiz ez</string>
     <string name="no_results">Emaitzarik gabeko bilaketa</string>
     <string name="no_url_handler">Instalatu web-nabigatzaile bat URL hau irekitzeko.</string>
@@ -100,11 +94,8 @@
     <string name="saving_database">Datubasea gordetzen…</string>
     <string name="space">Lekua</string>
     <string name="sort_db">Ordena naturala</string>
-    <string name="special">Berezia</string>
     <string name="search">Bilaketa</string>
-    <string name="underline">Azpimarratu</string>
     <string name="unsupported_db_version">Euskarririk gabeko datubase bertsioa.</string>
-    <string name="uppercase">Maiuskulak</string>
     <string name="version_label">Bertsioa %1$s</string>
     <string name="education_unlock_summary">Sartu pasahitz eta / edo gako fitxategi bat zure datubasea desblokeatzeko.
 \n
@@ -123,11 +114,9 @@
     <string name="content_description_file_information">Fitxategiaren informazioa</string>
     <string name="content_description_add_item">Txertatu elementua</string>
     <string name="content_description_credentials_information">Kredentzial informazioa</string>
-    <string name="html_about_privacy">&lt;strong&gt;Erabiltzailearen daturik ez da bilduko&lt;/strong&gt;, aplikazio hau ez da inongo zerbitzarira konektatzen, soilik lokalean funtzionatzen du eta erabiltzailearen pribatutasuna errespetatzen du.</string>
     <string name="content_description_password_checkbox">Pasahitz-lauki</string>
     <string name="content_description_node_children">Nodo umea</string>
     <string name="content_description_add_node">Gehitu nodoa</string>
-    <string name="allow">Baimendu</string>
     <string name="content_description_database_color">Datu-basearen kolorea</string>
     <string name="content_description_repeat_toggle_password_visibility">Errepikatu pasahitzaren kommutazio ikusgarritasuna</string>
     <string name="content_description_entry_icon">Sartu ikonoa</string>
@@ -209,7 +198,6 @@
     <string name="error_registration_read_only">Ezin da elementu bat gehitu irakurketa soileko datu-basean.</string>
     <string name="error_otp_counter">Kontagailuak %1$d eta %2$d artean egon behar du.</string>
     <string name="error_load_database">Ezin izan da datu-basea kargatu.</string>
-    <string name="html_about_contribution">&lt;strong&gt; Gure askatasuna mantentzeko &lt;/strong&gt;, &lt;strong&gt;bugak konpontzeko &lt;/strong&gt;, &lt;strong&gt; ezaugarriak konpontzeko &lt;/strong&gt; eta &lt;strong&gt; beti aktibo egoteko&lt;/strong&gt;, zure &lt;strong&gt; ekarpenen&lt;/strong&gt; zain gaude.</string>
     <string name="cryptocurrency">Kriptotxanpon-zorroa</string>
     <string name="public_key">Gako publikoa</string>
     <string name="type">Mota</string>
@@ -369,7 +357,6 @@
     <string name="hide_broken_locations_summary">Ezkutatu hautsitutako estekak azken datu-baseen zerrendan</string>
     <string name="show_recent_files_title">Erakutsi azken fitxategiak</string>
     <string name="contains_duplicate_uuid">Datu-baseak errepikatutako UUIDak ditu.</string>
-    <string name="read_only">Idazketaren aurka babestua</string>
     <string name="subdomain_search_title">Azpi-domeinu bilaketa</string>
     <string name="auto_focus_search_title">Bilaketa azkarra</string>
     <string name="create_keepass_file">Sortu kutxa gotor berria</string>
@@ -396,7 +383,6 @@
     <string name="database_name_title">Datu-basearen izena</string>
     <string name="database_default_username_title">Aurre ezarritako erabiltzaile izena</string>
     <string name="application_appearance">Interfazea</string>
-    <string name="compression">Konprensio</string>
     <string name="compression_gzip">Gzip</string>
     <string name="recycle_bin">Zakarrontzia</string>
     <string name="keyboard">Teklatua</string>
@@ -446,7 +432,6 @@
     <string name="education_entry_edit_title">Sarrera editatu</string>
     <string name="hide_expired_entries_title">Ezkutatu iraungitako sarrerak</string>
     <string name="permission">Baimena</string>
-    <string name="build_label">Konpilazio bertsioa%1$s</string>
     <string name="database_history">Historiala</string>
     <string name="device_unlock_tap_delete">Ukitu gailua desblokeatzeko gakoak ezabatzeko</string>
     <string name="recycle_bin_group_title">Zakarrontziaren taldea</string>
@@ -481,7 +466,6 @@
 \n
 \n\"Idazketaren aurka babestuta\" datu-basean nahi ez diren aldaketak saihesten ditu.
 \n\"Editagarri\" datuak nahi dituzun moduan gehitu, ezabatu edo aldatzen uzten du.</string>
-    <string name="html_text_ad_free">Pasahitzak kudeatzeko aplikazio asko ez bezala, hau &lt;strong&gt; iragarkirik gabekoa&lt;/strong&gt; eta &lt;strong&gt; copyleft software libreako&lt;/strong&gt; da eta ez du datu pertsonalik biltzen zerbitzarietan, aplikazioaren edozein bertsiotan.</string>
     <string name="html_text_dev_feature">Ezaugarri hau &lt;strong&gt;garapen prozesuan &lt;/strong&gt; dago eta zure &lt;strong&gt; ekarpena&lt;/strong&gt; behar du ahalik eta lehen eskuragarri egoteko.</string>
     <string name="credential_before_click_device_unlock_button">Idatzi pasahitza eta klikatu botoi hau.</string>
     <string name="properties">Propietateak</string>
@@ -500,7 +484,6 @@
     <string name="temp_device_unlock_timeout_title">Gailu desblokeatzearen iraungitzea</string>
     <string name="device_unlock_timeout">Gailu desblokeatzea erabiltzeko denbora muga</string>
     <string name="lock">Blokeatu</string>
-    <string name="html_text_donation">Gure askatasuna mantentzeko eta beti aktibo egoteko, aintzat dugu zure &lt;strong&gt;ekarpena.&lt;/strong&gt;</string>
     <string name="education_read_only_title">Babestu zure datu-basea idazketen aurka</string>
     <string name="education_generate_password_title">Sortu pasahitz segurua</string>
     <string name="database_data_compression_title">Datuen konpresioa</string>
@@ -554,7 +537,6 @@
     <string name="autofill_preference_title">Betetze automatikoaren ezarpenak</string>
     <string name="biometric_security_update_required">Segurtasun biometrikoko eguneraketa behar da.</string>
     <string name="device_unlock_not_recognized">Ezin izan da errekonozitu desblokeatze aztarna</string>
-    <string name="biometric">Biometria</string>
     <string name="general">Orokor</string>
     <string name="autofill">Betetze automatikoa</string>
     <string name="autofill_select_entry">Hautatu sarrera…</string>
@@ -566,13 +548,10 @@
     <string name="education_lock_summary">Blokeatu zure datu-basea modu azkarrean, aplikazioa prestatu datu-basea denbora pasa ondoren edo pantaila itzaltzen denean blokeatzeko.</string>
     <string name="education_sort_title">Ordenatu elementuak</string>
     <string name="education_sort_summary">Aukeratu sarrerak eta taldeak nola ordenatu.</string>
-    <string name="html_text_buy_pro">Pro bertsioa erostean, &lt;strong&gt;estilo bisual&lt;/strong&gt; hau erabili ahalko duzu eta zure laguntza eskeniko duzu &lt;strong&gt;proiektu komunitarioak garatzeko.&lt;/strong&gt;</string>
-    <string name="html_text_feature_generosity">&lt;strong&gt;Estilo bisual&lt;/strong&gt; hau zure eskuzabaltasunari esker dago eskuragarri.</string>
     <string name="html_text_dev_feature_contibute">&lt;strong&gt;kontribuituz&lt;/strong&gt;,</string>
     <string name="download_attachment">Deskargatu %1$s</string>
     <string name="upload_attachment">Kargatu %1$s</string>
     <string name="download_initialization">Hasten…</string>
-    <string name="html_text_dev_feature_thanks">Milesker zure ekarpenarengatik.</string>
     <string name="unit_kibibyte">KiB</string>
     <string name="unit_byte">B</string>
     <string name="word_separator">Bereizlea</string>
@@ -587,15 +566,12 @@
     <string name="entropy_high">Entropia: Altua</string>
     <string name="at_least_one_char">Gutxienez karaktere bat bakoitzeko</string>
     <string name="exclude_ambiguous_chars">Karaktere anbiguoak kanporatu</string>
-    <string name="html_text_dev_feature_work_hard">Gogor ari gara lanean ezaugarri hau ahalik eta lehen publikatzeko.</string>
-    <string name="html_text_dev_feature_upgrade">Gogoratu zure aplikazioa eguneratuta mantentzeaz bertsio berriak instalatuz.</string>
     <string name="download">Deskargatu</string>
     <string name="download_finalization">Amaitzen…</string>
     <string name="download_complete">Amaituta!</string>
     <string name="download_canceled">Bertan behera utzi da!</string>
     <string name="character_count">Karaktere kopurua:%1$d</string>
     <string name="download_progression">Oraingoz egindakoa:%1$d%%</string>
-    <string name="info">Info</string>
     <string name="menu_app_settings_summary">Bilatu, blokeoatu, historiala,ezaugarriak</string>
     <string name="menu_form_filling_settings_summary">Teklatua,beteze automatikoa,arbela</string>
     <string name="menu_device_unlock_settings_summary">Biometria, gailuaren egiztagiria</string>
@@ -652,7 +628,6 @@ Aplikazioak ez ditu erabiltzaileen datuak biltzen, ez da zerbitzari batera konek
 
 Gure askatasuna mantentzeko, akatsak konpontzeko, funtzio berriak gehitzeko eta proiektua aktibo mantentzeko, zure laguntza espero dugu.</string>
 
-    <string name="extended_ASCII">ASCII hedatua</string>
     <string name="lower_case">minuskulak</string>
     <string name="title_case">Titulu mota</string>
     <string name="upper_case">MAIUSKULAK</string>

@@ -346,8 +346,6 @@
         <item name="android:layout_marginBottom">@dimen/card_view_margin_vertical</item>
         <item name="android:layout_marginStart">@dimen/card_view_margin_horizontal</item>
         <item name="android:layout_marginEnd">@dimen/card_view_margin_horizontal</item>
-        <item name="android:layout_marginLeft">@dimen/card_view_margin_horizontal</item>
-        <item name="android:layout_marginRight">@dimen/card_view_margin_horizontal</item>
         <item name="cardBackgroundColor">?attr/colorSurfaceContainer</item>
         <item name="android:padding">@dimen/card_view_padding</item>
         <item name="cardCornerRadius">@dimen/card_radius</item>
@@ -368,30 +366,6 @@
     </style>
     <style name="KeePassPNStyle.Cardview.SurfaceContainer.High" parent="KeePassPNStyle.Cardview">
         <item name="cardBackgroundColor">?attr/colorSurfaceContainerHigh</item>
-    </style>
-    <style name="KeePassPNStyle.Cardview.Primary" parent="KeePassPNStyle.Cardview">
-        <item name="cardBackgroundColor">?attr/colorPrimary</item>
-    </style>
-    <style name="KeePassPNStyle.Cardview.Primary.Small" parent="Widget.Material3.CardView.Filled">
-        <item name="cardBackgroundColor">?attr/colorPrimary</item>
-        <item name="cardCornerRadius">@dimen/small_card_radius</item>
-    </style>
-    <style name="KeePassPNStyle.Cardview.PrimaryContainer" parent="KeePassPNStyle.Cardview">
-        <item name="cardBackgroundColor">?attr/colorPrimaryContainer</item>
-    </style>
-    <style name="KeePassPNStyle.Cardview.Secondary" parent="KeePassPNStyle.Cardview">
-        <item name="cardBackgroundColor">?attr/colorSecondary</item>
-    </style>
-    <style name="KeePassPNStyle.Cardview.Secondary.Small" parent="Widget.Material3.CardView.Filled">
-        <item name="cardBackgroundColor">?attr/colorSecondary</item>
-        <item name="cardCornerRadius">@dimen/small_card_radius</item>
-    </style>
-    <style name="KeePassPNStyle.Cardview.SecondaryContainer" parent="KeePassPNStyle.Cardview">
-        <item name="cardBackgroundColor">?attr/colorSecondaryContainer</item>
-    </style>
-    <style name="KeePassPNStyle.Cardview.SecondaryContainer.Small" parent="Widget.Material3.CardView.Filled">
-        <item name="cardBackgroundColor">?attr/colorSecondaryContainer</item>
-        <item name="cardCornerRadius">@dimen/small_card_radius</item>
     </style>
 
     <!-- CheckBox -->
@@ -493,11 +467,6 @@
         <item name="android:tint">@color/text_primary_color</item>
         <item name="android:textSize">16sp</item>
     </style>
-    <style name="KeePassPNStyle.SubTitle.Group" parent="KeePassPNStyle.Text">
-        <item name="android:textColor">@color/text_secondary_color</item>
-        <item name="android:tint">@color/text_secondary_color</item>
-        <item name="android:textSize">13sp</item>
-    </style>
     <style name="KeePassPNStyle.Meta.Group" parent="KeePassPNStyle.Text.Tiny">
         <item name="android:textColor">@color/text_primary_color</item>
         <item name="android:tint">@color/text_primary_color</item>
@@ -533,18 +502,6 @@
     <style name="KeePassPNStyle.ImageButton.OnSurface" parent="KeePassPNStyle.ImageButton.Simple">
         <item name="android:colorForeground">?attr/colorOnSurface</item>
         <item name="tint">?attr/colorOnSurface</item>
-    </style>
-    <style name="KeePassPNStyle.ImageButton.OnPrimary" parent="KeePassPNStyle.ImageButton.Simple">
-        <item name="android:colorForeground">?attr/colorOnPrimary</item>
-        <item name="tint">?attr/colorOnPrimary</item>
-    </style>
-    <style name="KeePassPNStyle.ImageButton.OnPrimaryContainer" parent="KeePassPNStyle.ImageButton.Simple">
-        <item name="android:colorForeground">?attr/colorOnPrimaryContainer</item>
-        <item name="tint">?attr/colorOnPrimaryContainer</item>
-    </style>
-    <style name="KeePassPNStyle.ImageButton.OnSecondary" parent="KeePassPNStyle.ImageButton.Simple">
-        <item name="android:colorForeground">?attr/colorOnSecondary</item>
-        <item name="tint">?attr/colorOnSecondary</item>
     </style>
     <style name="KeePassPNStyle.ImageButton.Simple.Mini" parent="KeePassPNStyle.ImageButton.Simple">
         <item name="android:padding">12dp</item>
@@ -582,9 +539,7 @@
 	<style name="KeePassPNStyle.TextAppearance.LabelTextStyle" parent="KeePassPNStyle.Text">
         <item name="android:textColor">?attr/colorSecondary</item>
 		<item name="android:textSize">12sp</item>
-        <item name="android:paddingLeft">4dp</item>
         <item name="android:paddingStart">4dp</item>
-        <item name="android:paddingRight">4dp</item>
         <item name="android:paddingEnd">4dp</item>
 	</style>
     <style name="KeePassPNStyle.TextAppearance.LabelTableTextStyle" parent="KeePassPNStyle.Text">
@@ -594,9 +549,7 @@
 	<style name="KeePassPNStyle.TextAppearance.TextNode" parent="KeePassPNStyle.Text">
         <item name="android:layout_marginTop">4dp</item>
         <item name="android:layout_marginBottom">4dp</item>
-        <item name="android:paddingLeft">8dp</item>
         <item name="android:paddingStart">8dp</item>
-        <item name="android:paddingRight">8dp</item>
         <item name="android:paddingEnd">8dp</item>
         <item name="android:textAppearance">?attr/textAppearanceBodyLarge</item>
 	</style>
@@ -641,14 +594,10 @@
     <style name="KeePassPNStyle.Light.Dynamic" parent="KeePassPNStyle.Light" />
     <style name="KeePassPNStyle.Night.Dynamic" parent="KeePassPNStyle.Night" />
 
-
     <!-- Preference Theme -->
     <style name="KeePassPNStyle.Preference.Theme" parent="@style/PreferenceThemeOverlay">
         <item name="android:tint">?attr/colorOnSurface</item>
     </style>
 
     <!-- Menu FAB -->
-    <style name="KeePassPNStyle.Fab.MenuText.v21" parent="android:style/TextAppearance">
-        <item name="android:elevation">2dp</item>
-    </style>
 </resources>

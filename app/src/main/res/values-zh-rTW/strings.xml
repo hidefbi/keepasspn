@@ -14,7 +14,6 @@
     along with KeePassPN.  If not, see <http://www.gnu.org/licenses/>.
 --><resources>
     <string name="about">關於</string>
-    <string name="accept">接受</string>
     <string name="account">帳戶</string>
     <string name="add_entry">新增項目</string>
     <string name="add_group">新增群組</string>
@@ -29,7 +28,6 @@
     <string name="device_unlock_prompt_store_credential_title">裝置解鎖連線</string>
     <string name="device_unlock_tap_delete">點擊刪除裝置解鎖密鑰</string>
     <string name="device_unlock_timeout">裝置解鎖超時</string>
-    <string name="allow">允許</string>
     <string name="allow_copy_password_summary">允許複製密碼或受保護的欄位到剪貼簿</string>
     <string name="allow_copy_password_title">信任剪貼簿</string>
     <string name="allow_copy_password_warning">警告：所有應用都共享剪貼簿，因此如複製機敏資訊，將可能被其它應用讀取。</string>
@@ -70,7 +68,6 @@
     <string name="backspace">後退鍵</string>
     <string name="bank">銀行</string>
     <string name="bank_identifier_code">SWIFT / BIC</string>
-    <string name="biometric">生物辨識</string>
     <string name="biometric_auto_open_prompt_summary">資料庫就緒後，應用將自動請求裝置解鎖</string>
     <string name="biometric_auto_open_prompt_title">自動開啟提示</string>
     <string name="biometric_delete_all_key_summary">刪除所有和裝置解鎖方式有關的加密密鑰</string>
@@ -78,8 +75,6 @@
     <string name="biometric_security_update_required">需要生物辨識安全更新。</string>
     <string name="biometric_unlock_enable_summary">通過生物辨識解鎖資料庫</string>
     <string name="biometric_unlock_enable_title">生物特徵解鎖</string>
-    <string name="brackets">括弧</string>
-    <string name="build_label">版本號 %1$s</string>
     <string name="card_verification_value">安全碼</string>
     <string name="clipboard">剪貼簿</string>
     <string name="clipboard_error_title">剪貼簿錯誤</string>
@@ -87,7 +82,6 @@
     <string name="clipboard_timeout_summary">剪貼簿的留存時間（如果裝置支援）</string>
     <string name="clipboard_warning">如自動清空剪貼簿失敗，則請手動清空。</string>
     <string name="command_execution">指令執行中……</string>
-    <string name="compression">壓縮</string>
     <string name="compression_gzip">Gzip</string>
     <string name="compression_none">無</string>
     <string name="configure_biometric">未登記任何生物辨識或設備憑證。</string>
@@ -268,19 +262,9 @@
     <string name="hint_pass">密碼</string>
     <string name="holder">持卡人</string>
     <string name="homepage">首頁</string>
-    <string name="html_about_contribution">為程式能夠&lt;strong&gt;保持自主&lt;/strong&gt;、&lt;strong&gt;修復漏洞&lt;/strong&gt;、&lt;strong&gt;新增功能&lt;/strong&gt;和&lt;strong&gt;保持持續開發&lt;/strong&gt;，有賴你的&lt;strong&gt;貢獻&lt;/strong&gt;。</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi；這是&lt;strong&gt;無推廣&lt;/strong&gt;的&lt;strong&gt;開源&lt;/strong&gt;軟體。
-\n你可在遵循&lt;strong&gt;GPL 3&lt;/strong&gt;或者更高版本的情況下重新發佈，而hidefbi對此不帶有任何擔保。</string>
-    <string name="html_text_ad_free">不同於大多數的密碼管理應用，無論你是使用免費版本還是付費版本的 KeePassPN，這都是一款&lt;strong&gt;沒有廣告&lt;/strong&gt;，&lt;strong&gt;基於 copylefted 版權協議的自由軟體&lt;/strong&gt;。同時，本軟體的任何版本都不會收集你的任何個人資訊。</string>
-    <string name="html_text_buy_pro">通過購買高級版本，你將解鎖全部&lt;strong&gt;主題樣式&lt;/strong&gt;，重要的是，你會為&lt;strong&gt;社區項目的進行&lt;/strong&gt;提供幫助</string>
     <string name="html_text_dev_feature">此功能目前&lt;strong&gt;仍在開發中&lt;/strong&gt;，&lt;strong&gt;捐助&lt;/strong&gt;將使該功能很快變得可用。</string>
     <string name="html_text_dev_feature_contibute">通過&lt;strong&gt;貢獻&lt;/strong&gt;，</string>
     <string name="html_text_dev_feature_encourage">你的留言，是對開發人員添加&lt;strong&gt;新功能&lt;/strong&gt;及&lt;strong&gt;修復 bugs&lt;/strong&gt; 的鼓勵。</string>
-    <string name="html_text_dev_feature_thanks">非常感謝你的捐助與貢獻。</string>
-    <string name="html_text_dev_feature_upgrade">記得安裝最新版本來確保應用程式是最新的。</string>
-    <string name="html_text_dev_feature_work_hard">我們正在努力的開發並盡快地發佈新功能。</string>
-    <string name="html_text_donation">透過為專案&lt;strong&gt;作出貢獻&lt;/strong&gt;&lt;i&gt;（財政、代碼、翻譯）&lt;/i&gt;，你將幫助其繼續發展，並且你也將有資格獲得&lt;strong&gt;主題&lt;/strong&gt;解鎖步驟。</string>
-    <string name="html_text_feature_generosity">此&lt;strong&gt;主題樣式&lt;/strong&gt;已可用，感謝你的慷慨相助。</string>
     <string name="icon_pack_choose_summary">應用程式使用的圖示包</string>
     <string name="icon_pack_choose_title">圖示包</string>
     <string name="icon_section_custom">自定義</string>
@@ -343,7 +327,6 @@
     <string name="lock_database_screen_off_title">鎖定螢幕</string>
     <string name="lock_database_show_button_summary">在介面中顯示鎖定資料庫按紐</string>
     <string name="lock_database_show_button_title">顯示鎖定資料庫按鈕</string>
-    <string name="lowercase">小寫</string>
     <string name="magic_keyboard_title">魔法鍵盤</string>
     <string name="master_key">主密鑰</string>
     <string name="max_history_items_summary">限制每個項目的歷史紀錄條數</string>
@@ -378,7 +361,6 @@
     <string name="menu_search">搜尋</string>
     <string name="menu_security_settings">安全設定</string>
     <string name="menu_showpass">顯示密碼</string>
-    <string name="minus">減</string>
     <string name="monospace_font_fields_enable_summary">更改欄位字體，可以使字更清楚</string>
     <string name="monospace_font_fields_enable_title">欄位字型</string>
     <string name="name">姓名</string>
@@ -405,7 +387,6 @@
     <string name="properties">屬性</string>
     <string name="protection">保護</string>
     <string name="public_key">公鑰</string>
-    <string name="read_only">唯讀</string>
     <string name="recycle_bin">回收桶</string>
     <string name="recycle_bin_group_title">回收桶（組)</string>
     <string name="recycle_bin_summary">刪除群組和項目前先移至回收桶</string>
@@ -454,7 +435,6 @@
     <string name="sort_title">標題</string>
     <string name="sort_username">用戶名</string>
     <string name="space">空格</string>
-    <string name="special">特別</string>
     <string name="ssid">SSID</string>
     <string name="standard">標準</string>
     <string name="style_brightness_summary">選擇淺色或深色主題</string>
@@ -481,14 +461,12 @@
     <string name="unavailable_feature_hardware">找不到所需的硬體。</string>
     <string name="unavailable_feature_text">無法啟用這個功能。</string>
     <string name="unavailable_feature_version">此裝置使用 Android %1$s, 但需要 %2$s 或更高。</string>
-    <string name="underline">強調</string>
     <string name="unit_byte">B</string>
     <string name="unit_gibibyte">GiB</string>
     <string name="unit_kibibyte">KB</string>
     <string name="unit_mebibyte">MiB</string>
     <string name="unsupported_db_version">不支援的資料庫版本。</string>
     <string name="upload_attachment">上傳 %1$s</string>
-    <string name="uppercase">大寫</string>
     <string name="validate">驗證</string>
     <string name="version">版本</string>
     <string name="version_label">版本 %1$s</string>
@@ -564,8 +542,6 @@
     <string name="word_separator">分隔符號</string>
     <string name="screenshot_mode_banner_text">螢幕截圖模式</string>
     <string name="auto_type">自動填入</string>
-    <string name="info">資訊</string>
-    <string name="html_about_privacy">&lt;strong&gt;不收集用戶資料。&lt;/strong&gt;，此應用程式不連接任何伺服器，僅在裝置上運作，而且完全尊重用戶私穩。</string>
     <string name="waiting_challenge_request">正等待質疑請求…</string>
     <string name="waiting_challenge_response">正等待Challenge回應……</string>
     <string name="error_XML_malformed">XML格式錯誤。</string>
@@ -610,7 +586,6 @@
     <string name="warning_overwrite_data_title">要覆蓋現有數據嗎？</string>
     <string name="warning_overwrite_data_description">此操作將取代條目中的現有數據，如果啟用了歷史記錄，則可以檢索舊數據。</string>
     <string name="credential_provider">憑證提供者</string>
-    <string name="passkeys">通行密鑰</string>
     <string name="passkeys_preference_title">Passkey 設定</string>
     <string name="passkeys_close_database_title">關閉資料庫</string>
     <string name="passkeys_close_database_summary">選擇密碼後關閉資料庫</string>
@@ -726,7 +701,6 @@
 
 為了維持我們的自由、修正 bug、新增更多功能，以及讓專案持續活躍，我們期待您的貢獻。</string>
 
-    <string name="extended_ASCII">延伸 ASCII</string>
     <string name="lower_case">小寫</string>
     <string name="style_name_classic">經典雅緻</string>
     <string name="style_name_dark">黑暗</string>

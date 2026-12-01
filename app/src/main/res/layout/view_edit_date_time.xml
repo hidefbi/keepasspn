@@ -13,7 +13,6 @@
         android:hint="@string/entry_expires"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        android:layout_marginRight="8dp"
         android:layout_marginEnd="8dp"
         app:layout_constraintEnd_toStartOf="@+id/expiration_checkbox">
         <com.google.android.material.textfield.TextInputEditText
@@ -23,10 +22,8 @@
             android:focusable="false"
             android:cursorVisible="false"
             android:focusableInTouchMode="false"
-            android:paddingLeft="16dp"
             android:paddingStart="16dp"
             android:paddingEnd="16dp"
-            android:paddingRight="16dp"
             style="@style/KeePassPNStyle.TextAppearance.TextNode"
             tools:text="2020-03-04 05:00" />
     </com.google.android.material.textfield.TextInputLayout>

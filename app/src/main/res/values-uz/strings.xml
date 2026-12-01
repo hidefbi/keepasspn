@@ -1,11 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="content_description_credentials_information">Hisob ma\'lumotlari</string>
-    <string name="info">Ma\'lumot</string>
     <string name="contribution">Loyihaga yordam berish</string>
     <string name="feedback">Fikr-mulohaza</string>
     <string name="homepage">Bosh sahifa</string>
-    <string name="accept">Qabul qilish</string>
     <string name="add_entry">Yangi yozuv</string>
     <string name="add_group">Guruh qo\'shish</string>
     <string name="master_key">Asosiy parol</string>
@@ -14,8 +12,6 @@
     <string name="key_derivation_function">Kalit hosila funksiyasi</string>
     <string name="app_timeout">Kechikish</string>
     <string name="application">Ilova</string>
-    <string name="brackets">Qavslar</string>
-    <string name="allow">Ruxsat berish</string>
     <string name="clipboard_error_title">Buferda xatolik</string>
     <string name="clipboard_timeout">Vaqtinchalik xotirani tozalashda kechikish</string>
     <string name="clipboard_timeout_summary">Vaqtinchalik xotiradagi saqlash muddati (agar qurilmangiz tomonidan qo\'llab-quvvatlansa)</string>
@@ -90,7 +86,6 @@ Ilova foydalanuvchi ma\'lumotlarini to\'plamaydi, hech qanday serverga ulanmaydi
 
 Erkinligimizni saqlash, xatolarni tuzatish, yangi imkoniyatlar qo\'shish va loyihani faol saqlash uchun sizning hissangizni kutamiz.</string>
 
-    <string name="extended_ASCII">Kengaytirilgan ASCII to\'plami</string>
 
     <string name="database_category_import_key">database_category_import</string>
     <string name="import_entries_key">import_entries</string>

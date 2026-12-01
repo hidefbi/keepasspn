@@ -4,7 +4,6 @@
     <string name="contribution">অবদান</string>
     <string name="feedback">প্রতিক্রিয়া</string>
     <string name="homepage">মূলপাতা</string>
-    <string name="accept">গ্রহণ</string>
     <string name="add_entry">এন্টরি যোগ করুন</string>
     <string name="add_group">গ্রুপ যোগ করুন</string>
     <string name="master_key">প্রধান চাবি</string>
@@ -15,9 +14,7 @@
     <string name="app_timeout">অ্যাপের সময় পার হয়ে গিয়েছিলো</string>
     <string name="app_timeout_summary">ডাটাবেস লক করার আগে অব্যবহৃত সময়</string>
     <string name="application">অ্যাপ</string>
-    <string name="brackets">ব্র্যাকেট</string>
     <string name="file_manager_install_description">ACTION_CREATE_DOCUMENT এবং ACTION_OPEN_DOCUMENT অভিপ্রায় গ্রহণ করে এমন একটি ফাইল ম্যানেজার ডাটাবেস ফাইলগুলো তৈরি করা, খোলা এবং সংরক্ষণ করতে প্রয়োজন।</string>
-    <string name="allow">অনুমোদন</string>
     <string name="clipboard_error_title">ক্লিপবোর্ড ত্রুটি</string>
     <string name="validate">সত্যায়ন</string>
     <string name="discard">বাতিল</string>
@@ -51,7 +48,6 @@
     <string name="hint_pass">পাসওয়ার্ড</string>
     <string name="password">পাসওয়ার্ড</string>
     <string name="length">দৈর্ঘ্য</string>
-    <string name="lowercase">ছোটো হাতের</string>
     <string name="about">সম্পর্কে</string>
     <string name="settings">পছন্দসমূহ</string>
     <string name="menu_copy">অনুলিপি</string>
@@ -62,10 +58,8 @@
     <string name="menu_search">অনুসন্ধান</string>
     <string name="menu_file_selection_read_only">লিখন-সুরক্ষিত</string>
     <string name="menu_open_file_read_and_write">পরিবর্তনযোগ্য</string>
-    <string name="minus">বিয়োগ</string>
     <string name="never">কখনো না</string>
     <string name="protection">সুরক্ষা</string>
-    <string name="read_only">লিখন-সুরক্ষিত</string>
     <string name="root">মূল</string>
     <string name="parallelism">উপমা</string>
     <string name="space">স্পেস</string>
@@ -75,10 +69,7 @@
     <string name="sort_creation_time">সৃষ্টি</string>
     <string name="sort_last_modify_time">পরিবর্তন</string>
     <string name="sort_last_access_time">প্রবেশ</string>
-    <string name="special">বিশেষ</string>
     <string name="search">অনুসন্ধান</string>
-    <string name="underline">নিম্নরেখা</string>
-    <string name="uppercase">বড় হাতের</string>
     <string name="warning">সতর্কতা</string>
     <string name="clipboard_timeout_summary">ক্লিপবোর্ডে সংরক্ষণ সময়কাল (যদি তোমার যন্ত্র সনর্থন করে)</string>
     <string name="content_description_node_children">নোড শিশু</string>
@@ -215,7 +206,6 @@
     <string name="configure_biometric">কোনো বায়োমেট্রিক বা ডিভাইস শংসাপত্র নথিভুক্ত করা হয় না.</string>
     <string name="content_description_nav_header">নেভিগেশন হেডার</string>
     <string name="encryption_explanation">ডেটাবেস এনক্রিপশন অ্যালগরিদম সমস্ত ডেটার জন্য ব্যবহৃত হয়</string>
-    <string name="html_about_privacy">&lt;strong&gt;কোন ব্যবহারকারীর ডেটা পুনরুদ্ধার করা হয় না&lt;/strong&gt;, এই অ্যাপ্লিকেশনটি কোনো সার্ভারের সাথে সংযোগ করে না, শুধুমাত্র স্থানীয়ভাবে কাজ করে এবং ব্যবহারকারীদের গোপনীয়তাকে সম্পূর্ণভাবে সম্মান করে।</string>
     <string name="cryptocurrency">ক্রিপ্টোকারেন্সি ওয়ালেট</string>
     <string name="international_bank_account_number">IBAN</string>
     <string name="secure_note">সুরক্ষিত নোট</string>
@@ -255,7 +245,6 @@
     <string name="warning_exact_alarm">আপনি অ্যাপটিকে সঠিক অ্যালার্ম ব্যবহার করার অনুমতি দেননি৷ ফলস্বরূপ, টাইমারের প্রয়োজনীয় বৈশিষ্ট্যগুলি সঠিক সময়ের সাথে করা হবে না।</string>
     <string name="permission">অনুমতি</string>
     <string name="version_label">সংস্করণ %1$s</string>
-    <string name="build_label">%1$s তৈরি করুন</string>
     <string name="biometric_security_update_required">বায়োমেট্রিক নিরাপত্তা আপডেট প্রয়োজন.</string>
     <string name="otp_type">OTP প্রকার</string>
     <string name="content_description_entry_icon">এন্ট্রি আইকন</string>
@@ -264,9 +253,6 @@
     <string name="content_description_keyboard_close_fields">ক্ষেত্রগুলি বন্ধ করুন</string>
     <string name="expired">মেয়াদোত্তীর্ণ</string>
     <string name="entry_setup_otp">এককালীন পাসওয়ার্ড সেট আপ করুন</string>
-    <string name="html_about_licence">KeePassPN © %1$d hidefbi হল &lt;strong&gt;ওপেন সোর্স&lt;/strong&gt; এবং &lt;strong&gt;বিজ্ঞাপন ছাড়াই&lt;/strong&gt;।
-\nএটি &lt;strong&gt;GPLv3&lt;/strong&gt; লাইসেন্সের অধীনে, কোনো ওয়ারেন্টি ছাড়াই প্রদান করা হয়।</string>
-    <string name="html_about_contribution">&lt;strong&gt;আমাদের স্বাধীনতা বজায় রাখতে&lt;/strong&gt;, &lt;strong&gt;বাগগুলি ঠিক করতে&lt;/strong&gt;, &lt;strong&gt;বৈশিষ্ট্য যোগ করুন&lt;/strong&gt; এবং &lt;strong&gt;সর্বদা সক্রিয় থাকার জন্য&lt;/strong&gt;, আমরা আপনার উপর নির্ভর করি &lt;strong&gt;অবদান&lt;/strong&gt;।</string>
     <string name="hardware_key">হার্ডওয়্যার কী</string>
     <string name="id_card">পরিচয় পত্র</string>
     <string name="error_out_of_memory">আপনার সম্পূর্ণ ডাটাবেস লোড করার জন্য কোন মেমরি নেই।</string>
@@ -366,7 +352,6 @@
 
 আমাদের স্বাধীনতা রক্ষা করতে, বাগ ঠিক করতে, নতুন ফিচার যোগ করতে এবং প্রকল্পটিকে সক্রিয় রাখতে, আমরা আপনার অবদানের অপেক্ষায় আছি।</string>
 
-    <string name="extended_ASCII">বর্ধিত ASCII</string>
 
     <string name="database_category_import_key">database_category_import</string>
     <string name="import_entries_key">import_entries</string>

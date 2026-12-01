@@ -89,7 +89,7 @@ open class SaveDatabaseRunnable(
                     challengeResponseRetriever = cachingRetriever,
                     limits = context.getLimits()
                 )
-                if (tempFile != null && localPath != null && !tempFile.renameTo(File(localPath))) {
+                if (tempFile != null && !tempFile.renameTo(File(tempFile.path.removeSuffix(".saving")))) {
                     throw DatabaseOutputException(IOException("Unable to replace the database file"))
                 }
                 // Indicate data was saved only if it's not a new location

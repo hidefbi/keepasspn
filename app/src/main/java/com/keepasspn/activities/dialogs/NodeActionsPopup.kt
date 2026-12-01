@@ -20,13 +20,14 @@
  */
 package com.keepasspn.activities.dialogs
 
+import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.Color
-import android.graphics.drawable.ColorDrawable
 import android.view.LayoutInflater
 import android.view.View
 import android.widget.PopupWindow
 import android.widget.TextView
+import androidx.core.graphics.drawable.toDrawable
 import com.keepasspn.R
 import com.keepasspn.viewmodels.GroupViewModel
 
@@ -54,6 +55,8 @@ class NodeActionsPopup(private val context: Context) {
      * Show the actions below [anchor], or above it when there is no room.
      * @param onDismiss called once when the popup goes away, for any reason
      */
+    // null root is on purpose here, layout params of the root are not needed
+    @SuppressLint("InflateParams")
     fun show(
         anchor: View,
         title: String,
@@ -79,7 +82,7 @@ class NodeActionsPopup(private val context: Context) {
 
         val window = PopupWindow(content, popupWidth, popupHeight, false).apply {
             isOutsideTouchable = true
-            setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
+            setBackgroundDrawable(Color.TRANSPARENT.toDrawable())
             setOnDismissListener {
                 popupWindow = null
                 onDismiss()

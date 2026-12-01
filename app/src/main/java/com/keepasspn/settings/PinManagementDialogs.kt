@@ -108,7 +108,7 @@ object PinManagementDialogs {
     }
 
     private fun showChangePinDialog(context: Context, scope: LifecycleCoroutineScope, databaseUri: Uri) {
-        val view = LayoutInflater.from(context).inflate(R.layout.dialog_pin_change, null)
+        val view = LayoutInflater.from(context).inflate(R.layout.dialog_pin_change, null, false)
         val oldLayout = view.findViewById<TextInputLayout>(R.id.pin_change_old_layout)
         val newLayout = view.findViewById<TextInputLayout>(R.id.pin_change_new_layout)
         val confirmLayout = view.findViewById<TextInputLayout>(R.id.pin_change_confirm_layout)

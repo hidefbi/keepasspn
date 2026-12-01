@@ -21,6 +21,7 @@
 
 package com.keepasspn.credentialprovider.magikeyboard
 
+import android.annotation.SuppressLint
 import android.content.Context
 import android.content.Intent
 import android.content.SharedPreferences.OnSharedPreferenceChangeListener
@@ -238,9 +239,11 @@ class MagikeyboardService : InputMethodService(),
         super.onBindInput()
     }
 
+    // null root is on purpose here, layout params of the root are not needed
+    @SuppressLint("InflateParams")
     override fun onCreateInputView(): View {
 
-        rootView = layoutInflater.inflate(R.layout.keyboard_container, null)
+        rootView = layoutInflater.inflate(R.layout.keyboard_container, null, false)
         val root = rootView!!
         entryContainer = root.findViewById(R.id.magikeyboard_entry_container)
         entryListView = root.findViewById(R.id.magikeyboard_entry_list)
@@ -310,6 +313,8 @@ class MagikeyboardService : InputMethodService(),
         return entryInfoRetrieved
     }
 
+    // full refresh kept for now, finer notify calls would need a diff
+    @SuppressLint("NotifyDataSetChanged")
     private fun assignKeyboardView() {
         val entryListEmpty = _entryUUIDList.value.isNullOrEmpty()
         val searchInfo: SearchInfo? = _searchInfo.value
@@ -417,6 +422,8 @@ class MagikeyboardService : InputMethodService(),
         }
     }
 
+    // full refresh kept for now, finer notify calls would need a diff
+    @SuppressLint("NotifyDataSetChanged")
     override fun onKey(primaryCode: Int, keyCodes: IntArray) {
         val inputConnection = currentInputConnection
 
