@@ -24,7 +24,7 @@ import android.content.Context
 import android.util.AttributeSet
 import android.util.TypedValue
 import android.widget.TextView
-import androidx.core.view.ViewCompat
+import android.view.View
 import androidx.core.view.setPadding
 import androidx.core.widget.TextViewCompat
 import androidx.core.widget.doAfterTextChanged
@@ -48,8 +48,8 @@ class PasswordTextEditFieldView @JvmOverloads constructor(
     }
     private var isColorizedPasswordActivated = PreferencesUtil.colorizePassword(context)
 
-    private var passwordProgressViewId = ViewCompat.generateViewId()
-    private var passwordEntropyViewId = ViewCompat.generateViewId()
+    private var passwordProgressViewId = View.generateViewId()
+    private var passwordEntropyViewId = View.generateViewId()
 
     private var mPasswordProgress = LinearProgressIndicator(context).apply {
         layoutParams = LayoutParams(

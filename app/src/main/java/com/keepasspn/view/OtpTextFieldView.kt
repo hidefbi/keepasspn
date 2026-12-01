@@ -22,7 +22,7 @@ package com.keepasspn.view
 
 import android.content.Context
 import android.util.AttributeSet
-import androidx.core.view.ViewCompat
+import android.view.View
 import androidx.core.view.isVisible
 import com.keepasspn.R
 import com.keepasspn.model.OtpModel
@@ -54,7 +54,7 @@ open class OtpTextFieldView @JvmOverloads constructor(
             super.value = value
         }
 
-    private var otpProgressViewId = ViewCompat.generateViewId()
+    private var otpProgressViewId = View.generateViewId()
 
     private var mExternalOtpUpdatedListener: ((OtpElement?) -> Unit)? = null
 

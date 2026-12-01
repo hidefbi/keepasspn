@@ -33,7 +33,6 @@ import androidx.appcompat.widget.AppCompatImageButton
 import androidx.appcompat.widget.AppCompatTextView
 import androidx.core.content.ContextCompat
 import androidx.core.text.util.LinkifyCompat
-import androidx.core.view.ViewCompat
 import androidx.core.view.isVisible
 import com.keepasspn.R
 import com.keepasspn.database.element.Field
@@ -48,11 +47,11 @@ open class TextFieldView @JvmOverloads constructor(
     defStyle: Int = 0
 ) : ProtectedTextFieldView(context, attrs, defStyle) {
 
-    protected var labelViewId = ViewCompat.generateViewId()
-    protected var valueViewId = ViewCompat.generateViewId()
-    protected var containerViewId = ViewCompat.generateViewId()
-    protected var showButtonId = ViewCompat.generateViewId()
-    protected var copyButtonId = ViewCompat.generateViewId()
+    protected var labelViewId = View.generateViewId()
+    protected var valueViewId = View.generateViewId()
+    protected var containerViewId = View.generateViewId()
+    protected var showButtonId = View.generateViewId()
+    protected var copyButtonId = View.generateViewId()
 
     protected val labelView = AppCompatTextView(context).apply {
         setTextAppearance(context,

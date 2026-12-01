@@ -28,7 +28,7 @@ import androidx.appcompat.widget.AppCompatImageView
 import androidx.appcompat.widget.AppCompatTextView
 import androidx.core.content.ContextCompat
 import androidx.core.graphics.drawable.DrawableCompat
-import androidx.core.view.ViewCompat
+import android.view.View
 import com.keepasspn.R
 import com.keepasspn.password.PasswordEntropy
 
@@ -39,9 +39,9 @@ class PasskeyTextFieldView @JvmOverloads constructor(
     defStyle: Int = 0
 ) : PasswordTextFieldView(context, attrs, defStyle) {
 
-    private var relyingPartyViewId = ViewCompat.generateViewId()
-    private var usernameViewId = ViewCompat.generateViewId()
-    private var passkeyImageId = ViewCompat.generateViewId()
+    private var relyingPartyViewId = View.generateViewId()
+    private var usernameViewId = View.generateViewId()
+    private var passkeyImageId = View.generateViewId()
 
     private var passkeyImage = AppCompatImageView(
         ContextThemeWrapper(context, R.style.KeePassPNStyle_ImageButton_Simple), null, 0).apply {

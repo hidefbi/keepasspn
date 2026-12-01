@@ -14,7 +14,6 @@ import androidx.annotation.DrawableRes
 import androidx.appcompat.view.ContextThemeWrapper
 import androidx.appcompat.widget.AppCompatImageButton
 import androidx.core.content.ContextCompat
-import androidx.core.view.ViewCompat
 import androidx.core.view.isVisible
 import com.google.android.material.textfield.TextInputEditText
 import com.google.android.material.textfield.TextInputLayout
@@ -26,9 +25,9 @@ open class TextEditFieldView @JvmOverloads constructor(
     defStyle: Int = 0
 ) : ProtectedTextFieldView(context, attrs, defStyle) {
 
-    private var labelViewId = ViewCompat.generateViewId()
-    private var valueViewId = ViewCompat.generateViewId()
-    protected var actionImageButtonId = ViewCompat.generateViewId()
+    private var labelViewId = View.generateViewId()
+    private var valueViewId = View.generateViewId()
+    protected var actionImageButtonId = View.generateViewId()
 
     private val labelView = TextInputLayout(context).apply {
         layoutParams = LayoutParams(

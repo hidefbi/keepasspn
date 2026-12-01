@@ -20,7 +20,6 @@ import androidx.appcompat.widget.AppCompatImageButton
 import androidx.core.content.ContextCompat
 import androidx.core.graphics.BlendModeColorFilterCompat
 import androidx.core.graphics.BlendModeCompat
-import androidx.core.view.ViewCompat
 import androidx.core.view.isVisible
 import com.google.android.material.textfield.TextInputEditText
 import com.google.android.material.textfield.TextInputLayout
@@ -32,10 +31,10 @@ class TextSelectFieldView @JvmOverloads constructor(context: Context,
                                                     defStyle: Int = 0)
     : RelativeLayout(context, attrs, defStyle), GenericTextFieldView {
 
-    private var labelViewId = ViewCompat.generateViewId()
-    private var valueViewId = ViewCompat.generateViewId()
+    private var labelViewId = View.generateViewId()
+    private var valueViewId = View.generateViewId()
     private var valueSpinnerAdapter = ValueSpinnerAdapter(context)
-    private var actionImageButtonId = ViewCompat.generateViewId()
+    private var actionImageButtonId = View.generateViewId()
     private var mDefaultPosition = 0
 
     private val labelView = TextInputLayout(context).apply {

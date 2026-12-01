@@ -48,7 +48,6 @@ import android.view.animation.DecelerateInterpolator
 import android.view.animation.Interpolator
 import android.widget.ImageView
 import android.widget.OverScroller
-import androidx.core.view.ViewCompat
 import java.lang.ref.WeakReference
 import kotlin.math.abs
 import kotlin.math.max
@@ -427,7 +426,7 @@ class Loupe(imageView: ImageView, container: ViewGroup) : View.OnTouchListener,
                 viewport.top.roundToInt()
         )
 
-        ViewCompat.postInvalidateOnAnimation(imageView)
+        imageView.postInvalidateOnAnimation()
 
         val toX = scroller.finalX.toFloat()
         val toY = scroller.finalY.toFloat()
@@ -440,7 +439,7 @@ class Loupe(imageView: ImageView, container: ViewGroup) : View.OnTouchListener,
                 val newLeft = lerp(amount, fromX, toX)
                 val newTop = lerp(amount, fromY, toY)
                 bitmapBounds.offsetTo(newLeft, newTop)
-                ViewCompat.postInvalidateOnAnimation(imageView)
+                imageView.postInvalidateOnAnimation()
                 setTransform()
             }
             addListener(object : Animator.AnimatorListener {
@@ -491,7 +490,7 @@ class Loupe(imageView: ImageView, container: ViewGroup) : View.OnTouchListener,
             interpolator = doubleTapScaleAnimationInterpolator
             addUpdateListener {
                 zoomToTargetScale(it.animatedValue as Float, focalX, focalY)
-                ViewCompat.postInvalidateOnAnimation(imageView)
+                imageView.postInvalidateOnAnimation()
                 setTransform()
             }
             addListener(object : Animator.AnimatorListener {
@@ -545,7 +544,7 @@ class Loupe(imageView: ImageView, container: ViewGroup) : View.OnTouchListener,
                 calcBounds()
                 bitmapBounds.offsetTo(newLeft, newTop)
                 constrainBitmapBounds()
-                ViewCompat.postInvalidateOnAnimation(imageView)
+                imageView.postInvalidateOnAnimation()
                 setTransform()
             }
             addListener(object : Animator.AnimatorListener {
@@ -816,7 +815,7 @@ class Loupe(imageView: ImageView, container: ViewGroup) : View.OnTouchListener,
                     val newLeft = lerp(amount, start.left, end.left)
                     val newTop = lerp(amount, start.top, end.top)
                     bitmapBounds.offsetTo(newLeft, newTop)
-                    ViewCompat.postInvalidateOnAnimation(imageView)
+                    imageView.postInvalidateOnAnimation()
                     setTransform()
                 }
             }.start()

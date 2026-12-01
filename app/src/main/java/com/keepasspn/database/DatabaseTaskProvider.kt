@@ -786,6 +786,8 @@ class DatabaseTaskProvider(
                     // the Intent gets tokens, not the secrets
                     val taskBundle = Bundle(bundle)
                     TaskSecrets.SECRET_KEYS.forEach { key ->
+                        // Bundle.get(String) is the only generic read below API 33
+                        @Suppress("DEPRECATION")
                         val secret = bundle.get(key) as? Parcelable ?: return@forEach
                         val token = TaskSecrets.put(secret)
                         secretTokens.add(token)

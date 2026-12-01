@@ -20,13 +20,12 @@
  */
 package com.keepasspn.view
 
+import android.animation.Animator
 import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.Rect
 import androidx.core.view.isVisible
 import com.google.android.material.floatingactionbutton.FloatingActionButton
-import androidx.core.view.ViewCompat
-import androidx.core.view.ViewPropertyAnimatorListener
 import androidx.interpolator.view.animation.FastOutSlowInInterpolator
 import android.util.AttributeSet
 import android.view.LayoutInflater
@@ -289,7 +288,7 @@ class AddNodeButtonView @JvmOverloads constructor(context: Context,
         }
     }
 
-    private inner class AddButtonAnimation(private val view: View?) : ViewPropertyAnimatorListener {
+    private inner class AddButtonAnimation(private val view: View?) : Animator.AnimatorListener {
         private var isRotate: Boolean = false
 
         private val interpolator: Interpolator
@@ -299,11 +298,11 @@ class AddNodeButtonView @JvmOverloads constructor(context: Context,
             interpolator = AccelerateDecelerateInterpolator()
         }
 
-        override fun onAnimationStart(view: View) {
+        override fun onAnimationStart(animation: Animator) {
             allowAction = false
         }
 
-        override fun onAnimationEnd(view: View) {
+        override fun onAnimationEnd(animation: Animator) {
             allowAction = true
             isRotate = !isRotate
             state = if (isRotate)
@@ -312,12 +311,14 @@ class AddNodeButtonView @JvmOverloads constructor(context: Context,
                 State.CLOSE
         }
 
-        override fun onAnimationCancel(view: View) {}
+        override fun onAnimationCancel(animation: Animator) {}
+
+        override fun onAnimationRepeat(animation: Animator) {}
 
         fun startAnimation() {
             view?.let { view ->
                 if (!isRotate) {
-                    ViewCompat.animate(view)
+                    view.animate()
                             .rotation(135.0f)
                             .withLayer()
                             .setDuration(animationDuration)
@@ -325,7 +326,7 @@ class AddNodeButtonView @JvmOverloads constructor(context: Context,
                             .setListener(this)
                             .start()
                 } else {
-                    ViewCompat.animate(view)
+                    view.animate()
                             .rotation(0.0f)
                             .withLayer()
                             .setDuration(animationDuration)
@@ -340,7 +341,7 @@ class AddNodeButtonView @JvmOverloads constructor(context: Context,
     private inner class ViewMenuAnimation(private val view: View?,
                                           private val delayIn: Long,
                                           private val delayOut: Long)
-        : ViewPropertyAnimatorListener {
+        : Animator.AnimatorListener {
 
         private val interpolator: Interpolator
         private var translation: Float = 0.toFloat()
@@ -352,24 +353,26 @@ class AddNodeButtonView @JvmOverloads constructor(context: Context,
             this.translation = 0f
         }
 
-        override fun onAnimationStart(view: View) {}
+        override fun onAnimationStart(animation: Animator) {}
 
-        override fun onAnimationEnd(view: View) {
+        override fun onAnimationEnd(animation: Animator) {
             if (wasInvisible) {
-                view.visibility = View.VISIBLE
+                view?.visibility = View.VISIBLE
             } else {
-                view.visibility = View.INVISIBLE
+                view?.visibility = View.INVISIBLE
             }
         }
 
-        override fun onAnimationCancel(view: View) {}
+        override fun onAnimationCancel(animation: Animator) {}
+
+        override fun onAnimationRepeat(animation: Animator) {}
 
         fun startAnimation() {
             view?.let { view ->
                if (view.isVisible) {
                     // In
                     wasInvisible = false
-                    ViewCompat.animate(view)
+                    view.animate()
                             .translationY(-translation)
                             .translationX((view.width / 3).toFloat())
                             .alpha(0.0f)
@@ -397,7 +400,7 @@ class AddNodeButtonView @JvmOverloads constructor(context: Context,
                 // Out
                 view.visibility = View.VISIBLE
                 wasInvisible = true
-                ViewCompat.animate(view)
+                view.animate()
                         .translationY(1f)
                         .translationX(1f)
                         .alpha(1.0f)
