@@ -203,10 +203,10 @@ are the ones that fit this code.
   AddressSanitizer. UBSan reports one shift in `sha2.c`, which this change does not touch.
 - PGP negative tests (`PgpCoreTest`): garbage key text and signature bytes are refused as invalid data, a
   signature from another key is not reported as from the signer, SHA-1 and oversized input are refused.
-  Malicious binding signatures and a signing subkey without the sign-data flag are not covered yet, they need
-  hand-built keys.
-- Third review, Kotlin: not compiled in the session that wrote it (no Android SDK there). `PgpCoreTest` and
-  `UriHelperTest` have not been run. Run `./gradlew :app:testDebugUnitTest :database:test` before release.
+  A signing subkey without the sign-data flag, and a subkey whose binding is signed by another key, are refused.
+  Both keys are built by hand in the test, with a signed control case that must pass.
+- Third review, Kotlin: not compiled in the session that wrote it (no Android SDK there). `PgpCoreTest` runs
+  green on the Mac (22 tests). `UriHelperTest` has not been run. Run `./gradlew :app:testDebugUnitTest :database:test` before release.
 - The device checklist below has not been run yet. **Run it before release.**
 
 ## Device checklist (please run on a real device)
