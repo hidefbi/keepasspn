@@ -59,4 +59,8 @@
         <ignore path="src/main/java/com/keepasspn/credentialprovider/autofill/TrustedBrowsers.kt" />
     </issue>
     <issue id="Overdraw" severity="ignore" />
+    <!-- material 1.14 moved the unlock header title next to the emblem; stay on 1.12.0 until that is checked -->
+    <issue id="GradleDependency">
+        <ignore regexp="com.google.android.material:material" />
+    </issue>
 </lint>
