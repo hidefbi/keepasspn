@@ -324,5 +324,5 @@ A built-in browser trusts only its own fingerprints. A user entry for one of the
 the settings list never offers built-in browsers.
 
 ### Tests (N-15)
-Added: expired key, two recipients, SHA-1 refused, oversized signature and key. Still missing:
-messages without an MDC, nested compression, revoked keys.
+Added: expired key, two recipients, SHA-1 refused, oversized signature and key, messages without an
+MDC, nested compression (two layers ok, three refused), revoked keys. Nothing from N-15 is missing now.

@@ -29,19 +29,31 @@ import java.security.KeyPair
 import java.security.KeyPairGenerator
 import java.util.Date
 import org.bouncycastle.bcpg.ArmoredOutputStream
+import org.bouncycastle.bcpg.CompressionAlgorithmTags
 import org.bouncycastle.bcpg.HashAlgorithmTags
 import org.bouncycastle.bcpg.PublicKeyAlgorithmTags
+import org.bouncycastle.bcpg.SymmetricKeyAlgorithmTags
 import org.bouncycastle.bcpg.sig.KeyFlags
 import org.bouncycastle.jce.provider.BouncyCastleProvider
+import org.bouncycastle.openpgp.PGPCompressedDataGenerator
+import org.bouncycastle.openpgp.PGPEncryptedDataGenerator
 import org.bouncycastle.openpgp.PGPKeyRingGenerator
+import org.bouncycastle.openpgp.PGPLiteralData
+import org.bouncycastle.openpgp.PGPLiteralDataGenerator
+import org.bouncycastle.openpgp.PGPPublicKey
 import org.bouncycastle.openpgp.PGPPublicKeyRing
 import org.bouncycastle.openpgp.PGPSecretKeyRing
 import org.bouncycastle.openpgp.PGPSignature
 import org.bouncycastle.openpgp.PGPSignatureGenerator
 import org.bouncycastle.openpgp.PGPSignatureSubpacketGenerator
+import org.bouncycastle.openpgp.PGPUtil
+import org.bouncycastle.openpgp.operator.jcajce.JcaKeyFingerprintCalculator
 import org.bouncycastle.openpgp.operator.jcajce.JcaPGPContentSignerBuilder
 import org.bouncycastle.openpgp.operator.jcajce.JcaPGPDigestCalculatorProviderBuilder
 import org.bouncycastle.openpgp.operator.jcajce.JcaPGPKeyPair
+import org.bouncycastle.openpgp.operator.jcajce.JcePBESecretKeyDecryptorBuilder
+import org.bouncycastle.openpgp.operator.jcajce.JcePGPDataEncryptorBuilder
+import org.bouncycastle.openpgp.operator.jcajce.JcePublicKeyKeyEncryptionMethodGenerator
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
@@ -379,5 +391,99 @@ class PgpCoreTest {
             PgpCore.verify(listOf(armored(forged)), ByteArrayInputStream("data".toByteArray()), signature)
         }
         assertEquals(PgpCore.Reason.INVALID_DATA, reason)
+    }
+
+    private fun encryptionKeyOf(armored: String): PGPPublicKey {
+        val ring = PGPPublicKeyRing(
+            PGPUtil.getDecoderStream(ByteArrayInputStream(armored.toByteArray(Charsets.UTF_8))),
+            JcaKeyFingerprintCalculator()
+        )
+        return ring.publicKeys.asSequence().first { it.isEncryptionKey }
+    }
+
+    /** A message built by hand, with or without the integrity packet and with some compression layers. */
+    private fun rawMessage(recipient: PGPPublicKey, data: ByteArray, integrity: Boolean, compressionLayers: Int): ByteArray {
+        val out = ByteArrayOutputStream()
+        val encGen = PGPEncryptedDataGenerator(
+            JcePGPDataEncryptorBuilder(SymmetricKeyAlgorithmTags.AES_256)
+                .setWithIntegrityPacket(integrity)
+                .setProvider(provider)
+        )
+        encGen.addMethod(JcePublicKeyKeyEncryptionMethodGenerator(recipient).setProvider(provider))
+        val encOut = encGen.open(out, ByteArray(4096))
+        val compressors = ArrayList<PGPCompressedDataGenerator>()
+        var stream: OutputStream = encOut
+        repeat(compressionLayers) {
+            val gen = PGPCompressedDataGenerator(CompressionAlgorithmTags.ZIP)
+            compressors.add(gen)
+            stream = gen.open(stream)
+        }
+        val literal = PGPLiteralDataGenerator().open(
+            stream, PGPLiteralData.BINARY, "message.txt", data.size.toLong(), Date()
+        )
+        literal.write(data)
+        literal.close()
+        compressors.asReversed().forEach { it.close() }
+        encOut.close()
+        return out.toByteArray()
+    }
+
+    private fun scratchFile(): File = File.createTempFile("pgp-test", ".bin").apply { deleteOnExit() }
+
+    @Test
+    fun messageWithoutIntegrityPacketIsRefused() {
+        val key = newKey()
+        val message = rawMessage(encryptionKeyOf(key.publicArmored), "data".toByteArray(), integrity = false, compressionLayers = 0)
+        val reason = reasonOf {
+            PgpCore.decrypt(key.secretArmored, passphrase.toCharArray(), ByteArrayInputStream(message), scratchFile(), ByteArrayOutputStream())
+        }
+        assertEquals(PgpCore.Reason.NO_INTEGRITY, reason)
+    }
+
+    @Test
+    fun twoCompressionLayersAreAccepted() {
+        val key = newKey()
+        val message = rawMessage(encryptionKeyOf(key.publicArmored), "data".toByteArray(), integrity = true, compressionLayers = 2)
+        val out = ByteArrayOutputStream()
+        PgpCore.decrypt(key.secretArmored, passphrase.toCharArray(), ByteArrayInputStream(message), scratchFile(), out)
+        assertEquals("data", out.toString(Charsets.UTF_8.name()))
+    }
+
+    @Test
+    fun threeCompressionLayersAreRefused() {
+        val key = newKey()
+        val message = rawMessage(encryptionKeyOf(key.publicArmored), "data".toByteArray(), integrity = true, compressionLayers = 3)
+        val reason = reasonOf {
+            PgpCore.decrypt(key.secretArmored, passphrase.toCharArray(), ByteArrayInputStream(message), scratchFile(), ByteArrayOutputStream())
+        }
+        assertEquals(PgpCore.Reason.INVALID_DATA, reason)
+    }
+
+    @Test
+    fun keyRevokedByItsOwnKeyIsNotUsable() {
+        val key = newKey()
+        val ring = PGPPublicKeyRing(
+            PGPUtil.getDecoderStream(ByteArrayInputStream(key.publicArmored.toByteArray(Charsets.UTF_8))),
+            JcaKeyFingerprintCalculator()
+        )
+        val secret = PGPSecretKeyRing(
+            PGPUtil.getDecoderStream(ByteArrayInputStream(key.secretArmored.toByteArray(Charsets.UTF_8))),
+            JcaKeyFingerprintCalculator()
+        )
+        val primaryPrivate = secret.secretKey.extractPrivateKey(
+            JcePBESecretKeyDecryptorBuilder().setProvider(provider).build(passphrase.toCharArray())
+        )
+        val generator = PGPSignatureGenerator(
+            JcaPGPContentSignerBuilder(ring.publicKey.algorithm, HashAlgorithmTags.SHA256).setProvider(provider)
+        )
+        generator.init(PGPSignature.KEY_REVOCATION, primaryPrivate)
+        val revocation = generator.generateCertification(ring.publicKey)
+        val revokedPrimary = PGPPublicKey.addCertification(ring.publicKey, revocation)
+        val revokedRing = PGPPublicKeyRing.insertPublicKey(ring, revokedPrimary)
+        val data = "data".toByteArray()
+        val reason = reasonOf {
+            PgpCore.encrypt(listOf(armored(revokedRing)), ByteArrayInputStream(data), "message.txt", true, data.size.toLong(), ByteArrayOutputStream())
+        }
+        assertEquals(PgpCore.Reason.KEY_UNUSABLE, reason)
     }
 }
