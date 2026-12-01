@@ -456,7 +456,6 @@ class DeviceUnlockViewModel(application: Application): AndroidViewModel(applicat
     }
 
     override fun onCleared() {
-        super.onCleared()
         cipherDatabaseAction.unregisterDatabaseListener(cipherDatabaseListener)
         clearPrompt()
     }

@@ -569,7 +569,6 @@ class PasskeyLauncherViewModel(application: Application): CredentialLauncherView
 
     override fun onCleared() {
         mPasskey?.clear()
-        super.onCleared()
     }
 
     companion object {

@@ -625,7 +625,6 @@ class DatabaseViewModel(application: Application): AndroidViewModel(application)
     }
 
     override fun onCleared() {
-        super.onCleared()
         mDatabaseTaskProvider.unregisterProgressTask()
         mDatabaseTaskProvider.destroy()
     }
