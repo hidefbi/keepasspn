@@ -71,9 +71,6 @@ android {
         isCoreLibraryDesugaringEnabled = true
     }
 
-    kotlinOptions {
-        jvmTarget = "17"
-    }
 
     packaging {
         resources {
@@ -137,4 +134,10 @@ dependencies {
     testImplementation(libs.androidx.test.core)
     testImplementation(libs.bouncycastle.pg)
     androidTestImplementation(libs.androidx.test.runner)
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
+    }
 }
