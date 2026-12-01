@@ -22,7 +22,6 @@ package com.keepasspn.credentialprovider.activity
 
 import android.content.Context
 import android.content.Intent
-import android.os.Build
 import android.os.Bundle
 import androidx.activity.result.ActivityResultLauncher
 import androidx.activity.result.contract.ActivityResultContracts
@@ -59,7 +58,6 @@ class EntrySelectionLauncherActivity : DatabaseModeActivity() {
 
     /** The app that started this screen, from its referrer, when Android gives it */
     private fun referrerPackage(): String? {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.LOLLIPOP_MR1) return null
         return referrer?.host
     }
 

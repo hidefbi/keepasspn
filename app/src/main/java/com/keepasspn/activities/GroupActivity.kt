@@ -1619,9 +1619,7 @@ class GroupActivity : DatabaseLockActivity() {
                                     EntrySelectionHelper.performSelection(
                                         items = items,
                                         actionPopulateCredentialProvider = { entryInfo ->
-                                            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
-                                                activity.buildPasswordResponseAndSetResult(entryInfo)
-                                            }
+                                            activity.buildPasswordResponseAndSetResult(entryInfo)
                                             onValidateSpecialMode()
                                         },
                                         actionEntrySelection = {
@@ -1642,9 +1640,7 @@ class GroupActivity : DatabaseLockActivity() {
                                     EntrySelectionHelper.performSelection(
                                         items = items,
                                         actionPopulateCredentialProvider = { entryInfo ->
-                                            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
-                                                activity.buildPasskeyResponseAndSetResult(entryInfo)
-                                            }
+                                            activity.buildPasskeyResponseAndSetResult(entryInfo)
                                             onValidateSpecialMode()
                                         },
                                         actionEntrySelection = {

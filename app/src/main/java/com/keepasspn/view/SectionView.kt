@@ -26,6 +26,7 @@ import android.view.View
 import android.widget.LinearLayout
 import androidx.annotation.IdRes
 import androidx.cardview.widget.CardView
+import androidx.core.view.isEmpty
 import androidx.core.view.setPadding
 import com.keepasspn.R
 
@@ -67,7 +68,7 @@ class SectionView @JvmOverloads constructor(context: Context,
                 onFinish?.invoke(viewToRemove)
                 // Hide section if needed
                 try {
-                    if (containerSectionView.childCount == 0) {
+                    if (containerSectionView.isEmpty()) {
                         collapse(true)
                     }
                 } catch (e: Exception) {

@@ -25,5 +25,24 @@
         <ignore regexp="unit_gibibyte" />
     </issue>
     <!-- overdraw is a perf hint only, layouts stay as they are for now -->
+    <issue id="Typos">
+        <ignore path="src/main/res/values-nb/strings.xml" />
+    </issue>
+    <!-- bcpkix ships its own TrustAll class, we never load it (PEM parsing only) -->
+    <issue id="TrustAllX509TrustManager">
+        <ignore regexp="bcpkix-jdk18on" />
+    </issue>
+    <!-- Numbers shown here are small counts, lengths and timers, locale grouping does not change them -->
+    <issue id="SetTextI18n">
+        <ignore path="src/main/java/com/keepasspn/adapters/BreadcrumbAdapter.kt" />
+        <ignore path="src/main/java/com/keepasspn/adapters/NodesAdapter.kt" />
+        <ignore path="src/main/java/com/keepasspn/view/OtpProgressView.kt" />
+        <ignore path="src/main/java/com/keepasspn/activities/fragments/PassphraseGeneratorFragment.kt" />
+        <ignore path="src/main/java/com/keepasspn/activities/fragments/PasswordGeneratorFragment.kt" />
+        <ignore path="src/main/java/com/keepasspn/activities/dialogs/SetOTPDialogFragment.kt" />
+        <ignore path="src/main/java/com/keepasspn/activities/fragments/UsernameGeneratorFragment.kt" />
+        <!-- Tree indent spaces plus the user's own folder title, no translatable sentence here -->
+        <ignore path="src/main/java/com/keepasspn/activities/dialogs/MoveDestinationDialog.kt" />
+    </issue>
     <issue id="Overdraw" severity="ignore" />
 </lint>
