@@ -1009,14 +1009,14 @@ class PgpActivity : DatabaseLockActivity() {
         view.textAlignment = View.TEXT_ALIGNMENT_CENTER
         if (selected) {
             view.background = GradientDrawable().apply {
-                setColor(MaterialColors.getColor(view, com.google.android.material.R.attr.colorPrimary))
+                setColor(MaterialColors.getColor(view, R.attr.colorPrimary))
                 cornerRadius = 16 * density
             }
             view.setTextColor(MaterialColors.getColor(view, com.google.android.material.R.attr.colorOnPrimary))
             view.typeface = Typeface.DEFAULT_BOLD
         } else {
             view.background = null
-            view.setTextColor(MaterialColors.getColor(view, com.google.android.material.R.attr.colorPrimary))
+            view.setTextColor(MaterialColors.getColor(view, R.attr.colorPrimary))
             view.typeface = Typeface.DEFAULT
         }
     }
