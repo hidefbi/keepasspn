@@ -44,5 +44,9 @@
         <!-- Tree indent spaces plus the user's own folder title, no translatable sentence here -->
         <ignore path="src/main/java/com/keepasspn/activities/dialogs/MoveDestinationDialog.kt" />
     </issue>
+    <!-- Old api path on purpose, @RequiresApi would flag the null write in the else branch -->
+    <issue id="UseRequiresApi">
+        <ignore path="src/main/java/com/keepasspn/credentialprovider/autofill/CompatInlineSuggestionsRequest.kt" />
+    </issue>
     <issue id="Overdraw" severity="ignore" />
 </lint>
