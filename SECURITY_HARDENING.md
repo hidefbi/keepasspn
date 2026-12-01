@@ -127,6 +127,9 @@ database, and the keys go with its backups.
 
 ### Build and supply chain
 - Gradle wrapper 8.14.8, pinned by `distributionSha256Sum`.
+- Kotlin is 2.3.21 with KSP 2.3.12. KSP 2.4 is not out yet, and KSP 2.3.9 with Kotlin 2.4.0 was reported to
+  break incremental builds (missing generated symbols, storage conflicts), so Kotlin 2.4 waits for a KSP 2.4 release.
+  The three NewerVersionAvailable lint warnings for Kotlin stay on purpose.
 - `gradle/verification-metadata.xml` holds the SHA-256 of every artifact the build resolves.
   After a dependency change, regenerate it with
   `./gradlew --write-verification-metadata sha256 :app:assembleRelease` and commit the result.
