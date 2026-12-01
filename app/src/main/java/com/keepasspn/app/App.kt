@@ -26,8 +26,9 @@ import androidx.lifecycle.ProcessLifecycleOwner
 import androidx.multidex.MultiDexApplication
 import com.keepasspn.activities.stylish.Stylish
 import com.keepasspn.utils.ImportTempFile
-import kotlinx.coroutines.DelicateCoroutinesApi
-import kotlinx.coroutines.GlobalScope
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.launch
@@ -53,17 +54,17 @@ object AppLifecycleObserver : DefaultLifecycleObserver {
 
     var lockBackgroundEvent = false
 
+    private val appScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
     private val _appJustLaunched = MutableSharedFlow<Unit>(replay = 0)
     val appJustLaunched = _appJustLaunched.asSharedFlow()
 
 
-    @OptIn(DelicateCoroutinesApi::class)
     override fun onStart(owner: LifecycleOwner) {
         super.onStart(owner)
         val wasPreviouslyInBackground = !isAppInForeground
         isAppInForeground = true
         if (!lockBackgroundEvent && wasPreviouslyInBackground) {
-            GlobalScope.launch {
+            appScope.launch {
                 _appJustLaunched.emit(Unit)
             }
         }
