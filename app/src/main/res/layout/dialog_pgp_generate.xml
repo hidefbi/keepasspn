@@ -18,6 +18,7 @@
 -->
 <ScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content">
 
@@ -35,6 +36,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:hint="@string/pgp_user_id_hint"
+            android:importantForAutofill="no"
+            tools:ignore="Autofill"
             android:inputType="textPersonName" />
 
         <EditText
@@ -42,6 +45,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:hint="@string/pgp_passphrase_hint"
+            android:importantForAutofill="no"
+            tools:ignore="Autofill"
             android:inputType="textPassword" />
 
         <EditText
@@ -49,6 +54,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:hint="@string/pgp_passphrase_repeat_hint"
+            android:importantForAutofill="no"
+            tools:ignore="Autofill"
             android:inputType="textPassword" />
 
         <TextView
