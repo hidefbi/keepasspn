@@ -258,4 +258,34 @@ class PgpCoreTest {
         }
         assertEquals(PgpCore.Reason.TOO_LARGE, reason)
     }
+
+    @Test
+    fun garbageKeyTextIsRefused() {
+        val reason = reasonOf { PgpCore.inspect("this is not a key") }
+        assertEquals(PgpCore.Reason.INVALID_DATA, reason)
+    }
+
+    @Test
+    fun garbageSignatureBytesAreRefused() {
+        val key = newKey()
+        val reason = reasonOf {
+            PgpCore.verify(
+                listOf(key.publicArmored), ByteArrayInputStream("data".toByteArray()),
+                byteArrayOf(0x01, 0x02, 0x03)
+            )
+        }
+        assertEquals(PgpCore.Reason.INVALID_DATA, reason)
+    }
+
+    @Test
+    fun signatureFromAnotherKeyIsNotFromTheSigner() {
+        val key = newKey()
+        val other = newKey()
+        val signature = PgpCore.sign(
+            key.secretArmored, passphrase.toCharArray(), ByteArrayInputStream("data".toByteArray())
+        )
+        val result = PgpCore.verify(listOf(other.publicArmored), ByteArrayInputStream("data".toByteArray()), signature)
+        assertFalse(result.signerFound)
+        assertFalse(result.valid)
+    }
 }

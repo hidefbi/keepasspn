@@ -96,13 +96,28 @@ uint32_t generate_key_material(void *arg) {
   master_key *mk = (master_key *)arg;
   aes_encrypt_ctx e_ctx[1] __attribute__ ((aligned (16)));
 
-  if( mk->done[0] == 0 && pthread_mutex_trylock(&mk->lock1) == 0 ) {
-    key1 = mk->key1;
-    key2 = mk->key2;
-  } else if( mk->done[1] == 0 && pthread_mutex_trylock(&mk->lock2) == 0 ) {
-    key1 = mk->key1 + (MASTER_KEY_SIZE/2);
-    key2 = mk->key2 + (MASTER_KEY_SIZE/2);
-  } else {
+  // done[] is read and written only with the matching lock held, reading it before
+  // taking the lock is a data race
+  int got = 0;
+  if( pthread_mutex_trylock(&mk->lock1) == 0 ) {
+    if( mk->done[0] == 0 ) {
+      got = 1;
+      key1 = mk->key1;
+      key2 = mk->key2;
+    } else {
+      pthread_mutex_unlock(&mk->lock1);
+    }
+  }
+  if( !got && pthread_mutex_trylock(&mk->lock2) == 0 ) {
+    if( mk->done[1] == 0 ) {
+      got = 2;
+      key1 = mk->key1 + (MASTER_KEY_SIZE/2);
+      key2 = mk->key2 + (MASTER_KEY_SIZE/2);
+    } else {
+      pthread_mutex_unlock(&mk->lock2);
+    }
+  }
+  if( !got ) {
     // this can only be scaled to two threads
     pthread_exit( (void *)(-1) );
   }

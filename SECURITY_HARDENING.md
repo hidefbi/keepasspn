@@ -101,9 +101,9 @@ database, and the keys go with its backups.
   AEAD are not created, to keep compatibility wide. RSA 3072 and 4096 are offered for older tools.
 - New keys expire after three years. Your own key can be renewed from the key list (see below). They get preferred algorithms (AES-256, SHA-512), the
   MDC feature flag and key flags on the encryption subkey. When encrypting, the app's own keys are added as recipients.
-- A revocation counts only when its signature checks out against the key. A subkey without the encryption key flags is not used for encryption. SHA-1 and MD5 signatures are refused.
+- A revocation counts only when its signature checks out against the key. Key flags are read only from binding signatures that check out. A subkey without the encryption key flags is not used for encryption. SHA-1 and MD5 signatures are refused.
 - Signing and decrypting ask for user verification before the key is used.
-- Keys are checked before use. A revoked or expired key, or a subkey whose binding signature does not check out, is refused for encrypt and sign. A signature that matches two different keys by key ID is not checked at all.
+- Keys are checked before use. A revoked or expired key, or a subkey whose binding signature does not check out, is refused for encrypt and sign. A signature that matches two different keys by key ID is not checked at all. A signature packet that does not parse is refused as invalid data.
 - Files and results are streamed through `cacheDir/pgp`, which is app-private. Limits are 50 MiB for
   files and for decrypted output, and 1 MB for typed text. Decrypted output over the limit is refused and
   the partial file is deleted.
@@ -201,6 +201,10 @@ are the ones that fit this code.
 - Third review, native: `aes_jni.c` builds with `gcc -Wall -Wextra` (only the warnings the file already had). A fake JNI
   harness gave the same key as the old code at 1000 and 200000 rounds, refused a bad seed size, and ran clean under
   AddressSanitizer. UBSan reports one shift in `sha2.c`, which this change does not touch.
+- PGP negative tests (`PgpCoreTest`): garbage key text and signature bytes are refused as invalid data, a
+  signature from another key is not reported as from the signer, SHA-1 and oversized input are refused.
+  Malicious binding signatures and a signing subkey without the sign-data flag are not covered yet, they need
+  hand-built keys.
 - Third review, Kotlin: not compiled in the session that wrote it (no Android SDK there). `PgpCoreTest` and
   `UriHelperTest` have not been run. Run `./gradlew :app:testDebugUnitTest :database:test` before release.
 - The device checklist below has not been run yet. **Run it before release.**

@@ -344,7 +344,7 @@ object PgpCore {
             val ring = readPublicRings(publicArmored).firstOrNull() ?: throw PgpError(Reason.INVALID_DATA)
             val userIds = ring.publicKey.userIDs.asSequence().toList()
             val canEncrypt = ring.publicKeys.asSequence().any {
-                it.isEncryptionKey && usable(ring.publicKey, it, now) && allowsEncryption(it)
+                it.isEncryptionKey && usable(ring.publicKey, it, now) && allowsEncryption(ring.publicKey, it)
             }
             return KeyInfo(fingerprintOf(ring.publicKey), userIds, canEncrypt)
         } catch (e: PGPException) {
@@ -400,7 +400,7 @@ object PgpCore {
                 val subkeys = ring.publicKeys.asSequence().filter { it.isEncryptionKey }.toList()
                 if (subkeys.isEmpty()) throw PgpError(Reason.NO_MATCHING_KEY)
                 // The newest encryption key that is still usable, a revoked or expired key is refused
-                subkeys.filter { usable(ring.publicKey, it, now) && allowsEncryption(it) }
+                subkeys.filter { usable(ring.publicKey, it, now) && allowsEncryption(ring.publicKey, it) }
                     .maxByOrNull { it.creationTime.time }
                     ?: throw PgpError(Reason.KEY_UNUSABLE)
             }
@@ -500,7 +500,8 @@ object PgpCore {
     ): String {
         try {
             val ring = readSecretRing(secretArmored)
-            val signingKey = ring.secretKeys.asSequence().firstOrNull { it.isSigningKey }
+            val signingKey = ring.secretKeys.asSequence()
+                .firstOrNull { it.isSigningKey && canSignData(ring.publicKey, it.publicKey) }
                 ?: throw PgpError(Reason.NO_MATCHING_KEY)
             if (!usable(ring.publicKey, signingKey.publicKey, now)) throw PgpError(Reason.KEY_UNUSABLE)
             val privateKey = extractPrivateKey(signingKey, passphrase)
@@ -542,15 +543,13 @@ object PgpCore {
     ): VerifyResult {
         if (signatureBytes.size > MAX_SIGNATURE_CHARS) throw PgpError(Reason.TOO_LARGE)
         try {
-            val factory = PGPObjectFactory(
-                PGPUtil.getDecoderStream(ByteArrayInputStream(signatureBytes)),
-                JcaKeyFingerprintCalculator()
-            )
-            val sig = when (val found = factory.nextObject()) {
-                is PGPSignatureList -> if (found.isEmpty) null else found[0]
-                is PGPSignature -> found
-                else -> null
-            } ?: throw PgpError(Reason.INVALID_DATA)
+            // A broken packet makes the parser throw IOException, that is bad data too
+            val parsed = try {
+                firstSignature(signatureBytes)
+            } catch (e: IOException) {
+                throw PgpError(Reason.INVALID_DATA, e)
+            }
+            val sig = parsed ?: throw PgpError(Reason.INVALID_DATA)
             // SHA-1 and MD5 are broken for signatures, refuse them instead of showing a valid result
             if (sig.hashAlgorithm == HashAlgorithmTags.SHA1 || sig.hashAlgorithm == HashAlgorithmTags.MD5) {
                 throw PgpError(Reason.INVALID_DATA)
@@ -585,6 +584,19 @@ object PgpCore {
             )
         } catch (e: PGPException) {
             throw PgpError(Reason.INVALID_DATA, e)
+        }
+    }
+
+    /** The first signature in the bytes, armored or binary, or null when there is none. */
+    private fun firstSignature(bytes: ByteArray): PGPSignature? {
+        val factory = PGPObjectFactory(
+            PGPUtil.getDecoderStream(ByteArrayInputStream(bytes)),
+            JcaKeyFingerprintCalculator()
+        )
+        return when (val found = factory.nextObject()) {
+            is PGPSignatureList -> if (found.isEmpty) null else found[0]
+            is PGPSignature -> found
+            else -> null
         }
     }
 
@@ -766,9 +778,10 @@ object PgpCore {
      */
     private fun canSignData(primary: PGPPublicKey, key: PGPPublicKey): Boolean {
         if (key.keyID == primary.keyID) return true
-        val flags = key.getSignaturesOfType(PGPSignature.SUBKEY_BINDING).asSequence()
-            .mapNotNull { it.hashedSubPackets?.keyFlags }
-            .lastOrNull() ?: return false
+        val newest = verifiedBindings(primary, key)
+            .filter { it.hashedSubPackets?.keyFlags != null }
+            .maxByOrNull { it.creationTime.time } ?: return false
+        val flags = newest.hashedSubPackets?.keyFlags ?: return false
         return (flags and KeyFlags.SIGN_DATA) != 0
     }
 
@@ -778,14 +791,22 @@ object PgpCore {
         if (key.keyID == primary.keyID) return true
         if (hasValidRevocation(primary, key)) return false
         if (expired(key, now)) return false
-        return key.getSignaturesOfType(PGPSignature.SUBKEY_BINDING).asSequence().any { binding ->
+        return verifiedBindings(primary, key).isNotEmpty()
+    }
+
+    /**
+     * Subkey binding signatures that check out against the primary key.
+     * Flags from anything else are not trusted.
+     */
+    private fun verifiedBindings(primary: PGPPublicKey, key: PGPPublicKey): List<PGPSignature> {
+        return key.getSignaturesOfType(PGPSignature.SUBKEY_BINDING).asSequence().filter { binding ->
             try {
                 binding.init(JcaPGPContentVerifierBuilderProvider().setProvider(PROVIDER), primary)
                 binding.verifyCertification(primary, key)
             } catch (e: PGPException) {
                 false
             }
-        }
+        }.toList()
     }
 
     /**
@@ -808,10 +829,9 @@ object PgpCore {
     /**
      * A subkey with a key flags packet must allow encryption. Without the packet the key type decides.
      */
-    private fun allowsEncryption(key: PGPPublicKey): Boolean {
-        val flags = key.getSignaturesOfType(PGPSignature.SUBKEY_BINDING).asSequence()
-            .map { it.hashedSubPackets?.keyFlags ?: 0 }
-            .toList()
+    private fun allowsEncryption(primary: PGPPublicKey, key: PGPPublicKey): Boolean {
+        val flags = verifiedBindings(primary, key).map { it.hashedSubPackets?.keyFlags ?: 0 }
+        if (flags.isEmpty()) return false
         if (flags.all { it == 0 }) return true
         return flags.any { it and (KeyFlags.ENCRYPT_COMMS or KeyFlags.ENCRYPT_STORAGE) != 0 }
     }
