@@ -216,7 +216,7 @@ class MainCredentialView @JvmOverloads constructor(context: Context,
         return when (mCredentialStorage) {
             CredentialStorage.PASSWORD -> {
                 val password = CharArray(passwordTextView.length())
-                passwordTextView.text.getChars(0, passwordTextView.length(), password, 0)
+                android.text.TextUtils.getChars(passwordTextView.text, 0, passwordTextView.length(), password, 0)
                 val res = listener.passwordToStore(password)
                 password.clear()
                 res

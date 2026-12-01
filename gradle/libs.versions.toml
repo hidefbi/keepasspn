@@ -1,10 +1,10 @@
 [versions]
-agp = "8.13.2"
+agp = "9.1.1"
 kotlin = "2.3.21"
 desugar-jdk-libs = "2.1.5"
 ksp = "2.3.12"
 kotlin-coroutines = "1.11.0"
-android-core = "1.18.0"
+android-core = "1.19.0"
 android-lifecycle = "2.11.1"
 android-appcompat = "1.8.0"
 android-material = "1.12.0"
@@ -12,7 +12,6 @@ android-test = "1.7.0"
 commons-io = "2.22.0"
 joda-time = "2.15.1"
 room = "2.8.5"
-multidex = "1.0.3"
 preference-ktx = "1.2.1"
 cardview = "1.0.0"
 constraintlayout = "2.2.2"
@@ -36,7 +35,6 @@ desugar-jdk-libs = { group = "com.android.tools", name = "desugar_jdk_libs", ver
 kotlin-stdlib = { group = "org.jetbrains.kotlin", name = "kotlin-stdlib-jdk8", version.ref = "kotlin" }
 kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "kotlin-coroutines" }
 kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "kotlin-coroutines" }
-androidx-multidex = { group = "com.android.support", name = "multidex", version.ref = "multidex" }
 androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "android-appcompat" }
 androidx-preference-ktx = { group = "androidx.preference", name = "preference-ktx", version.ref = "preference-ktx" }
 androidx-cardview = { group = "androidx.cardview", name = "cardview", version.ref = "cardview" }

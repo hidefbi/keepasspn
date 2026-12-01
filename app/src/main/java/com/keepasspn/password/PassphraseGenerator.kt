@@ -64,7 +64,7 @@ class PassphraseGenerator {
             }
         }
         val result = CharArray(stringBuilder.length)
-        stringBuilder.getChars(0, stringBuilder.length, result, 0)
+        android.text.TextUtils.getChars(stringBuilder, 0, stringBuilder.length, result, 0)
         stringBuilder.clear()
         
         return result

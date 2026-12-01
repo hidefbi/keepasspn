@@ -76,7 +76,7 @@ class CheckDatabaseCredentialDialogFragment : DatabaseDialogFragment() {
 
     private fun validate(editText: EditText) {
         val password = CharArray(editText.length())
-        editText.text.getChars(0, editText.length(), password, 0)
+        android.text.TextUtils.getChars(editText.text, 0, editText.length(), password, 0)
         userVerificationViewModel.checkMainCredential(password)
         editText.text.clear()
         dismiss()

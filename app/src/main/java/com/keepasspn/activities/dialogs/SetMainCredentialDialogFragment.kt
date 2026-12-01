@@ -223,7 +223,7 @@ class SetMainCredentialDialogFragment : DatabaseDialogFragment() {
                     )
 
                     val repeatPassword = CharArray(passwordRepeatView.length())
-                    passwordRepeatView.text.getChars(0, passwordRepeatView.length(), repeatPassword, 0)
+                    android.text.TextUtils.getChars(passwordRepeatView.text, 0, passwordRepeatView.length(), repeatPassword, 0)
 
                     mSetMainCredentialViewModel.validateAndApprove(
                         passwordChecked = passwordCheckBox.isChecked,

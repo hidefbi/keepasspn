@@ -166,7 +166,7 @@ class PasswordEditView @JvmOverloads constructor(context: Context,
     var passwordCharArray: CharArray?
         get() {
             val password = CharArray(passwordText.length())
-            passwordText.text.getChars(0, passwordText.length(), password, 0)
+            android.text.TextUtils.getChars(passwordText.text, 0, passwordText.length(), password, 0)
             return password
         }
         set(value) {

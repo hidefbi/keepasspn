@@ -524,7 +524,7 @@ class PgpActivity : DatabaseLockActivity() {
      */
     private fun charsOf(text: Editable, clear: Boolean): CharArray {
         val chars = CharArray(text.length)
-        text.getChars(0, text.length, chars, 0)
+        android.text.TextUtils.getChars(text, 0, text.length, chars, 0)
         if (clear) text.clear()
         return chars
     }

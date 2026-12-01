@@ -118,7 +118,7 @@ open class TextEditFieldView @JvmOverloads constructor(
     override var value: CharArray
         get() {
             val charArray = CharArray(valueView.length())
-            valueView.text?.getChars(0, valueView.length(), charArray, 0)
+            valueView.text?.let { android.text.TextUtils.getChars(it, 0, valueView.length(), charArray, 0) }
             return charArray
         }
         set(value) {
