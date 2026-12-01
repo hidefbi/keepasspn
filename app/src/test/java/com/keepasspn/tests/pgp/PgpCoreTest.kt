@@ -366,4 +366,18 @@ class PgpCoreTest {
         val result = PgpCore.verify(listOf(armored(pub)), ByteArrayInputStream("data".toByteArray()), signature)
         assertTrue(result.valid)
     }
+
+    @Test
+    fun subkeyBoundByAnotherKeyIsRefused() {
+        val (victimPub, _) = ringWithSubkey(KeyFlags.SIGN_DATA)
+        val (attackerPub, attackerSec) = ringWithSubkey(KeyFlags.SIGN_DATA)
+        // A signing subkey of the attacker, its binding is signed by the attacker's primary key
+        val foreign = attackerPub.publicKeys.asSequence().toList()[1]
+        val forged = PGPPublicKeyRing.insertPublicKey(victimPub, foreign)
+        val signature = signWithSubkey(attackerSec, "data".toByteArray())
+        val reason = reasonOf {
+            PgpCore.verify(listOf(armored(forged)), ByteArrayInputStream("data".toByteArray()), signature)
+        }
+        assertEquals(PgpCore.Reason.INVALID_DATA, reason)
+    }
 }
