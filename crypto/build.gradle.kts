@@ -5,7 +5,11 @@ plugins {
 
 android {
     namespace = "com.keepasspn.encrypt"
-    compileSdk = 36
+    compileSdk {
+        version = release(36) {
+            minorApiLevel = 1
+        }
+    }
     ndkVersion = "25.2.9519653"
 
     defaultConfig {

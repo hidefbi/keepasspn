@@ -4,7 +4,11 @@ plugins {
 
 android {
     namespace = "com.kunzisoft.androidclearchroma"
-    compileSdk = 36
+    compileSdk {
+        version = release(36) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         minSdk = 19

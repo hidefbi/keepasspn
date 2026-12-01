@@ -19,7 +19,7 @@ class InheritedCompletionView @JvmOverloads constructor(
     )
 
     private class ArrayAdapterNoFilter(context: Context,
-                                       @LayoutRes private val layoutResource: Int)
+                                       @param:LayoutRes private val layoutResource: Int)
         : ArrayAdapter<String>(context, layoutResource) {
         val items = InheritedStatus.listOfStrings(context)
 

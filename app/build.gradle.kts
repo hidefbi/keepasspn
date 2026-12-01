@@ -12,7 +12,11 @@ ksp {
 
 android {
     namespace = "com.keepasspn"
-    compileSdk = 36
+    compileSdk {
+        version = release(36) {
+            minorApiLevel = 1
+        }
+    }
 
     val gmsPackage = "com.google.android.gms"
 

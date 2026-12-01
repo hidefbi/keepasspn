@@ -71,7 +71,7 @@ class DataByte(var number: Long, var format: ByteFormat) {
         return "$number ${context.getString(format.stringId)}"
     }
 
-    enum class ByteFormat(@StringRes var stringId: Int) {
+    enum class ByteFormat(@param:StringRes var stringId: Int) {
         BYTE(R.string.unit_byte),
         KIBIBYTE(R.string.unit_kibibyte),
         MEBIBYTE(R.string.unit_mebibyte)

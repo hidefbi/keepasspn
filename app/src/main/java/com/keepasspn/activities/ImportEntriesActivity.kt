@@ -273,7 +273,7 @@ class ImportEntriesActivity : DatabaseLockActivity() {
             val removedCharacters: Int
         ) : PreviewOutcome()
 
-        class Failed(@StringRes val messageId: Int) : PreviewOutcome()
+        class Failed(@param:StringRes val messageId: Int) : PreviewOutcome()
     }
 
     companion object {

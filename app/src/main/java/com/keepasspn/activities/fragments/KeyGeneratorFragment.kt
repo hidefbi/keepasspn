@@ -140,7 +140,7 @@ class KeyGeneratorFragment : DatabaseFragment() {
         // Nothing here
     }
 
-    enum class KeyGeneratorTab(@StringRes val stringId: Int) {
+    enum class KeyGeneratorTab(@param:StringRes val stringId: Int) {
         PASSWORD(R.string.password),
         PASSPHRASE(R.string.passphrase),
         USERNAME(R.string.entry_user_name);
