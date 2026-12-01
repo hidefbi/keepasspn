@@ -135,5 +135,6 @@ dependencies {
     testImplementation(libs.junit)
     testImplementation(libs.robolectric)
     testImplementation(libs.androidx.test.core)
+    testImplementation(libs.bouncycastle.pg)
     androidTestImplementation(libs.androidx.test.runner)
 }

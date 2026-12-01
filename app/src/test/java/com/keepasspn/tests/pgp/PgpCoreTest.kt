@@ -20,18 +20,34 @@
 package com.keepasspn.tests.pgp
 
 import com.keepasspn.encrypt.pgp.PgpCore
+import java.io.ByteArrayInputStream
+import java.io.ByteArrayOutputStream
+import java.io.File
+import java.io.InputStream
+import java.io.OutputStream
+import java.security.KeyPair
+import java.security.KeyPairGenerator
+import java.util.Date
+import org.bouncycastle.bcpg.ArmoredOutputStream
+import org.bouncycastle.bcpg.HashAlgorithmTags
+import org.bouncycastle.bcpg.PublicKeyAlgorithmTags
+import org.bouncycastle.bcpg.sig.KeyFlags
+import org.bouncycastle.jce.provider.BouncyCastleProvider
+import org.bouncycastle.openpgp.PGPKeyRingGenerator
+import org.bouncycastle.openpgp.PGPPublicKeyRing
+import org.bouncycastle.openpgp.PGPSecretKeyRing
+import org.bouncycastle.openpgp.PGPSignature
+import org.bouncycastle.openpgp.PGPSignatureGenerator
+import org.bouncycastle.openpgp.PGPSignatureSubpacketGenerator
+import org.bouncycastle.openpgp.operator.jcajce.JcaPGPContentSignerBuilder
+import org.bouncycastle.openpgp.operator.jcajce.JcaPGPDigestCalculatorProviderBuilder
+import org.bouncycastle.openpgp.operator.jcajce.JcaPGPKeyPair
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
-import java.io.ByteArrayInputStream
-import java.io.ByteArrayOutputStream
-import java.io.File
-import java.io.InputStream
-import java.io.OutputStream
-import java.util.Date
 
 class PgpCoreTest {
 
@@ -287,5 +303,67 @@ class PgpCoreTest {
         val result = PgpCore.verify(listOf(other.publicArmored), ByteArrayInputStream("data".toByteArray()), signature)
         assertFalse(result.signerFound)
         assertFalse(result.valid)
+    }
+
+    private val provider = BouncyCastleProvider()
+
+    private fun edKeyPair(): KeyPair {
+        return KeyPairGenerator.getInstance("Ed25519", provider).generateKeyPair()
+    }
+
+    /** A key ring with one more signing-capable key, the binding carries the given flags. */
+    private fun ringWithSubkey(subkeyFlags: Int): Pair<PGPPublicKeyRing, PGPSecretKeyRing> {
+        val now = Date()
+        val primary = JcaPGPKeyPair(PublicKeyAlgorithmTags.EDDSA_LEGACY, edKeyPair(), now)
+        val subkey = JcaPGPKeyPair(PublicKeyAlgorithmTags.EDDSA_LEGACY, edKeyPair(), now)
+        val generator = PGPKeyRingGenerator(
+            PGPSignature.POSITIVE_CERTIFICATION,
+            primary,
+            "Tester <tester@example.com>",
+            JcaPGPDigestCalculatorProviderBuilder().build().get(HashAlgorithmTags.SHA1),
+            PGPSignatureSubpacketGenerator().generate(),
+            null,
+            JcaPGPContentSignerBuilder(primary.publicKey.algorithm, HashAlgorithmTags.SHA256).setProvider(provider),
+            null
+        )
+        val binding = PGPSignatureSubpacketGenerator()
+        binding.setKeyFlags(false, subkeyFlags)
+        generator.addSubKey(subkey, binding.generate(), null)
+        return Pair(generator.generatePublicKeyRing(), generator.generateSecretKeyRing())
+    }
+
+    /** Signs with the second key of the ring, the one added by [ringWithSubkey]. */
+    private fun signWithSubkey(secret: PGPSecretKeyRing, data: ByteArray): ByteArray {
+        val subkey = secret.secretKeys.asSequence().toList()[1]
+        val generator = PGPSignatureGenerator(
+            JcaPGPContentSignerBuilder(subkey.publicKey.algorithm, HashAlgorithmTags.SHA256).setProvider(provider)
+        )
+        generator.init(PGPSignature.BINARY_DOCUMENT, subkey.extractPrivateKey(null))
+        generator.update(data)
+        return generator.generate().encoded
+    }
+
+    private fun armored(ring: PGPPublicKeyRing): String {
+        val out = ByteArrayOutputStream()
+        ArmoredOutputStream(out).use { it.write(ring.encoded) }
+        return out.toString(Charsets.UTF_8.name())
+    }
+
+    @Test
+    fun signingSubkeyWithoutSignDataFlagIsRefused() {
+        val (pub, sec) = ringWithSubkey(KeyFlags.ENCRYPT_COMMS)
+        val signature = signWithSubkey(sec, "data".toByteArray())
+        val reason = reasonOf {
+            PgpCore.verify(listOf(armored(pub)), ByteArrayInputStream("data".toByteArray()), signature)
+        }
+        assertEquals(PgpCore.Reason.INVALID_DATA, reason)
+    }
+
+    @Test
+    fun signingSubkeyWithSignDataFlagIsAccepted() {
+        val (pub, sec) = ringWithSubkey(KeyFlags.SIGN_DATA)
+        val signature = signWithSubkey(sec, "data".toByteArray())
+        val result = PgpCore.verify(listOf(armored(pub)), ByteArrayInputStream("data".toByteArray()), signature)
+        assertTrue(result.valid)
     }
 }
