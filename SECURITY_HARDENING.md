@@ -126,7 +126,7 @@ database, and the keys go with its backups.
 - The OpenPGP library is BouncyCastle bcpg 1.87. It is the main size cost of the feature.
 
 ### Build and supply chain
-- Gradle wrapper 8.14.7, pinned by `distributionSha256Sum`.
+- Gradle wrapper 8.14.8, pinned by `distributionSha256Sum`.
 - `gradle/verification-metadata.xml` holds the SHA-256 of every artifact the build resolves.
   After a dependency change, regenerate it with
   `./gradlew --write-verification-metadata sha256 :app:assembleRelease` and commit the result.

@@ -1,4 +1,8 @@
 KeePassPN
+ * Security: PGP key flags come only from verified binding signatures
+ * Fix: broken PGP signature packets are refused as invalid data
+ * Fix: a race in the native key derivation is fixed
+ * Change: some libraries are updated, nothing changes for users
  * Change: minimum Android version is now 8.0
  * Change: lint fixes and vector icons through the support library, nothing changes for users
  * Change: old Android version checks are removed, nothing changes for users
