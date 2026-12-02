@@ -1,0 +1,7 @@
+PGP key form no longer offers autofill.
+PGP key flags come only from verified binding signatures.
+Broken PGP signature packets are refused as invalid data.
+PGP messages without an integrity check are refused, and nested compression and input size are limited.
+A race in the native key derivation is fixed.
+The TOTP Summary icon is no longer black in the top bar, and its folder shows the path like the others.
+Android 8.0 or later is now required.

@@ -1,0 +1,17 @@
+Full PGP function (generate keys, encryption, decryption, signature, verification).
+
+PIN unlock: After one master password unlock, you can set a PIN (6+ digits). The PIN protects an encrypted copy of the master password, and the key lives in the Android Keystore.
+
+Verification: Require your PIN, screen lock, or master password before copying protected fields or editing entries.
+
+Recovery copies: The app keeps a private copy of each database and protects against interrupted or conflicting saves.
+
+Autofill: Autofill for trusted browsers, with optional TOTP copy after fill. Other apps never get a website from autofill.
+
+One-time codes (2FA): A Verification codes screen shows live codes. You can import Google Authenticator exports or scan a code directly into an entry.
+
+Importing: CSV, JSON, and ZIP files, with Bitwarden and Proton Pass exports supported.
+
+Brand icons: Logos for common sites, stored in the app so they work offline.
+
+Privacy: No internet permission, and the camera is used only to scan codes. Android backup is off.

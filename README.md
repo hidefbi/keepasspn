@@ -2,7 +2,7 @@
 
 KeePassPN is a KeePass app for Android. It opens and edits KDBX databases. Your database stays wherever you keep it, on the device or in a folder from a document provider. It needs Android 8.0 or later.
 
-<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="300" alt="Password list">
+<img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg" width="300" alt="Password list">
 
 ## PIN unlock
 
