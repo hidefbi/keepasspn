@@ -27,8 +27,8 @@ android {
         targetSdk = 37
         // TODO: bump this version scheme with every release you make;
         // it must always increase for Play Store / F-Droid updates to install.
-        versionCode = 9
-        versionName = "2.1.3"
+        versionCode = 10
+        versionName = "2.1.4"
         multiDexEnabled = true
         vectorDrawables {
             useSupportLibrary = true
