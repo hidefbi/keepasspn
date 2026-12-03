@@ -135,6 +135,8 @@ class MainCredentialActivity : DatabaseModeActivity() {
     // Applies the PIN validity period before any PIN prompt is shown
     private var appOpenPolicyJob: Job? = null
     private var databaseFileLoadRequested = false
+    // Password field waits for the window focus before opening the keyboard
+    private var passwordFocusPending = false
     // Password bytes from the attempt currently being verified, kept only long
     // enough to offer "enable PIN unlock" after a *successful* master-password
     // open. Cleared immediately after use or on destroy - never written to disk
@@ -267,7 +269,7 @@ class MainCredentialActivity : DatabaseModeActivity() {
                         // before PIN unlock starts.
                         if (databaseFileLoadRequested && !state.loading) {
                             if (!maybeAutoUnlockWithPin()) {
-                                mainCredentialView.focusPasswordFieldAndOpenKeyboard()
+                                focusPasswordWhenWindowReady()
                             }
                         }
                     }
@@ -370,6 +372,22 @@ class MainCredentialActivity : DatabaseModeActivity() {
                     }
                 }
             }
+        }
+    }
+
+    private fun focusPasswordWhenWindowReady() {
+        if (hasWindowFocus()) {
+            mainCredentialView.focusPasswordFieldAndOpenKeyboard()
+        } else {
+            passwordFocusPending = true
+        }
+    }
+
+    override fun onWindowFocusChanged(hasFocus: Boolean) {
+        super.onWindowFocusChanged(hasFocus)
+        if (hasFocus && passwordFocusPending) {
+            passwordFocusPending = false
+            mainCredentialView.focusPasswordFieldAndOpenKeyboard()
         }
     }
 

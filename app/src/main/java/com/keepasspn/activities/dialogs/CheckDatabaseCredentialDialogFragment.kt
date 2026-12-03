@@ -25,12 +25,14 @@ import android.os.Bundle
 import android.text.InputFilter
 import android.view.KeyEvent
 import android.view.View
+import android.view.WindowManager
 import android.view.inputmethod.EditorInfo
 import android.widget.EditText
 import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.activityViewModels
 import com.keepasspn.R
 import com.keepasspn.database.element.MasterCredential
+import com.keepasspn.utils.KeyboardUtil.showKeyboard
 import com.keepasspn.utils.UriUtil.openUrl
 import com.keepasspn.viewmodels.UserVerificationViewModel
 
@@ -68,7 +70,12 @@ class CheckDatabaseCredentialDialogFragment : DatabaseDialogFragment() {
             rootView.findViewById<View>(R.id.user_verification_information)?.setOnClickListener {
                 activity.openUrl(R.string.user_verification_explanation_url)
             }
-            return builder.create()
+            val dialog = builder.create()
+            // Keep the keyboard open with the password field focused as soon as the dialog shows
+            dialog.window?.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_STATE_VISIBLE)
+            editText.requestFocus()
+            dialog.setOnShowListener { editText.showKeyboard() }
+            return dialog
         }
 
         return super.onCreateDialog(savedInstanceState)

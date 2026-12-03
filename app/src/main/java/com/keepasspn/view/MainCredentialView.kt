@@ -240,12 +240,10 @@ class MainCredentialView @JvmOverloads constructor(context: Context,
         )
     }
 
-    // Auto select the password field and open keyboard
+    // Select the password field and open keyboard, call it once the window has focus
     fun focusPasswordFieldAndOpenKeyboard() {
-        passwordTextView.postDelayed({
-            passwordTextView.requestFocusFromTouch()
-            passwordTextView.showKeyboard()
-        }, 100)
+        passwordTextView.requestFocusFromTouch()
+        passwordTextView.showKeyboard()
     }
 
     override fun onSaveInstanceState(): Parcelable {
