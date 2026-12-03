@@ -20,8 +20,11 @@ import com.keepasspn.model.CredentialStorage
 import com.keepasspn.settings.PreferencesUtil
 import kotlinx.coroutines.CoroutineExceptionHandler
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.launchIn
 import kotlinx.coroutines.flow.onEach
@@ -45,6 +48,11 @@ class DeviceUnlockViewModel(application: Application): AndroidViewModel(applicat
         private set
     private var isAutoOpenBiometricPromptAllowed = true
     private var cryptoPromptShowPending: Boolean = false
+    // Set while a biometric prompt opened on its own is waiting for an answer
+    private var autoPromptActive = false
+    private val _autoPromptFailed = MutableSharedFlow<Unit>(extraBufferCapacity = 1)
+    // Emits when the automatically opened biometric prompt is cancelled or fails
+    val autoPromptFailed: SharedFlow<Unit> = _autoPromptFailed.asSharedFlow()
 
     // TODO Retrieve credential storage from app database
     var credentialDatabaseStorage: CredentialStorage = CredentialStorage.DEFAULT
@@ -60,6 +68,7 @@ class DeviceUnlockViewModel(application: Application): AndroidViewModel(applicat
                     this@DeviceUnlockViewModel.cipherDatabase = it
                     checkUnlockAvailability()
                 } ?: deleteEncryptedDatabaseKey()
+                _uiState.update { currentState -> currentState.copy(lookupDone = true) }
             }
         }
         override fun onCipherDatabaseAddedOrUpdated(cipherDatabase: CipherEncryptDatabase) {
@@ -184,6 +193,7 @@ class DeviceUnlockViewModel(application: Application): AndroidViewModel(applicat
 
     private fun connectDatabase(databaseUri: Uri) {
         this.databaseUri = databaseUri
+        _uiState.update { currentState -> currentState.copy(lookupDone = false) }
         cipherDatabaseAction.getCipherDatabase(databaseUri)
     }
 
@@ -200,6 +210,7 @@ class DeviceUnlockViewModel(application: Application): AndroidViewModel(applicat
         this.cipherDatabase = null
         clearPrompt()
         changeMode(DeviceUnlockMode.BIOMETRIC_UNAVAILABLE)
+        _uiState.update { currentState -> currentState.copy(lookupDone = true) }
     }
 
     fun connect(databaseUri: Uri?) {
@@ -235,6 +246,7 @@ class DeviceUnlockViewModel(application: Application): AndroidViewModel(applicat
     fun onAuthenticationSucceeded(
         result: BiometricPrompt.AuthenticationResult
     ) {
+        autoPromptActive = false
         cryptoPrompt?.type?.let { type ->
             when (type) {
                 DeviceUnlockCryptoPromptType.CREDENTIAL_ENCRYPTION ->
@@ -348,9 +360,12 @@ class DeviceUnlockViewModel(application: Application): AndroidViewModel(applicat
         autoOpen: Boolean = false
     ) {
         this@DeviceUnlockViewModel.cryptoPrompt = cryptoPrompt
-        if (cryptoPromptShowPending
-            || (autoOpen && PreferencesUtil.isDeviceUnlockPromptAutoOpenEnable(getApplication())))
+        if (cryptoPromptShowPending) {
             showPrompt()
+        } else if (autoOpen && PreferencesUtil.isDeviceUnlockPromptAutoOpenEnable(getApplication())) {
+            autoPromptActive = true
+            showPrompt()
+        }
     }
 
     fun showPrompt() {
@@ -375,7 +390,16 @@ class DeviceUnlockViewModel(application: Application): AndroidViewModel(applicat
         }
     }
 
+    // Called when the biometric prompt closes on a cancel or an error
+    fun onPromptError() {
+        if (autoPromptActive) {
+            autoPromptActive = false
+            _autoPromptFailed.tryEmit(Unit)
+        }
+    }
+
     fun setException(value: Throwable?) {
+        if (value != null) onPromptError()
         _uiState.update { currentState ->
             currentState.copy(
                 exception = value
@@ -477,5 +501,7 @@ data class DeviceUnlockState(
     val cipherDecryptDatabase: CipherDecryptDatabase? = null,
     val cryptoPromptState: DeviceUnlockPromptMode = DeviceUnlockPromptMode.IDLE_CLOSE,
     val autoOpenPrompt: Boolean = false,
+    // True once the lookup of the stored biometric key for this database is done
+    val lookupDone: Boolean = false,
     val exception: Throwable? = null
 )

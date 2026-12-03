@@ -325,7 +325,7 @@ class FileDatabaseSelectActivity : DatabaseModeActivity() {
                         hardwareKey = hardwareKey,
                         typeMode = typeMode,
                         searchInfo = searchInfo,
-                        autofillPinUnlock = intent.getBooleanExtra(MainCredentialActivity.AUTOFILL_PIN_UNLOCK_KEY, false)
+                        quickUnlockAuto = intent.getBooleanExtra(MainCredentialActivity.QUICK_UNLOCK_AUTO_KEY, false)
                     )
                     onLaunchActivitySpecialMode()
                 },
@@ -500,12 +500,12 @@ class FileDatabaseSelectActivity : DatabaseModeActivity() {
             typeMode: TypeMode,
             searchInfo: SearchInfo? = null,
             activityResultLauncher: ActivityResultLauncher<Intent>?,
-            autofillPinUnlock: Boolean = false,
+            quickUnlockAuto: Boolean = false,
         ) {
             EntrySelectionHelper.startActivityForSelectionModeResult(
                 context = context,
                 intent = Intent(context, FileDatabaseSelectActivity::class.java).apply {
-                    putExtra(MainCredentialActivity.AUTOFILL_PIN_UNLOCK_KEY, autofillPinUnlock)
+                    putExtra(MainCredentialActivity.QUICK_UNLOCK_AUTO_KEY, quickUnlockAuto)
                 },
                 searchInfo = searchInfo,
                 typeMode = typeMode,

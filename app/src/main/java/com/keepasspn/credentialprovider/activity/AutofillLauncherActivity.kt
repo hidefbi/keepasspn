@@ -130,7 +130,7 @@ class AutofillLauncherActivity : DatabaseModeActivity() {
                             searchInfo = uiState.searchInfo,
                             typeMode = uiState.typeMode,
                             activityResultLauncher = mAutofillSelectionActivityResultLauncher,
-                            autofillPinUnlock = true
+                            quickUnlockAuto = true
                         )
                     }
                     is CredentialLauncherViewModel.CredentialState.LaunchFileDatabaseSelectActivityForRegistration -> {

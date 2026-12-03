@@ -54,6 +54,7 @@ import com.keepasspn.activities.legacy.DatabaseModeActivity
 import com.keepasspn.app.database.FileDatabaseHistoryAction
 import com.keepasspn.biometric.DeviceUnlockFragment
 import com.keepasspn.biometric.DeviceUnlockManager
+import com.keepasspn.biometric.DeviceUnlockMode
 import com.keepasspn.biometric.deviceUnlockError
 import com.keepasspn.biometric.PinCryptoHelper
 import com.keepasspn.biometric.PinPolicyManager
@@ -123,14 +124,17 @@ class MainCredentialActivity : DatabaseModeActivity() {
     private var logotypeButton: View? = null
     private var deviceUnlockButton: View? = null
     private var pinUnlockButton: View? = null
-    // Prevent repeated automatic PIN prompts during a single Activity instance.
-    // A new MainCredentialActivity is created after the database is locked/closed,
-    // so the PIN prompt will be shown again on the next unlock cycle.
-    private var pinAutoUnlockPrompted = false
+    // Set once per Activity instance, so lifecycle callbacks never start the unlock flow twice.
+    // A new MainCredentialActivity is created after the database is locked/closed.
+    private var unlockFlowStarted = false
+    private var databaseReady = false
+    private var deviceUnlockReady = false
+    // True while a biometric prompt opened on its own is waiting for an answer
+    private var biometricWaiting = false
 
-    // True when this unlock screen was opened by the autofill service
-    private val mAutofillPinUnlock: Boolean by lazy {
-        intent.getBooleanExtra(AUTOFILL_PIN_UNLOCK_KEY, false)
+    // True when the launcher wants PIN and biometric to start on their own (autofill and passkey)
+    private val mQuickUnlockAuto: Boolean by lazy {
+        intent.getBooleanExtra(QUICK_UNLOCK_AUTO_KEY, false)
     }
     // Applies the PIN validity period before any PIN prompt is shown
     private var appOpenPolicyJob: Job? = null
@@ -220,6 +224,7 @@ class MainCredentialActivity : DatabaseModeActivity() {
 
         // Encapsulate function to load database
         fun loadDatabase() {
+            biometricWaiting = false
             // Remember the password bytes of *this* attempt so that, if it succeeds,
             // we can offer to cache it behind a PIN. Only meaningful for manual
             // password entry - PIN/biometric-driven unlocks overwrite this via
@@ -268,9 +273,8 @@ class MainCredentialActivity : DatabaseModeActivity() {
                         // remembered key file / hardware key must be restored
                         // before PIN unlock starts.
                         if (databaseFileLoadRequested && !state.loading) {
-                            if (!maybeAutoUnlockWithPin()) {
-                                focusPasswordWhenWindowReady()
-                            }
+                            databaseReady = true
+                            startUnlockFlow()
                         }
                     }
                 }
@@ -346,6 +350,10 @@ class MainCredentialActivity : DatabaseModeActivity() {
                     mDeviceUnlockViewModel?.let { deviceUnlockViewModel ->
                         deviceUnlockViewModel.uiState.collect { uiState ->
                             // New value received
+                            if (uiState.lookupDone && !deviceUnlockReady) {
+                                deviceUnlockReady = true
+                                startUnlockFlow()
+                            }
                             uiState.credentialRequiredCipher?.let { cipher ->
                                 deviceUnlockViewModel.encryptCredential(
                                     credential = getCredentialForEncryption(),
@@ -367,8 +375,14 @@ class MainCredentialActivity : DatabaseModeActivity() {
                                     Snackbar.LENGTH_LONG
                                 ).asError().show()
                                 deviceUnlockViewModel.exceptionShown()
+                                onBiometricAutoUnlockFailed()
                             }
                         }
+                    }
+                }
+                launch {
+                    mDeviceUnlockViewModel?.autoPromptFailed?.collect {
+                        onBiometricAutoUnlockFailed()
                     }
                 }
             }
@@ -536,7 +550,10 @@ class MainCredentialActivity : DatabaseModeActivity() {
         hardwareKey: HardwareKey?
     ) {
         if (mMainCredentialViewModel.databaseFileUri != databaseUri) {
-            pinAutoUnlockPrompted = false
+            unlockFlowStarted = false
+            databaseReady = false
+            deviceUnlockReady = false
+            biometricWaiting = false
             databaseFileLoadRequested = false
         }
         mMainCredentialViewModel.assignDatabaseUri(databaseUri)
@@ -586,6 +603,7 @@ class MainCredentialActivity : DatabaseModeActivity() {
     }
 
     private fun onCredentialDecrypted(cipherDecryptDatabase: CipherDecryptDatabase) {
+        biometricWaiting = false
         // Load the database if password is retrieve from biometric
         // Retrieve from biometric
         // This unlock did not come from a fresh manual password entry (it came
@@ -666,24 +684,51 @@ class MainCredentialActivity : DatabaseModeActivity() {
     }
 
     /**
-     * Automatically start PIN authentication when this Activity represents a
-     * normal database unlock.
-     *
-     * PIN is deliberately not auto-used for SEARCH/SELECTION/REGISTRATION or
-     * other special-mode flows: those flows may be launched by external apps
-     * and must retain KeePassPN's normal credential semantics.
-     *
-     * The database URI is already assigned synchronously from the launch Intent,
-     * so this can safely run from onResume. A per-Activity guard prevents
-     * repeated dialogs caused by lifecycle callbacks while the same credential
-     * screen remains alive.
+     * Start the unlock flow once the database metadata and the device unlock
+     * lookup are both known. Order: biometric (when its prompt opens on its own),
+     * then PIN, then the master password field.
      */
-    private suspend fun maybeAutoUnlockWithPin(): Boolean {
+    private fun startUnlockFlow() {
+        if (unlockFlowStarted || !databaseReady || !deviceUnlockReady) return
+        unlockFlowStarted = true
+        if (isBiometricAutoOpenExpected()) {
+            // The view model opens the prompt, a cancel or an error comes back here
+            biometricWaiting = true
+            return
+        }
+        showPinOrPasswordFocus()
+    }
+
+    private fun isBiometricAutoOpenExpected(): Boolean {
+        val state = mDeviceUnlockViewModel?.uiState?.value ?: return false
+        return state.newDeviceUnlockMode == DeviceUnlockMode.EXTRACT_CREDENTIAL
+                && PreferencesUtil.isDeviceUnlockPromptAutoOpenEnable(this)
+    }
+
+    private fun onBiometricAutoUnlockFailed() {
+        if (!biometricWaiting) return
+        biometricWaiting = false
+        showPinOrPasswordFocus()
+    }
+
+    private fun showPinOrPasswordFocus() {
+        lifecycleScope.launch {
+            if (!showPinUnlockAutomatically()) {
+                focusPasswordWhenWindowReady()
+            }
+        }
+    }
+
+    /**
+     * PIN starts on its own for a normal unlock, and for autofill and passkey
+     * selection. Other special modes (SEARCH, REGISTRATION...) keep the normal
+     * credential flow.
+     */
+    private suspend fun showPinUnlockAutomatically(): Boolean {
         appOpenPolicyJob?.join()
-        if (pinAutoUnlockPrompted) return true
-        // Autofill selection auto-starts PIN too; other special modes keep the normal credential flow
-        val autofillSelection = mSpecialMode == SpecialMode.SELECTION && mAutofillPinUnlock
-        if (mSpecialMode != SpecialMode.DEFAULT && !autofillSelection) return false
+        val quickUnlockAllowed = mSpecialMode == SpecialMode.DEFAULT
+                || (mSpecialMode == SpecialMode.SELECTION && mQuickUnlockAuto)
+        if (!quickUnlockAllowed) return false
 
         val uri = mMainCredentialViewModel.databaseFileUri ?: return false
         val isPinSet = try {
@@ -698,7 +743,6 @@ class MainCredentialActivity : DatabaseModeActivity() {
             return false
         }
 
-        pinAutoUnlockPrompted = true
         NoOpLog.d(TAG, "Auto-starting PIN unlock for $uri")
         showPinUnlockDialog()
         return true
@@ -720,9 +764,11 @@ class MainCredentialActivity : DatabaseModeActivity() {
             .setTitle(R.string.pin_unlock_dialog_title)
             .setView(container)
             .setPositiveButton(R.string.unlock, null) // set below to prevent auto-dismiss on error
-            .setNegativeButton(android.R.string.cancel, null)
+            .setNegativeButton(android.R.string.cancel) { _, _ -> focusPasswordWhenWindowReady() }
+            .setOnCancelListener { focusPasswordWhenWindowReady() }
             .create()
         dialog.setOnShowListener {
+            pinEditText.showKeyboard()
             dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
                 val pin = pinEditText.text.toCharArrayCopy()
                 lifecycleScope.launch {
@@ -748,6 +794,7 @@ class MainCredentialActivity : DatabaseModeActivity() {
                         ).asError().show()
                         dialog.dismiss()
                         refreshPinUnlockButtonVisibility()
+                        focusPasswordWhenWindowReady()
                     } catch (e: Exception) {
                         NoOpLog.e(TAG, "Unable to unlock with PIN", e)
                         Snackbar.make(
@@ -756,6 +803,7 @@ class MainCredentialActivity : DatabaseModeActivity() {
                             Snackbar.LENGTH_LONG
                         ).asError().show()
                         dialog.dismiss()
+                        focusPasswordWhenWindowReady()
                     } finally {
                         pin.wipe()
                     }
@@ -763,12 +811,8 @@ class MainCredentialActivity : DatabaseModeActivity() {
             }
         }
         dialog.window?.setSoftInputMode(android.view.WindowManager.LayoutParams.SOFT_INPUT_STATE_VISIBLE)
+        pinEditText.requestFocus()
         dialog.show()
-        // Wait until the dialog window has focus, otherwise some devices ignore the keyboard request
-        pinEditText.postDelayed({
-            pinEditText.requestFocus()
-            pinEditText.showKeyboard()
-        }, 100L)
     }
 
     private fun showRemovePinConfirmDialog() {
@@ -1136,7 +1180,7 @@ class MainCredentialActivity : DatabaseModeActivity() {
     }
 
     companion object {
-        const val AUTOFILL_PIN_UNLOCK_KEY = "AUTOFILL_PIN_UNLOCK_KEY"
+        const val QUICK_UNLOCK_AUTO_KEY = "QUICK_UNLOCK_AUTO_KEY"
 
         private val TAG = MainCredentialActivity::class.java.name
 
@@ -1219,10 +1263,10 @@ class MainCredentialActivity : DatabaseModeActivity() {
             typeMode: TypeMode,
             searchInfo: SearchInfo?,
             activityResultLauncher: ActivityResultLauncher<Intent>?,
-            autofillPinUnlock: Boolean = false
+            quickUnlockAuto: Boolean = false
         ) {
             buildAndLaunchIntent(activity, databaseFile, keyFile, hardwareKey) { intent ->
-                intent.putExtra(AUTOFILL_PIN_UNLOCK_KEY, autofillPinUnlock)
+                intent.putExtra(QUICK_UNLOCK_AUTO_KEY, quickUnlockAuto)
                 EntrySelectionHelper.startActivityForSelectionModeResult(
                     context = activity,
                     intent = intent,

@@ -324,6 +324,7 @@ class DeviceUnlockFragment: Fragment() {
 
     private fun setAuthenticationError(errorCode: Int, errString: CharSequence) {
         mDeviceUnlockViewModel.biometricPromptClosed()
+        mDeviceUnlockViewModel.onPromptError()
         when (errorCode) {
             BiometricPrompt.ERROR_CANCELED,
             BiometricPrompt.ERROR_NEGATIVE_BUTTON,

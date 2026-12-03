@@ -146,7 +146,8 @@ class PasskeyLauncherActivity : AuthenticationLauncherActivity() {
                             context = this@PasskeyLauncherActivity,
                             typeMode = uiState.typeMode,
                             searchInfo = uiState.searchInfo,
-                            activityResultLauncher = mPasskeySelectionActivityResultLauncher
+                            activityResultLauncher = mPasskeySelectionActivityResultLauncher,
+                            quickUnlockAuto = true
                         )
                     }
                     is CredentialLauncherViewModel.CredentialState.LaunchFileDatabaseSelectActivityForRegistration -> {

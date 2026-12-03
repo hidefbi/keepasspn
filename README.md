@@ -13,6 +13,7 @@ Unlock once with your master password, then the app can offer a PIN (at least 6 
 - Three wrong PINs and the PIN gets deleted. You need the master password again. Two more wrong ones and the database is removed from the app.
 - Without a PIN, three wrong master passwords also remove the database from the app.
 - The PIN can be valid for 7, 14, 30 or 60 days, or forever (the default). If you don't open the app in that time, the PIN and the app's copy of the database are deleted.
+- When the database is locked, the PIN prompt opens on its own. If fingerprint or face unlock is set up, that comes first and the PIN is the fallback.
 - Change or turn off the PIN under *Settings > Device unlocking*.
 
 None of this touches your `.kdbx` file.
