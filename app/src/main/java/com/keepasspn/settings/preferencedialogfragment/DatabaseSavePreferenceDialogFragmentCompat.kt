@@ -26,7 +26,7 @@ import androidx.fragment.app.activityViewModels
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
-import com.kunzisoft.androidclearchroma.ChromaUtil
+import com.keepasspn.settings.preference.toColorHexString
 import com.keepasspn.activities.legacy.DatabaseRetrieval
 import com.keepasspn.database.ContextualDatabase
 import com.keepasspn.database.crypto.EncryptionAlgorithm
@@ -101,11 +101,11 @@ abstract class DatabaseSavePreferenceDialogFragmentCompat
         newColor: Int?
     ) {
         val oldColorString = if (oldColor != null)
-                ChromaUtil.getFormattedColorString(oldColor, false)
+                oldColor.toColorHexString()
             else
                 ""
         val newColorString = if (newColor != null)
-            ChromaUtil.getFormattedColorString(newColor, false)
+            newColor.toColorHexString()
         else
             ""
         mDatabaseViewModel.saveColor(

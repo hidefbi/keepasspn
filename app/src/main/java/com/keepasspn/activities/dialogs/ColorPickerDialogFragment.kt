@@ -7,7 +7,7 @@ import android.widget.CompoundButton
 import androidx.annotation.ColorInt
 import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.activityViewModels
-import com.kunzisoft.androidclearchroma.view.ChromaColorView
+import com.keepasspn.view.ColorPaletteView
 import com.keepasspn.R
 import com.keepasspn.viewmodels.ColorPickerViewModel
 
@@ -16,7 +16,7 @@ class ColorPickerDialogFragment : DatabaseDialogFragment() {
     private val mColorPickerViewModel: ColorPickerViewModel by activityViewModels()
 
     private lateinit var enableSwitchView: CompoundButton
-    private lateinit var chromaColorView: ChromaColorView
+    private lateinit var colorPaletteView: ColorPaletteView
 
     private var mDefaultColor = Color.WHITE
     private var mActivated = false
@@ -26,7 +26,7 @@ class ColorPickerDialogFragment : DatabaseDialogFragment() {
         activity?.let { activity ->
             val root = activity.layoutInflater.inflate(R.layout.fragment_color_picker, null)
             enableSwitchView = root.findViewById(R.id.switch_element)
-            chromaColorView = root.findViewById(R.id.chroma_color_view)
+            colorPaletteView = root.findViewById(R.id.color_palette_view)
 
             if (savedInstanceState != null) {
                 if (savedInstanceState.containsKey(ARG_INITIAL_COLOR)) {
@@ -46,9 +46,9 @@ class ColorPickerDialogFragment : DatabaseDialogFragment() {
                 }
             }
             enableSwitchView.isChecked = mActivated
-            chromaColorView.currentColor = mDefaultColor
+            colorPaletteView.currentColor = mDefaultColor
 
-            chromaColorView.setOnColorChangedListener {
+            colorPaletteView.setOnColorChangedListener {
                 if (!enableSwitchView.isChecked)
                     enableSwitchView.isChecked = true
             }
@@ -57,7 +57,7 @@ class ColorPickerDialogFragment : DatabaseDialogFragment() {
             builder.setView(root)
                 .setPositiveButton(android.R.string.ok) { _, _ ->
                     val color: Int? = if (enableSwitchView.isChecked)
-                        chromaColorView.currentColor
+                        colorPaletteView.currentColor
                     else
                         null
                     mColorPickerViewModel.pickColor(color)
@@ -73,7 +73,7 @@ class ColorPickerDialogFragment : DatabaseDialogFragment() {
 
     override fun onSaveInstanceState(outState: Bundle) {
         super.onSaveInstanceState(outState)
-        outState.putInt(ARG_INITIAL_COLOR, chromaColorView.currentColor)
+        outState.putInt(ARG_INITIAL_COLOR, colorPaletteView.currentColor)
         outState.putBoolean(ARG_ACTIVATED, mActivated)
     }
 

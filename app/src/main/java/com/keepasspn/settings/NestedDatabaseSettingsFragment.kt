@@ -39,7 +39,6 @@ import android.content.Intent
 import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import androidx.preference.TwoStatePreference
-import com.kunzisoft.androidclearchroma.ChromaUtil
 import com.keepasspn.R
 import com.keepasspn.activities.ImportEntriesActivity
 import com.keepasspn.activities.dialogs.SetMainCredentialDialogFragment
@@ -61,6 +60,7 @@ import com.keepasspn.services.DatabaseTaskNotificationService.Companion.getParce
 import com.keepasspn.services.DatabaseTaskNotificationService.Companion.getSerializableElements
 import com.keepasspn.services.DatabaseTaskNotificationService.Companion.getStringElements
 import com.keepasspn.settings.preference.DialogColorPreference
+import com.keepasspn.settings.preference.toColorHexString
 import com.keepasspn.settings.preference.DialogListExplanationPreference
 import com.keepasspn.settings.preference.InputKdfNumberPreference
 import com.keepasspn.settings.preference.InputKdfSizePreference
@@ -337,7 +337,7 @@ class NestedDatabaseSettingsFragment : NestedSettingsFragment(), DatabaseRetriev
             val customColor = database.customColor
             if (customColor != null) {
                 color = customColor
-                summary = ChromaUtil.getFormattedColorString(customColor, false)
+                summary = customColor.toColorHexString()
             } else{
                 color = DialogColorPreference.DISABLE_COLOR
                 summary = ""
@@ -543,7 +543,7 @@ class NestedDatabaseSettingsFragment : NestedSettingsFragment(), DatabaseRetriev
     private val colorSelectedListener: ((Int?)-> Unit) = { color ->
         if (color != null) {
             dbCustomColorPref?.color = color
-            dbCustomColorPref?.summary = ChromaUtil.getFormattedColorString(color, false)
+            dbCustomColorPref?.summary = color.toColorHexString()
         } else {
             dbCustomColorPref?.color = DialogColorPreference.DISABLE_COLOR
             dbCustomColorPref?.summary = ""
@@ -555,8 +555,8 @@ class NestedDatabaseSettingsFragment : NestedSettingsFragment(), DatabaseRetriev
 
         try {
             // To reassign color listener after orientation change
-            val chromaDialog = parentFragmentManager.findFragmentByTag(TAG_PREF_FRAGMENT) as DatabaseColorPreferenceDialogFragmentCompat?
-            chromaDialog?.onColorSelectedListener = colorSelectedListener
+            val colorDialog = parentFragmentManager.findFragmentByTag(TAG_PREF_FRAGMENT) as DatabaseColorPreferenceDialogFragmentCompat?
+            colorDialog?.onColorSelectedListener = colorSelectedListener
         } catch (_: Exception) {}
 
         return view

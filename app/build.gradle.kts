@@ -113,7 +113,6 @@ dependencies {
     // Utilities
     implementation(libs.androidx.autofill)
     implementation(libs.joda.time)
-    implementation(project(":chroma"))
     implementation(libs.taptargetview)
     implementation(libs.commons.io)
     // Credentials

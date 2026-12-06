@@ -18,7 +18,6 @@ rootProject.name = "KeePassPN"
 include(":app")
 include(":database")
 include(":crypto")
-include(":chroma")
 include(":icon-pack")
 include(":icon-pack:classic")
 include(":icon-pack:material")

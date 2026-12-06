@@ -22,9 +22,11 @@ package com.keepasspn.settings.preference
 
 import android.content.Context
 import android.graphics.Color
+import android.graphics.drawable.GradientDrawable
 import android.util.AttributeSet
 import androidx.annotation.ColorInt
-import com.kunzisoft.androidclearchroma.ChromaPreferenceCompat
+import androidx.preference.DialogPreference
+import androidx.preference.PreferenceViewHolder
 
 import com.keepasspn.R
 
@@ -32,7 +34,18 @@ class DialogColorPreference @JvmOverloads constructor(context: Context,
                                                       attrs: AttributeSet? = null,
                                                       defStyleAttr: Int = R.attr.dialogPreferenceStyle,
                                                       defStyleRes: Int = defStyleAttr)
-    : ChromaPreferenceCompat(context, attrs, defStyleAttr, defStyleRes) {
+    : DialogPreference(context, attrs, defStyleAttr, defStyleRes) {
+
+    @ColorInt
+    var color: Int = Color.WHITE
+        set(value) {
+            field = value
+            notifyChanged()
+        }
+
+    init {
+        setWidgetLayoutResource(R.layout.preference_color)
+    }
 
     override fun setSummary(summary: CharSequence?) {
         if (color == DISABLE_COLOR)
@@ -45,9 +58,21 @@ class DialogColorPreference @JvmOverloads constructor(context: Context,
         return R.layout.fragment_color_picker
     }
 
-    companion object {
+    override fun onBindViewHolder(holder: PreferenceViewHolder) {
+        super.onBindViewHolder(holder)
+        val fillColor = color
+        val density = context.resources.displayMetrics.density
+        holder.findViewById(R.id.color_preview)?.background = GradientDrawable().apply {
+            shape = GradientDrawable.OVAL
+            setColor(fillColor)
+            setStroke(density.toInt().coerceAtLeast(1), Color.GRAY)
+        }
+    }
 
+    companion object {
         @ColorInt
         const val DISABLE_COLOR: Int = Color.TRANSPARENT
     }
 }
+
+fun Int.toColorHexString(): String = String.format("#%06X", 0xFFFFFF and this)
