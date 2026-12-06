@@ -31,7 +31,6 @@ import android.os.Parcelable
 import com.keepasspn.utils.ImportTempFile
 import com.keepasspn.utils.NoOpLog
 import androidx.annotation.StringRes
-import androidx.media.app.NotificationCompat
 import com.keepasspn.R
 import com.keepasspn.activities.FileDatabaseSelectActivity
 import com.keepasspn.app.database.CipherDatabaseAction
@@ -526,6 +525,8 @@ open class DatabaseTaskNotificationService : LockNotificationService(), Progress
         }
     }
 
+    // androidx.media MediaStyle is deprecated and core has no replacement yet
+    @Suppress("DEPRECATION")
     private fun buildNotification(intent: Intent?) {
         // Assign elements for updates
         val intentAction = intent?.action
@@ -609,7 +610,7 @@ open class DatabaseTaskNotificationService : LockNotificationService(), Progress
                         // Won't work with Xiaomi and Kitkat
                         if (Build.VERSION.SDK_INT > Build.VERSION_CODES.R) {
                             setStyle(
-                                NotificationCompat.MediaStyle()
+                                androidx.media.app.NotificationCompat.MediaStyle()
                                     .setShowActionsInCompactView(0)
                             )
                         }
