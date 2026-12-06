@@ -203,7 +203,6 @@
     <string name="error_string_type">ข้อความนี้ไม่ตรงกับรายการที่ร้องขอ</string>
     <string name="sort_recycle_bin_bottom">ถังขยะอยู่ด้านล่าง</string>
     <string name="error_empty_key">คีย์นี้ไม่สามารถปล่อยว่างได้</string>
-    <string name="error_unable_merge_database_kdb">ไม่สามารถควบรวมจากฐานข้อมูลจากไฟล์ kdb ได้</string>
     <string name="error_location_unknown">ไม่ทราบตําแหน่งที่ตั้งฐานข้อมูล ไม่สามารถดําเนินการกับฐานข้อมูลได้</string>
     <string name="show_uuid_title">แสดง UUID</string>
     <string name="list_size_summary">ขนาดข้อความในรายการองค์ประกอบ</string>
@@ -408,7 +407,6 @@
     <string name="membership">ความเป็นสมาชิก</string>
     <string name="standard">มาตรฐาน</string>
     <string name="version">รุ่น</string>
-    <string name="error_word_reserved">คำนี้เป็นคำที่ถูกสงวนไว้และไม่สามารถใช้ได้</string>
     <string name="type">ชนิด</string>
     <string name="public_key">กุญแจสาธารณะ</string>
     <string name="error_nokeyfile">เลือก คีย์ไฟล์</string>

@@ -283,12 +283,6 @@ class GroupEditDialogFragment : DatabaseDialogFragment() {
             name.isEmpty() -> {
                 Error(true, R.string.error_no_name)
             }
-            mGroupEditViewModel.groupNamesNotAllowed == null -> {
-                Error(true, R.string.error_word_reserved)
-            }
-            mGroupEditViewModel.groupNamesNotAllowed?.find { it.equals(name, ignoreCase = true) } != null -> {
-                Error(true, R.string.error_word_reserved)
-            }
             else -> {
                 Error(false, null)
             }

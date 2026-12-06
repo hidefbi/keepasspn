@@ -40,7 +40,6 @@ import com.keepasspn.database.exception.KDFIterationDatabaseException
 import com.keepasspn.database.exception.KDFMemoryDatabaseException
 import com.keepasspn.database.exception.KDFParallelismDatabaseException
 import com.keepasspn.database.exception.LocalizedException
-import com.keepasspn.database.exception.MergeDatabaseKDBException
 import com.keepasspn.database.exception.MissingParentDatabaseException
 import com.keepasspn.database.exception.MoveEntryDatabaseException
 import com.keepasspn.database.exception.MoveGroupDatabaseException
@@ -79,7 +78,6 @@ fun LocalizedException.getLocalizedMessage(resources: Resources): String? =
         is NoMemoryDatabaseException -> resources.getString(R.string.error_out_of_memory)
         is DuplicateUuidDatabaseException -> resources.getString(R.string.invalid_db_same_uuid, parameters[0], parameters[1])
         is XMLMalformedDatabaseException -> resources.getString(R.string.error_XML_malformed)
-        is MergeDatabaseKDBException -> resources.getString(R.string.error_unable_merge_database_kdb)
         is MoveEntryDatabaseException -> resources.getString(R.string.error_move_entry_here)
         is MoveGroupDatabaseException -> resources.getString(R.string.error_move_group_here)
         is CopyEntryDatabaseException -> resources.getString(R.string.error_copy_entry_here)

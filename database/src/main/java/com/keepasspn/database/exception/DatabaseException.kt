@@ -111,8 +111,6 @@ class XMLMalformedDatabaseException : DatabaseInputException {
     constructor(string: String) : super(string)
 }
 
-class MergeDatabaseKDBException : DatabaseInputException()
-
 class MoveEntryDatabaseException : DatabaseException()
 
 class MoveGroupDatabaseException : DatabaseException()

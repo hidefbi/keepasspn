@@ -469,7 +469,6 @@
     <string name="import_app_properties_title">Importer les paramètres de l\'application</string>
     <string name="error_start_database_action">Une erreur s\'est produite lors de l\'exécution d\'une action sur la base de données.</string>
     <string name="error_move_group_here">Vous ne pouvez pas déplacer un groupe ici.</string>
-    <string name="error_word_reserved">Ce mot est réservé et ne peut pas être utilisé.</string>
     <string name="templates">Gabarits</string>
     <string name="templates_group_uuid_title">Groupe de gabarits</string>
     <string name="templates_group_enable_summary">Utiliser les modèles dynamiques pour remplir les champs d\'une entrée</string>
@@ -575,7 +574,6 @@
     <string name="error_no_response_from_challenge">Impossible d\'obtenir la réponse du challenge.</string>
     <string name="error_cancel_by_user">Annulé par l\'utilisateur.</string>
     <string name="error_driver_required">Le pilote pour %1$s est nécessaire.</string>
-    <string name="error_unable_merge_database_kdb">Impossible de fusionner à partir d\'un fichier de base de données kdb.</string>
     <string name="merge_success">Fusion terminée avec succès</string>
     <string name="menu_app_settings_summary">Recherche, verrouillage, historique, propriétés</string>
     <string name="menu_form_filling_settings_summary">Clavier, remplissage automatique, presse-papiers</string>

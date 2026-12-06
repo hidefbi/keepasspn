@@ -380,7 +380,6 @@
     <string name="seed">Startvärde</string>
     <string name="error_otp_type">Den befintliga OTP-typen känns inte igen av det här formuläret, och valideringen kanske därför inte längre genererar koden korrekt.</string>
     <string name="holder">Innehavare</string>
-    <string name="error_word_reserved">Detta ord är reserverat och kan inte användas.</string>
     <string name="error_string_type">Den här texten stämmer inte överens med det begärda objektet.</string>
     <string name="content_description_nav_header">Rubrik för navigering</string>
     <string name="navigation_drawer_open">Öppna navigeringspanelen</string>
@@ -454,7 +453,6 @@
     <string name="error_no_response_from_challenge">Kunde inte hämta svaret från utmaningen.</string>
     <string name="clipboard_otp_notifications_summary">Visa en avisering där du kan kopiera engångskoder från poster som har hämtats via autofyll eller Magikeyboard</string>
     <string name="content_description_share_url">Dela URL</string>
-    <string name="error_unable_merge_database_kdb">Det gick inte att sammanfoga med en kdb-databasfil.</string>
     <string name="recursive_number_entries_title">Antal poster inklusive undergrupper</string>
     <string name="recursive_number_entries_summary">Beräknar antalet poster i en grupp och alla dess undergrupper</string>
     <string name="show_tags_title">Visa taggar</string>

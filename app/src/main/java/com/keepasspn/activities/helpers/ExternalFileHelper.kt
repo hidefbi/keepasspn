@@ -133,12 +133,8 @@ class ExternalFileHelper {
         }
     }
 
-    fun createDatabaseDocument(extension: String? = ".kdbx") {
-        val normalizedExtension = when (extension?.lowercase()) {
-            ".kdb", ".kdbx" -> extension.lowercase()
-            else -> ".kdbx"
-        }
-        createDocument("keepass_${DateTime.now().toString("yyyy-MM-dd_HH-mm-ss")}$normalizedExtension")
+    fun createDatabaseDocument() {
+        createDocument("keepass_${DateTime.now().toString("yyyy-MM-dd_HH-mm-ss")}.kdbx")
     }
 
     /**

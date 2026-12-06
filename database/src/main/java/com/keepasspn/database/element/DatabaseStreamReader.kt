@@ -22,7 +22,6 @@ package com.keepasspn.database.element
 
 import com.keepasspn.database.exception.FileNotFoundDatabaseException
 import com.keepasspn.database.exception.SignatureDatabaseException
-import com.keepasspn.database.file.DatabaseHeaderKDB
 import com.keepasspn.database.file.DatabaseHeaderKDBX
 import com.keepasspn.utils.readBytes4ToUInt
 import java.io.BufferedInputStream
@@ -31,37 +30,27 @@ import java.io.InputStream
 
 /**
  * Detects the format of a database stream from its signature, then hands the stream
- * to the matching opener. Fails with [SignatureDatabaseException] when the format is unknown.
+ * to the KDBX opener. Fails with [SignatureDatabaseException] when the format is unknown.
  */
 internal fun readDatabaseStream(
     databaseStream: InputStream,
-    openDatabaseKDB: (InputStream) -> Unit,
     openDatabaseKDBX: (InputStream) -> Unit
 ) {
     try {
-        // Load Data by InputStream
         BufferedInputStream(databaseStream).use { databaseInputStream ->
 
             // We'll end up reading 8 bytes to identify the header. Might as well use two extra.
             databaseInputStream.mark(10)
 
-            // Read the signature of the file
             val sig1 = databaseInputStream.readBytes4ToUInt()
             val sig2 = databaseInputStream.readBytes4ToUInt()
 
-            // Return to the start
             databaseInputStream.reset()
 
             when {
-                // Header of database KDB
-                DatabaseHeaderKDB.matchesHeader(sig1, sig2) -> openDatabaseKDB(
-                    databaseInputStream
-                )
-                // Header of database KDBX
                 DatabaseHeaderKDBX.matchesHeader(sig1, sig2) -> openDatabaseKDBX(
                     databaseInputStream
                 )
-                // Header not recognized
                 else -> throw SignatureDatabaseException()
             }
         }

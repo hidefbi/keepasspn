@@ -22,7 +22,6 @@ package com.keepasspn.database.element
 
 import com.keepasspn.database.element.binary.BinaryCache
 import com.keepasspn.database.element.binary.BinaryData
-import com.keepasspn.database.element.database.DatabaseKDB
 import com.keepasspn.database.element.database.DatabaseKDBX
 import com.keepasspn.database.element.icon.IconImageCustom
 import com.keepasspn.database.element.icon.IconImageStandard
@@ -33,19 +32,18 @@ import java.util.UUID
 /**
  * Standard and custom icons of the loaded database.
  *
- * The icons belong to the KDB or KDBX database currently loaded, so they are read through
- * [kdb], [kdbx] and [binaryCache] at each call, as the database may change.
+ * The icons belong to the database currently loaded, so they are read through
+ * [kdbx] and [binaryCache] at each call, as the database may change.
  */
 internal class DatabaseIcons(
-    private val kdb: () -> DatabaseKDB?,
     private val kdbx: () -> DatabaseKDBX?,
     private val binaryCache: () -> BinaryCache,
 ) {
 
     private val iconsManager: IconsManager
         get() {
-            return kdb()?.iconsManager ?: kdbx()?.iconsManager
-            ?: IconsManager(NUMBER_STANDARD_ICONS)
+            return kdbx()?.iconsManager
+                ?: IconsManager(NUMBER_STANDARD_ICONS)
         }
 
     fun doForEachStandardIcons(action: (IconImageStandard) -> Unit) {

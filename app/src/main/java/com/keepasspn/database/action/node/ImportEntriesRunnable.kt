@@ -167,12 +167,6 @@ class ImportEntriesRunnable(
                 fields.add(Field("TOTP", ProtectedString(true, otpUri)))
             }
             entryInfo.customFields = fields
-        } else {
-            // Legacy KDB databases have no custom fields: the values are kept in the notes instead
-            val lines = mutableListOf(imported.notes)
-            imported.fields.forEach { field -> lines.add("${field.name}: ${field.value}") }
-            if (otpElement == null && otpUri != null) lines.add("TOTP: $otpUri")
-            entryInfo.notes = lines.filter { it.isNotEmpty() }.joinToString("\n")
         }
 
         database.createEntry(entryInfo)?.let { entry ->

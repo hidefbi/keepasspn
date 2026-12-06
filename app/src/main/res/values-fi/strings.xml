@@ -303,7 +303,6 @@
     <string name="personal_identification_number">PIN</string>
     <string name="public_key">Julkinen avain</string>
     <string name="private_key">Salainen avain</string>
-    <string name="error_word_reserved">Tämä sana on varattu, eikä sitä voi käyttää.</string>
     <string name="error_otp_type">Olemassaolevaa OTP-tyyppiä ei ole tunnistettu tällä lomakkeella, ja sen validointi ei välttämättä enää tuota polettia oikein.</string>
     <string name="show_uuid_summary">Näyttää tietueen tai ryhmän UUID-tunnisteen</string>
     <string name="generate_keyfile">Luo avaintiedosto</string>
@@ -325,7 +324,6 @@
     <string name="error_remove_file">Virhe poistaessa tiedoston tietoja.</string>
     <string name="error_response_already_provided">Vastaus on jo annettu.</string>
     <string name="error_no_response_from_challenge">Vastausta haasteeseen ei voitu saada.</string>
-    <string name="error_unable_merge_database_kdb">Ei voitu yhdistää kdb-tietokantatiedostoon.</string>
     <string name="error_location_unknown">Tietokannan sijainti on tuntematon, tietokantatoimintoa ei voida suorittaa.</string>
     <string name="error_hardware_key_unsupported">Laitteistoavainta ei tueta.</string>
     <string name="error_empty_key">Avain ei voi olla tyhjä.</string>

@@ -390,7 +390,6 @@
     <string name="error_field_name_already_exists">O nome do campo já existe.</string>
     <string name="error_registration_read_only">Não é permitido salvar um novo item em um banco de dados somente de leitura.</string>
     <string name="error_otp_type">O tipo de OTP existente não é reconhecido por este formulário, e sua validação pode não gerar mais o token corretamente.</string>
-    <string name="error_word_reserved">Esta palavra é reservada e não pode ser usada.</string>
     <string name="version">Versão</string>
     <string name="template">Modelo</string>
     <string name="standard">Padrão</string>
@@ -554,7 +553,6 @@
     <string name="waiting_challenge_response">Aguardando a resposta do desafio…</string>
     <string name="error_cancel_by_user">Cancelado pelo usuário.</string>
     <string name="error_hardware_key_unsupported">A chave física não é suportada.</string>
-    <string name="error_unable_merge_database_kdb">Não é possível mesclar a partir de um arquivo de banco de dados kbd.</string>
     <string name="error_location_unknown">Localização do banco de dados desconhecida, a ação do banco de dados não pode ser executada.</string>
     <string name="error_empty_key">A chave não pode estar vazia.</string>
     <string name="hardware_key">Chave física</string>

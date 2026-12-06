@@ -464,7 +464,6 @@
     <string name="import_app_properties_summary">Vælg en fil for at importere app-indstillinger</string>
     <string name="import_app_properties_title">Importér app-indstillinger</string>
     <string name="error_move_group_here">Du kan ikke flytte en gruppe hertil.</string>
-    <string name="error_word_reserved">Dette ord er reserveret og kan ikke bruges.</string>
     <string name="expired">Udløbet</string>
     <string name="tags">Tags</string>
     <string name="content_description_database_color">Databasefarve</string>
@@ -510,7 +509,6 @@
     <string name="holder">Holder</string>
     <string name="error_no_hardware_key">Vælg en hardwarenøgle.</string>
     <string name="error_XML_malformed">XML forkert udformet.</string>
-    <string name="error_unable_merge_database_kdb">Kan ikke flette fra en database V1.</string>
     <string name="error_response_already_provided">Svar allerede givet.</string>
     <string name="error_cancel_by_user">Annulleret af bruger.</string>
     <string name="error_driver_required">Driver til %1$s er påkrævet.</string>

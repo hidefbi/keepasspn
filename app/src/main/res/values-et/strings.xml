@@ -140,7 +140,6 @@
     <string name="error_empty_key">Võti ei tohi olla tühi.</string>
     <string name="error_invalid_OTP">Vigane OTP salasõna.</string>
     <string name="error_move_group_here">Gruppi ei saa siia tõsta.</string>
-    <string name="error_word_reserved">See sõna on reserveeritud muuks kasutuseks ning sa ei saa teda pruukida.</string>
     <string name="rounds">Iteratsioonide kordi</string>
     <string name="error_otp_period">Ajavahemik peab jääma %1$d ja %2$d vahele.</string>
     <string name="length">Pikkus</string>
@@ -193,7 +192,6 @@
     <string name="menu_reload_database">Laadi andmed uuesti</string>
     <string name="menu_delete">Kustuta</string>
     <string name="menu_paste">Aseta</string>
-    <string name="error_unable_merge_database_kdb">Mestimine teise kdb andmebaasifailiga ei õnnestu.</string>
     <string name="error_location_unknown">Andmebaasi asukoht pole teada ja toimingut andmebaasiga ei saa teha.</string>
     <string name="menu_empty_recycle_bin">Tühjenda prügikast</string>
     <string name="menu_restore_entry_history">Taasta ajalugu</string>

@@ -80,7 +80,6 @@
     <string name="error_registration_read_only">Hindi pinapayagan ang pag-save ng bagong item sa read-only na database.</string>
     <string name="error_no_response_from_challenge">Hindi makuha ang tugon mula sa challenge.</string>
     <string name="error_driver_required">Kinakailangan ang driver para sa %1$s.</string>
-    <string name="error_unable_merge_database_kdb">Hindi maisama mula sa database V1.</string>
     <string name="error_location_unknown">Hindi alam ang lokasyon ng database, hindi maisasagawa ang aksyon sa database.</string>
     <string name="file_not_found_content">Hindi mahanap ang file. Subukang i-buksan muli mula sa iyong file browser.</string>
     <string name="menu_empty_recycle_bin">I-empty ang recycle bin</string>
@@ -133,7 +132,6 @@
     <string name="error_file_not_create">Hindi magawa ang file.</string>
     <string name="error_invalid_OTP">Hindi wastong OTP secret.</string>
     <string name="error_no_name">Maglagay ng pangalan.</string>
-    <string name="error_word_reserved">Nakareserba ang salita na ito at hindi magagamit.</string>
     <string name="error_no_hardware_key">Pumili ng hardware key.</string>
     <string name="error_out_of_memory">Walang memory para i-load ang iyong buong database.</string>
     <string name="error_XML_malformed">Hindi nabuo ng mabuti ang XML.</string>

@@ -339,7 +339,6 @@
     <string name="account">الحساب</string>
     <string name="bank">البنك</string>
     <string name="secure_note">ملاحظة آمنة</string>
-    <string name="error_word_reserved">هذه الكلمة محجوزة ولا يمكن استخدامها.</string>
     <string name="error_field_name_already_exists">اسم الحقل موجود بالفعل.</string>
     <string name="error_file_to_big">الملف الذي تحاول رفعه كبير جدًا.</string>
     <string name="error_upload_file">حدث خطأ أثناء رفع بيانات الملف.</string>
@@ -523,7 +522,6 @@
     <string name="error_response_already_provided">تم تقديم الرد بالفعل.</string>
     <string name="error_no_response_from_challenge">تعذر الحصول على الاستجابة من التحدي.</string>
     <string name="error_driver_required">يلزم وجود برنامج تشغيل لـ %1$s.</string>
-    <string name="error_unable_merge_database_kdb">تعذر دمج الملف مع ملف قاعدة بيانات kdb..</string>
     <string name="error_location_unknown">موقع قاعدة البيانات غير معروف، ولا يمكن تنفيذ أي إجراء على قاعدة البيانات.</string>
     <string name="menu_device_unlock_settings_summary">القياسات الحيوية، بيانات اعتماد الجهاز</string>
     <string name="menu_database_settings_summary">البيانات الوصفية، سلة المحذوفات، القوالب، السجل</string>

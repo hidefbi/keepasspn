@@ -132,7 +132,6 @@
     <string name="number">מספר</string>
     <string name="email">דוא\"ל</string>
     <string name="email_address">כתובת דוא\"ל</string>
-    <string name="error_word_reserved">מילה זו שמורה ולא ניתן להשתמש בה.</string>
     <string name="error_remove_file">אירעה שגיאה בעת הסרת נתוני הקובץ.</string>
     <string name="error_file_to_big">הקובץ שאתה מנסה להעלות גדול מדי.</string>
     <string name="error_otp_type">סוג הסיסמה החד־פעמית (OTP) הקיים אינו מזוהה על ידי טופס זה, ייתכן שהאימות שלו לא ייצור עוד את האסימון כראוי.</string>
@@ -162,7 +161,6 @@
     <string name="error_cancel_by_user">בוטל על ידי המשתמש.</string>
     <string name="error_driver_required">נדרש מנהל התקן עבור %1$s.</string>
     <string name="error_location_unknown">מיקום מסד הנתונים אינו ידוע, לא ניתן לבצע פעולת מסד נתונים.</string>
-    <string name="error_unable_merge_database_kdb">לא ניתן למזג עם קובץ מסד נתונים kdb.</string>
     <string name="error_hardware_key_unsupported">מפתח חומרה אינו נתמך.</string>
     <string name="error_empty_key">המפתח לא יכול להיות ריק.</string>
     <string name="file_not_found_content">לא ניתן למצוא את הקובץ</string>

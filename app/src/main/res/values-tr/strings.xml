@@ -458,7 +458,6 @@
     <string name="import_app_properties_title">Uygulama ayarlarını içe aktar</string>
     <string name="error_start_database_action">Veri tabanında bir eylem gerçekleştirilirken bir hata oluştu.</string>
     <string name="error_move_group_here">Bir grubu buraya taşıyamazsınız.</string>
-    <string name="error_word_reserved">Bu sözcük ayrılmıştır ve kullanılamaz.</string>
     <string name="templates">Şablonlar</string>
     <string name="templates_group_uuid_title">Şablonlar grubu</string>
     <string name="templates_group_enable_summary">Bir girdinin alanlarını doldurmak için dinamik şablonlar kullanın</string>
@@ -547,7 +546,6 @@
     <string name="word_separator">Ayırıcı</string>
     <string name="error_empty_key">Anahtar boş olamaz.</string>
     <string name="remember_hardware_key_title">Donanım anahtarlarını hatırla</string>
-    <string name="error_unable_merge_database_kdb">kdb veri tabanı dosyasıyla birleştirme yapılamıyor.</string>
     <string name="error_location_unknown">Veri tabanı konumu bilinmiyor, veri tabanı eylemi gerçekleştirilemiyor.</string>
     <string name="error_hardware_key_unsupported">Donanım anahtarı desteklenmiyor.</string>
     <string name="corrupted_file">Bozuk dosya.</string>

@@ -138,7 +138,6 @@
     <string name="error_file_not_create">Could not create file.</string>
     <string name="error_invalid_OTP">Invalid OTP secret.</string>
     <string name="error_no_name">Enter a name.</string>
-    <string name="error_word_reserved">This word is reserved and cannot be used.</string>
     <string name="error_nokeyfile">Select a keyfile.</string>
     <string name="error_no_hardware_key">Select a hardware key.</string>
     <string name="error_out_of_memory">No memory to load your entire database.</string>
@@ -181,7 +180,6 @@
     <string name="error_no_response_from_challenge">Unable to get the response from the challenge.</string>
     <string name="error_cancel_by_user">Cancelled by user.</string>
     <string name="error_driver_required">Driver for %1$s is required.</string>
-    <string name="error_unable_merge_database_kdb">Unable to merge with a kdb database file.</string>
     <string name="error_location_unknown">Database location is unknown, database action cannot be performed.</string>
     <string name="error_hardware_key_unsupported">Hardware key is not supported.</string>
     <string name="error_empty_key">Key cannot be empty.</string>

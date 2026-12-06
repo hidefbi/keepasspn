@@ -453,7 +453,6 @@
     <string name="error_upload_file">Surgiu um erro ao tentar enviar o ficheiro de dados.</string>
     <string name="error_file_to_big">O ficheiro que está a tentar enviar é demasiado grande.</string>
     <string name="error_otp_type">O tipo de OTP existente não é reconhecido por este formulário e a sua validação pode já não gerar o token corretamente.</string>
-    <string name="error_word_reserved">Esta palavra está reservada e não pode ser utilizada.</string>
     <string name="version">Versão</string>
     <string name="template">Modelo</string>
     <string name="secure_note">Nota segura</string>
@@ -531,7 +530,6 @@
     <string name="hardware_key">Chave física</string>
     <string name="error_no_hardware_key">Selecione uma chave física.</string>
     <string name="error_XML_malformed">XML malformado.</string>
-    <string name="error_unable_merge_database_kdb">Não é possível fundir com um ficheiro de base de dados kdb.</string>
     <string name="error_cancel_by_user">Cancelado pelo utilizador.</string>
     <string name="error_driver_required">É necessário o driver para %1$s.</string>
     <string name="error_location_unknown">A localização da base de dados é desconhecida, a ação da base de dados não pode ser executada.</string>

@@ -416,7 +416,6 @@
     <string name="lock_database_screen_off_title">Заключване на екрана</string>
     <string name="database_data_remove_unlinked_attachments_title">Премахване на несвързани данни</string>
     <string name="warning_sure_add_file">Добавяне на файла въпреки това?</string>
-    <string name="error_unable_merge_database_kdb">Не е възможно обединяване с хранилище във формат KBD.</string>
     <string name="memory_usage_explanation">Количество памет, използвана от функцията за извличане на ключове.</string>
     <string name="warning_database_already_opened">Има отворено хранилище, затворете го, за да отворите друго</string>
     <string name="warning_replace_file">При добавяне на този файл ще бъде заменен вече съществуващ.</string>
@@ -494,7 +493,6 @@
     <string name="autofill_application_id_blocklist_summary">Списък от приложения, в които автоматично попълване да не работи</string>
     <string name="autofill_block">Спиране на автоматичното попълване</string>
     <string name="keyboard_previous_lock_title">Заключване на хранилище</string>
-    <string name="error_word_reserved">Тази дума е запазена и не може да бъде използвана.</string>
     <string name="error_load_database">Хранилището не може да бъде заредено.</string>
     <string name="error_create_database_file">С тази парола и ключ хранилище не може да бъде създадено.</string>
     <string name="error_duplicate_file">Файл с тези данни съществува.</string>

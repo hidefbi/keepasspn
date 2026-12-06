@@ -238,7 +238,6 @@
     <string name="error_otp_type">نوع OTP موجود توسط این فرم شناخته نمی شود ، اعتبار آن ممکن است دیگر توکن را به درستی تولید نکند.</string>
     <string name="id_card">ID Card</string>
     <string name="card_verification_value">CVV</string>
-    <string name="error_word_reserved">این کلمه رزرو است و نمی توان از آن استفاده کرد.</string>
     <string name="version">نسخه</string>
     <string name="template">الگو</string>
     <string name="standard">استاندارد</string>

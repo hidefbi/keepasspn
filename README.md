@@ -101,6 +101,7 @@ Messages and keys follow the OpenPGP standard, so gpg and other OpenPGP tools ca
 ## Features
 
 - Opening KDBX databases from local storage or a document provider.
+- KeePass 1 (.kdb) files are not supported. Import them in KeePassXC and save as KDBX.
 - The Android Autofill service.
 - Passkey provider support for Credential Manager.
 - PGP: generate keys, encrypt, decrypt, sign and verify text or files up to 50 MB. Works with gpg.

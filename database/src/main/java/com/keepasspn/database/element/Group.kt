@@ -23,13 +23,11 @@ package com.keepasspn.database.element
 import android.os.Parcel
 import android.os.Parcelable
 import com.keepasspn.database.element.database.DatabaseVersioned
-import com.keepasspn.database.element.group.GroupKDB
 import com.keepasspn.database.element.group.GroupKDBX
 import com.keepasspn.database.element.group.GroupVersionedInterface
 import com.keepasspn.database.element.icon.IconImage
 import com.keepasspn.database.element.node.Node
 import com.keepasspn.database.element.node.NodeId
-import com.keepasspn.database.element.node.NodeIdInt
 import com.keepasspn.database.element.node.NodeIdUUID
 import com.keepasspn.database.element.node.NodeType
 import com.keepasspn.utils.readParcelableCompat
@@ -39,8 +37,6 @@ typealias GroupId = NodeId<*>
 
 class Group : Node, GroupVersionedInterface<Group, Entry> {
 
-    var groupKDB: GroupKDB? = null
-        private set
     var groupKDBX: GroupKDBX? = null
         private set
 
@@ -54,34 +50,19 @@ class Group : Node, GroupVersionedInterface<Group, Entry> {
      * Use this constructor to copy a Group
      */
     constructor(group: Group) {
-        if (group.groupKDB != null) {
-            if (this.groupKDB == null)
-                this.groupKDB = GroupKDB()
-        }
         if (group.groupKDBX != null) {
-            if (this.groupKDBX == null)
-                this.groupKDBX = GroupKDBX()
-        }
-        group.groupKDB?.let {
-            this.groupKDB?.updateWith(it)
+            this.groupKDBX = GroupKDBX()
         }
         group.groupKDBX?.let {
             this.groupKDBX?.updateWith(it)
         }
     }
 
-    constructor(group: GroupKDB) {
-        this.groupKDBX = null
-        this.groupKDB = group
-    }
-
     constructor(group: GroupKDBX) {
-        this.groupKDB = null
         this.groupKDBX = group
     }
 
     constructor(parcel: Parcel) {
-        groupKDB = parcel.readParcelableCompat()
         groupKDBX = parcel.readParcelableCompat()
     }
 
@@ -100,24 +81,21 @@ class Group : Node, GroupVersionedInterface<Group, Entry> {
     }
 
     override fun writeToParcel(dest: Parcel, flags: Int) {
-        dest.writeParcelable(groupKDB, flags)
         dest.writeParcelable(groupKDBX, flags)
     }
 
     override val nodeId: GroupId
-        get() = groupKDBX?.nodeId ?: groupKDB?.nodeId ?: NodeIdUUID()
+        get() = groupKDBX?.nodeId ?: NodeIdUUID()
 
     override var title: String
-        get() = groupKDB?.title ?: groupKDBX?.title ?: ""
+        get() = groupKDBX?.title ?: ""
         set(value) {
-            groupKDB?.title = value
             groupKDBX?.title = value
         }
 
     override var icon: IconImage
-        get() = groupKDB?.icon ?: groupKDBX?.icon ?: IconImage()
+        get() = groupKDBX?.icon ?: IconImage()
         set(value) {
-            groupKDB?.icon = value
             groupKDBX?.icon = value
         }
 
@@ -140,38 +118,24 @@ class Group : Node, GroupVersionedInterface<Group, Entry> {
 
     override var parent: Group?
         get() {
-            groupKDB?.parent?.let {
-                return Group(it)
-            }
             groupKDBX?.parent?.let {
                 return Group(it)
             }
             return null
         }
         set(value) {
-            groupKDB?.parent = value?.groupKDB
             groupKDBX?.parent = value?.groupKDBX
         }
 
     override fun containsParent(): Boolean {
-        return groupKDB?.containsParent() ?: groupKDBX?.containsParent() ?: false
+        return groupKDBX?.containsParent() ?: false
     }
 
     override fun afterAssignNewParent() {
-        groupKDB?.afterAssignNewParent()
         groupKDBX?.afterAssignNewParent()
     }
 
     fun addChildrenFrom(group: Group) {
-        group.groupKDB?.getChildEntries()?.forEach { entryToAdd ->
-            groupKDB?.addChildEntry(entryToAdd)
-            entryToAdd.parent = groupKDB
-        }
-        group.groupKDB?.getChildGroups()?.forEach { groupToAdd ->
-            groupKDB?.addChildGroup(groupToAdd)
-            groupToAdd.parent = groupKDB
-        }
-
         group.groupKDBX?.getChildEntries()?.forEach { entryToAdd ->
             groupKDBX?.addChildEntry(entryToAdd)
             entryToAdd.parent = groupKDBX
@@ -183,15 +147,11 @@ class Group : Node, GroupVersionedInterface<Group, Entry> {
     }
 
     override fun touch(modified: Boolean, touchParents: Boolean) {
-        groupKDB?.touch(modified, touchParents)
         groupKDBX?.touch(modified, touchParents)
     }
 
     override fun isContainedIn(container: Group): Boolean {
         var contained: Boolean? = null
-        container.groupKDB?.let {
-            contained = groupKDB?.isContainedIn(it)
-        }
         container.groupKDBX?.let {
             contained = groupKDBX?.isContainedIn(it)
         }
@@ -199,48 +159,41 @@ class Group : Node, GroupVersionedInterface<Group, Entry> {
     }
 
     override fun indexInParent(): Int {
-        return groupKDB?.indexInParent()
-                ?: groupKDBX?.indexInParent()
-                ?: -1
+        return groupKDBX?.indexInParent() ?: -1
     }
 
     override var creationTime: DateInstant
-        get() = groupKDB?.creationTime ?: groupKDBX?.creationTime ?: DateInstant()
+        get() = groupKDBX?.creationTime ?: DateInstant()
         set(value) {
-            groupKDB?.creationTime = value
             groupKDBX?.creationTime = value
         }
 
     override var lastModificationTime: DateInstant
-        get() = groupKDB?.lastModificationTime ?: groupKDBX?.lastModificationTime ?: DateInstant()
+        get() = groupKDBX?.lastModificationTime ?: DateInstant()
         set(value) {
-            groupKDB?.lastModificationTime = value
             groupKDBX?.lastModificationTime = value
         }
 
     override var lastAccessTime: DateInstant
-        get() = groupKDB?.lastAccessTime ?: groupKDBX?.lastAccessTime ?: DateInstant()
+        get() = groupKDBX?.lastAccessTime ?: DateInstant()
         set(value) {
-            groupKDB?.lastAccessTime = value
             groupKDBX?.lastAccessTime = value
         }
 
     override var expiryTime: DateInstant
-        get() = groupKDB?.expiryTime ?: groupKDBX?.expiryTime ?: DateInstant()
+        get() = groupKDBX?.expiryTime ?: DateInstant()
         set(value) {
-            groupKDB?.expiryTime = value
             groupKDBX?.expiryTime = value
         }
 
     override var expires: Boolean
-        get() = groupKDB?.expires ?: groupKDBX?.expires ?: false
+        get() = groupKDBX?.expires ?: false
         set(value) {
-            groupKDB?.expires = value
             groupKDBX?.expires = value
         }
 
     override val isCurrentlyExpires: Boolean
-        get() = groupKDB?.isCurrentlyExpires ?: groupKDBX?.isCurrentlyExpires ?: false
+        get() = groupKDBX?.isCurrentlyExpires ?: false
 
     var notes: String?
         get() = groupKDBX?.notes
@@ -257,23 +210,15 @@ class Group : Node, GroupVersionedInterface<Group, Entry> {
         }
 
     override fun getChildGroups(): List<Group> {
-        return groupKDB?.getChildGroups()?.map {
+        return groupKDBX?.getChildGroups()?.map {
             Group(it)
-        } ?:
-        groupKDBX?.getChildGroups()?.map {
-            Group(it)
-        } ?:
-        listOf()
+        } ?: listOf()
     }
 
     override fun getChildEntries(): List<Entry> {
-        return groupKDB?.getChildEntries()?.map {
+        return groupKDBX?.getChildEntries()?.map {
             Entry(it)
-        } ?:
-        groupKDBX?.getChildEntries()?.map {
-            Entry(it)
-        } ?:
-        listOf()
+        } ?: listOf()
     }
 
     /**
@@ -305,101 +250,56 @@ class Group : Node, GroupVersionedInterface<Group, Entry> {
     }
 
     override fun addChildGroup(group: Group) {
-        group.groupKDB?.let {
-            groupKDB?.addChildGroup(it)
-        }
         group.groupKDBX?.let {
             groupKDBX?.addChildGroup(it)
         }
     }
 
     override fun addChildEntry(entry: Entry) {
-        entry.entryKDB?.let {
-            groupKDB?.addChildEntry(it)
-        }
         entry.entryKDBX?.let {
             groupKDBX?.addChildEntry(it)
         }
     }
 
     override fun updateChildGroup(group: Group) {
-        group.groupKDB?.let {
-            groupKDB?.updateChildGroup(it)
-        }
         group.groupKDBX?.let {
             groupKDBX?.updateChildGroup(it)
         }
     }
 
     override fun updateChildEntry(entry: Entry) {
-        entry.entryKDB?.let {
-            groupKDB?.updateChildEntry(it)
-        }
         entry.entryKDBX?.let {
             groupKDBX?.updateChildEntry(it)
         }
     }
 
     fun moveChildGroupToIndex(group: Group, targetIndex: Int) {
-        group.groupKDB?.let {
-            groupKDB?.moveChildGroupToIndex(it, targetIndex)
-        }
         group.groupKDBX?.let {
             groupKDBX?.moveChildGroupToIndex(it, targetIndex)
         }
     }
 
     fun moveChildEntryToIndex(entry: Entry, targetIndex: Int) {
-        entry.entryKDB?.let {
-            groupKDB?.moveChildEntryToIndex(it, targetIndex)
-        }
         entry.entryKDBX?.let {
             groupKDBX?.moveChildEntryToIndex(it, targetIndex)
         }
     }
 
     override fun removeChildGroup(group: Group) {
-        group.groupKDB?.let {
-            groupKDB?.removeChildGroup(it)
-        }
         group.groupKDBX?.let {
             groupKDBX?.removeChildGroup(it)
         }
     }
 
     override fun removeChildEntry(entry: Entry) {
-        entry.entryKDB?.let {
-            groupKDB?.removeChildEntry(it)
-        }
         entry.entryKDBX?.let {
             groupKDBX?.removeChildEntry(it)
         }
     }
 
     override fun removeChildren() {
-        groupKDB?.removeChildren()
         groupKDBX?.removeChildren()
     }
-
-    /*
-      ------------
-      KDB Methods
-      ------------
-     */
-
-    var nodeIdKDB: NodeId<Int>
-        get() = groupKDB?.nodeId ?: NodeIdInt()
-        set(value) { groupKDB?.nodeId = value }
-
-    fun setNodeId(id: NodeIdInt) {
-        groupKDB?.nodeId = id
-    }
-
-    /*
-      ------------
-      KDBX Methods
-      ------------
-     */
 
     var nodeIdKDBX: NodeId<UUID>
         get() = groupKDBX?.nodeId ?: NodeIdUUID()
@@ -437,20 +337,17 @@ class Group : Node, GroupVersionedInterface<Group, Entry> {
 
         other as Group
 
-        if (groupKDB != other.groupKDB) return false
         if (groupKDBX != other.groupKDBX) return false
 
         return true
     }
 
     override fun hashCode(): Int {
-        var result = groupKDB?.hashCode() ?: 0
-        result = 31 * result + (groupKDBX?.hashCode() ?: 0)
-        return result
+        return groupKDBX?.hashCode() ?: 0
     }
 
     override fun toString(): String {
-        return groupKDB?.toString() ?: groupKDBX?.toString() ?: "Undefined"
+        return groupKDBX?.toString() ?: "Undefined"
     }
 
 

@@ -22,19 +22,11 @@ package com.keepasspn.database.merge
 
 import com.keepasspn.database.element.Attachment
 import com.keepasspn.database.element.CustomData
-import com.keepasspn.database.element.DateInstant
 import com.keepasspn.database.element.DeletedObject
-import com.keepasspn.database.element.EntryId
-import com.keepasspn.database.element.database.DatabaseKDB
 import com.keepasspn.database.element.database.DatabaseKDBX
-import com.keepasspn.database.element.entry.EntryKDB
 import com.keepasspn.database.element.entry.EntryKDBX
-import com.keepasspn.database.element.group.GroupKDB
 import com.keepasspn.database.element.group.GroupKDBX
 import com.keepasspn.database.element.node.NodeHandler
-import com.keepasspn.database.element.node.NodeId
-import com.keepasspn.database.element.node.NodeIdInt
-import com.keepasspn.database.element.node.NodeIdUUID
 import com.keepasspn.database.element.node.NodeVersioned
 import com.keepasspn.utils.readAllBytes
 import java.io.IOException
@@ -43,145 +35,6 @@ import java.util.UUID
 class DatabaseKDBXMerger(private var database: DatabaseKDBX) {
 
     var isRAMSufficient: (memoryWanted: ULong) -> Boolean = { true }
-
-    /**
-     * Merge a KDB database in a KDBX database, by default all data are copied from the KDB
-     */
-    fun merge(databaseToMerge: DatabaseKDB) {
-        val rootGroup = database.rootGroup
-        val rootGroupId = rootGroup?.nodeId
-        val rootGroupToMerge = databaseToMerge.rootGroup
-        val rootGroupIdToMerge = rootGroupToMerge?.nodeId
-
-        if (rootGroupId == null || rootGroupIdToMerge == null) {
-            throw IOException("Database is not open")
-        }
-
-        // Replace the UUID of the KDB root group to init seed
-        databaseToMerge.removeGroupIndex(rootGroupToMerge)
-        rootGroupToMerge.nodeId = NodeIdInt(0)
-        databaseToMerge.addGroupIndex(rootGroupToMerge)
-
-        // Merge children
-        rootGroupToMerge.doForEachChild(
-            object : NodeHandler<EntryKDB>() {
-                override fun operate(node: EntryKDB): Boolean {
-                    mergeEntry(rootGroup.nodeId, node, databaseToMerge)
-                    return true
-                }
-            },
-            object : NodeHandler<GroupKDB>() {
-                override fun operate(node: GroupKDB): Boolean {
-                    mergeGroup(rootGroup.nodeId, node, databaseToMerge)
-                    return true
-                }
-            }
-        )
-    }
-
-    /**
-     * Utility method to transform KDB id nodes in KDBX id nodes
-     */
-    private fun getNodeIdUUIDFrom(seed: EntryId, intId: NodeId<Int>): EntryId {
-        val seedUUID = seed.id
-        val idInt = intId.id
-        return NodeIdUUID(UUID(seedUUID.mostSignificantBits, seedUUID.leastSignificantBits + idInt))
-    }
-
-    /**
-     * Utility method to merge a KDB entry
-     */
-    private fun mergeEntry(seed: EntryId, nodeToMerge: EntryKDB, databaseToMerge: DatabaseKDB) {
-        val entryId: EntryId = nodeToMerge.nodeId
-        val entry = database.getEntryById(entryId)
-
-        databaseToMerge.getEntryById(entryId)?.let { srcEntryToMerge ->
-            // Do not merge meta stream elements
-            if (!srcEntryToMerge.isMetaStream()) {
-                // Retrieve parent in current database
-                var parentEntryToMerge: GroupKDBX? = null
-                srcEntryToMerge.parent?.nodeId?.let {
-                    val parentGroupIdToMerge = getNodeIdUUIDFrom(seed, it)
-                    parentEntryToMerge = database.getGroupById(parentGroupIdToMerge)
-                }
-                // Copy attachment
-                var newAttachment: Attachment? = null
-                srcEntryToMerge.getAttachment(databaseToMerge.attachmentPool)?.let { attachment ->
-                    val binarySize = attachment.binaryData.getSize()
-                    val binaryData = database.buildNewBinaryAttachment(
-                        isRAMSufficient.invoke(binarySize.toULong()),
-                        attachment.binaryData.isCompressed,
-                        attachment.binaryData.isProtected
-                    )
-                    attachment.binaryData.getInputDataStream(databaseToMerge.binaryCache)
-                        .use { inputStream ->
-                            binaryData.getOutputDataStream(database.binaryCache)
-                                .use { outputStream ->
-                                    inputStream.readAllBytes { buffer ->
-                                        outputStream.write(buffer)
-                                    }
-                                }
-                        }
-                    newAttachment = Attachment(attachment.name, binaryData)
-                }
-                // Create new entry format
-                val entryToMerge = EntryKDBX().apply {
-                    this.nodeId = srcEntryToMerge.nodeId
-                    this.icon = srcEntryToMerge.icon
-                    this.creationTime = DateInstant(srcEntryToMerge.creationTime)
-                    this.lastModificationTime = DateInstant(srcEntryToMerge.lastModificationTime)
-                    this.lastAccessTime = DateInstant(srcEntryToMerge.lastAccessTime)
-                    this.expiryTime = DateInstant(srcEntryToMerge.expiryTime)
-                    this.expires = srcEntryToMerge.expires
-                    this.title = srcEntryToMerge.title
-                    this.username = srcEntryToMerge.username
-                    this.password = srcEntryToMerge.password
-                    this.url = srcEntryToMerge.url
-                    this.notes = srcEntryToMerge.notes
-                    newAttachment?.let {
-                        this.putAttachment(it, database.attachmentPool)
-                    }
-                }
-                if (entry != null) {
-                    entry.updateWith(entryToMerge, false)
-                } else if (parentEntryToMerge != null) {
-                    database.addEntryTo(entryToMerge, parentEntryToMerge)
-                }
-            }
-        }
-    }
-
-    /**
-     * Utility method to merge a KDB group
-     */
-    private fun mergeGroup(seed: EntryId, nodeToMerge: GroupKDB, databaseToMerge: DatabaseKDB) {
-        val groupId: NodeId<Int> = nodeToMerge.nodeId
-        val group = database.getGroupById(getNodeIdUUIDFrom(seed, groupId))
-
-        databaseToMerge.getGroupById(groupId)?.let { srcGroupToMerge ->
-            // Retrieve parent in current database
-            var parentGroupToMerge: GroupKDBX? = null
-            srcGroupToMerge.parent?.nodeId?.let {
-                val parentGroupIdToMerge = getNodeIdUUIDFrom(seed, it)
-                parentGroupToMerge = database.getGroupById(parentGroupIdToMerge)
-            }
-            val groupToMerge = GroupKDBX().apply {
-                this.nodeId = getNodeIdUUIDFrom(seed, srcGroupToMerge.nodeId)
-                this.icon = srcGroupToMerge.icon
-                this.creationTime = DateInstant(srcGroupToMerge.creationTime)
-                this.lastModificationTime = DateInstant(srcGroupToMerge.lastModificationTime)
-                this.lastAccessTime = DateInstant(srcGroupToMerge.lastAccessTime)
-                this.expiryTime = DateInstant(srcGroupToMerge.expiryTime)
-                this.expires = srcGroupToMerge.expires
-                this.title = srcGroupToMerge.title
-            }
-            if (group != null) {
-                group.updateWith(groupToMerge, false)
-            } else if (parentGroupToMerge != null) {
-                database.addGroupTo(groupToMerge, parentGroupToMerge)
-            }
-        }
-    }
 
     /**
      * Merge a KDBX database in a KDBX database,

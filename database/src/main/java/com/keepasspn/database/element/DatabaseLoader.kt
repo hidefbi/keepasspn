@@ -23,11 +23,9 @@ package com.keepasspn.database.element
 import com.keepasspn.database.NoOpLog
 import com.keepasspn.database.crypto.kdf.KdfEngine
 import com.keepasspn.database.crypto.kdf.Limits
-import com.keepasspn.database.element.database.DatabaseKDB
 import com.keepasspn.database.element.database.DatabaseKDBX
 import com.keepasspn.database.exception.DatabaseException
 import com.keepasspn.database.exception.DatabaseInputException
-import com.keepasspn.database.file.input.DatabaseInputKDB
 import com.keepasspn.database.file.input.DatabaseInputKDBX
 import com.keepasspn.hardware.HardwareKey
 import com.keepasspn.tasks.ProgressTaskUpdater
@@ -39,10 +37,8 @@ import java.io.InputStream
  * the stream over the database already in memory, keeping its master key.
  */
 internal class DatabaseLoader(
-    private val currentKdb: () -> DatabaseKDB?,
     private val currentKdbx: () -> DatabaseKDBX?,
     private val currentKdfEngine: () -> KdfEngine?,
-    private val setKdb: (DatabaseKDB) -> Unit,
     private val setKdbx: (DatabaseKDBX) -> Unit
 ) {
 
@@ -58,45 +54,27 @@ internal class DatabaseLoader(
     ) {
         try {
             currentKdfEngine()?.checkLimits(limits)
-            readDatabaseStream(databaseStream,
-                { databaseInputStream ->
-                    val databaseKDB = DatabaseKDB().apply {
-                        binaryCache.cacheDirectory = cacheDirectory
-                        changeDuplicateId = fixDuplicateUUID
-                    }
-                    DatabaseInputKDB(databaseKDB)
-                        .openDatabase(
-                            databaseInputStream,
-                            progressTaskUpdater
-                        ) {
-                            databaseKDB.deriveMasterKey(
-                                masterCredential
-                            )
-                        }
-                    setKdb(databaseKDB)
-                },
-                { databaseInputStream ->
-                    val databaseKDBX = DatabaseKDBX().apply {
-                        binaryCache.cacheDirectory = cacheDirectory
-                        changeDuplicateId = fixDuplicateUUID
-                    }
-                    DatabaseInputKDBX(databaseKDBX).apply {
-                        setMethodToCheckMemoryForBinary { memoryWanted ->
-                            limits.isMemorySufficientForBinary(memoryWanted)
-                        }
-                        openDatabase(
-                            databaseInputStream,
-                            progressTaskUpdater
-                        ) {
-                            databaseKDBX.deriveMasterKey(
-                                masterCredential,
-                                challengeResponseRetriever
-                            )
-                        }
-                    }
-                    setKdbx(databaseKDBX)
+            readDatabaseStream(databaseStream) { databaseInputStream ->
+                val databaseKDBX = DatabaseKDBX().apply {
+                    binaryCache.cacheDirectory = cacheDirectory
+                    changeDuplicateId = fixDuplicateUUID
                 }
-            )
+                DatabaseInputKDBX(databaseKDBX).apply {
+                    setMethodToCheckMemoryForBinary { memoryWanted ->
+                        limits.isMemorySufficientForBinary(memoryWanted)
+                    }
+                    openDatabase(
+                        databaseInputStream,
+                        progressTaskUpdater
+                    ) {
+                        databaseKDBX.deriveMasterKey(
+                            masterCredential,
+                            challengeResponseRetriever
+                        )
+                    }
+                }
+                setKdbx(databaseKDBX)
+            }
         } catch (e: Exception) {
             NoOpLog.e(TAG, "Unable to load the database")
             if (e is DatabaseInputException)
@@ -114,32 +92,20 @@ internal class DatabaseLoader(
         try {
             currentKdfEngine()?.checkLimits(limits)
             // Retrieve the stream from the old database
-            readDatabaseStream(databaseStream,
-                { databaseInputStream ->
-                    val databaseKDB = DatabaseKDB()
-                    DatabaseInputKDB(databaseKDB)
-                        .openDatabase(databaseInputStream, progressTaskUpdater) {
-                            currentKdb()?.let { thisDatabaseKDB ->
-                                databaseKDB.copyMasterKeyFrom(thisDatabaseKDB)
-                            }
-                        }
-                    setKdb(databaseKDB)
-                },
-                { databaseInputStream ->
-                    val databaseKDBX = DatabaseKDBX()
-                    DatabaseInputKDBX(databaseKDBX).apply {
-                        setMethodToCheckMemoryForBinary { memoryWanted ->
-                            limits.isMemorySufficientForBinary(memoryWanted)
-                        }
-                        openDatabase(databaseInputStream, progressTaskUpdater) {
-                            currentKdbx()?.let { thisDatabaseKDBX ->
-                                databaseKDBX.copyMasterKeyFrom(thisDatabaseKDBX)
-                            }
+            readDatabaseStream(databaseStream) { databaseInputStream ->
+                val databaseKDBX = DatabaseKDBX()
+                DatabaseInputKDBX(databaseKDBX).apply {
+                    setMethodToCheckMemoryForBinary { memoryWanted ->
+                        limits.isMemorySufficientForBinary(memoryWanted)
+                    }
+                    openDatabase(databaseInputStream, progressTaskUpdater) {
+                        currentKdbx()?.let { thisDatabaseKDBX ->
+                            databaseKDBX.copyMasterKeyFrom(thisDatabaseKDBX)
                         }
                     }
-                    setKdbx(databaseKDBX)
                 }
-            )
+                setKdbx(databaseKDBX)
+            }
         } catch (e: Exception) {
             NoOpLog.e(TAG, "Unable to reload the database")
             if (e is DatabaseException)

@@ -403,7 +403,6 @@
     <string name="content_description_credentials_information">Påloggingsinformasjon</string>
     <string name="templates_group_enable_summary">Bruk dynamiske maler for å fylle inn feltene for en oppføring</string>
     <string name="templates">Maler</string>
-    <string name="error_word_reserved">Dette ordet er reservert og kan ikke brukes.</string>
     <string name="enter">Enter</string>
     <string name="hint_icon_name">Ikonnavn</string>
     <string name="menu_reload_database">Last data på nytt</string>
@@ -522,7 +521,6 @@
     <string name="expired">Utløpt</string>
     <string name="hardware_key">Maskinvarenøkkel</string>
     <string name="error_no_hardware_key">Velg en maskinvarenøkkel.</string>
-    <string name="error_unable_merge_database_kdb">Kan ikke slå sammen med en kdb-databasefil.</string>
     <string name="error_location_unknown">Databaseplasseringen er ukjent, databasehandlingen kan ikke utføres.</string>
     <string name="remember_hardware_key_summary">Holder styr på maskinvarenøklene som brukes</string>
     <string name="exclude_ambiguous_chars">Ekskluder tvetydige tegn</string>

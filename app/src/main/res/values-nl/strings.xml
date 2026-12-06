@@ -465,7 +465,6 @@
     <string name="import_app_properties_title">App-instellingen importeren</string>
     <string name="error_start_database_action">Er is een fout opgetreden bij het uitvoeren van een actie op de database.</string>
     <string name="error_move_group_here">Je kunt hier geen groep verplaatsen.</string>
-    <string name="error_word_reserved">Dit woord is gereserveerd en kan niet worden gebruikt.</string>
     <string name="id_card">Identiteitskaart</string>
     <string name="personal_identification_number">Pincode</string>
     <string name="holder">Kaarthouder</string>
@@ -565,7 +564,6 @@
     <string name="enable_screenshot_mode_summary">Toestaan dat andere apps schermopnames maken van deze app</string>
     <string name="screenshot_mode_banner_text">Schermopname-modus</string>
     <string name="auto_type">Auto-Type</string>
-    <string name="error_unable_merge_database_kdb">Het is niet mogelijk je database samen te voegen met een kdb database.</string>
     <string name="error_no_hardware_key">Kies een fysieke sleutel.</string>
     <string name="remember_hardware_key_summary">Houdt de gebruikte fysieke sleutels bij</string>
     <string name="error_location_unknown">Locatie van database is onbekend, actie kan niet worden uitgevoerd.</string>

@@ -238,7 +238,6 @@
     <string name="warning_empty_password">Voleu continuar sense la protecció contra desblocatge amb contrasenya\?</string>
     <string name="error_move_group_here">No és possible moure cap grup aquí.</string>
     <string name="error_load_database_KDF_memory">No s’ha pogut carregar la clau. Proveu de reduir l\'«Ús de memòria» del KDF.</string>
-    <string name="error_word_reserved">Aquesta paraula està reservada i no es pot usar.</string>
     <string name="error_invalid_OTP">El secret OTP no és vàlid.</string>
     <string name="education_read_only_title">Protecció contra escriptura de la base de dades</string>
     <string name="html_text_dev_feature_contibute">En &lt;strong&gt;col·laborar-hi&lt;/strong&gt;,</string>
@@ -266,7 +265,6 @@
     <string name="icon_section_brand">Marca</string>
     <string name="icon_brand_none">Cap icona de marca coincideix amb aquest lloc web.</string>
     <string name="template_group_name">Plantilles</string>
-    <string name="error_unable_merge_database_kdb">No es pot fusionar d\'una base de dades V1</string>
     <string name="auto_type">Auto-Escriptura</string>
     <string name="import_app_properties_title">Importar configuració de l\'aplicació</string>
     <string name="card_verification_value">CVV</string>

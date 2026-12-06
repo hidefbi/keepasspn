@@ -463,7 +463,6 @@
     <string name="import_app_properties_title">Εισαγωγή ρυθμίσεων εφαρμογής</string>
     <string name="error_start_database_action">Παρουσιάστηκε σφάλμα κατά την εκτέλεση μιας ενέργειας στη βάση δεδομένων.</string>
     <string name="error_move_group_here">Δεν μπορείτε να μετακινήσετε μια ομάδα εδώ.</string>
-    <string name="error_word_reserved">Αυτή η λέξη είναι δεσμευμένη και δεν μπορεί να χρησιμοποιηθεί.</string>
     <string name="templates">Πρότυπα</string>
     <string name="templates_group_uuid_title">Ομάδα προτύπων</string>
     <string name="templates_group_enable_summary">Χρησιμοποιήστε δυναμικά πρότυπα για να συμπληρώσετε τα πεδία μιας καταχώρησης</string>
@@ -567,7 +566,6 @@
     <string name="screenshot_mode_banner_text">Λειτουργία στιγμιότυπου οθόνης</string>
     <string name="error_response_already_provided">Η απάντηση έχει ήδη δοθεί.</string>
     <string name="error_location_unknown">Η θέση της βάσης δεδομένων είναι άγνωστη, η ενέργεια της βάσης δεδομένων δεν μπορεί να εκτελεστεί.</string>
-    <string name="error_unable_merge_database_kdb">Δεν είναι δυνατή η συγχώνευση με μια βάση δεδομένων kdb.</string>
     <string name="error_empty_key">Το κλειδί δεν μπορεί να είναι κενό.</string>
     <string name="corrupted_file">Κατεστραμμένο αρχείο.</string>
     <string name="auto_type">Αυτόματη-Πληκτρολόγηση</string>

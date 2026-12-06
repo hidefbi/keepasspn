@@ -465,7 +465,6 @@
     <string name="export_app_properties_title">Esporta le impostazioni dell\'app</string>
     <string name="import_app_properties_summary">Seleziona un file da cui importare le impostazioni dell\'app</string>
     <string name="import_app_properties_title">Importa le impostazioni dell\'app</string>
-    <string name="error_word_reserved">Questa parola è riservata e non può essere usata.</string>
     <string name="error_move_group_here">Non puoi spostare un gruppo qui.</string>
     <string name="templates">Modelli</string>
     <string name="templates_group_uuid_title">Gruppo dei modelli</string>
@@ -556,7 +555,6 @@
     <string name="corrupted_file">File danneggiato.</string>
     <string name="enable_screenshot_mode_summary">Consenti alle app di terze parti di registrare o acquisire schermate dell\'app</string>
     <string name="error_cancel_by_user">Annullato dall\'utente.</string>
-    <string name="error_unable_merge_database_kdb">Impossibile unire con un file database kdb.</string>
     <string name="error_location_unknown">Il percorso del database è sconosciuto, non è possibile eseguire l\'azione sul database.</string>
     <string name="remember_hardware_key_title">Ricorda le chiavi hardware</string>
     <string name="remember_hardware_key_summary">Tiene traccia delle chiavi hardware usate</string>

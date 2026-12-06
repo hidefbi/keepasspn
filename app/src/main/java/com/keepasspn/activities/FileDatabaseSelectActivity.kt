@@ -284,7 +284,7 @@ class FileDatabaseSelectActivity : DatabaseModeActivity() {
      * Create a new file by calling the content provider
      */
     private fun createNewFile() {
-        mExternalFileHelper?.createDatabaseDocument(".kdbx")
+        mExternalFileHelper?.createDatabaseDocument()
     }
 
     private fun fileNoFoundAction(e: FileNotFoundException) {

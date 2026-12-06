@@ -389,7 +389,7 @@ class GroupActivity : DatabaseLockActivity() {
                             )
                         } else {
                             // Create document directly without verification
-                            mExternalFileHelper?.createDatabaseDocument(mDatabase?.defaultFileExtension)
+                            mExternalFileHelper?.createDatabaseDocument()
                         }
                     }
                     R.id.menu_lock_all -> {
@@ -785,7 +785,7 @@ class GroupActivity : DatabaseLockActivity() {
                                 mExternalFileHelper?.openDocument()
                             }
                             UserVerificationActionType.SAVE_DATABASE_COPY_TO -> {
-                                mExternalFileHelper?.createDatabaseDocument(data.database?.defaultFileExtension)
+                                mExternalFileHelper?.createDatabaseDocument()
                             }
                             else -> {}
                         }
@@ -980,8 +980,6 @@ class GroupActivity : DatabaseLockActivity() {
         breadcrumbListView?.apply {
             adapter = mBreadcrumbAdapter
         }
-
-        mGroupEditViewModel.groupNamesNotAllowed = database.groupNamesNotAllowed
 
         loadGroup()
 

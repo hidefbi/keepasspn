@@ -1,4 +1,6 @@
 KeePassPN
+ * Change: KeePass 1 (.kdb) files are not opened anymore, import them in KeePassXC and save as KDBX
+ * Change: removed a dead color preference class and the old verification scripts, nothing changes for users
  * Fix: unlock tries fingerprint or face first, then the PIN, then the master password; the keyboard opens on the field that is asked for, and a passkey request opens the PIN prompt too
  * Change: build tools moved to AGP 9.1.1, core-ktx 1.19.0, targetSdk 37, multidex and jetifier removed, nothing changes for users
  * Change: build tools moved to Kotlin 2.3.21, KSP 2.3.12, Room 2.8.5 and coroutines 1.11.0, nothing changes for users

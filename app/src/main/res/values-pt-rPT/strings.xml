@@ -459,7 +459,6 @@
     <string name="error_upload_file">Surgiu um erro ao tentar enviar o ficheiro de dados.</string>
     <string name="error_file_to_big">O ficheiro que está a tentar enviar é demasiado grande.</string>
     <string name="error_otp_type">O tipo de OTP existente não é reconhecido por este formulário, e a sua validação pode já não gerar o token corretamente.</string>
-    <string name="error_word_reserved">Esta palavra está reservada e não pode ser utilizada.</string>
     <string name="version">Versão</string>
     <string name="template">Modelo</string>
     <string name="standard">Predefinido</string>
@@ -513,7 +512,6 @@
     <string name="wireless">Wi-Fi</string>
     <string name="error_response_already_provided">Resposta já fornecida.</string>
     <string name="error_no_response_from_challenge">Não foi possível obter a resposta do desafio.</string>
-    <string name="error_unable_merge_database_kdb">Não é possível fundir com um ficheiro de base de dados kdb.</string>
     <string name="error_location_unknown">A localização da base de dados é desconhecida, a ação da base de dados não pode ser executada.</string>
     <string name="error_hardware_key_unsupported">A chave física não é suportada.</string>
     <string name="error_empty_key">A chave não pode estar vazia.</string>

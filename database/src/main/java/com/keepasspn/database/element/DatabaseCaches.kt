@@ -20,7 +20,6 @@
  */
 package com.keepasspn.database.element
 
-import com.keepasspn.database.element.database.DatabaseKDB
 import com.keepasspn.database.element.database.DatabaseKDBX
 import com.keepasspn.database.NoOpLog
 import java.io.File
@@ -30,21 +29,16 @@ import java.io.File
  * and the files of its temporary directory.
  */
 internal class DatabaseCaches(
-    private val kdb: () -> DatabaseKDB?,
     private val kdbx: () -> DatabaseKDBX?,
 ) {
 
     fun clearIndexesAndBinaries(filesDirectory: File?) {
-        kdb()?.clearIndexes()
         kdbx()?.clearIndexes()
 
-        kdb()?.clearIconsCache()
         kdbx()?.clearIconsCache()
 
-        kdb()?.clearAttachmentsCache()
         kdbx()?.clearAttachmentsCache()
 
-        kdb()?.clearBinaries()
         kdbx()?.clearBinaries()
 
         // delete all the files in the temp dir if allowed

@@ -463,7 +463,6 @@
     <string name="import_app_properties_title">Импорт настроек</string>
     <string name="error_start_database_action">Произошла ошибка при выполнении действия с базой.</string>
     <string name="error_move_group_here">Сюда группу переместить невозможно.</string>
-    <string name="error_word_reserved">Это слово зарезервировано и не может быть использовано.</string>
     <string name="templates_group_enable_summary">Использовать динамические шаблоны для заполнения полей записи</string>
     <string name="standard">Стандарт</string>
     <string name="membership">Членство</string>
@@ -557,7 +556,6 @@
     <string name="error_cancel_by_user">Отменено пользователем.</string>
     <string name="error_response_already_provided">Ответ уже предоставлен.</string>
     <string name="error_no_response_from_challenge">Невозможно получить ответ на вызов.</string>
-    <string name="error_unable_merge_database_kdb">Невозможно выполнить объединение с базой паролей в формате kdb.</string>
     <string name="error_hardware_key_unsupported">Аппаратный ключ не поддерживается.</string>
     <string name="error_empty_key">Ключ не может быть пустым.</string>
     <string name="corrupted_file">Файл повреждён.</string>

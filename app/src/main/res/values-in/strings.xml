@@ -350,7 +350,6 @@
     <string name="device_unlock_not_recognized">Tidak dapat mengenali cetakan buka kunci perangkat</string>
     <string name="device_unlock_invalid_key">Tidak dapat membaca kunci pembuka perangkat. Harap hapus dan ulangi prosedur pengenalan buka kunci.</string>
     <string name="device_unlock_prompt_extract_credential_message">Buka basis data dengan kredensial perangkat</string>
-    <string name="error_word_reserved">Kata ini telah dipakai dan tidak bisa digunakan.</string>
     <string name="credential_before_click_device_unlock_button">Ketik kata sandi, lalu klik tombol ini.</string>
     <string name="autofill_preference_title">Pengaturan isi otomatis</string>
     <string name="set_credential_provider_service_title">Setel layanan isi otomatis secara default</string>
@@ -537,7 +536,6 @@
     <string name="error_no_response_from_challenge">Tidak bisa mendapatkan tanggapan dari tantangan.</string>
     <string name="error_cancel_by_user">Dibatalkan oleh pengguna.</string>
     <string name="error_driver_required">Driver untuk %1$s dibutuhkan.</string>
-    <string name="error_unable_merge_database_kdb">Tidak dapat menggabungkan dengan berkas basis data kdb.</string>
     <string name="error_location_unknown">Lokasi basis data tidak diketahui, tindakan basis data tidak dapat dilakukan.</string>
     <string name="error_hardware_key_unsupported">Kunci perangkat keras tidak didukung.</string>
     <string name="error_empty_key">Kunci tidak bisa kosong.</string>

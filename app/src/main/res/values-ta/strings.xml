@@ -214,7 +214,6 @@
     <string name="bank_identifier_code">ச்விஃப்ட் / பிக்</string>
     <string name="error_invalid_OTP">தவறான OTP மறைபொருள்.</string>
     <string name="error_no_name">ஒரு பெயரை உள்ளிடவும்.</string>
-    <string name="error_word_reserved">இந்த சொல் ஒதுக்கப்பட்டுள்ளது மற்றும் பயன்படுத்த முடியாது.</string>
     <string name="error_nokeyfile">ஒரு கீஃபைலைத் தேர்ந்தெடுக்கவும்.</string>
     <string name="error_no_hardware_key">வன்பொருள் விசையைத் தேர்ந்தெடுக்கவும்.</string>
     <string name="error_out_of_memory">உங்கள் முழு தரவுத்தளத்தையும் ஏற்ற நினைவகம் இல்லை.</string>
@@ -234,7 +233,6 @@
     <string name="error_start_database_action">தரவுத்தளத்தில் ஒரு செயலைச் செய்யும்போது பிழை ஏற்பட்டது.</string>
     <string name="error_no_response_from_challenge">சவாலிலிருந்து பதிலைப் பெற முடியவில்லை.</string>
     <string name="error_driver_required">%1$s க்கான இயக்கி தேவை.</string>
-    <string name="error_unable_merge_database_kdb">KDB தரவுத்தள கோப்புடன் ஒன்றிணைக்க முடியவில்லை.</string>
     <string name="error_location_unknown">தரவுத்தள இருப்பிடம் தெரியவில்லை, தரவுத்தள செயலைச் செய்ய முடியாது.</string>
     <string name="error_hardware_key_unsupported">வன்பொருள் விசை ஆதரிக்கப்படவில்லை.</string>
     <string name="error_empty_key">விசை காலியாக இருக்க முடியாது.</string>

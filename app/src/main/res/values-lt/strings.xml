@@ -108,7 +108,6 @@
     <string name="standard">Standartinis</string>
     <string name="error_create_database">Nepavyko sukurti duomenų bazės failo.</string>
     <string name="error_no_name">Įveskite pavadinimą.</string>
-    <string name="error_word_reserved">Šis žodis yra rezervuotas ir negali būti naudojamas.</string>
     <string name="error_nokeyfile">Pasirinkite rakto failą.</string>
     <string name="error_load_database">Nepavyko užkrauti duomenų bazės.</string>
     <string name="error_pass_gen_type">Turi būti pasirinktas bent vienas slaptažodžio generavimo tipas.</string>
@@ -315,7 +314,6 @@
     <string name="lock_database_back_root_title">Paspauskite \"Atgal\", kad užrakintumėte</string>
     <string name="lock_database_show_button_summary">Naudotojo sąsajoje rodomas užrakto mygtukas</string>
     <string name="device_unlock">Įrenginio atrakinimas</string>
-    <string name="error_unable_merge_database_kdb">Neįmanoma apjungti su duomenų baze V1.</string>
     <string name="error_location_unknown">Duomenų bazės vieta nežinoma, duomenų bazės veiksmo atlikti negalima.</string>
     <string name="error_empty_key">Raktas negali būti tuščias.</string>
     <string name="corrupted_file">Sugadintas failas.</string>

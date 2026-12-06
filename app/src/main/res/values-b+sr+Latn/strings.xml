@@ -265,7 +265,6 @@
     <string name="rounds_explanation">Dodatne runde šifrovanja pružaju veću zaštitu od napada grube sile, ali zaista mogu usporiti učitavanje i čuvanje.</string>
     <string name="memory_usage_explanation">Količina memorije koju će koristiti funkcija izvođenja ključa.</string>
     <string name="space">Razmak</string>
-    <string name="error_unable_merge_database_kdb">Nije moguće spojiti sa kdb datotekom baze podataka.</string>
     <string name="error_location_unknown">Lokacija baze podataka je nepoznata, radnja baze podataka se ne može izvršiti.</string>
     <string name="corrupted_file">Oštećena datoteka.</string>
     <string name="colorize_password_title">Obojite lozinke</string>
@@ -311,7 +310,6 @@
     <string name="regex">Regularni izraz</string>
     <string name="holder">Vlasnik</string>
     <string name="number">Broj</string>
-    <string name="error_word_reserved">Ova reč je rezervisana i ne može se koristiti.</string>
     <string name="card_verification_value">CVV</string>
     <string name="id_card">Lična karta</string>
     <string name="wireless">Vi-Fi</string>

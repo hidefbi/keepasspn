@@ -20,9 +20,7 @@
  */
 package com.keepasspn.database.element
 
-import com.keepasspn.database.element.database.DatabaseKDB
 import com.keepasspn.database.element.database.DatabaseKDBX
-import com.keepasspn.database.element.node.NodeIdInt
 import com.keepasspn.database.element.node.NodeIdUUID
 import com.keepasspn.database.element.node.NodeHandler
 
@@ -34,7 +32,6 @@ import com.keepasspn.database.element.node.NodeHandler
  */
 internal class DatabaseNodeActions(
     private val nodes: DatabaseNodes,
-    private val kdb: () -> DatabaseKDB?,
     private val kdbx: () -> DatabaseKDBX?,
     private val recycleBin: () -> Group?,
     private val ensureRecycleBinExists: (String) -> Unit,
@@ -47,7 +44,7 @@ internal class DatabaseNodeActions(
      */
     fun copyEntryTo(entryToCopy: Entry, newParent: Group): Entry {
         val entryCopied = Entry(entryToCopy, copyHistory = false)
-        entryCopied.nodeId = kdb()?.newEntryId() ?: kdbx()?.newEntryId() ?: NodeIdUUID()
+        entryCopied.nodeId = kdbx()?.newEntryId() ?: NodeIdUUID()
         entryCopied.parent = newParent
         entryCopied.title += " (~)"
         nodes.addEntryTo(entryCopied, newParent)
@@ -61,11 +58,8 @@ internal class DatabaseNodeActions(
      */
     fun copyGroupTo(groupToCopy: Group, newParent: Group): Group {
         val groupCopied = Group(groupToCopy)
-        val newId = kdb()?.newGroupId() ?: kdbx()?.newGroupId() ?: NodeIdUUID()
-        when (newId) {
-            is NodeIdInt -> groupCopied.setNodeId(newId)
-            is NodeIdUUID -> groupCopied.setNodeId(newId)
-        }
+        val newId = kdbx()?.newGroupId() ?: NodeIdUUID()
+        groupCopied.setNodeId(newId)
         groupCopied.parent = newParent
         groupCopied.title += " (~)"
         nodes.addGroupTo(groupCopied, newParent)
@@ -129,9 +123,6 @@ internal class DatabaseNodeActions(
 
     fun canRecycle(entry: Entry): Boolean {
         var canRecycle: Boolean? = null
-        entry.entryKDB?.let {
-            canRecycle = kdb()?.canRecycle(it)
-        }
         entry.entryKDBX?.let {
             canRecycle = kdbx()?.canRecycle(it)
         }
@@ -140,9 +131,6 @@ internal class DatabaseNodeActions(
 
     fun canRecycle(group: Group): Boolean {
         var canRecycle: Boolean? = null
-        group.groupKDB?.let {
-            canRecycle = kdb()?.canRecycle(it)
-        }
         group.groupKDBX?.let {
             canRecycle = kdbx()?.canRecycle(it)
         }

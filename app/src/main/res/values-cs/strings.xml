@@ -464,7 +464,6 @@
     <string name="error_remove_file">Při odstraňování dat soboru došlo k chybě.</string>
     <string name="error_duplicate_file">Datový soubor již existuje.</string>
     <string name="error_move_group_here">Sem skupinu nelze přesunout.</string>
-    <string name="error_word_reserved">Toto slovo je rezervováno a nelze je použít.</string>
     <string name="templates">Předlohy</string>
     <string name="templates_group_uuid_title">Skupina předloh</string>
     <string name="templates_group_enable_summary">K vyplnění polí záznamu použijte dynamické předlohy</string>
@@ -558,7 +557,6 @@
     <string name="error_no_response_from_challenge">Odezvu nelze z výzvy obdržet.</string>
     <string name="error_cancel_by_user">Zrušeno uživatelem.</string>
     <string name="error_driver_required">Ovladač pro %1$s je nutný.</string>
-    <string name="error_unable_merge_database_kdb">Nepodařilo se sloučit s databázovým souborem kdb.</string>
     <string name="error_hardware_key_unsupported">Hardwarový klíč není podporován.</string>
     <string name="error_empty_key">Klíč nemůže být prázdný.</string>
     <string name="enable_screenshot_mode_title">Režim screenshotu</string>

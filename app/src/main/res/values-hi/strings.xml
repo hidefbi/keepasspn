@@ -105,7 +105,6 @@
     <string name="discard_changes">परिवर्तनों को निरस्त करें\?</string>
     <string name="personal_identification_number">PIN</string>
     <string name="name">नाम</string>
-    <string name="error_word_reserved">यह शब्द आरक्षित है और इसका उपयोग नहीं किया जा सकता है।</string>
     <string name="allow_copy_password_summary">प्रविष्टि पासवर्ड और संरक्षित फ़ील्ड को क्लिपबोर्ड पर कॉपी करने की अनुमति दें</string>
     <string name="card_verification_value">CVV</string>
     <string name="error_create_database">डेटाबेस फ़ाइल बनाने में असमर्थ।</string>

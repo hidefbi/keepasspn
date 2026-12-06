@@ -463,7 +463,6 @@
     <string name="import_app_properties_title">导入应用设置</string>
     <string name="error_start_database_action">对数据库执行操作时出错。</string>
     <string name="error_move_group_here">你不能把一个组移动到此处。</string>
-    <string name="error_word_reserved">这个单词是保留的，不能使用。</string>
     <string name="templates">模板</string>
     <string name="templates_group_uuid_title">模板组</string>
     <string name="templates_group_enable_summary">使用动态模板填写条目的字段</string>
@@ -560,7 +559,6 @@
     <string name="error_response_already_provided">已提供响应。</string>
     <string name="error_no_response_from_challenge">无法从挑战获取响应。</string>
     <string name="error_cancel_by_user">被用户取消。</string>
-    <string name="error_unable_merge_database_kdb">无法与 kdb 数据库文件合并。</string>
     <string name="error_location_unknown">数据库位置未知，无法进行数据库操作。</string>
     <string name="error_hardware_key_unsupported">不支持的硬件密钥。</string>
     <string name="error_driver_required">%1$s 的驱动是必需的。</string>

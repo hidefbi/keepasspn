@@ -454,7 +454,6 @@
     <string name="error_remove_file">Se ha producido un error al eliminar los datos del archivo.</string>
     <string name="error_file_to_big">El archivo que está intentando cargar es demasiado grande.</string>
     <string name="error_move_group_here">No puede mover un grupo aquí.</string>
-    <string name="error_word_reserved">Esta palabra está reservada y no se puede usar.</string>
     <string name="templates">Plantillas</string>
     <string name="templates_group_uuid_title">Grupo de plantillas</string>
     <string name="templates_group_enable_summary">Utilice plantillas dinámicas para completar los campos de un apunte</string>
@@ -545,7 +544,6 @@
     <string name="character_count">Recuento de caracteres: %1$d</string>
     <string name="screenshot_mode_banner_text">Modo de captura de pantalla</string>
     <string name="error_hardware_key_unsupported">La llave por hardware no es compatible.</string>
-    <string name="error_unable_merge_database_kdb">No se puede fusionar con un archivo de base de datos kdb.</string>
     <string name="error_cancel_by_user">Cancelado por el usuario.</string>
     <string name="error_no_response_from_challenge">No se puede obtener la respuesta del desafío.</string>
     <string name="auto_type">Auto-teclear</string>

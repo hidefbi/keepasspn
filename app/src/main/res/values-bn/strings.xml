@@ -210,7 +210,6 @@
     <string name="international_bank_account_number">IBAN</string>
     <string name="secure_note">সুরক্ষিত নোট</string>
     <string name="membership">সদস্যপদ</string>
-    <string name="error_word_reserved">এই শব্দটি সংরক্ষিত এবং ব্যবহার করা যাবে না।</string>
     <string name="error_nokeyfile">একটি কীফাইল নির্বাচন করুন।</string>
     <string name="error_no_hardware_key">একটি হার্ডওয়্যার কী নির্বাচন করুন।</string>
     <string name="error_XML_malformed">XML বিকৃত।</string>
@@ -221,7 +220,6 @@
     <string name="error_duplicate_file">ফাইল ডেটা ইতিমধ্যেই বিদ্যমান।</string>
     <string name="error_response_already_provided">প্রতিক্রিয়া ইতিমধ্যে প্রদান করা হয়েছে.</string>
     <string name="error_driver_required">%1$s এর জন্য ড্রাইভার প্রয়োজন৷।</string>
-    <string name="error_unable_merge_database_kdb">একটি ডাটাবেস V1 থেকে মার্জ করতে অক্ষম৷।</string>
     <string name="error_location_unknown">ডাটাবেস অবস্থান অজানা, ডাটাবেস কর্ম সঞ্চালিত করা যাবে না.</string>
     <string name="error_hardware_key_unsupported">হার্ডওয়্যার কী সমর্থিত নয়।</string>
     <string name="error_empty_key">কী খালি হতে পারে না।</string>

@@ -452,7 +452,6 @@
     <string name="import_app_properties_title">Імпортувати налаштування застосунку</string>
     <string name="error_start_database_action">Під час виконання дії з базою даних сталася помилка.</string>
     <string name="error_move_group_here">Сюди не можна перемістити групу.</string>
-    <string name="error_word_reserved">Це слово зарезервовано, його не можна використовувати.</string>
     <string name="templates">Шаблони</string>
     <string name="templates_group_uuid_title">Група шаблонів</string>
     <string name="templates_group_enable_summary">Використовувати динамічні шаблони для заповнення полів запису</string>
@@ -540,7 +539,6 @@
     <string name="error_XML_malformed">Некоректний XML.</string>
     <string name="error_response_already_provided">Відповідь уже надано.</string>
     <string name="error_driver_required">Потрібен драйвер для %1$s.</string>
-    <string name="error_unable_merge_database_kdb">Не вдалося об’єднати з файлом бази даних KDB.</string>
     <string name="remember_hardware_key_title">Пам’ятати апаратні ключі</string>
     <string name="remember_hardware_key_summary">Зберігати відомості про використані апаратні ключі</string>
     <string name="enable_screenshot_mode_title">Режим знімків екрана</string>

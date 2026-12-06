@@ -239,7 +239,6 @@
     <string name="error_string_key">每個字串必須具有欄位名稱。</string>
     <string name="error_string_type">此文字與請求的項目不相符。</string>
     <string name="error_upload_file">上傳檔案時發生錯誤。</string>
-    <string name="error_word_reserved">該字詞是保留字，無法使用。</string>
     <string name="error_wrong_length">請在長度欄位輸入一個正整數。</string>
     <string name="export_app_properties_summary">建立檔案以匯出應用程式設定</string>
     <string name="export_app_properties_title">導出應用程式設定</string>
@@ -547,7 +546,6 @@
     <string name="error_XML_malformed">XML格式錯誤。</string>
     <string name="error_no_response_from_challenge">無法從Challenge得到回應。</string>
     <string name="error_driver_required">需要 %1$s 驅動程式。</string>
-    <string name="error_unable_merge_database_kdb">無法與資料庫檔案合井。</string>
     <string name="colorize_password_summary">以色彩分類各密碼字元</string>
     <string name="menu_app_settings_summary">搜尋、鎖定、紀錄、屬性</string>
     <string name="menu_form_filling_settings_summary">鍵盤、自動填入、剪貼簿</string>

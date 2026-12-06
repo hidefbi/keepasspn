@@ -117,7 +117,6 @@
     <string name="error_file_not_create">Не ўдалося стварыць файл.</string>
     <string name="error_invalid_OTP">Няправільны сакрэт OTP.</string>
     <string name="error_no_name">Увядзіце імя.</string>
-    <string name="error_word_reserved">Гэтае слова зарэзервавана і не можа быць выкарыстана.</string>
     <string name="error_nokeyfile">Выберыце файл ключа.</string>
     <string name="error_no_hardware_key">Выберыце апаратны ключ.</string>
     <string name="error_out_of_memory">Не хапае памяці для загрузкі ўсёй базы дадзеных.</string>
@@ -155,7 +154,6 @@
     <string name="error_no_response_from_challenge">Немагчыма атрымаць адказ на выклік.</string>
     <string name="error_cancel_by_user">Скасавана карыстальнікам.</string>
     <string name="error_driver_required">Патрабуецца драйвер для %1$s.</string>
-    <string name="error_unable_merge_database_kdb">Немагчыма аб\'яднаць з файламі базы дадзеных kdb.</string>
     <string name="error_location_unknown">Месцазнаходжанне базы дадзеных невядома, дзеянне з базай дадзеных не можа быць выканана.</string>
     <string name="error_hardware_key_unsupported">Апаратны ключ не падтрымліваецца.</string>
     <string name="error_empty_key">Ключ не можа быць пустым.</string>

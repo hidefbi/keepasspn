@@ -36,7 +36,6 @@ import com.keepasspn.database.element.EntryId
 import com.keepasspn.database.element.MasterCredential
 import com.keepasspn.database.element.Tags
 import com.keepasspn.database.element.binary.BinaryData
-import com.keepasspn.database.element.database.DatabaseKDB.Companion.BACKUP_FOLDER_TITLE
 import com.keepasspn.database.element.entry.EntryKDBX
 import com.keepasspn.database.element.entry.FieldReferencesEngine
 import com.keepasspn.database.element.group.GroupKDBX
@@ -877,6 +876,7 @@ class DatabaseKDBX : DatabaseVersioned<UUID, UUID, GroupKDBX, EntryKDBX> {
 
     companion object {
         private val TAG = DatabaseKDBX::class.java.name
+        private const val BACKUP_FOLDER_TITLE = "Backup"
 
         private const val DEFAULT_HISTORY_MAX_ITEMS = 10 // -1 unlimited
         private const val DEFAULT_HISTORY_MAX_SIZE = (6 * 1024 * 1024).toLong() // -1 unlimited

@@ -356,7 +356,6 @@
     <string name="case_sensitive">Böyük/kiçik hərf həssaslığı</string>
     <string name="error_invalid_OTP">Etibarsız gizli OTP.</string>
     <string name="error_no_name">Ad daxil edin.</string>
-    <string name="error_word_reserved">Bu söz rezerv edilib və istifadəsi mümkün deyil.</string>
     <string name="error_nokeyfile">Açar faylı seçin.</string>
     <string name="error_no_hardware_key">Aparat-təchizat açarı seçin.</string>
     <string name="error_out_of_memory">Bütün məlumat bazanızı yükləyəcək qədər yaddaşda yer yoxdur.</string>
@@ -376,7 +375,6 @@
     <string name="error_remove_file">Fayl məlumatlarını silərkən xəta baş verdi.</string>
     <string name="error_start_database_action">Məlumat bazasında prosses həyata keçirilərkən xəta baş verdi.</string>
     <string name="error_no_response_from_challenge">Doğrulama istəyindən cavab almaq mümkün deyil.</string>
-    <string name="error_unable_merge_database_kdb">kdb məlumat bazası faylı ilə birləşdirmə etmək mümkün deyil.</string>
     <string name="invalid_credentials">Şəxsiyyəti təsdiq edən məlumatları oxumaq mümkün olmadı.</string>
     <string name="invalid_algorithm">Yanlış alqoritma.</string>
     <string name="invalid_db_same_uuid">%1$s eyni UUİD dəyərinə sahib %2$s artıq mövcuddur.</string>

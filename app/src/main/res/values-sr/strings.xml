@@ -171,7 +171,6 @@
     <string name="entry_url">УРЛ</string>
     <string name="error_file_not_create">Није могуће креирати датотеку.</string>
     <string name="error_no_name">Унесите име.</string>
-    <string name="error_word_reserved">Ова реч је резервисана и не може се користити.</string>
     <string name="error_no_hardware_key">Изаберите хардверски кључ.</string>
     <string name="error_XML_malformed">ЏМЛ је погрешно обликован.</string>
     <string name="error_load_database">Није могуће учитати базу података.</string>
@@ -200,7 +199,6 @@
     <string name="error_response_already_provided">Одговор је већ дат.</string>
     <string name="error_no_response_from_challenge">Није могуће добити одговор на изазов.</string>
     <string name="error_driver_required">Потребан је драјвер за %1$s.</string>
-    <string name="error_unable_merge_database_kdb">Није могуће спојити са кдб датотеком базе података.</string>
     <string name="error_hardware_key_unsupported">Хардверски кључ није подржан.</string>
     <string name="error_empty_key">Кључ не може бити празан.</string>
     <string name="field_name">Назив поља</string>

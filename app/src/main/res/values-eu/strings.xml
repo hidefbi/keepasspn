@@ -190,7 +190,6 @@
     <string name="version">Bertsioa</string>
     <string name="entry_otp">Erabilpen bakarreko pasahitza</string>
     <string name="error_invalid_OTP">Erabilpen bakarreko pasahitzaren sekretu baliogabea.</string>
-    <string name="error_word_reserved">Hitz hau erreserbatuta dago eta ezin da erabili.</string>
     <string name="error_save_database">Ezin da datu-basea gorde.</string>
     <string name="error_otp_secret_key">Gako sekretuak Base32 formatuan egon behar du.</string>
     <string name="error_otp_period">Periodoak %1$d eta%2$d segundo bitartekoa izan behar du.</string>
@@ -281,7 +280,6 @@
     <string name="error_no_response_from_challenge">Ezinezkoa da erronkaren erantzuna jasotzea.</string>
     <string name="error_cancel_by_user">Erabiltzaileak bertan behera utzita.</string>
     <string name="error_driver_required">Kontrolagailu bat behar da %1$srentzat.</string>
-    <string name="error_unable_merge_database_kdb">Ezinezkoa da kdb datu-base fitxategitik fusionatzea.</string>
     <string name="error_location_unknown">Datu-basearen kokalekua ezezaguna da, ezin da datu-basearen akzioa bete.</string>
     <string name="error_hardware_key_unsupported">Gako-fisikoa ez da onartzen.</string>
     <string name="error_empty_key">Gakoak ezin du hutsik egon.</string>

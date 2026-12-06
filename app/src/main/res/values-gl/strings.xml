@@ -137,7 +137,6 @@
     <string name="secure_note">Nota segura</string>
     <string name="membership">Filiación</string>
     <string name="entry_otp">OTP</string>
-    <string name="error_word_reserved">Esta palabra está reservada e non pode ser utilizada.</string>
     <string name="error_otp_counter">O contador debe estar entre %1$d e %2$d.</string>
     <string name="content_description_hardware_key_checkbox">Caixa de verificación da clave hardware</string>
     <string name="waiting_challenge_request">A agardar polo pedido do desafío…</string>
@@ -200,7 +199,6 @@
     <string name="error_no_response_from_challenge">Non foi posíbel obter a resposta do desafío.</string>
     <string name="error_cancel_by_user">Cancelado polo usuario.</string>
     <string name="error_driver_required">É necesario o driver para %1$s.</string>
-    <string name="error_unable_merge_database_kdb">Non é posible fusionar cun ficheiro de base de datos kdb.</string>
     <string name="error_location_unknown">A localización da base de datos é descoñecida, a acción non pode ser executada.</string>
     <string name="error_empty_key">A clave non pode estar baleira.</string>
     <string name="file_browser">Xestor de ficheiros</string>

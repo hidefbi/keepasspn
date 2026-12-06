@@ -20,7 +20,6 @@
  */
 package com.keepasspn.database.element
 
-import com.keepasspn.database.element.database.DatabaseKDB
 import com.keepasspn.database.element.database.DatabaseKDBX
 import com.keepasspn.database.element.DateInstant
 
@@ -31,15 +30,13 @@ import com.keepasspn.database.element.DateInstant
  * and find a group, so that the group logic stays in one place.
  */
 internal class DatabaseRecycleBin(
-    private val kdb: () -> DatabaseKDB?,
     private val kdbx: () -> DatabaseKDBX?,
     private val ensureRecycleBinExists: (String) -> Unit,
     private val getGroupById: (GroupId) -> Group?,
 ) {
 
     val isRecycleBinEnabled: Boolean
-        // Backup is always enabled in KDB database
-        get() = kdb() != null || kdbx()?.isRecycleBinEnabled ?: false
+        get() = kdbx()?.isRecycleBinEnabled ?: false
 
     fun enableRecycleBin(enable: Boolean, recyclerBinTitle: String) {
         kdbx()?.isRecycleBinEnabled = enable
@@ -53,9 +50,6 @@ internal class DatabaseRecycleBin(
 
     val recycleBin: Group?
         get() {
-            kdb()?.backupGroup?.let {
-                return getGroupById(it.nodeId) ?: Group(it)
-            }
             kdbx()?.recycleBin?.let {
                 return getGroupById(it.nodeId) ?: Group(it)
             }
@@ -63,7 +57,6 @@ internal class DatabaseRecycleBin(
         }
 
     fun setRecycleBin(group: Group?) {
-        // Only the kdbx recycle bin can be changed
         if (group != null) {
             kdbx()?.recycleBinUUID = group.nodeIdKDBX.id
         } else {

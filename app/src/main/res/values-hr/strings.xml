@@ -458,7 +458,6 @@
     <string name="import_app_properties_title">Uvezi postavke aplikacije</string>
     <string name="error_start_database_action">Došlo je do greške tijekom izvođenja radnje u bazi podataka.</string>
     <string name="error_move_group_here">Grupa se ne može ovdje premjestiti.</string>
-    <string name="error_word_reserved">Ova je riječ rezervirana i ne može se koristiti.</string>
     <string name="templates_group_uuid_title">Grupa predložaka</string>
     <string name="templates_group_enable_summary">Koristi dinamičke predloške za ispunjavanje polja unosa</string>
     <string name="templates_group_enable_title">Korištenje predložaka</string>
@@ -546,7 +545,6 @@
     <string name="character_count">Broj znakova: %1$d</string>
     <string name="hardware_key">Hardverski ključ</string>
     <string name="error_no_hardware_key">Odaberi hardverski ključ.</string>
-    <string name="error_unable_merge_database_kdb">Spajanje s kdb datotekom baze podataka nije moguće.</string>
     <string name="error_location_unknown">Mjesto baze podataka nije poznato, radnja baze podataka se ne može izvršiti.</string>
     <string name="error_cancel_by_user">Korisnik je prekinuo radnju.</string>
     <string name="error_driver_required">Potreban je pogon za %1$s.</string>

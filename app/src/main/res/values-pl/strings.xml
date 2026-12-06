@@ -458,7 +458,6 @@
     <string name="import_app_properties_title">Importuj ustawienia aplikacji</string>
     <string name="error_start_database_action">Wystąpił błąd podczas wykonywania działania w bazie danych.</string>
     <string name="error_move_group_here">Nie możesz tutaj przenieść grupy.</string>
-    <string name="error_word_reserved">To słowo jest zastrzeżone i nie może być używane.</string>
     <string name="name">Imię i nazwisko</string>
     <string name="standard">Standardowe</string>
     <string name="seed">Fraza seed</string>
@@ -546,7 +545,6 @@
     <string name="waiting_challenge_response">Oczekiwanie na odpowiedź na wyzwanie…</string>
     <string name="error_response_already_provided">Odpowiedź już udzielona.</string>
     <string name="error_cancel_by_user">Anulowano przez użytkownika.</string>
-    <string name="error_unable_merge_database_kdb">Nie można scalić z plikiem bazy danych KDB.</string>
     <string name="error_location_unknown">Lokalizacja bazy danych jest nieznana, nie można wykonać działania bazy danych.</string>
     <string name="error_hardware_key_unsupported">Klucz sprzętowy nie jest obsługiwany.</string>
     <string name="error_empty_key">Klucz nie może być pusty.</string>

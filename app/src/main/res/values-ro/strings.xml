@@ -362,7 +362,6 @@
     <string name="standard">Standard</string>
     <string name="template">Șablon</string>
     <string name="version">Versiune</string>
-    <string name="error_word_reserved">Acest cuvânt este rezervat și nu poate fi folosit.</string>
     <string name="template_group_name">Șabloane</string>
     <string name="content_description_credentials_information">Informații despre credențiale</string>
     <string name="id_card">Carte de identitate</string>
@@ -434,7 +433,6 @@
     <string name="error_no_response_from_challenge">Nu s-a reușit obținerea răspunsului la provocare.</string>
     <string name="error_cancel_by_user">Anulat de utilizator.</string>
     <string name="error_driver_required">Driver-ul pentru %1$s este necesar.</string>
-    <string name="error_unable_merge_database_kdb">Nu s-a putut fuziona cu o bază de date de format kdb.</string>
     <string name="error_location_unknown">Locația bazei de date este necunoscută, acțiunea bazei de date nu poate fi efectuată.</string>
     <string name="remember_hardware_key_title">Memorizează cheile fizice</string>
     <string name="remember_hardware_key_summary">Memorizează cheile fizice utilizate</string>

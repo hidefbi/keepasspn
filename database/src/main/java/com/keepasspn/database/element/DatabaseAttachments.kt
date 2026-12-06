@@ -22,36 +22,27 @@ package com.keepasspn.database.element
 
 import com.keepasspn.database.element.binary.AttachmentPool
 import com.keepasspn.database.element.binary.BinaryData
-import com.keepasspn.database.element.database.DatabaseKDB
 import com.keepasspn.database.element.database.DatabaseKDBX
 
 /**
  * Binary attachments of the loaded database.
  *
- * The attachments belong to the KDB or KDBX database currently loaded, so they are read through
- * [kdb] and [kdbx] at each call, as the database may change.
+ * The attachments belong to the database currently loaded, so they are read through
+ * [kdbx] at each call, as the database may change.
  */
 internal class DatabaseAttachments(
-    private val kdb: () -> DatabaseKDB?,
     private val kdbx: () -> DatabaseKDBX?,
     private val compressionForNewEntry: () -> Boolean,
 ) {
 
     val attachmentPool: AttachmentPool
-        get() = kdb()?.attachmentPool ?: kdbx()?.attachmentPool ?: AttachmentPool()
+        get() = kdbx()?.attachmentPool ?: AttachmentPool()
 
     val allowMultipleAttachments: Boolean
-        get() {
-            if (kdb() != null)
-                return false
-            if (kdbx() != null)
-                return true
-            return false
-        }
+        get() = kdbx() != null
 
     fun buildNewBinaryAttachment(): BinaryData? {
-        return kdb()?.buildNewBinaryAttachment()
-                ?: kdbx()?.buildNewBinaryAttachment( false,
+        return kdbx()?.buildNewBinaryAttachment( false,
                         compressionForNewEntry(),
                         false)
     }
@@ -61,7 +52,6 @@ internal class DatabaseAttachments(
      * @param clearCache Clear the cache if true
      */
     fun removeBinaryIfNotUsed(binaryData: BinaryData, clearCache: Boolean = false) {
-        // No need in KDB database because unique attachment by entry
         // Don't clear to fix upload multiple times
         kdbx()?.removeUnlinkedAttachment(binaryData, clearCache)
     }
@@ -75,7 +65,6 @@ internal class DatabaseAttachments(
     }
 
     fun removeUnlinkedAttachments() {
-        // No check in database KDB because unique attachment by entry
         kdbx()?.removeUnlinkedAttachments(true)
     }
 }
