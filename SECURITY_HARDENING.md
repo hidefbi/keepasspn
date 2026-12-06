@@ -1,23 +1,22 @@
 # Security hardening (audit items 1–10)
 
-This document records the fixes from the second security audit, the reasons for each
-decision, and the limits that remain. It is meant for maintainers and for anyone
-reviewing the code.
+Fixes from the second security audit, why we made each call, and what's still open.
+Written for maintainers and reviewers.
 
 ## Summary
 
 | # | Finding | Fix | Where |
 |---|---------|-----|-------|
-| 1 | Passkey RP ID was trusted from any caller | Passkeys are offered only to *privileged* callers (verified browsers and allow-listed apps). Their origin is computed by the platform. For a browser the RP ID must match the page host or a parent of it, and public suffixes are refused (third review, H-2). An allow-listed app that reports no web origin (`android:apk-key-hash`) gets no passkeys, because its RP ID can't be checked (fail closed). The RP ID is also checked for DNS-name syntax before use. | `PasskeyProviderService.kt`, `PrivilegedAllowLists.kt` |
+| 1 | Passkey RP ID was trusted from any caller | Passkeys only go to privileged callers: verified browsers and allow-listed apps. The platform computes the origin. A browser's RP ID has to match the page host or a parent of it, and public suffixes are refused (third review, H-2). An allow-listed app with no web origin (`android:apk-key-hash`) gets no passkeys, since its RP ID can't be checked, so it fails closed. The RP ID must also be valid DNS syntax. | `PasskeyProviderService.kt`, `PrivilegedAllowLists.kt` |
 | 2 | Autofill trusted any `webDomain` set by an app | A web domain (and web scheme) is used only when the window belongs to an installed browser on the privileged allow list. A non-browser window can no longer borrow another site's credentials. | `StructureParser.kt`, `AppUtil.trustedBrowserPackages` |
 | 3 | Exported VIEW activity accepted a password and auto-unlock flags | The `password` and `launchImmediately` extras are removed. No caller can pre-fill or unlock. | `MainCredentialActivity.kt` |
 | 4 | Clipboard "sensitive" flag depended on the field's protection flag | Every copy is marked sensitive by default (hidden in Android 13+ clipboard previews). | `ClipboardHelper.kt`, `EntryActivity.kt` |
 | 5 | `DexModeReceiver` exported with no permission | `android:exported="false"`. | `AndroidManifest.xml` |
 | 6 | Legacy device-credential key stays usable 5 s after unlock | Documented as an accepted platform limitation (see below). | `DeviceUnlockManager.kt` |
 | 7 | Temp attachment files used Blowfish-CBC with a 64-bit block | AES-256-GCM, a fresh random 96-bit nonce per file stored in the file header, authenticated. | `LoadedKey.kt`, `BinaryFile.kt` |
-| 8 | Custom JNI AES cipher handled every KDBX payload | All user-data AES goes through the platform JCA provider. The native AES cipher was removed. The native KDF (ECB rounds) is kept, but only used after a self-test against JCA in the same process. | `CipherFactory.kt`, `AESTransformer.kt`, `aes_jni.c`, `AESProvider.kt` and `NativeAESCipherSpi.java` removed |
+| 8 | Custom JNI AES cipher handled every KDBX payload | User-data AES goes through the platform JCA provider now, and the native AES cipher is gone. The native KDF (ECB rounds) stays, but it only runs after a self-test against JCA in the same process. | Changed: `CipherFactory.kt`, `AESTransformer.kt`, `aes_jni.c`. Removed: `AESProvider.kt`, `NativeAESCipherSpi.java` |
 | 9 | Implicit broadcast PendingIntents | Each implicit broadcast intent is scoped to this package (`setPackage`). The credential and autofill PendingIntents already use explicit components. | `TimeoutHelper.kt`, `BroadcastAction.kt`, notification services |
-| 10 | Binary de-duplication used a 32-bit prefix of MD5 | Full SHA-256 digest compared byte by byte. A 32-bit hash can collide, and two different attachments could be merged on save (data loss). MD5 collisions are also easy to craft. | `BinaryData.kt`, `BinaryPool.kt` |
+| 10 | Binary de-duplication used a 32-bit prefix of MD5 | Full SHA-256 is compared byte by byte now. A 32-bit hash can collide, and two attachments could merge on save (data loss). MD5 collisions are easy to craft. | `BinaryData.kt`, `BinaryPool.kt` |
 
 ## Decisions and limits
 
