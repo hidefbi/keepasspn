@@ -25,6 +25,7 @@ import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.ProcessLifecycleOwner
 import android.app.Application
 import com.keepasspn.activities.stylish.Stylish
+import com.keepasspn.settings.PreferencesUtil
 import com.keepasspn.utils.ImportTempFile
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -44,6 +45,7 @@ class App : Application() {
         ImportTempFile.deleteLeftovers(this)
 
         Stylish.load(this)
+        PreferencesUtil.migrateClassicIconPack(this)
     }
 }
 

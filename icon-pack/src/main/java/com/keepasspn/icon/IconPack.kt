@@ -35,13 +35,13 @@ import java.util.Locale
  * {%2d} 2 numerical numbers between 00 and 68 included,
  *
  *
- * See *icon-pack-classic* module as sample
+ * See *icon-pack-material* module as sample
  *
  * Construct dynamically the icon pack provide by the string resource id
  *
  * @param packageName Context of the app to retrieve the resources
  * @param packageName Context of the app to retrieve the resources
- * @param resourceId String Id of the pack (ex : com.keepasspn.icon.classic.R.string.resource_id)
+ * @param resourceId String Id of the pack (ex : com.keepasspn.icon.material.R.string.resource_id)
  */
 @SuppressLint("DiscouragedApi")
 class IconPack(packageName: String, resources: Resources, resourceId: Int) {
@@ -77,7 +77,7 @@ class IconPack(packageName: String, resources: Resources, resourceId: Int) {
         // Build the list of icons
         var num = 0
         while (num < NB_DEFAULT_ICONS) {
-            // To construct the id with name_ic_XX_32dp (ex : classic_ic_08_32dp )
+            // To construct the id with name_ic_XX_32dp (ex : material_08_32dp )
             val resId = resources.getIdentifier(
                     id + "_" + String.format(Locale.ENGLISH, "%02d", num) + "_32dp",
                     "drawable",

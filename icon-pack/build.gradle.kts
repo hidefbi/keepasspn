@@ -20,7 +20,6 @@ android {
 }
 
 dependencies {
-    implementation(project(":icon-pack:classic"))
     implementation(project(":icon-pack:material"))
 }
 

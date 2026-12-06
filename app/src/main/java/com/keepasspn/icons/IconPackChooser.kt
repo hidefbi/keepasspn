@@ -48,7 +48,7 @@ object IconPackChooser {
      *
      *
      * Dynamic import can be done for each flavor by prefixing the 'implementation' command with the name of the flavor.< br/>
-     * (ex : `libreImplementation project(path: ':icon-pack-classic')` <br></br>
+     * (ex : `libreImplementation project(path: ':icon-pack-material')` <br></br>
      * Each name of icon pack must be in `ICON_PACKS` in the build.gradle.kts file
      *
      * @param context Context to construct each pack with the resources
@@ -104,12 +104,7 @@ object IconPackChooser {
     }
 
     fun setSelectedIconPack(iconPackIdString: String?) {
-        for (iconPack in iconPackList) {
-            if (iconPack.id == iconPackIdString) {
-                iconPackSelected = iconPack
-                break
-            }
-        }
+        iconPackSelected = iconPackList.firstOrNull { it.id == iconPackIdString } ?: iconPackList.firstOrNull()
     }
 
     /**

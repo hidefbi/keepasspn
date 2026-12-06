@@ -672,6 +672,14 @@ object PreferencesUtil {
             context.getString(R.string.setting_icon_pack_choose_default))
     }
 
+    fun migrateClassicIconPack(context: Context) {
+        val prefs = PreferenceManager.getDefaultSharedPreferences(context)
+        val key = context.getString(R.string.setting_icon_pack_choose_key)
+        if (prefs.getString(key, null) == "classic") {
+            prefs.edit { putString(key, context.getString(R.string.setting_icon_pack_choose_default)) }
+        }
+    }
+
     fun emptyPasswordAllowed(context: Context): Boolean {
         val prefs = PreferenceManager.getDefaultSharedPreferences(context)
         return prefs.getBoolean(context.getString(R.string.allow_no_password_key),

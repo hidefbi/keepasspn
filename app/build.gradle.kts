@@ -38,7 +38,7 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         buildConfigField("String", "GOOGLE_PLAY_SERVICES_PACKAGE", "\"$gmsPackage\"")
-        buildConfigField("String[]", "ICON_PACKS", "{\"classic\",\"material\"}")
+        buildConfigField("String[]", "ICON_PACKS", "{\"material\"}")
         
         manifestPlaceholders["googlePlayServicesPackage"] = gmsPackage
     }
