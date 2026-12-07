@@ -32,6 +32,7 @@ import org.bouncycastle.bcpg.ArmoredOutputStream
 import org.bouncycastle.bcpg.CompressionAlgorithmTags
 import org.bouncycastle.bcpg.HashAlgorithmTags
 import org.bouncycastle.bcpg.PublicKeyAlgorithmTags
+import org.bouncycastle.bcpg.PublicKeyPacket
 import org.bouncycastle.bcpg.SymmetricKeyAlgorithmTags
 import org.bouncycastle.bcpg.sig.KeyFlags
 import org.bouncycastle.jce.provider.BouncyCastleProvider
@@ -326,8 +327,8 @@ class PgpCoreTest {
     /** A key ring with one more signing-capable key, the binding carries the given flags. */
     private fun ringWithSubkey(subkeyFlags: Int): Pair<PGPPublicKeyRing, PGPSecretKeyRing> {
         val now = Date()
-        val primary = JcaPGPKeyPair(PublicKeyAlgorithmTags.EDDSA_LEGACY, edKeyPair(), now)
-        val subkey = JcaPGPKeyPair(PublicKeyAlgorithmTags.EDDSA_LEGACY, edKeyPair(), now)
+        val primary = JcaPGPKeyPair(PublicKeyPacket.VERSION_4, PublicKeyAlgorithmTags.EDDSA_LEGACY, edKeyPair(), now)
+        val subkey = JcaPGPKeyPair(PublicKeyPacket.VERSION_4, PublicKeyAlgorithmTags.EDDSA_LEGACY, edKeyPair(), now)
         val generator = PGPKeyRingGenerator(
             PGPSignature.POSITIVE_CERTIFICATION,
             primary,
@@ -348,7 +349,8 @@ class PgpCoreTest {
     private fun signWithSubkey(secret: PGPSecretKeyRing, data: ByteArray): ByteArray {
         val subkey = secret.secretKeys.asSequence().toList()[1]
         val generator = PGPSignatureGenerator(
-            JcaPGPContentSignerBuilder(subkey.publicKey.algorithm, HashAlgorithmTags.SHA256).setProvider(provider)
+            JcaPGPContentSignerBuilder(subkey.publicKey.algorithm, HashAlgorithmTags.SHA256).setProvider(provider),
+            subkey.publicKey
         )
         generator.init(PGPSignature.BINARY_DOCUMENT, subkey.extractPrivateKey(null))
         generator.update(data)
@@ -474,7 +476,8 @@ class PgpCoreTest {
             JcePBESecretKeyDecryptorBuilder().setProvider(provider).build(passphrase.toCharArray())
         )
         val generator = PGPSignatureGenerator(
-            JcaPGPContentSignerBuilder(ring.publicKey.algorithm, HashAlgorithmTags.SHA256).setProvider(provider)
+            JcaPGPContentSignerBuilder(ring.publicKey.algorithm, HashAlgorithmTags.SHA256).setProvider(provider),
+            secret.secretKey.publicKey
         )
         generator.init(PGPSignature.KEY_REVOCATION, primaryPrivate)
         val revocation = generator.generateCertification(ring.publicKey)
