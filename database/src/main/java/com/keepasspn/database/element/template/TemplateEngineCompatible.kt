@@ -62,7 +62,6 @@ class TemplateEngineCompatible(database: DatabaseKDBX): TemplateEngine(database)
         val entryCopy = EntryKDBX().apply {
             updateWith(entry)
         }
-        // Add template field
         if (template != Template.STANDARD
             && template != CREATION) {
             getTemplateUUIDField(template)?.let { templateField ->
@@ -214,17 +213,14 @@ class TemplateEngineCompatible(database: DatabaseKDBX): TemplateEngine(database)
 
             val attribute = it.attribute
 
-            // Add password generator
             if (attribute.label.equals(TEMPLATE_ATTRIBUTE_PASSWORD, true)) {
                 attribute.options.associatePasswordGenerator()
             }
 
-            // Add expiration
             if (attribute.label.equals(TEMPLATE_ATTRIBUTE_EXPIRES, true)) {
                 attribute.options.setExpirable(true)
             }
 
-            // Add default value
             if (defaultValues.containsKey(attribute.label)) {
                 attribute.options.default = defaultValues[attribute.label]!!
             }
@@ -274,16 +270,13 @@ class TemplateEngineCompatible(database: DatabaseKDBX): TemplateEngine(database)
                 attribute.options.remove(TEMPLATE_ATTRIBUTE_OPTIONS_TEMP)
             }
 
-            // Add position for each attribute
             newFields[it.position] = Field(buildTemplateEntryField(attribute))
         }
-        // Add custom fields to entry
         newFields.forEach { field ->
             field?.let {
                 entryCopy.putField(field)
             }
         }
-        // Add colors
         entryCopy.foregroundColor = templateEntry.foregroundColor
         entryCopy.backgroundColor = templateEntry.backgroundColor
 
@@ -294,7 +287,6 @@ class TemplateEngineCompatible(database: DatabaseKDBX): TemplateEngine(database)
         val entryCopy = EntryKDBX().apply {
             updateWith(templateEntry)
         }
-        // Add template version
         entryCopy.putField(TEMPLATE_LABEL_VERSION, ProtectedString(false, "1"))
         // Dynamic attributes
         var index = 0
@@ -311,7 +303,6 @@ class TemplateEngineCompatible(database: DatabaseKDBX): TemplateEngine(database)
                     entryCopy.removeField(field.name)
                     val options = TemplateAttributeOption.getOptionsFrom(value)
 
-                    // Add Position attribute
                     entryCopy.putField(
                         TEMPLATE_ATTRIBUTE_POSITION_PREFIX + label,
                         ProtectedString(false, index.toString())
@@ -322,7 +313,6 @@ class TemplateEngineCompatible(database: DatabaseKDBX): TemplateEngine(database)
                         TEMPLATE_ATTRIBUTE_TITLE_PREFIX + label,
                         ProtectedString(false, title)
                     )
-                    // Add Type attribute
                     var typeString: String = when {
                         value.contains(TemplateAttributeType.TEXT.typeString, true) -> {
                             when (options.getNumberLines()) {
@@ -346,7 +336,6 @@ class TemplateEngineCompatible(database: DatabaseKDBX): TemplateEngine(database)
                         }
                         else -> TEMPLATE_ATTRIBUTE_TYPE_INLINE
                     }
-                    // Add protected string if needed
                     if (isProtected) {
                         typeString = "$TEMPLATE_ATTRIBUTE_TYPE_PROTECTED $typeString"
                     }
@@ -354,7 +343,6 @@ class TemplateEngineCompatible(database: DatabaseKDBX): TemplateEngine(database)
                         TEMPLATE_ATTRIBUTE_TYPE_PREFIX + label,
                         ProtectedString(false, typeString)
                     )
-                    // Add Options attribute
                     // Here only number of chars, lines and list items are supported
                     var defaultOption = ""
                     try {
@@ -379,7 +367,6 @@ class TemplateEngineCompatible(database: DatabaseKDBX): TemplateEngine(database)
                         TEMPLATE_ATTRIBUTE_OPTIONS_PREFIX + label,
                         ProtectedString(false, defaultOption)
                     )
-                    // Add default elements
                     if (options.default.isNotEmpty()) {
                         entryCopy.putField(
                             label,
@@ -390,7 +377,6 @@ class TemplateEngineCompatible(database: DatabaseKDBX): TemplateEngine(database)
                 }
             }
         }
-        // Add colors
         entryCopy.foregroundColor = templateEntry.foregroundColor
         entryCopy.backgroundColor = templateEntry.backgroundColor
         return entryCopy

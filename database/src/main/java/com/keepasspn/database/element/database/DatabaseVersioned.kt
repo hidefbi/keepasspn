@@ -239,7 +239,6 @@ abstract class DatabaseVersioned<
     abstract fun getStandardIcon(iconId: Int): IconImageStandard
 
     open fun addGroupTo(newGroup: Group, parent: Group?) {
-        // Add tree to parent tree
         parent?.addChildGroup(newGroup)
         newGroup.parent = parent
         addGroupIndex(newGroup)
@@ -260,7 +259,6 @@ abstract class DatabaseVersioned<
     }
 
     open fun addEntryTo(newEntry: Entry, parent: Group?) {
-        // Add entry to parent
         parent?.addChildEntry(newEntry)
         newEntry.parent = parent
         addEntryIndex(newEntry)

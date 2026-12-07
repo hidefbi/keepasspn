@@ -68,7 +68,6 @@ class KeyboardEntryNotificationService : LockNotificationService() {
         if (this.isMagikeyboardActivated().not())
             stopService()
 
-        //Get settings
         mNotificationTimeoutMilliSecs = PreferenceManager.getDefaultSharedPreferences(this)
                 .getString(getString(R.string.keyboard_entry_timeout_key),
                 getString(R.string.timeout_default))?.toLong() ?: TimeoutHelper.DEFAULT_TIMEOUT

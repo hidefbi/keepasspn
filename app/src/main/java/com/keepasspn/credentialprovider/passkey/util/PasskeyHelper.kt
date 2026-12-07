@@ -214,7 +214,6 @@ object PasskeyHelper {
             prfSecret = prfSecret
         )
 
-        // create new entry in database
         PassHelper.getOrigin(
             providedClientDataHash = clientDataHash,
             callingAppInfo = callingAppInfo,

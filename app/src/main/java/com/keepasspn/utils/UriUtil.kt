@@ -72,7 +72,6 @@ object UriUtil {
             contentResolver?.apply {
                 var readPermissionAllowed = false
                 var writePermissionAllowed = false
-                // Check current permissions allowed
                 persistedUriPermissions.find { uriPermission ->
                     uriPermission.uri == uri
                 }?.let { uriPermission ->

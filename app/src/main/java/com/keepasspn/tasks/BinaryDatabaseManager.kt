@@ -181,7 +181,6 @@ object BinaryDatabaseManager {
                 binaryData.getUnGzipInputDataStream(binaryCache).use {
                     BitmapFactory.decodeStream(it, null, this)
                 }
-                // Calculate inSampleSize
                 var scale = 1
                 if (outHeight > maxWidth || outWidth > maxWidth) {
                     scale = 2.0.pow(ceil(ln(maxWidth / max(outHeight, outWidth).toDouble()) / ln(0.5))).toInt()

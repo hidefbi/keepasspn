@@ -98,20 +98,10 @@ data class AppOrigin(
         return null
     }
 
-    /**
-     * Checks if this [AppOrigin] contains the same Android origin as another [AppOrigin].
-     * @param other The other [AppOrigin] to compare with.
-     * @return True if they have at least one common [AndroidOrigin].
-     */
     fun isTheSameAndroidOriginThan(other: AppOrigin): Boolean {
         return androidOriginIn(other) != null
     }
 
-    /**
-     * Checks if this [AppOrigin] contains the same web origin as another [AppOrigin].
-     * @param other The other [AppOrigin] to compare with.
-     * @return True if they have at least one common [WebOrigin].
-     */
     fun isTheSameWebOriginThan(other: AppOrigin): Boolean {
         return this.webOrigins.any { webOrigin ->
             other.webOrigins.any { it.origin == webOrigin.origin }
@@ -161,10 +151,6 @@ data class AppOrigin(
         webOrigins.clear()
     }
 
-    /**
-     * Checks if the origin lists are empty.
-     * @return True if no Android and no web origins are present.
-     */
     fun isEmpty(): Boolean {
         return androidOrigins.isEmpty() && webOrigins.isEmpty()
     }
@@ -285,18 +271,10 @@ data class WebOrigin(
     val origin: String
 ) : Parcelable {
 
-    /**
-     * Returns the raw origin string.
-     * @return The origin string.
-     */
     fun toOriginValue(): String {
         return origin
     }
 
-    /**
-     * Returns the default asset links URL for this origin.
-     * @return The URL string.
-     */
     fun defaultAssetLinks(): String {
         return "${origin}/.well-known/assetlinks.json"
     }

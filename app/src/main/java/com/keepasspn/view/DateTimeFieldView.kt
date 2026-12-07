@@ -71,7 +71,6 @@ class DateTimeFieldView @JvmOverloads constructor(
         dateTimeValueView.text = if (mActivated) {
             val dateTimeString = mDateTime.getDateTimeString(resources)
             if (isExpires) {
-                // Add strike
                 SpannableString(dateTimeString).apply {
                     setSpan(StrikethroughSpan(),
                         0, dateTimeString.length,

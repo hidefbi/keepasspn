@@ -110,7 +110,6 @@ object LocalDatabaseBackupManager {
         }
     }
 
-    /** Returns true when [candidate] is the private backup for [logicalUri]. */
     fun isBackupUri(context: Context, logicalUri: Uri, candidate: Uri?): Boolean =
         candidate != null && candidate == backupUri(context, logicalUri)
 

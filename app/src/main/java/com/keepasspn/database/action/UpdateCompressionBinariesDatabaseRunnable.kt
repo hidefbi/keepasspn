@@ -41,7 +41,6 @@ class UpdateCompressionBinariesDatabaseRunnable (
 ) {
 
     override fun onStartRun() {
-        // Set new compression
         if (database.allowDataCompression) {
             try {
                 database.apply {

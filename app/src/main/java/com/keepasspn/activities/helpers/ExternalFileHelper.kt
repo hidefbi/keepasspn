@@ -137,9 +137,6 @@ class ExternalFileHelper {
         createDocument("keepass_${DateTime.now().toString("yyyy-MM-dd_HH-mm-ss")}.kdbx")
     }
 
-    /**
-     * Show Browser dialog to select file picker app
-     */
     private fun showFileManagerDialogFragment() {
         try {
             if (fragment != null) {

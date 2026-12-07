@@ -331,7 +331,6 @@ fun bytesToString(buf: ByteArray, replaceCRLF: Boolean = true): String {
     while (buf[len].toInt() != 0) {
         len++
     }
-    // Get string
     var jstring = String(buf, 0, len, defaultCharset)
     if (replaceCRLF && REPLACE) {
         jstring = jstring.replace(CRLF, SEP)

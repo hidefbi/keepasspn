@@ -130,9 +130,6 @@ object OtpEntryFields {
         return Pattern.matches(REGEX_OTP_AUTH, otpUri)
     }
 
-    /**
-     * Get OtpElement from [otpUri]
-     */
     fun parseOTPUri(otpUri: String): OtpElement? {
         val otpElement = OtpElement()
         if (parseOTPUri({ key -> if (key == OTP_FIELD) otpUri.toCharArray() else null }, otpElement))
@@ -458,7 +455,6 @@ object OtpEntryFields {
                 title = otpElement.issuer
             if (username.isEmpty())
                 username = otpElement.name
-            // Add OTP field
             val mutableCustomFields = customFields
             val otpField = buildOtpField(otpElement, null, null)
             if (mutableCustomFields.contains(otpField)) {

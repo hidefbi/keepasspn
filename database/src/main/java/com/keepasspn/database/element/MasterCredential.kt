@@ -228,7 +228,6 @@ data class MasterCredential(
             allowXML: Boolean
         ): ByteArray {
             try {
-                // Check XML key file
                 val xmlKeyByteArray = if (allowXML)
                     loadXmlKeyFile(ByteArrayInputStream(keyFileData))
                 else
@@ -237,7 +236,6 @@ data class MasterCredential(
                     return xmlKeyByteArray
                 }
 
-                // Check 32 bytes key file
                 when (keyFileData.size) {
                     32 -> return keyFileData.copyOf()
                     64 -> try {

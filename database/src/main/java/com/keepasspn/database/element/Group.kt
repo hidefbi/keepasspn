@@ -46,9 +46,6 @@ class Group : Node, GroupVersionedInterface<Group, Entry> {
     var recursiveNumberOfChildEntries: Int = 0
         private set
 
-    /**
-     * Use this constructor to copy a Group
-     */
     constructor(group: Group) {
         if (group.groupKDBX != null) {
             this.groupKDBX = GroupKDBX()

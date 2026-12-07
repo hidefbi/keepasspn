@@ -54,9 +54,6 @@ class Entry : Node, EntryVersionedInterface<Group> {
     var entryKDBX: EntryKDBX? = null
         internal set
 
-    /**
-     * Use this constructor to copy an Entry with exact same values
-     */
     constructor(entry: Entry, copyHistory: Boolean = true) {
         if (entry.entryKDBX != null) {
             this.entryKDBX = EntryKDBX()
@@ -287,9 +284,6 @@ class Entry : Node, EntryVersionedInterface<Group> {
         return extraFields
     }
 
-    /**
-     * Update or add an extra field to the list (standard or custom)
-     */
     fun putExtraField(field: Field) {
         entryKDBX?.putField(field)
     }

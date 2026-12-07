@@ -499,7 +499,6 @@ class KeeAutofillService : AutofillService() {
                         }
                     }
 
-                    // Show UI to save data
                     val searchInfo = SearchInfo().apply {
                         applicationId = parseResult.applicationId
                         webDomain = parseResult.webDomain

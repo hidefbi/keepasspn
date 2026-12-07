@@ -60,10 +60,6 @@ abstract class DatabaseActivity : StylishActivity(), DatabaseRetrieval {
      */
     var credentialResultLaunched = false
 
-    /**
-     * Utility activity result launcher,
-     * Used recursively, close each activity with return data
-     */
     protected var mCredentialActivityResultLauncher: CredentialActivityResultLauncher =
         CredentialActivityResultLauncher(
         registerForActivityResult(

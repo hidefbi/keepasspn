@@ -61,7 +61,6 @@ abstract class NotificationServiceParam<T> : Service() {
 
         notificationManager = NotificationManagerCompat.from(this)
 
-        // Create notification channel
         if (notificationManager?.getNotificationChannel(retrieveChannelId()) == null) {
             val channel = NotificationChannel(retrieveChannelId(),
                     retrieveChannelName(),
@@ -72,7 +71,6 @@ abstract class NotificationServiceParam<T> : Service() {
             notificationManager?.createNotificationChannel(channel)
         }
 
-        // Get the color
         setTheme(Stylish.getThemeId(this))
         val typedValue = TypedValue()
         val theme = theme
@@ -139,7 +137,6 @@ abstract class NotificationServiceParam<T> : Service() {
                         startInstant = Instant.now().millis
                         currentTime = timeoutMilliseconds
                     }
-                    // Update every second
                     val progress = (currentTime * 100 / timeoutMilliseconds).toInt()
                     actionAfterASecond?.invoke(progress)
                     builder.apply {

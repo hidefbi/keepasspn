@@ -805,7 +805,6 @@ class NestedDatabaseSettingsFragment : NestedSettingsFragment(), DatabaseRetriev
             }
             getString(R.string.key_derivation_function_key) -> {
                 val keyDerivationDialogFragment = DatabaseKeyDerivationPreferenceDialogFragmentCompat.newInstance(preference.key)
-                // Add other prefs to manage
                 keyDerivationDialogFragment.setRoundPreference(mRoundPref)
                 keyDerivationDialogFragment.setMemoryPreference(mMemoryPref)
                 keyDerivationDialogFragment.setParallelismPreference(mParallelismPref)

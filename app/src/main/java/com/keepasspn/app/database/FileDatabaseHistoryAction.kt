@@ -84,7 +84,6 @@ class FileDatabaseHistoryAction(private val applicationContext: Context) {
                     PreferencesUtil.hideBrokenLocations(
                         applicationContext,
                     )
-                // Show only uri accessible
                 val databaseFileListLoaded = mutableListOf<DatabaseFile>()
                 databaseFileHistoryDao.getAll().forEach { fileDatabaseHistoryEntity ->
                     val logicalDatabaseUri = fileDatabaseHistoryEntity.databaseUri.parseUri()

@@ -90,7 +90,6 @@ class EntrySelectionLauncherActivity : DatabaseModeActivity() {
         entrySelectionViewModel.initialize()
         entrySelectionViewModel.setExternalSource(referrerPackage())
         lifecycleScope.launch {
-            // Initialize the parameters
             entrySelectionViewModel.uiState.collect { uiState ->
                 when (uiState) {
                     is EntrySelectionViewModel.UIState.Loading -> {}

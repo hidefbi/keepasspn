@@ -298,11 +298,6 @@ open class EntryInfo : NodeInfo {
         return attachments.isNotEmpty()
     }
 
-    /**
-     * Add searchInfo to current EntryInfo.
-     * @param searchInfo Search info to save.
-     * @param customFieldsAllowed True if custom fields are allowed.
-     */
     private fun saveSearchInfo(searchInfo: SearchInfo, customFieldsAllowed: Boolean) {
         searchInfo.otpString?.let { otpString ->
             setOtp(otpString)
@@ -343,11 +338,6 @@ open class EntryInfo : NodeInfo {
         return dataOverwrite
     }
 
-    /**
-     * Add AppOrigin.
-     * @param appOrigin App origin to save.
-     * @param customFieldsAllowed True if custom fields are allowed.
-     */
     fun saveAppOrigin(appOrigin: AppOrigin?, customFieldsAllowed: Boolean) {
         setAppOrigin(appOrigin, customFieldsAllowed)
     }
@@ -411,9 +401,6 @@ open class EntryInfo : NodeInfo {
 
     companion object {
 
-        /**
-         * Create a field name suffix depending on the field position
-         */
         fun suffixFieldNamePosition(position: Int): String {
             return if (position > 0) "_$position" else ""
         }

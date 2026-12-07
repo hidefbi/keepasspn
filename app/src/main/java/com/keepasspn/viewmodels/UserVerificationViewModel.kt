@@ -44,12 +44,7 @@ class UserVerificationViewModel: ViewModel() {
 
     var dataToVerify: UserVerificationData? = null
 
-    /**
-     * Check the main credential for user verification.
-     * @param checkCharArray The password to check.
-     */
     fun checkMainCredential(checkCharArray: CharArray) {
-        // Check the password part
         val data = dataToVerify
         val database = data?.database
         if (database?.checkKey(getCheckKey(checkCharArray, database.passwordEncoding)) == true)

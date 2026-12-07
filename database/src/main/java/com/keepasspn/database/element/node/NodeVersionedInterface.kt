@@ -74,11 +74,6 @@ interface NodeVersionedInterface<ParentGroup> : NodeTimeInterface,  Parcelable {
      */
     fun indexInParent(): Int
 
-    /**
-     * Updates the access or modification time of the node.
-     * @param modified Whether the node has been modified.
-     * @param touchParents Whether to also touch the parent nodes.
-     */
     fun touch(
         modified: Boolean,
         touchParents: Boolean,

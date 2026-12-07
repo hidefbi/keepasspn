@@ -47,7 +47,6 @@ class UpdateEntryRunnable(
     init {
         database.getEntryById(newEntry.nodeId)?.let { oldEntry ->
             mOldEntry = oldEntry
-            // Create a clone
             mNewEntry = database.updateEntry(Entry(oldEntry), newEntry)
         }
     }
@@ -80,7 +79,6 @@ class UpdateEntryRunnable(
                 }
             }
 
-            // Update entry with new values
             newEntry.touch(modified = true, touchParents = true)
 
             // Create an entry history (an entry history don't have history)

@@ -136,7 +136,6 @@ abstract class TemplateAbstractView<
 
             preProcessTemplate()
 
-            // Create title view
             val titleAttribute = TemplateAttribute(
                 TemplateField.LABEL_TITLE,
                 TemplateAttributeType.TEXT).apply {
@@ -178,7 +177,6 @@ abstract class TemplateAbstractView<
                         sectionView.addView(attributeView)
                     }
                 }
-                // Add build view to parent
                 templateContainerView.addView(sectionView)
             }
         }
@@ -378,9 +376,6 @@ abstract class TemplateAbstractView<
         }
     }
 
-    /**
-     * Return empty custom fields
-     */
     protected open fun populateViewsWithEntryInfo(showEmptyFields: Boolean): List<ViewField> {
         mEntryInfo?.let { entryInfo ->
 
@@ -717,9 +712,6 @@ abstract class TemplateAbstractView<
         return false
     }
 
-    /**
-     * Update a custom field and keep the old value
-     */
     fun replaceCustomField(oldField: Field, newField: Field): Boolean {
         val replace = replaceCustomField(oldField, newField, keepOldValue = true, focus = true)
         retrieveCustomFieldsFromView()

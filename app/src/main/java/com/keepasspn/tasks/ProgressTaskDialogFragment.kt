@@ -52,7 +52,6 @@ open class ProgressTaskDialogFragment : DialogFragment() {
         try {
             activity?.let {
                 val builder = AlertDialog.Builder(it)
-                // Get the layout inflater
                 val inflater = it.layoutInflater
 
                 // Inflate and set the layout for the dialog

@@ -53,10 +53,6 @@ class DiscardChangesDialogFragment : DatabaseDialogFragment() {
     companion object {
         private const val ARG_CLOSE_TYPE = "ARG_CLOSE_TYPE"
 
-        /**
-         * Create a new instance of the fragment.
-         * @param closeType The type of close action.
-         */
         fun newInstance(closeType: EntryEditViewModel.CloseType): DiscardChangesDialogFragment {
             return DiscardChangesDialogFragment().apply {
                 arguments = Bundle().apply {

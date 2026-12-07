@@ -326,7 +326,6 @@ class SetOTPDialogFragment : DatabaseDialogFragment() {
     }
 
     private fun attachListeners() {
-        // Set Type listener
         otpTypeSpinner?.onItemSelectedListener = object: AdapterView.OnItemSelectedListener {
             override fun onNothingSelected(parent: AdapterView<*>?) {}
 
@@ -340,7 +339,6 @@ class SetOTPDialogFragment : DatabaseDialogFragment() {
             }
         }
 
-        // Set type token listener
         otpTokenTypeSpinner?.onItemSelectedListener = object: AdapterView.OnItemSelectedListener {
             override fun onNothingSelected(parent: AdapterView<*>?) {}
 
@@ -354,7 +352,6 @@ class SetOTPDialogFragment : DatabaseDialogFragment() {
             }
         }
 
-        // Set algorithm spinner
         otpAlgorithmSpinner?.onItemSelectedListener = object: AdapterView.OnItemSelectedListener {
             override fun onNothingSelected(parent: AdapterView<*>?) {}
 
@@ -389,7 +386,6 @@ class SetOTPDialogFragment : DatabaseDialogFragment() {
             override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {}
         })
 
-        // Set counter in OtpElement
         otpCounterTextView?.addTextChangedListener(object: TextWatcher {
             override fun afterTextChanged(s: Editable?) {
                 if (mManualEvent) {
@@ -409,7 +405,6 @@ class SetOTPDialogFragment : DatabaseDialogFragment() {
             override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {}
         })
 
-        // Set period in OtpElement
         otpPeriodTextView?.addTextChangedListener(object: TextWatcher {
             override fun afterTextChanged(s: Editable?) {
                 if (mManualEvent) {
@@ -429,7 +424,6 @@ class SetOTPDialogFragment : DatabaseDialogFragment() {
             override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {}
         })
 
-        // Set digits in OtpElement
         otpDigitsTextView?.addTextChangedListener(object: TextWatcher {
             override fun afterTextChanged(s: Editable?) {
                 if (mManualEvent) {

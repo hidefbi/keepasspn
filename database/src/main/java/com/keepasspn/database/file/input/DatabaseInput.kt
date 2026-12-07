@@ -31,9 +31,6 @@ abstract class DatabaseInput<D : DatabaseVersioned<*, *, *, *>> (protected var m
     private var startTimeKey = System.currentTimeMillis()
     private var startTimeContent = System.currentTimeMillis()
 
-    /**
-     * Load a versioned database file, return contents in a new DatabaseVersioned.
-     */
 
     @Throws(DatabaseInputException::class)
     abstract fun openDatabase(

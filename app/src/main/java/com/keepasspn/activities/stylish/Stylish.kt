@@ -35,10 +35,6 @@ object Stylish {
 
     private var themeString: String? = null
 
-    /**
-     * Initialize the class with a theme preference
-     * @param context Context to retrieve the theme preference
-     */
     fun load(context: Context) {
         NoOpLog.d(Stylish::class.java.name, "Attaching to " + context.packageName)
         try {

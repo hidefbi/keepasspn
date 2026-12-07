@@ -434,13 +434,11 @@ class NestedAppSettingsFragment : NestedSettingsFragment() {
     override fun onResume() {
         super.onResume()
         context?.let { context ->
-            // Check Autofill service
             findPreference<TwoStatePreference?>(
                 getString(R.string.settings_credential_provider_enable_key)
             )?.let { credentialProviderPreference ->
                 credentialProviderPreference.isChecked = context.isCredentialProviderActivated()
             }
-            // Check Magikeyboard service
             findPreference<TwoStatePreference?>(
                 getString(R.string.magic_keyboard_key)
             )?.let { magikeyboardEnablePreference ->

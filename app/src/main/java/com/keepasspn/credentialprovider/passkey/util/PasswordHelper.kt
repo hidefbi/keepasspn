@@ -22,20 +22,12 @@ import com.keepasspn.model.EntryInfo
 import com.keepasspn.model.PasswordInfo
 import com.keepasspn.utils.getParcelableExtraCompat
 
-/**
- * Utility class to manage the password elements,
- * allows to add and retrieve intent values with preconfigured keys,
- * and makes it easy to create creation and usage requests
- */
 @RequiresApi(Build.VERSION_CODES.UPSIDE_DOWN_CAKE)
 object PasswordHelper {
 
     private const val EXTRA_PASSWORD_INFO = "com.keepasspn.passkey.extra.passwordInfo"
 
 
-    /**
-     * Add the password info to the intent
-     */
     fun Intent.addPasswordInfo(passwordInfo: PasswordInfo?) {
         passwordInfo?.let {
             putExtra(EXTRA_PASSWORD_INFO, passwordInfo)
@@ -88,12 +80,6 @@ object PasswordHelper {
         }
     }
 
-    /**
-     * Utility method to create a password and the associated creation request parameters
-     * [intent] allows to retrieve the request
-     * [context] context to manage package verification files
-     * [passwordCreated] is called asynchronously when the password has been created
-     */
     suspend fun retrievePasswordCreationRequestParameters(
         intent: Intent,
         context: Context,

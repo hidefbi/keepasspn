@@ -44,7 +44,6 @@ class PasswordEntropy(actionOnInitFinished: (() -> Unit)? = null) {
     init {
         CoroutineScope(Dispatchers.Main).launch {
             withContext(Dispatchers.IO) {
-                // Create the password generator object
                 val configuration: Configuration = ConfigurationBuilder()
                     .setLocale(Locale.getDefault())
                     .setMinimumEntropy(80.0)

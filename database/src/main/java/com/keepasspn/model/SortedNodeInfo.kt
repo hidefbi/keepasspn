@@ -63,9 +63,6 @@ interface SortedNodeInfo : NodeTimeInterface, NodeNaturalOrderInterface {
     val isReferenced: Boolean
 }
 
-/**
- * Extension function to convert a list of [SortedNodeInfo] to [Nodes].
- */
 fun List<SortedNodeInfo>.toNodes(): Nodes {
     return Nodes(
         listGroupsIds =

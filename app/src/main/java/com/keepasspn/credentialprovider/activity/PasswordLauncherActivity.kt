@@ -76,7 +76,6 @@ class PasswordLauncherActivity : AuthenticationLauncherActivity() {
         super.onCreate(savedInstanceState)
 
         lifecycleScope.launch {
-            // Initialize the parameters
             passwordLauncherViewModel.initialize()
         }
         lifecycleScope.launch {

@@ -338,7 +338,6 @@ open class DatabaseTaskNotificationService : LockNotificationService(), Progress
 
         val intentAction = intent?.action
 
-        // Get save state
         val isSavingAction = if (intent != null && !database.isReadOnly) {
             if (intent.hasExtra(SAVE_DATABASE_KEY)) {
                 intent.getBooleanExtra(
@@ -352,7 +351,6 @@ open class DatabaseTaskNotificationService : LockNotificationService(), Progress
 
         updateSavingActionRunning(isSavingAction, increment = true)
 
-        // Create the notification
         buildNotification(intent)
 
         if (intentAction == null && !database.loaded) {
@@ -597,7 +595,6 @@ open class DatabaseTaskNotificationService : LockNotificationService(), Progress
                         Intent(LOCK_ACTION).setPackage(packageName),
                         PendingIntent.FLAG_IMMUTABLE
                     )
-                    // Add actions in notifications
                     notificationBuilder.apply {
                         setContentText(database.name + " (" + database.version + ")")
                         setContentIntent(pendingDatabaseIntent)
@@ -619,7 +616,6 @@ open class DatabaseTaskNotificationService : LockNotificationService(), Progress
             }
         }
 
-        // Create the notification
         startForegroundCompat(
             notificationId,
             notificationBuilder,
@@ -740,7 +736,6 @@ open class DatabaseTaskNotificationService : LockNotificationService(), Progress
         // Request a challenge - response
         var response: ByteArray
         runBlocking {
-            // Initialize the channels
             initializeChallengeResponse()
             val previousMessage = mProgressMessage.copy()
             mProgressMessage.apply {
@@ -804,7 +799,6 @@ open class DatabaseTaskNotificationService : LockNotificationService(), Progress
                 afterSaveDatabase = { result ->
                     eraseCredentials(databaseUri)
                     if (result.isSuccess) {
-                        // Add database to recent files
                         if (PreferencesUtil.rememberDatabaseLocations(applicationContext)) {
                             FileDatabaseHistoryAction.getInstance(applicationContext)
                                 .addOrUpdateDatabaseUri(

@@ -94,7 +94,6 @@ object AppUtil {
         val packageManager = context.packageManager
         val browserList = mutableListOf<AndroidPrivilegedApp>()
 
-        // Create a generic web intent
         val intent = Intent(Intent.ACTION_VIEW)
         intent.data = context.getString(R.string.homepage_url).toUri()
 
@@ -152,11 +151,6 @@ object AppUtil {
         }
     }
 
-    /**
-     * Set the screenshot mode for the window
-     * @param window The window to set the screenshot mode for
-     * @param isEnabled True if the screenshot mode is enabled
-     */
     fun setScreenshotMode(window: Window?, isEnabled: Boolean) {
         window?.let {
             if (isEnabled) {
@@ -242,11 +236,6 @@ object AppUtil {
         return applicationContext.getSafeMemoryLimit(type.maxMemory, type.ratioAvailableMemory)
     }
 
-    /**
-     * Get a safe parallelism limit based on available processors.
-     *
-     * @return Number of available processors.
-     */
     fun getSafeParallelismLimit(): Long {
         return Runtime.getRuntime().availableProcessors().toLong()
     }
@@ -287,11 +276,6 @@ object AppUtil {
         )
     }
 
-    /**
-     * Get hardware and resource limits for Key Derivation Function (KDF) operations.
-     *
-     * @return A [KdfLimits] object containing safe memory and parallelism values.
-     */
     fun Context.getKdfLimits(): KdfLimits {
         return KdfLimits(
             memory = applicationContext.getSafeMemoryLimit(Limits.LimitOperationType.KDF),
@@ -299,11 +283,6 @@ object AppUtil {
         )
     }
 
-    /**
-     * Get fresh local resource limits for memory operations.
-     *
-     * @return A [Limits] object containing memory check function and parallelism limit.
-     */
     fun Context.getLimits(): Limits {
         return Limits(
             isMemorySufficient = { memoryWanted, type ->

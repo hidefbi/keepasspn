@@ -98,9 +98,6 @@ fun MutableList<Field>.removeFirstWhen(name: String) {
     }
 }
 
-/**
- * Return true if contains field with the [name]
- */
 fun List<Field>.containsWhen(name: String): Boolean {
     return this.firstOrNull { it.name == name } != null
 }

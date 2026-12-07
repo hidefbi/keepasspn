@@ -124,7 +124,6 @@ abstract class DatabaseLockActivity : DatabaseModeActivity() {
         viewToInvalidateTimeout()
             ?.resetAppTimeoutWhenViewTouchedOrFocused(this, database.loaded)
 
-        // check timeout
         if (mTimeoutEnable) {
             if (mLockReceiver == null) {
                 mLockReceiver = LockReceiver {

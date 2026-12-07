@@ -517,9 +517,6 @@ object PgpCore {
         }
     }
 
-    /**
-     * Checks a detached signature against the given public keys.
-     */
     fun verify(
         publicArmored: List<String>,
         source: InputStream,

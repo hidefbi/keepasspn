@@ -141,10 +141,6 @@ abstract class KdfEngine : Serializable {
         isParametersRandomized = true
     }
 
-    /**
-     * Get the seed or salt from the KDF parameters.
-     * @return The seed or salt.
-     */
     open fun getSeed(): ByteArray? = null
 
     /*

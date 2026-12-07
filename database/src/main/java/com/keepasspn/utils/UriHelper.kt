@@ -89,7 +89,6 @@ fun String.inTheSameDomainAs(value: String?, sameSubDomain: Boolean = false): Bo
     // Don't need to construct URL object if strings are equals
     if (this.equals(value, true))
         return true
-    // Checks the real domains
     return this.buildURLFromDomain()
         ?.inTheSameDomainAs(value?.buildURLFromDomain(), sameSubDomain) == true
 }

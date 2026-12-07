@@ -27,10 +27,6 @@ import com.keepasspn.model.EntryInfo
 import com.keepasspn.model.SearchInfo
 import com.keepasspn.timeout.TimeoutHelper
 
-/**
- * Utility object for search-related operations in the app module.
- * Provides methods for displaying result counts and performing automated searches.
- */
 object SearchHelper {
 
     /** Maximum number of search entries to process. */

@@ -84,7 +84,6 @@ class CopyNodesRunnable(
         for (currentNode in mEntriesToCopy) {
             // Root can contains entry
             if (newParent != database.rootGroup || database.rootCanContainsEntry()) {
-                // Update entry with new values
                 newParent.touch(modified = false, touchParents = true)
                 try {
                     val entryCopied = database.copyEntryTo(

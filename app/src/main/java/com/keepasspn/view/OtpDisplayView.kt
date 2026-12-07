@@ -92,18 +92,12 @@ class OtpDisplayView @JvmOverloads constructor(
         }
     }
 
-    /**
-     * Hide the token view (invisible).
-     */
     fun hideToken() {
         otpIcon.visibility = VISIBLE
         otpTokenView.visibility = GONE
         otpProgress.visibility = INVISIBLE
     }
 
-    /**
-     * Show the token view (visible).
-     */
     fun showToken() {
         otpIcon.visibility = INVISIBLE
         otpTokenView.showByFading()
@@ -120,10 +114,6 @@ class OtpDisplayView @JvmOverloads constructor(
         }
     }
 
-    /**
-     * Set the OTP model and update the view.
-     * @param otpModel The OTP model to display.
-     */
     fun setOtpModel(otpModel: OtpModel?) {
         assignPreferences()
         otpModel?.let { model ->
@@ -166,9 +156,6 @@ class OtpDisplayView @JvmOverloads constructor(
         }
     }
 
-    /**
-     * Update the token view with the current OTP element.
-     */
     private fun populateOtpToken() {
         otpElement?.let { otpElement ->
             otpTokenView.apply {
@@ -188,18 +175,10 @@ class OtpDisplayView @JvmOverloads constructor(
         }
     }
     
-    /**
-     * Set the text color of the OTP token.
-     * @param color The color to set.
-     */
     fun setTokenTextColor(color: Int) {
         otpTokenView.setTextColor(color)
     }
     
-    /**
-     * Set the progress indicator color.
-     * @param color The color to set.
-     */
     fun setProgressIndicatorColor(color: Int) {
         otpIcon.setColorFilter(color)
         otpProgress.setProgressColor(color)

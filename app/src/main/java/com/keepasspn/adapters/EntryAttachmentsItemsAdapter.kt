@@ -123,7 +123,6 @@ class EntryAttachmentsItemsAdapter(val context: Context)
         holder.binaryFileThumbnail.apply {
             // Perform image loading only if upload is finished
             if (entryAttachmentState.downloadState == AttachmentState.COMPLETE) {
-                // Load the bitmap image
                 binaryCache?.let { binaryCache ->
                     BinaryDatabaseManager.loadBitmap(
                         binaryCache,

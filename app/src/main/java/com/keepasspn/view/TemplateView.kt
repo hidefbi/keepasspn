@@ -153,7 +153,6 @@ class TemplateView @JvmOverloads constructor(
 
     override fun populateViewsWithEntryInfo(showEmptyFields: Boolean): List<ViewField>  {
         val emptyCustomFields = super.populateViewsWithEntryInfo(false)
-        // Hide empty custom fields
         emptyCustomFields.forEach { customFieldId ->
             customFieldId.view.isVisible = false
         }

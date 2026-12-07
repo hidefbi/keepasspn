@@ -245,12 +245,9 @@ class GroupEditDialogFragment : DatabaseDialogFragment() {
         expirationView.activation = groupInfo.expires
         expirationView.dateTime = groupInfo.expiryTime
 
-        // Set searchable
         searchableView.setValue(groupInfo.searchable)
-        // Set auto-type
         autoTypeInheritedView.setValue(groupInfo.enableAutoType)
         autoTypeSequenceView.text = groupInfo.defaultAutoTypeSequence
-        // Set Tags
         groupInfo.tags.let { tags ->
             tagsCompletionView.setText("")
             for (i in 0 until tags.size()) {

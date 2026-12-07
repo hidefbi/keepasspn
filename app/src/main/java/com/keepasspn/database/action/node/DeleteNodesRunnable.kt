@@ -106,7 +106,6 @@ class DeleteNodesRunnable(
             // Failures of a permanent delete are not rolled back: restoring a deleted tree is not supported.
         }
 
-        // Return a copy of unchanged nodes as old param
         // and nodes deleted or moved in recycle bin as new param
         return ActionNodesValues(
             oldGroupsIds = mGroupsToDeleteBackup.map { it.nodeId },

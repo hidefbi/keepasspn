@@ -211,7 +211,6 @@ class MainCredentialActivity : DatabaseModeActivity() {
             refreshPinUnlockButtonVisibility()
         }
 
-        // Show appearance
         logotypeButton?.setOnClickListener {
             startActivity(Intent(this, AppearanceSettingsActivity::class.java))
         }
@@ -1027,7 +1026,6 @@ class MainCredentialActivity : DatabaseModeActivity() {
     private fun launchEducation(menu: Menu) {
         if (!performedEductionInProgress) {
             performedEductionInProgress = true
-            // Show education views
             Handler(Looper.getMainLooper()).post {
                 performedNextEducation(menu)
             }

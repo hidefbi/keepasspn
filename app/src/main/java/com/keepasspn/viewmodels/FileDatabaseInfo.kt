@@ -51,7 +51,6 @@ class FileDatabaseInfo : Serializable {
     }
 
     fun init() {
-        // Check permission
         context.contentResolver.takeUriPermission(fileUri)
         documentFile = fileUri?.getDocumentFile(context)
     }

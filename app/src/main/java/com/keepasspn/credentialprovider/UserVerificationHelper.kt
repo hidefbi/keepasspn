@@ -43,9 +43,6 @@ import com.keepasspn.utils.putEnumExtra
 import com.keepasspn.viewmodels.UserVerificationViewModel
 import kotlinx.coroutines.launch
 
-/**
- * Helper for the User Verification.
- */
 class UserVerificationHelper {
 
     companion object {
@@ -58,19 +55,11 @@ class UserVerificationHelper {
          */
         const val ALLOWED_AUTHENTICATORS = BIOMETRIC_WEAK or DEVICE_CREDENTIAL
 
-        /**
-         * Check if the device supports the biometric prompt for User Verification
-         */
         fun Context.isAuthenticatorsAllowed(): Boolean {
             return BiometricManager.from(this)
                 .canAuthenticate(ALLOWED_AUTHENTICATORS) == BIOMETRIC_SUCCESS
         }
 
-        /**
-         * Add the User Verification to the intent
-         * @param userVerification The requirement
-         * @param userVerifiedWithAuth True if verified with auth
-         */
         fun Intent.addUserVerification(
             userVerification: UserVerificationRequirement,
             userVerifiedWithAuth: Boolean
@@ -86,9 +75,6 @@ class UserVerificationHelper {
             return getBooleanExtra(EXTRA_USER_VERIFIED_WITH_AUTH, true)
         }
 
-        /**
-         * Get the User Verification from the intent
-         */
         fun Intent.retrieveUserVerificationRequirement(): UserVerificationRequirement {
             return getEnumExtra<UserVerificationRequirement>(EXTRA_USER_VERIFICATION)
                 ?: UserVerificationRequirement.PREFERRED

@@ -115,10 +115,6 @@ class EntryKDBX : EntryVersioned<UUID, UUID, GroupKDBX, EntryKDBX>, NodeKDBXInte
         dest.writeString(additional)
     }
 
-    /**
-     * Update with deep copy of each entry element
-     * @param source
-     */
     fun updateWith(
         source: EntryKDBX,
         copyHistory: Boolean = true,

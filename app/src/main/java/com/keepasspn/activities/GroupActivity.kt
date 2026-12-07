@@ -291,7 +291,6 @@ class GroupActivity : DatabaseLockActivity() {
         // Construct main view
         setContentView(layoutInflater.inflate(R.layout.activity_group, null, false))
 
-        // Initialize views
         header = findViewById(R.id.activity_group_header)
         footer = findViewById(R.id.activity_group_footer)
         drawerLayout = findViewById(R.id.drawer_layout)
@@ -388,7 +387,6 @@ class GroupActivity : DatabaseLockActivity() {
                                 )
                             )
                         } else {
-                            // Create document directly without verification
                             mExternalFileHelper?.createDatabaseDocument()
                         }
                     }
@@ -459,12 +457,10 @@ class GroupActivity : DatabaseLockActivity() {
                 }
                 launch {
                     mGroupViewModel.groupUIState.collect { state ->
-                        // Load
                         if (state.loaded)
                             loadingView?.hideByFading()
                         else
                             loadingView?.showByFading()
-                        // Show Buttons
                         addNodeButtonView?.closeButtonIfOpen()
                         addNodeButtonView?.enableAddGroup(state.showAddGroupButton)
                         addNodeButtonView?.enableAddEntry(state.showAddGroupButton)
@@ -482,7 +478,6 @@ class GroupActivity : DatabaseLockActivity() {
                         .mapNotNull { it.breadcrumbs }
                         .distinctUntilChanged()
                         .collect { breadcrumbs ->
-                            // Show BreadCrumbs
                             mBreadcrumbAdapter?.setNode(breadcrumbs)
                             breadcrumbListView?.scrollToPosition(breadcrumbs.size -1)
                         }
@@ -492,7 +487,6 @@ class GroupActivity : DatabaseLockActivity() {
                         .mapNotNull { it.group }
                         .distinctUntilChanged()
                         .collect { group ->
-                            // Show current group
                             touchGroup(group)
                             mSearchViewModel.onMainGroupLoaded(mGroupViewModel.mainGroup)
                         }
@@ -983,7 +977,6 @@ class GroupActivity : DatabaseLockActivity() {
 
         loadGroup()
 
-        // Update view
         mBreadcrumbAdapter?.iconDrawableFactory = database.iconDrawableFactory
         invalidateOptionsMenu()
     }
@@ -1209,7 +1202,6 @@ class GroupActivity : DatabaseLockActivity() {
     }
 
     private fun prepareDatabaseNavMenu() {
-        // hide or show nav menu
         databaseNavView?.apply {
             //  depending on current mode
             val modeCondition = mSpecialMode == SpecialMode.DEFAULT
@@ -1411,7 +1403,6 @@ class GroupActivity : DatabaseLockActivity() {
                 finishNodeAction()
             }
             mGroupViewModel.previousGroupExists() -> {
-                // Load the previous group
                 mGroupViewModel.loadPreviousGroup()
             }
             mGroupViewModel.isCurrentGroupIsRoot -> {

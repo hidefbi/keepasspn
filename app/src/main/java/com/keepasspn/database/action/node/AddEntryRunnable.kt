@@ -57,7 +57,6 @@ class AddEntryRunnable(
             mParent = database.rootGroup
         }
 
-        // Create the new entry
         mNewEntry = database.createEntry(newEntry)
     }
 

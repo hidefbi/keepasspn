@@ -47,9 +47,6 @@ class OverwriteDataDialogFragment : DatabaseDialogFragment() {
     }
 
     companion object {
-        /**
-         * Create a new instance of the fragment.
-         */
         fun newInstance(): OverwriteDataDialogFragment {
             return OverwriteDataDialogFragment()
         }

@@ -22,9 +22,6 @@ package com.keepasspn.database.element.binary
 
 class AttachmentPool : BinaryPool<Int>() {
 
-    /**
-     * Utility method to find an unused key in the pool
-     */
     override fun findUnusedKey(): Int {
         var unusedKey = 0
         while (pool[unusedKey] != null)

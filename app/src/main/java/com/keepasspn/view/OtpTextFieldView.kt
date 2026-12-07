@@ -75,10 +75,6 @@ open class OtpTextFieldView @JvmOverloads constructor(
         mShowOTP = PreferencesUtil.showOTPToken(context)
     }
 
-    /**
-     * Sets the listener to be notified when the OTP token is updated.
-     * @param onOtpUpdated The callback function.
-     */
     fun setOnOtpUpdatedListener(onOtpUpdated: ((OtpElement?) -> Unit)? = null) {
         mExternalOtpUpdatedListener = onOtpUpdated
     }

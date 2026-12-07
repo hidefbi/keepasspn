@@ -61,7 +61,6 @@ class MainCredentialDialogFragment : DatabaseDialogFragment() {
                     it.getDocumentFile(requireContext())?.name
 
                 builder.setView(root)
-                    // Add action buttons
                     .setPositiveButton(android.R.string.ok) { _, _ ->
                         mMainCredentialDialogViewModel.validateMainCredential(
                             databaseUri = databaseUri,

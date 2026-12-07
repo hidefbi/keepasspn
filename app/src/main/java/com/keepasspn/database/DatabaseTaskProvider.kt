@@ -90,10 +90,6 @@ import com.keepasspn.utils.DATABASE_START_TASK_ACTION
 import com.keepasspn.utils.DATABASE_STOP_TASK_ACTION
 import com.keepasspn.utils.putParcelableList
 
-/**
- * Utility class to connect an activity or a service to the DatabaseTaskNotificationService,
- * Useful to retrieve a database instance and sending tasks commands
- */
 class DatabaseTaskProvider(
     private var context: Context
 ) {

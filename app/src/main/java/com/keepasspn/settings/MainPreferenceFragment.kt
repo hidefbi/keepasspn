@@ -92,7 +92,6 @@ class MainPreferenceFragment : PreferenceFragmentCompat() {
             }
         }
 
-        // add listeners for non-default actions
         findPreference<Preference>(getString(R.string.settings_app_key))?.apply {
             onPreferenceClickListener = Preference.OnPreferenceClickListener {
                 mCallback?.onNestedPreferenceSelected(NestedSettingsFragment.Screen.APPLICATION)

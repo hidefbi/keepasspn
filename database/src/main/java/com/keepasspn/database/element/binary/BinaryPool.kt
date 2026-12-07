@@ -96,9 +96,6 @@ abstract class BinaryPool<T> {
         // Don't clear attachment here because a file can be used in many BinaryAttachment
     }
 
-    /**
-     * Utility method to find an unused key in the pool
-     */
     abstract fun findUnusedKey(): T
 
     /**
@@ -155,9 +152,6 @@ abstract class BinaryPool<T> {
         doForEachBinary(action) { _, _ -> true }
     }
 
-    /**
-     * Utility method to order binaries and solve index problem in database v4
-     */
     protected fun orderedBinariesWithoutDuplication(condition: ((binary: BinaryData) -> Boolean) = { true })
     : List<KeyBinary<T>> {
         val keyBinaryList = mutableListOf<KeyBinary<T>>()
@@ -240,9 +234,6 @@ abstract class BinaryPool<T> {
         return stringBuffer.toString()
     }
 
-    /**
-     * Utility class to order binaries
-     */
     class KeyBinary<T>(val binary: BinaryData, key: T) {
         val keys = HashSet<T>()
         init {

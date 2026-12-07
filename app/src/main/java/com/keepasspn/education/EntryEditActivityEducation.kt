@@ -29,10 +29,6 @@ import com.keepasspn.R
 class EntryEditActivityEducation(activity: Activity)
     : Education(activity) {
 
-    /**
-     * Check and display learning views
-     * Displays the explanation for the password generator
-     */
     fun checkAndPerformedGeneratePasswordEducation(educationView: View,
                                                    onEducationViewClick: ((TapTargetView?) -> Unit)? = null,
                                                    onOuterViewClick: ((TapTargetView?) -> Unit)? = null): Boolean {
@@ -60,10 +56,6 @@ class EntryEditActivityEducation(activity: Activity)
                 R.string.education_password_generator_key)
     }
 
-    /**
-     * Check and display learning views
-     * Displays the explanation to create a new field
-     */
     fun checkAndPerformedEntryNewFieldEducation(educationView: View,
                                                 onEducationViewClick: ((TapTargetView?) -> Unit)? = null,
                                                 onOuterViewClick: ((TapTargetView?) -> Unit)? = null): Boolean {
@@ -91,10 +83,6 @@ class EntryEditActivityEducation(activity: Activity)
                 R.string.education_entry_new_field_key)
     }
 
-    /**
-     * Check and display learning views
-     * Displays the explanation for to upload attachment
-     */
     fun checkAndPerformedAttachmentEducation(educationView: View,
                                              onEducationViewClick: ((TapTargetView?) -> Unit)? = null,
                                              onOuterViewClick: ((TapTargetView?) -> Unit)? = null): Boolean {
@@ -122,10 +110,6 @@ class EntryEditActivityEducation(activity: Activity)
                 R.string.education_add_attachment_key)
     }
 
-    /**
-     * Check and display learning views
-     * Displays the explanation to setup OTP
-     */
     fun checkAndPerformedSetUpOTPEducation(educationView: View,
                                            onEducationViewClick: ((TapTargetView?) -> Unit)? = null,
                                            onOuterViewClick: ((TapTargetView?) -> Unit)? = null): Boolean {
@@ -153,10 +137,6 @@ class EntryEditActivityEducation(activity: Activity)
                 R.string.education_setup_OTP_key)
     }
 
-    /**
-     * Check and display learning views
-     * Displays the explanation for the entry validation
-     */
     fun checkAndPerformedValidateEntryEducation(educationView: View,
                                                 onEducationViewClick: ((TapTargetView?) -> Unit)? = null,
                                                 onOuterViewClick: ((TapTargetView?) -> Unit)? = null): Boolean {

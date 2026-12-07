@@ -209,9 +209,6 @@ class MainCredentialView @JvmOverloads constructor(context: Context,
         }
     }
 
-    /**
-     * Return content of the store credential view allowed
-     */
     fun retrieveCredentialForStorage(listener: CredentialStorageListener): ByteArray? {
         return when (mCredentialStorage) {
             CredentialStorage.PASSWORD -> {

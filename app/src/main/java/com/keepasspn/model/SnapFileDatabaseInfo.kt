@@ -26,9 +26,6 @@ import android.os.Parcelable
 import com.keepasspn.utils.readParcelableCompat
 import com.keepasspn.viewmodels.FileDatabaseInfo
 
-/**
- * Utility data class to get FileDatabaseInfo at a `t` time
- */
 data class SnapFileDatabaseInfo(
     var fileUri: Uri?,
     var exists: Boolean,

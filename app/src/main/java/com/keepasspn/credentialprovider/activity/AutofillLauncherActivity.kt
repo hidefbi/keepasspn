@@ -87,7 +87,6 @@ class AutofillLauncherActivity : DatabaseModeActivity() {
         super.onCreate(savedInstanceState)
         autofillLauncherViewModel.initialize()
         lifecycleScope.launch {
-            // Initialize the parameters
             autofillLauncherViewModel.uiState.collect { uiState ->
                 when (uiState) {
                     AutofillLauncherViewModel.UIState.Loading -> {}

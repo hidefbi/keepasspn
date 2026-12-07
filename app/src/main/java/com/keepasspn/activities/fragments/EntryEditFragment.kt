@@ -101,7 +101,6 @@ class EntryEditFragment: DatabaseFragment() {
         super.onViewCreated(view, savedInstanceState)
 
         rootView = view
-        // Hide only the first time
         if (savedInstanceState == null) {
             view.isVisible = false
         }
@@ -197,7 +196,6 @@ class EntryEditFragment: DatabaseFragment() {
                             }
                             is EntryEditViewModel.EntryEditEvent.OnTemplateChanged -> {
                                 templateView.setTemplate(event.template)
-                                // Handle tags
                                 event.tagsToRemove.forEach {
                                     tagsCompletionView.removeObjectSync(it)
                                 }
@@ -382,7 +380,6 @@ class EntryEditFragment: DatabaseFragment() {
         // Populate entry views
         templateView.setEntryInfo(entryInfo)
 
-        // Set Tags
         entryInfo?.tags?.let { tags ->
             tagsCompletionView.setText("")
             for (i in 0 until tags.size()) {
@@ -390,7 +387,6 @@ class EntryEditFragment: DatabaseFragment() {
             }
         }
 
-        // Add attachments
         val attachments = entryInfo?.attachments
         attachmentsContainerView.isVisible = attachments?.isNotEmpty() ?: false
         mAttachmentsViewModel.setAttachments(

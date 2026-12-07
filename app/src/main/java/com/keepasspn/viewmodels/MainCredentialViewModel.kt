@@ -86,9 +86,6 @@ class MainCredentialViewModel(application: Application) : AndroidViewModel(appli
         checkIfIsDefaultDatabase()
     }
 
-    /**
-     * Loads the metadata for a database file.
-     */
     fun loadDatabaseFile(
         mainCredential: MainCredential,
         specialMode: SpecialMode,
@@ -229,9 +226,6 @@ class MainCredentialViewModel(application: Application) : AndroidViewModel(appli
         }
     }
 
-    /**
-     * Checks if the given database URI corresponds to the default database.
-     */
     fun checkIfIsDefaultDatabase() {
         viewModelScope.launch {
             databaseFileUri?.let { databaseUri ->
@@ -268,9 +262,6 @@ class MainCredentialViewModel(application: Application) : AndroidViewModel(appli
         userVerificationMode = !userVerificationMode
     }
 
-    /**
-     * Shows a message for duplicate UUID when loading a database.
-     */
     fun showLoadDatabaseDuplicateUuidMessage(
         databaseUri: Uri?,
         mainCredential: MainCredential,

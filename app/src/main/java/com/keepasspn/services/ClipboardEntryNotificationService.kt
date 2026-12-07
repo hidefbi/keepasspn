@@ -101,7 +101,6 @@ class ClipboardEntryNotificationService : LockNotificationServiceParam<OtpElemen
             setContentIntent(pendingCopyIntent)
             setDeleteIntent(pendingDeleteIntent)
         }
-        // Add others OTP
         if (otpModels.size > 1) {
             for (i in 1 until otpModels.size) {
                 builder.addAction(

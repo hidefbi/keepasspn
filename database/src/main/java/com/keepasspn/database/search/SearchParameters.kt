@@ -57,9 +57,6 @@ class SearchParameters() : Parcelable{
     var searchInRecycleBin = false
     var searchInTemplates = false
 
-    /**
-     * Create a deep copy of the search parameters.
-     */
     fun copy(): SearchParameters {
         val result = SearchParameters()
         result.searchQuery = this.searchQuery

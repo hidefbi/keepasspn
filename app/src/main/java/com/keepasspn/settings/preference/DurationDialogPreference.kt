@@ -38,9 +38,6 @@ class DurationDialogPreference @JvmOverloads constructor(context: Context,
         return R.layout.pref_dialog_duration
     }
 
-    /**
-     * Get current duration of preference
-     */
     fun getDuration(): Long {
         return if (mDuration >= 0) mDuration else -1
     }

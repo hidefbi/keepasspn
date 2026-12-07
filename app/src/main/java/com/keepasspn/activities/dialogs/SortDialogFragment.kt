@@ -63,7 +63,6 @@ class SortDialogFragment : DatabaseDialogFragment() {
             val rootView = activity.layoutInflater.inflate(R.layout.fragment_sort_selection, null)
             builder.setTitle(R.string.sort_menu)
             builder.setView(rootView)
-                    // Add action buttons
                     .setPositiveButton(android.R.string.ok
                     ) { _, _ ->
                         mGroupViewModel.onSortSelected(
@@ -78,12 +77,10 @@ class SortDialogFragment : DatabaseDialogFragment() {
                     .setNegativeButton(android.R.string.cancel) { _, _ -> }
 
             val ascendingView = rootView.findViewById<CompoundButton>(R.id.sort_selection_ascending)
-            // Check if ascending or descending
             ascendingView.isChecked = mAscending
             ascendingView.setOnCheckedChangeListener { _, isChecked -> mAscending = isChecked }
 
             val groupsBeforeView = rootView.findViewById<CompoundButton>(R.id.sort_selection_groups_before)
-            // Check if groups before
             groupsBeforeView.isChecked = mGroupsBefore
             groupsBeforeView.setOnCheckedChangeListener { _, isChecked -> mGroupsBefore = isChecked }
 
@@ -99,7 +96,6 @@ class SortDialogFragment : DatabaseDialogFragment() {
             }
 
             val sortSelectionRadioGroupView = rootView.findViewById<RadioGroup>(R.id.sort_selection_radio_group)
-            // Check value by default
             sortSelectionRadioGroupView.check(mCheckedId)
             sortSelectionRadioGroupView.setOnCheckedChangeListener { _, checkedId ->
                 mSortNodeEnum = retrieveSortEnumFromViewId(checkedId)

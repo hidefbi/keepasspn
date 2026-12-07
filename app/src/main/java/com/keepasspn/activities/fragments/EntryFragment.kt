@@ -90,7 +90,6 @@ class EntryFragment: DatabaseFragment() {
         super.onViewCreated(view, savedInstanceState)
 
         rootView = view
-        // Hide only the first time
         if (savedInstanceState == null) {
             view.isVisible = false
         }
@@ -101,7 +100,6 @@ class EntryFragment: DatabaseFragment() {
         templateView = view.findViewById(R.id.entry_template)
 
         templateView.apply {
-            // Set copy buttons
             onChangeFieldProtectionClickListener = mEntryViewModel::requestChangeFieldProtection
             onAskCopySafeClickListener = ::showClipboardDialog
             onCopyActionClickListener = mEntryViewModel::requestCopyField
@@ -215,7 +213,6 @@ class EntryFragment: DatabaseFragment() {
     }
 
     private fun assignEntryInfo(entryInfo: EntryInfo) {
-        // Set template
         templateView.setTemplate(entryInfo.template)
 
         // Populate entry views

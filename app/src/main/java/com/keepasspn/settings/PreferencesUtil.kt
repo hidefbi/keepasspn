@@ -197,7 +197,6 @@ object PreferencesUtil {
         val styleString = PreferenceManager.getDefaultSharedPreferences(context)
             .getString(context.getString(R.string.setting_style_key), defaultStyleString)
             ?: defaultStyleString
-        // Return the system style
         return Stylish.retrieveEquivalentSystemStyle(context, styleString)
     }
 

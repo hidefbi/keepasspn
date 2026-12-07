@@ -102,9 +102,6 @@ class KeyGeneratorViewModel : ViewModel() {
      */
     var isStandalone: Boolean = false
 
-    /**
-     * Set the generated key.
-     */
     fun setKeyGenerated(value: CharArray?) {
         _keyGenerated.value = value?.copyOf()
     }

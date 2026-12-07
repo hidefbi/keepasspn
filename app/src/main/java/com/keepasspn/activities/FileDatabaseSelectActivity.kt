@@ -132,7 +132,6 @@ class FileDatabaseSelectActivity : DatabaseModeActivity() {
 
         // Special title
 
-        // Create database button
         createDatabaseButtonView = findViewById(R.id.create_database_button)
         createDatabaseButtonView?.setOnClickListener { createNewFile() }
 
@@ -181,7 +180,6 @@ class FileDatabaseSelectActivity : DatabaseModeActivity() {
             true
         }
         mAdapterDatabaseHistory?.setOnSaveAliasListener { fileDatabaseHistoryWithNewAlias ->
-            // Update in app database
             databaseFilesViewModel.updateDatabaseFile(fileDatabaseHistoryWithNewAlias)
         }
         fileDatabaseHistoryRecyclerView.adapter = mAdapterDatabaseHistory
@@ -280,9 +278,6 @@ class FileDatabaseSelectActivity : DatabaseModeActivity() {
         }
     }
 
-    /**
-     * Create a new file by calling the content provider
-     */
     private fun createNewFile() {
         mExternalFileHelper?.createDatabaseDocument()
     }
@@ -378,7 +373,6 @@ class FileDatabaseSelectActivity : DatabaseModeActivity() {
             }
         }
 
-        // Show recent files if allowed
         if (PreferencesUtil.showRecentFiles(this@FileDatabaseSelectActivity)) {
             databaseFilesViewModel.loadListOfDatabases()
         } else {
@@ -395,7 +389,6 @@ class FileDatabaseSelectActivity : DatabaseModeActivity() {
     private fun onAssignKeyDialogPositiveClick(mainCredential: MainCredential) {
         try {
             mDatabaseFileUri?.let { databaseUri ->
-                // Create the new database
                 mDatabaseViewModel.createDatabase(databaseUri, mainCredential)
             }
         } catch (e: Exception) {

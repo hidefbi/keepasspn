@@ -42,11 +42,6 @@ enum class SortNodeEnum {
     /** Sort by last access time. */
     LAST_ACCESS_TIME;
 
-    /**
-     * Returns a comparator corresponding to the sort type.
-     * @param sortNodeParameters Parameters for the sorting behavior.
-     * @return A [Comparator] for [SortedNodeInfo].
-     */
     fun getNodeComparator(
         sortDatabaseParameters: SortDatabaseParameters,
         sortNodeParameters: SortNodeParameters,

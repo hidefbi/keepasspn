@@ -29,12 +29,6 @@ import com.keepasspn.model.EntryInfo
 import com.keepasspn.pgp.PgpSafe
 import com.keepasspn.utils.NoOpLog
 
-/**
- * Adds a PGP key to the database, in the PGP Safe folder.
- *
- * The folder is found with its marker, or created at the root in first position, right under
- * the virtual TOTP Summary folder. After that it is an ordinary folder the user can move.
- */
 class AddPgpEntryRunnable(
     context: Context,
     database: ContextualDatabase,

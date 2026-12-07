@@ -115,7 +115,6 @@ class ContextualDatabase: DatabaseInfo() {
             val entry = createEntry()?.apply {
                 // Add the default icon from parent if not a folder
                 val parentIcon = parentGroup.icon
-                // Set default icon
                 if (parentIcon.custom.isUnknown
                     && parentIcon.standard.id != IconImageStandard.FOLDER_ID
                 ) {
@@ -124,7 +123,6 @@ class ContextualDatabase: DatabaseInfo() {
                 if (!parentIcon.custom.isUnknown) {
                     icon = IconImage(parentIcon.custom)
                 }
-                // Set default username
                 username = defaultUsername
             }
             var entryInfo: EntryInfo? = null

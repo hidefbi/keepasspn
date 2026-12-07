@@ -174,9 +174,6 @@ class DatabaseKDBX : DatabaseVersioned<UUID, UUID, GroupKDBX, EntryKDBX> {
 
     constructor()
 
-    /**
-     * Create a new database with a root group
-     */
     constructor(
         databaseName: String,
         rootName: String,
@@ -400,30 +397,18 @@ class DatabaseKDBX : DatabaseVersioned<UUID, UUID, GroupKDBX, EntryKDBX> {
     val lastTopVisibleGroup: GroupKDBX?
         get() = getGroupByUUID(lastTopVisibleGroupUUID)
 
-    /**
-     * Update the name changed date.
-     */
     fun notifyNameChange() {
         nameChanged = DateInstant()
     }
 
-    /**
-     * Update the description changed date.
-     */
     fun notifyDescriptionChange() {
         descriptionChanged = DateInstant()
     }
 
-    /**
-     * Update the default username changed date.
-     */
     fun notifyDefaultUserNameChange() {
         defaultUserNameChanged = DateInstant()
     }
 
-    /**
-     * Update the settings changed date.
-     */
     fun notifySettingsChange() {
         settingsChanged = DateInstant()
     }
@@ -696,10 +681,6 @@ class DatabaseKDBX : DatabaseVersioned<UUID, UUID, GroupKDBX, EntryKDBX> {
             group.isContainedIn(recycleBin!!)
     }
 
-    /**
-     * Ensure that the recycle bin tree exists, if enabled and create it
-     * if it doesn't exist
-     */
     fun ensureRecycleBinExists(recyclerBinTitle: String) {
         if (recycleBin == null) {
             // Create recycle bin only if a group with a valid name don't already exists

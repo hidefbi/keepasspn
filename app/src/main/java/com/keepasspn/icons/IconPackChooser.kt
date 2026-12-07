@@ -27,11 +27,6 @@ import com.keepasspn.BuildConfig
 import com.keepasspn.icon.IconPack
 import com.keepasspn.settings.PreferencesUtil
 
-/**
- * Utility class to built and select an IconPack dynamically by libraries importation
- *
- * @author J-Jamet
- */
 object IconPackChooser {
 
     private val TAG = IconPackChooser::class.java.name

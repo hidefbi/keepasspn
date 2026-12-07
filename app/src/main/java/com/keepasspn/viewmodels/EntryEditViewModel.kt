@@ -130,7 +130,6 @@ class EntryEditViewModel: NodeEditViewModel() {
             }
             withContext(Dispatchers.IO) {
                 mDatabase?.let { database ->
-                    // Update the entry
                     mEntryId?.let {
                         loadEntryInfo(database, database.buildEntryInfoFrom(
                             entryId = it,
@@ -140,7 +139,6 @@ class EntryEditViewModel: NodeEditViewModel() {
                             _entryEditEvents.emit(EntryEditEvent.ShowOverwriteMessage)
                         })
                     }
-                    // Create the entry
                     mParentId?.let {
                         loadEntryInfo(database, database.buildNewEntryInfo(
                             parentId = it,

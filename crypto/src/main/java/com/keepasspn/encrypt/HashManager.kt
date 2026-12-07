@@ -67,12 +67,6 @@ object HashManager {
         return messageDigest
     }
 
-    /**
-     * Calculate a SHA-256 hash of the provided data.
-     *
-     * @param data Variable number of ByteArrays to hash
-     * @return SHA-256 hash result
-     */
     fun sha256(vararg data: ByteArray?): ByteArray {
         val hash: MessageDigest = getSha256()
         for (byteArray in data) {
@@ -159,12 +153,6 @@ object HashManager {
         return hash.digest()
     }
 
-    /**
-     * Get a Salsa20 stream cipher instance.
-     *
-     * @param key Master key to derive the cipher key
-     * @return Initialized Salsa20 StreamCipher
-     */
     fun getSalsa20(key: ByteArray): StreamCipher {
         // Build stream cipher key
         val key32 = sha256(key)
@@ -189,12 +177,6 @@ object HashManager {
         return StreamCipher(cipher)
     }
 
-    /**
-     * Get a ChaCha20 stream cipher instance.
-     *
-     * @param key Master key to derive the cipher key and IV
-     * @return Initialized ChaCha20 StreamCipher
-     */
     fun getChaCha20(key: ByteArray): StreamCipher {
         // Build stream cipher key
         val hash = sha512(key)

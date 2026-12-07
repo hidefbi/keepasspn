@@ -57,10 +57,6 @@ class SetMainCredentialViewModel : ViewModel() {
     private val _validationError = MutableSharedFlow<ValidationError>(replay = 0)
     val validationError: SharedFlow<ValidationError> = _validationError.asSharedFlow()
 
-    /**
-     * Show key file length confirmation dialog.
-     * @param length The length of the key file.
-     */
     fun showKeyFileLengthConfirmation(length: Long) {
         _confirmationState.value = ConfirmationState.Showing(ConfirmationType.KEYFILE_LENGTH, length)
     }

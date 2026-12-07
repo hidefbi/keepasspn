@@ -154,12 +154,10 @@ abstract class DatabaseModeActivity : DatabaseActivity() {
                 SpecialMode.REGISTRATION -> true
             }
 
-            // Add back listener
             onCancelButtonClickListener = View.OnClickListener {
                 onCancelSpecialMode()
             }
 
-            // Create menu
             menu.clear()
             if (mTypeMode == TypeMode.AUTOFILL) {
                 menuInflater.inflate(R.menu.autofill, menu)

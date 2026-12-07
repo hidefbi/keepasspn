@@ -178,7 +178,6 @@ class PasswordLauncherViewModel(application: Application): CredentialLauncherVie
         passwordInfo: PasswordInfo
     ) {
         withContext(Dispatchers.IO) {
-            // Check AppOrigin
             val origin = passwordInfo.appOrigin
             if (origin == null || origin.isTheSameOriginThan(mAppOrigin).not())
                 throw SecurityException("Password origin do not match")

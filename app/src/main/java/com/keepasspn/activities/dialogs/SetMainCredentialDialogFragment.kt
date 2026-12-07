@@ -156,7 +156,6 @@ class SetMainCredentialDialogFragment : DatabaseDialogFragment() {
 
             rootView = inflater.inflate(R.layout.fragment_set_main_credential, null)
             builder.setView(rootView)
-                    // Add action buttons
                     .setPositiveButton(android.R.string.ok) { _, _ -> }
                     .setNegativeButton(android.R.string.cancel) { _, _ -> }
 

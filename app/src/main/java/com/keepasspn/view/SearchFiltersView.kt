@@ -170,7 +170,6 @@ class SearchFiltersView @JvmOverloads constructor(
         searchContainer.visibility = GONE
         searchAdvanceFiltersContainer?.visibility = GONE
 
-        // Set search
         searchParameters = PreferencesUtil.getDefaultSearchParameters(context)
 
         // Expand menu with button

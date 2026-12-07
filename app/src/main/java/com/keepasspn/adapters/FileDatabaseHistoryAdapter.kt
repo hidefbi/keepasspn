@@ -93,7 +93,6 @@ class FileDatabaseHistoryAdapter(context: Context)
     }
 
     override fun onBindViewHolder(holder: FileDatabaseHistoryViewHolder, position: Int) {
-        // Get info from position
         val superDatabaseFile = mSortedListDatabaseFiles[position]
         val databaseFile = superDatabaseFile.databaseFile
 
@@ -140,7 +139,6 @@ class FileDatabaseHistoryAdapter(context: Context)
 
         // Click on information
         val isExpanded = superDatabaseFile == mExpandedDatabaseFile
-        // Hides or shows info
         holder.fileExpandContainer.apply {
             if (isExpanded) {
                 if (visibility != View.VISIBLE) {
@@ -246,7 +244,6 @@ class FileDatabaseHistoryAdapter(context: Context)
             }
             mSortedListDatabaseFiles.updateItemAt(oldDefaultDatabasePosition, oldDefaultDatabase)
         }
-        // Add default to new item
         val newDefaultDatabaseFilePosition = mListPosition.indexOfFirst {
             it.databaseFile.databaseUri == databaseUri
         }

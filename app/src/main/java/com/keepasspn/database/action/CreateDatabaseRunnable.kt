@@ -52,7 +52,6 @@ class CreateDatabaseRunnable(
 ) {
     override fun onStartRun() {
         try {
-            // Create new database record
             mDatabase.apply {
                 this.fileUri = databaseUri
                 createData(databaseName, rootName, templateGroupName)

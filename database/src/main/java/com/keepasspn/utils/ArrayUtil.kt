@@ -38,9 +38,6 @@ fun StringBuilder.clear() {
     }
 }
 
-/**
- * Extension function to clear a ByteArray by filling it with zeros.
- */
 fun ByteArray.clear() {
     this.fill(0)
 }
@@ -93,9 +90,6 @@ fun CharSequence?.toCharArrayCopy(): CharArray {
     return chars
 }
 
-/**
- * Extension function to check if a CharArray contains a string, ignoring case.
- */
 fun CharArray.contains(string: String, ignoreCase: Boolean = false): Boolean {
     if (string.isEmpty()) return true
     if (this.size < string.length) return false

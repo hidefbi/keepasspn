@@ -59,10 +59,6 @@ class EntryActivityEducation(activity: Activity)
                 R.string.education_copy_username_key)
     }
 
-    /**
-     * Check and display learning views
-     * Displays the explanation for copying a field and editing an entry
-     */
     fun checkAndPerformedEntryEditEducation(
         educationView: View,
         onEducationViewClick: ((TapTargetView?) -> Unit)? = null,

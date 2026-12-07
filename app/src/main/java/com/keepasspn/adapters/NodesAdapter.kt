@@ -61,10 +61,6 @@ import com.keepasspn.view.setTextSize
 import com.keepasspn.view.strikeOut
 import com.keepasspn.view.underline
 
-/**
- * Create node list adapter.
- * @param context Context to use
- */
 class NodesAdapter(
     private val context: Context,
     private val iconDrawableFactory: IconDrawableFactory,
@@ -395,7 +391,6 @@ class NodesAdapter(
                 visibility = View.GONE
             }
         }
-        // Add path
         node.path?.let { path ->
             holder.path?.apply {
                 text = path
@@ -417,7 +412,6 @@ class NodesAdapter(
         // Specific elements for entry
         if (node is EntryInfo) {
             holder.text.text = node.getVisualTitle()
-            // Add subText with username
             holder.subText?.apply {
                 val username = node.username
                 if (mShowUserNames && username.isNotEmpty()) {

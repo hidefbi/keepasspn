@@ -137,7 +137,6 @@ class EntryActivity : DatabaseLockActivity() {
         supportActionBar?.setDisplayHomeAsUpEnabled(true)
         supportActionBar?.setDisplayShowHomeEnabled(true)
 
-        // Get views
         container = findViewById(R.id.activity_entry_container)
         coordinatorLayout = findViewById(R.id.toolbar_coordinator)
         collapsingToolbarLayout = findViewById(R.id.toolbar_layout)
@@ -202,7 +201,6 @@ class EntryActivity : DatabaseLockActivity() {
             override fun onTabReselected(tab: TabLayout.Tab?) {}
         })
 
-        // Get Entry from UUID
         try {
             intent.getParcelableExtraCompat<EntryId>(KEY_ENTRY)?.let { mainEntryId ->
                 intent.removeExtra(KEY_ENTRY)
@@ -295,7 +293,6 @@ class EntryActivity : DatabaseLockActivity() {
                                 touchEntry(event.entryInfo)
                             }
                             is EntryViewModel.EntryEvent.SectionSelected -> {
-                                // Update section selection
                                 entryContentTab?.getTabAt(event.section.position)?.select()
                             }
                             is EntryViewModel.EntryEvent.AddToMagikeyboard -> {
@@ -499,7 +496,6 @@ class EntryActivity : DatabaseLockActivity() {
                 inflater.inflate(R.menu.entry_history, menu)
             }
 
-            // Show education views
             Handler(Looper.getMainLooper()).post {
                 performedNextEducation(menu)
             }

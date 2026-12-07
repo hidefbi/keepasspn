@@ -31,10 +31,6 @@ import com.keepasspn.R
 class FileDatabaseSelectActivityEducation(activity: Activity)
     : Education(activity) {
 
-    /**
-     * Check and display learning views
-     * Displays the explanation for a database creation then a database selection
-     */
     fun checkAndPerformedCreateDatabaseEducation(educationView: View,
                                                  onEducationViewClick: ((TapTargetView?) -> Unit)? = null,
                                                  onOuterViewClick: ((TapTargetView?) -> Unit)? = null): Boolean {
@@ -65,10 +61,6 @@ class FileDatabaseSelectActivityEducation(activity: Activity)
                 R.string.education_create_db_key)
     }
 
-    /**
-     * Check and display learning views
-     * Displays the explanation for a database selection
-     */
     fun checkAndPerformedSelectDatabaseEducation(educationView: View,
                                                  onEducationViewClick: ((TapTargetView?) -> Unit)? = null,
                                                  onOuterViewClick: ((TapTargetView?) -> Unit)? = null): Boolean {

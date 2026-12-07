@@ -59,7 +59,6 @@ class UpdateGroupRunnable(
                     newGroup.addParentFrom(oldGroup)
                     newGroup.addChildrenFrom(oldGroup)
 
-                    // Update group with new values
                     newGroup.touch(modified = true, touchParents = true)
 
                     if (database.rootGroup == oldGroup) {

@@ -497,7 +497,6 @@ object AutofillHelper {
         autofillComponent: AutofillComponent
     ): FillResponse? {
         val responseBuilder = FillResponse.Builder()
-        // Add Header
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
             val packageName = context.packageName
             parseResult.webDomain?.let { webDomain ->
@@ -542,7 +541,6 @@ object AutofillHelper {
                         entry
                     )
                 }
-                // Create dataset for each entry
                 val filledDataset = buildDatasetForEntry(
                     context = context,
                     database = database,

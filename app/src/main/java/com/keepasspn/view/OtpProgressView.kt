@@ -127,11 +127,6 @@ class OtpProgressView @JvmOverloads constructor(
         }
     }
 
-    /**
-     * Set the color of the progress indicator and the text.
-     *
-     * @param color The color to set.
-     */
     fun setProgressColor(color: Int) {
         otpTextProgress.setTextColor(color)
         otpCircularProgress.setIndicatorColor(color)

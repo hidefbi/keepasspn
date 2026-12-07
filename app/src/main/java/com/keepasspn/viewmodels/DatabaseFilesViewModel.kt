@@ -143,7 +143,6 @@ class DatabaseFilesViewModel(application: Application) : AndroidViewModel(applic
                     }
                     LocalDatabaseBackupManager.deleteBackup(context, databaseUri)
                 }
-                // Call the feedback
                 _databaseFilesLoaded.update { currentState ->
                     val newList = currentState.databaseFileList.toMutableList()
                     newList.remove(databaseFileDeleted)

@@ -60,10 +60,6 @@ class SearchGroupInfo : GroupInfo {
         parcel.writeListCompat(entriesResult)
     }
 
-    /**
-     * Adds an entry to the search results.
-     * @param result The [SortedEntryInfo] to add.
-     */
     fun addSearchResult(result: SortedEntryInfo) {
         this.entriesResult.add(result)
     }

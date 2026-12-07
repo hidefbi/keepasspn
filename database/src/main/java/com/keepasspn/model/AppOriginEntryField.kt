@@ -36,7 +36,6 @@ object AppOriginEntryField {
      */
     fun parseFields(url: String?, getField: (id: String) -> CharArray?): AppOrigin {
         val appOrigin = AppOrigin(verified = true)
-        // Get Application identifiers
         generateSequence(0) { it + 1 }
             .map { position ->
                 val appId = getField(APPLICATION_ID_FIELD_NAME + suffixFieldNamePosition(position))
@@ -56,12 +55,9 @@ object AppOriginEntryField {
                         fingerprint = if (pair.second.isNotEmpty()) String(pair.second) else null)
                 )
             }
-        // Get Domains
-        // Add URL from standard field
         if (!url.isNullOrEmpty()) {
             appOrigin.addWebOrigin(WebOrigin(origin = url))
         }
-        // Add URLs from custom fields
         var domainFieldPosition = 1
         while (true) {
             val domainKey = WEB_DOMAIN_FIELD_NAME + suffixFieldNamePosition(domainFieldPosition)

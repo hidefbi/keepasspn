@@ -66,7 +66,6 @@ class SectionView @JvmOverloads constructor(context: Context,
             viewToRemove.collapse(true) {
                 containerSectionView.removeView(viewToRemove)
                 onFinish?.invoke(viewToRemove)
-                // Hide section if needed
                 try {
                     if (containerSectionView.isEmpty()) {
                         collapse(true)

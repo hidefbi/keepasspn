@@ -201,7 +201,6 @@ class StructureParser(
                     }
                     NoOpLog.d(TAG, "Autofill password hint")
                     // Comment "return" to check all the tree
-                    // return true
                 }
                 it.equals("cc-name", true) -> {
                     NoOpLog.d(TAG, "Autofill credit card name hint")

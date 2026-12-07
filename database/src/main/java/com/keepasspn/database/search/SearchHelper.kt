@@ -40,10 +40,6 @@ import com.keepasspn.utils.UUIDUtils.asHexString
 import com.keepasspn.utils.contains
 import com.keepasspn.utils.inTheSameDomainAs
 
-/**
- * Helper class for searching entries within a database.
- * This class provides methods to iterate through groups and entries based on search parameters.
- */
 class SearchHelper {
 
     private var incrementEntry = 0

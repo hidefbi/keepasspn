@@ -161,7 +161,6 @@ class HardwareKeyActivity: DatabaseModeActivity(){
                 }
                 */
                 HardwareKey.CHALLENGE_RESPONSE_YUBIKEY -> {
-                    // Check available intent
                     isYubikeyDriverAvailable(context)
                 }
             }

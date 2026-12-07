@@ -623,9 +623,6 @@ class EntryEditActivity : DatabaseLockActivity() {
         super.onPause()
     }
 
-    /**
-     * Add a new customized field
-     */
     private fun addNewCustomField() {
         EntryCustomFieldDialogFragment.getInstance().show(supportFragmentManager, "customFieldDialog")
     }
@@ -634,16 +631,10 @@ class EntryEditActivity : DatabaseLockActivity() {
         EntryCustomFieldDialogFragment.getInstance(field).show(supportFragmentManager, "customFieldDialog")
     }
 
-    /**
-     * Add a new attachment
-     */
     private fun addNewAttachment() {
         mExternalFileHelper?.openDocument()
     }
 
-    /**
-     * Set up OTP (HOTP or TOTP) and add it as extra field
-     */
     private fun setupOtp() {
         mEntryEditViewModel.setupOtp()
     }

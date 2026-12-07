@@ -368,7 +368,6 @@ class PasskeyLauncherViewModel(application: Application): CredentialLauncherView
                         intent.removePasskey()
                         intent.removeAppOrigin()
                         mUsageParameters?.let { usageParameters ->
-                            // Check verified origin
                             PendingIntentHandler.setGetCredentialResponse(
                                 responseIntent,
                                 GetCredentialResponse(

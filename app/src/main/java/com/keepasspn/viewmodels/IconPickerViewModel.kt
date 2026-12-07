@@ -85,9 +85,6 @@ class IconPickerViewModel : ViewModel() {
         _customIconsSelected.value = emptyList()
     }
 
-    /**
-     * Add a custom icon.
-     */
     fun addCustomIcon(customIcon: IconCustomState) {
         viewModelScope.launch {
             _customIconAdded.emit(customIcon)
@@ -103,9 +100,6 @@ class IconPickerViewModel : ViewModel() {
         }
     }
 
-    /**
-     * Update a custom icon.
-     */
     fun updateCustomIcon(customIcon: IconCustomState) {
         viewModelScope.launch {
             _customIconUpdated.emit(customIcon)

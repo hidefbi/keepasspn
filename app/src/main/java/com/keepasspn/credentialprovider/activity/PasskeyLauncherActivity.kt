@@ -83,7 +83,6 @@ class PasskeyLauncherActivity : AuthenticationLauncherActivity() {
         super.onCreate(savedInstanceState)
 
         lifecycleScope.launch {
-            // Initialize the parameters
             passkeyLauncherViewModel.initialize(userVerified = intent.getUserVerifiedWithAuth())
             // Retrieve the UI
             passkeyLauncherViewModel.uiState.collect { uiState ->

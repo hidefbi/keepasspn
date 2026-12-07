@@ -34,9 +34,6 @@ import com.keepasspn.R
 open class Education(val activity: Activity) {
 
     private var mOneEducationHintOpen = false
-    /**
-     * Utility method to save preference after an education action
-     */
     protected fun checkAndPerformedEducation(isEducationAlreadyPerformed: Boolean,
                                              tapTarget: TapTarget,
                                              listener: TapTargetView.Listener,
@@ -166,9 +163,6 @@ open class Education(val activity: Activity) {
             }
         }
 
-        /**
-         * Get preferences bundle for education
-         */
         fun getEducationSharedPreferences(ctx: Context): SharedPreferences {
             return ctx.getSharedPreferences(
                     EDUCATION_PREFERENCE,

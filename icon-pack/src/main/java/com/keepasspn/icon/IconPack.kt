@@ -48,18 +48,8 @@ class IconPack(packageName: String, resources: Resources, resourceId: Int) {
 
     private val icons: SparseIntArray = SparseIntArray()
 
-    /**
-     * Get the id of the IconPack
-     *
-     * @return String id of the pack
-     */
     val id: String?
 
-    /**
-     * Get the name of the IconPack
-     *
-     * @return String visual name of the pack
-     */
     val name: String
 
     private val tintable: Boolean
@@ -85,7 +75,6 @@ class IconPack(packageName: String, resources: Resources, resourceId: Int) {
             icons.put(num, resId)
             num++
         }
-        // Get visual name
         name = resources.getString(
                 resources.getIdentifier(
                         id + "_" + "name",
@@ -112,11 +101,6 @@ class IconPack(packageName: String, resources: Resources, resourceId: Int) {
         return tintable
     }
 
-    /**
-     * Get the number of icons in this pack
-     *
-     * @return int Number of database icons
-     */
     fun numberOfIcons(): Int {
         return icons.size()
     }

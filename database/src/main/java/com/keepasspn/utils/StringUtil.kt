@@ -25,7 +25,6 @@ object StringUtil {
             // Use a long to avoid rollovers on #ffXXXXXX
             var color = this.substring(1).toLong(16)
             if (this.length == 7) {
-                // Set the alpha value
                 color = color or 0x00000000ff000000L
             } else require(this.length == 9) {"Unknown color" }
             return color.toInt()

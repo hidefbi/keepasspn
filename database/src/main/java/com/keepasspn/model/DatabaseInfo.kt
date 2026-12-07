@@ -236,9 +236,7 @@ open class DatabaseInfo: Database() {
             entryInfo.customData = customData
             entryInfo.autoType = autoType
             entryInfo.customFields = getExtraFields().toMutableList()
-            // Add otpElement to generate token
             entryInfo.otpModel = getOtpElement()?.otpModel
-            // Add Credit Card
             entryInfo.creditCard = getCreditCard()
             // Add Passkey
             entryInfo.passkey = getPasskey()
@@ -267,12 +265,6 @@ open class DatabaseInfo: Database() {
         }
     }
 
-    /**
-     * Update an entry with new info.
-     * @param entry The entry to update.
-     * @param entryInfo The new info for the entry.
-     * @return The updated entry.
-     */
     fun updateEntry(entry: Entry, entryInfo: EntryInfo): Entry {
         return entry.apply { saveEntryInfo(this@DatabaseInfo, entryInfo) }
     }
@@ -316,21 +308,10 @@ open class DatabaseInfo: Database() {
         }
     }
 
-    /**
-     * Update a group with new info.
-     * @param group The group to update.
-     * @param groupInfo The new info for the group.
-     * @return The updated group.
-     */
     fun updateGroup(group: Group, groupInfo: GroupInfo): Group {
         return group.apply { saveGroupInfo(groupInfo) }
     }
 
-    /**
-     * Get history of an entry as a list of entry info.
-     * @param entry The entry to get history from.
-     * @return List of entry info representing the history.
-     */
     fun getHistoryEntryInfoFrom(entry: Entry): List<EntryInfo> {
         return entry.getHistory().map { entryHistory ->
             getEntryInfoFrom(entryHistory)
@@ -358,25 +339,14 @@ open class DatabaseInfo: Database() {
         return entryInfo.saveRegisterInfo(registerInfo, allowEntryCustomFields())
     }
 
-    /**
-     * Check if a group is referenced as recycle bin or templates.
-     */
     fun isGroupReferenced(group: Group): Boolean {
         return recycleBin?.nodeId == group.nodeId || templatesGroup?.nodeId == group.nodeId
     }
 
-    /**
-     * Check if an entry is referenced as special entry.
-     */
     fun isEntryReferenced(entry: Entry): Boolean {
         return false
     }
 
-    /**
-     * Get the breadcrumb of a group.
-     * @param groupId The group ID.
-     * @return List of group info representing the path from root to the group.
-     */
     fun getBreadcrumbsFrom(
         groupId: GroupId,
         recursiveNumberOfEntries: Boolean,
@@ -418,12 +388,6 @@ open class DatabaseInfo: Database() {
         return listBreadcrumb
     }
 
-    /**
-     * Get the children of a group represented by its ID.
-     * @param parentId The group ID.
-     * @param recursiveNumberOfEntries Whether to count entries in subgroups recursively.
-     * @param nodeFilter Filter to apply to entries.
-     */
     fun getSortedChildrenOf(
         parentId: GroupId,
         recursiveNumberOfEntries: Boolean,
@@ -454,11 +418,6 @@ open class DatabaseInfo: Database() {
             } ?: listOf()
     }
 
-    /**
-     * Get the children of a group represented by its ID.
-     * @param parentId The group ID.
-     * @param nodeFilter Filter to apply to entries.
-     */
     fun getChildrenNodes(
         parentId: GroupId,
         nodeFilter: NodeFilter = EmptyNodeFilter()
@@ -480,9 +439,6 @@ open class DatabaseInfo: Database() {
         )
     }
 
-    /**
-     * Get the Nodes in the recycle bin.
-     */
     fun getNodesInRecycleBin(): Nodes {
         recycleBin?.nodeId?.let { recycleBinId ->
             return getChildrenNodes(recycleBinId)
@@ -581,10 +537,6 @@ open class DatabaseInfo: Database() {
             max = max)
     }
 
-    /**
-     * Check if an entry is a template.
-     * @param entry The entry to check.
-     */
     fun entryIsTemplate(entry: EntryInfo?): Boolean {
         return if (entry == null)
             false

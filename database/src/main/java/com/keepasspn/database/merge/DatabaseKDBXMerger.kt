@@ -311,9 +311,6 @@ class DatabaseKDBXMerger(private var database: DatabaseKDBX) {
         return realParent
     }
 
-    /**
-     * Utility method to merge a KDBX entry
-     */
     private fun mergeEntry(nodeToMerge: EntryKDBX, databaseToMerge: DatabaseKDBX) {
         val entryId = nodeToMerge.nodeId
         val entry = database.getEntryById(entryId)
@@ -399,9 +396,6 @@ class DatabaseKDBXMerger(private var database: DatabaseKDBX) {
                 && fields.all { it in otherFields }
     }
 
-    /**
-     * Utility method to merge a history from an [entryA]
-     */
     private fun EntryKDBX.addHistoryFrom(entryA: EntryKDBX) {
         // Keep entry as history if already not present
         entryA.history.forEach { history ->
@@ -424,9 +418,6 @@ class DatabaseKDBXMerger(private var database: DatabaseKDBX) {
         }
     }
 
-    /**
-     * Utility method to merge a KDBX group
-     */
     private fun mergeGroup(nodeToMerge: GroupKDBX, databaseToMerge: DatabaseKDBX) {
         val groupId = nodeToMerge.nodeId
         val group = database.getGroupById(groupId)

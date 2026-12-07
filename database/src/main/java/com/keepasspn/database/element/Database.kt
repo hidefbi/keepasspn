@@ -503,9 +503,6 @@ open class Database {
         loaded = true
     }
 
-    /**
-     * Check if the key is valid
-     */
     fun checkKey(key: ByteArray): Boolean {
         return checkKey.contentEquals(key)
     }
