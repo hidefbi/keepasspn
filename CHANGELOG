@@ -1,6 +1,6 @@
 KeePassPN
- * Change: the classic icon pack is removed, classic users get the material icons
- * Change: database color is picked from a palette of 20 colors, the color wheel is gone, saved colors stay
+ * Change: classic icon pack is gone, classic users switch to material icons
+ * Change: database color is picked from a 20 color palette now, saved colors stay
  * Change: KeePass 1 (.kdb) files are not opened anymore, import them in KeePassXC and save as KDBX
  * Change: removed a dead color preference class and the old verification scripts, nothing changes for users
  * Fix: unlock tries fingerprint or face first, then the PIN, then the master password; the keyboard opens on the field that is asked for, and a passkey request opens the PIN prompt too

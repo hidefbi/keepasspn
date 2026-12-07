@@ -125,7 +125,7 @@ database, and the keys go with its backups.
 - The OpenPGP library is BouncyCastle bcpg 1.87. It is the main size cost of the feature.
 
 ### Build and supply chain
-- Gradle wrapper 8.14.8, pinned by `distributionSha256Sum`.
+- Gradle wrapper 9.3.1, pinned by `distributionSha256Sum`.
 - Kotlin is 2.3.21 with KSP 2.3.12. KSP 2.4 is not out yet, and KSP 2.3.9 with Kotlin 2.4.0 was reported to
   break incremental builds (missing generated symbols, storage conflicts), so Kotlin 2.4 waits for a KSP 2.4 release.
   The three NewerVersionAvailable lint warnings for Kotlin stay on purpose.
@@ -196,7 +196,7 @@ are the ones that fit this code.
 - Pure JVM checks (Kotlin 2.0.21): NIST SP 800-38A AES-CBC vector, AES-GCM stream layout
   (12-byte nonce header, tag verification, tamper detection, empty payload).
 - C: `aes_jni.c` compiles cleanly with `gcc -Wall -Wextra`.
-- Mac: `assembleRelease` passes on Gradle 8.14.7, and two clean builds give the same APK hash.
+- Mac: `assembleRelease` passed on Gradle 8.14.7 (the version at the time), and two clean builds gave the same APK hash.
 - `ArrayWipeTest` passes. `AppUtilTest` has two failures (`testIsMemorySufficientWithType`,
   `testGetSafeMemoryLimitWithType`). They also fail on f4ec9d6, before the wrapper and passkey
   changes, and they depend on the memory of the machine running them. Not fixed yet.
