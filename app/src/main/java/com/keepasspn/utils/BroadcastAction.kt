@@ -29,7 +29,6 @@ import android.content.Context.ALARM_SERVICE
 import android.content.Intent
 import android.content.IntentFilter
 import android.os.Build
-import com.keepasspn.utils.NoOpLog
 import androidx.core.content.ContextCompat
 import com.keepasspn.R
 import com.keepasspn.app.AppLifecycleObserver
@@ -159,7 +158,6 @@ fun Context.closeDatabase(database: ContextualDatabase?) {
     MagikeyboardService.removeEntry(this)
 
     // Stop the notification service
-    NoOpLog.i(Context::class.java.name, "Close database after inactivity or manual lock")
     (getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager?)?.apply {
         cancelAll()
     }

@@ -24,12 +24,6 @@ import com.keepasspn.database.element.database.DatabaseKDBX
 import com.keepasspn.database.element.node.NodeIdUUID
 import com.keepasspn.database.element.node.NodeHandler
 
-/**
- * Copy, move, delete and recycle of the entries and groups of the loaded database.
- *
- * The placement itself is done by [nodes]. The recycle bin is given by [recycleBin] and created
- * by [ensureRecycleBinExists], so that these operations follow the bin as the database has it.
- */
 internal class DatabaseNodeActions(
     private val nodes: DatabaseNodes,
     private val kdbx: () -> DatabaseKDBX?,
@@ -37,11 +31,6 @@ internal class DatabaseNodeActions(
     private val ensureRecycleBinExists: (String) -> Unit,
 ) {
 
-    /**
-     * @return A duplicate entry with the same values, a new random UUID and a new parent
-     * @param entryToCopy
-     * @param newParent
-     */
     fun copyEntryTo(entryToCopy: Entry, newParent: Group): Entry {
         val entryCopied = Entry(entryToCopy, copyHistory = false)
         entryCopied.nodeId = kdbx()?.newEntryId() ?: NodeIdUUID()
@@ -51,11 +40,6 @@ internal class DatabaseNodeActions(
         return entryCopied
     }
 
-    /**
-     * @return A duplicate group with the same values, a new random UUID and a new parent
-     * @param groupToCopy
-     * @param newParent
-     */
     fun copyGroupTo(groupToCopy: Group, newParent: Group): Group {
         val groupCopied = Group(groupToCopy)
         val newId = kdbx()?.newGroupId() ?: NodeIdUUID()

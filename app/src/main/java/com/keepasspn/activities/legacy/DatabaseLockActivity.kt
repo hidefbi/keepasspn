@@ -378,7 +378,6 @@ abstract class DatabaseLockActivity : DatabaseModeActivity() {
 
     protected fun lockAndExit() {
         // Ask confirmation if modification not saved
-        // TODO In ViewModel
         if (mDatabase?.dataModifiedSinceLastLoading == true) {
             AlertDialog.Builder(this)
                 .setMessage(R.string.discard_changes)
@@ -434,11 +433,9 @@ abstract class DatabaseLockActivity : DatabaseModeActivity() {
 @SuppressLint("ClickableViewAccessibility")
 fun View.resetAppTimeoutWhenViewTouchedOrFocused(context: Context, databaseLoaded: Boolean?) {
     try {
-        // NoOpLog.d(DatabaseLockActivity.TAG, "View prepared to reset app timeout")
         setOnTouchListener { _, event ->
             when (event.action) {
                 MotionEvent.ACTION_DOWN -> {
-                    // NoOpLog.d(DatabaseLockActivity.TAG, "View touched, try to reset app timeout")
                     TimeoutHelper.checkTimeAndLockIfTimeoutOrResetTimeout(
                         context,
                         databaseLoaded ?: false
@@ -448,7 +445,6 @@ fun View.resetAppTimeoutWhenViewTouchedOrFocused(context: Context, databaseLoade
             false
         }
         setOnFocusChangeListener { _, _ ->
-            // NoOpLog.d(DatabaseLockActivity.TAG, "View focused, try to reset app timeout")
             TimeoutHelper.checkTimeAndLockIfTimeoutOrResetTimeout(
                 context,
                 databaseLoaded ?: false

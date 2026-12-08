@@ -124,7 +124,6 @@ class PassphraseGeneratorFragment : DatabaseFragment() {
             }
         }
         sliderWordCount.addOnSliderTouchListener(object : Slider.OnSliderTouchListener {
-            // TODO upgrade material-components lib
             // https://stackoverflow.com/questions/70873160/material-slider-onslidertouchlisteners-methods-can-only-be-called-from-within-t
             @SuppressLint("RestrictedApi")
             override fun onStartTrackingTouch(slider: Slider) {}

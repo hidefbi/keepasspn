@@ -28,9 +28,6 @@ import org.json.JSONArray
 import org.json.JSONException
 import org.json.JSONObject
 
-/**
- * Represents an Android privileged app, based on AOSP code
- */
 @Parcelize
 data class AndroidPrivilegedApp(
     val packageName: String,
@@ -53,9 +50,6 @@ data class AndroidPrivilegedApp(
         private const val USER_BUILD_TYPE = "userdebug"
         private const val APPS_KEY = "apps"
 
-        /**
-         * Extracts a list of AndroidPrivilegedApp objects from a JSONObject.
-         */
         @JvmStatic
         fun extractPrivilegedApps(jsonObject: JSONObject): List<AndroidPrivilegedApp> {
             val apps = mutableListOf<AndroidPrivilegedApp>()
@@ -84,9 +78,6 @@ data class AndroidPrivilegedApp(
             return apps
         }
 
-        /**
-         * Creates an AndroidPrivilegedApp object from a JSONObject.
-         */
         @JvmStatic
         private fun createFromJSONObject(
             appInfoJsonObject: JSONObject,
@@ -110,13 +101,6 @@ data class AndroidPrivilegedApp(
             )
         }
 
-        /**
-         * Creates a JSONObject from a list of AndroidPrivilegedApp objects.
-         * The structure will be similar to what `extractPrivilegedApps` expects.
-         *
-         * @param privilegedApps The list of AndroidPrivilegedApp objects.
-         * @return A JSONObject representing the list.
-         */
         @JvmStatic
         fun toJsonObject(privilegedApps: List<AndroidPrivilegedApp>): JSONObject {
             val rootJsonObject = JSONObject()

@@ -297,7 +297,6 @@ class SearchHelper {
             specialComparison: ((check: CharArray, word: String) -> Boolean?)? = null
         ): Boolean {
             /*
-            // TODO Search settings
             var removeAccents = true <- Too much time, to study
             */
             if (stringToCheck.isEmpty())

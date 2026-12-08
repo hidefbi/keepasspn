@@ -25,20 +25,10 @@ import android.os.Parcelable
 import com.keepasspn.utils.readBooleanCompat
 import com.keepasspn.utils.writeBooleanCompat
 
-/**
- * Data model for an entry with sorting information.
- * Extends [EntryInfo] and implements [SortedNodeInfo] to include path and index within its parent.
- */
 class SortedEntryInfo : EntryInfo, SortedNodeInfo {
 
-    /**
-     * The index of this entry within its parent group.
-     */
     override var indexInParent: Int = -1
 
-    /**
-     * The full path of the entry in the database hierarchy.
-     */
     override var path: String? = null
 
     /**
@@ -46,12 +36,6 @@ class SortedEntryInfo : EntryInfo, SortedNodeInfo {
      */
     override var isReferenced: Boolean = false
 
-    /**
-     * Primary constructor.
-     * @param entryToCopy The [EntryInfo] to copy.
-     * @param indexInParent The position of the entry in its parent.
-     * @param path The path of the entry.
-     */
     constructor(
         entryToCopy: EntryInfo,
         indexInParent: Int = -1,
@@ -63,10 +47,6 @@ class SortedEntryInfo : EntryInfo, SortedNodeInfo {
         this.isReferenced = isReferenced
     }
 
-    /**
-     * Parcelable constructor.
-     * @param parcel The parcel to read from.
-     */
     constructor(parcel: Parcel): super(parcel) {
         indexInParent = parcel.readInt()
         path = parcel.readString()

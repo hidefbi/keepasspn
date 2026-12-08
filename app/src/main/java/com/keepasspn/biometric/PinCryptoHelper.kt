@@ -372,7 +372,6 @@ object PinCryptoHelper {
         }
     }
 
-    /** v1 entries (previous revision). Re-wrapped as v2 after a successful unlock. */
     private fun decryptLegacy(context: Context, uri: String, entity: PinDatabaseEntity, pinBytes: ByteArray): ByteArray {
         val (salt, ivOuter, outerCiphertext, ivInner) = try {
             listOf(

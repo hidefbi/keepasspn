@@ -477,7 +477,6 @@ class AttachmentFileNotificationService: LockNotificationService() {
                 }
                 CoroutineScope(Dispatchers.Main).launch {
                     listener?.onUpdate(attachmentNotification)
-                    NoOpLog.d(TAG, "Download file ${attachmentNotification.uri} : $percent%")
                 }
                 previousSaveTime = currentTime
             }

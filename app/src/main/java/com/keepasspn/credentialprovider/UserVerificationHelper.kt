@@ -50,9 +50,6 @@ class UserVerificationHelper {
         private const val EXTRA_USER_VERIFICATION = "com.keepasspn.extra.userVerification"
         private const val EXTRA_USER_VERIFIED_WITH_AUTH = "com.keepasspn.extra.userVerifiedWithAuth"
 
-        /**
-         * Allowed authenticators for the User Verification
-         */
         const val ALLOWED_AUTHENTICATORS = BIOMETRIC_WEAK or DEVICE_CREDENTIAL
 
         fun Context.isAuthenticatorsAllowed(): Boolean {
@@ -68,9 +65,6 @@ class UserVerificationHelper {
             putExtra(EXTRA_USER_VERIFIED_WITH_AUTH, userVerifiedWithAuth)
         }
 
-        /**
-         * Define if the User is verified with authentication from the intent
-         */
         fun Intent.getUserVerifiedWithAuth(): Boolean {
             return getBooleanExtra(EXTRA_USER_VERIFIED_WITH_AUTH, true)
         }
@@ -80,11 +74,6 @@ class UserVerificationHelper {
                 ?: UserVerificationRequirement.PREFERRED
         }
 
-        /**
-         * Check the user verification
-         * @param userVerificationViewModel The ViewModel
-         * @param dataToVerify The data to verify
-         */
         fun Fragment.checkUserVerification(
             userVerificationViewModel: UserVerificationViewModel,
             dataToVerify: UserVerificationData
@@ -92,11 +81,6 @@ class UserVerificationHelper {
             activity?.checkUserVerification(userVerificationViewModel, dataToVerify)
         }
 
-        /**
-         * Displays a dialog to verify the user
-         * @param userVerificationViewModel The ViewModel
-         * @param dataToVerify The data to verify
-         */
         fun FragmentActivity.checkUserVerification(
             userVerificationViewModel: UserVerificationViewModel,
             dataToVerify: UserVerificationData
@@ -155,11 +139,6 @@ class UserVerificationHelper {
             )
         }
 
-        /**
-         * Displays a dialog for entering the device credential to be checked
-         * @param userVerificationViewModel The ViewModel
-         * @param dataToVerify The data to verify
-         */
         fun FragmentActivity.showUserVerificationDeviceCredential(
             userVerificationViewModel: UserVerificationViewModel,
             dataToVerify: UserVerificationData
@@ -175,11 +154,6 @@ class UserVerificationHelper {
             }
         }
 
-        /**
-         * Displays a dialog for entering the database credential to be checked
-         * @param userVerificationViewModel The ViewModel
-         * @param dataToVerify The data to verify
-         */
         fun FragmentActivity.showUserVerificationDatabaseCredential(
             userVerificationViewModel: UserVerificationViewModel,
             dataToVerify: UserVerificationData

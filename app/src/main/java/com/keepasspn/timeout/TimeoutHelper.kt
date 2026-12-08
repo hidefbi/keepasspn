@@ -25,7 +25,6 @@ import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
 import android.os.Build
-import com.keepasspn.utils.NoOpLog
 import com.keepasspn.settings.PreferencesUtil
 import com.keepasspn.utils.LOCK_ACTION
 
@@ -36,7 +35,6 @@ object TimeoutHelper {
 
     private const val REQUEST_ID = 140
 
-    private const val TAG = "TimeoutHelper"
 
     private var lastAppTimeoutRecord: Long? = null
     var temporarilyDisableLock = false
@@ -62,7 +60,6 @@ object TimeoutHelper {
                 // No timeout don't start timeout service
                 (context.applicationContext.getSystemService(Context.ALARM_SERVICE) as AlarmManager?)?.let { alarmManager ->
                     val triggerTime = System.currentTimeMillis() + timeout
-                    NoOpLog.d(TAG, "TimeoutHelper start")
                     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
                         && !alarmManager.canScheduleExactAlarms()) {
                         alarmManager.set(
@@ -87,7 +84,6 @@ object TimeoutHelper {
      */
     fun cancelLockTimer(context: Context) {
         (context.applicationContext.getSystemService(Context.ALARM_SERVICE) as AlarmManager?)?.let { alarmManager ->
-            NoOpLog.d(TAG, "TimeoutHelper cancel")
             alarmManager.cancel(getLockPendingIntent(context))
         }
     }
@@ -99,7 +95,6 @@ object TimeoutHelper {
         // To prevent spam registration, record after at least 2 seconds
         if (lastAppTimeoutRecord == null
                 || lastAppTimeoutRecord!! + 2000 <= System.currentTimeMillis()) {
-            NoOpLog.d(TAG, "Record app timeout")
             // Record timeout time in case timeout service is killed
             PreferencesUtil.saveCurrentTime(context)
             startLockTimer(context, databaseLoaded)

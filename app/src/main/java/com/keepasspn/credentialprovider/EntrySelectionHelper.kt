@@ -60,9 +60,6 @@ object EntrySelectionHelper {
     private const val EXTRA_NODES_IDS = "com.keepasspn.extra.NODES_IDS"
     private const val EXTRA_NODE_ID = "com.keepasspn.extra.NODE_ID"
 
-    /**
-     * Finish the activity by passing the result code and by locking the database if necessary
-     */
     fun Activity.setActivityResult(
         lockDatabase: Boolean = false,
         resultCode: Int,
@@ -138,9 +135,6 @@ object EntrySelectionHelper {
         activityResultLauncher?.launch(intent) ?: context.startActivity(intent)
     }
 
-    /**
-     * Build the special mode response for internal entry selection for one entry
-     */
     fun Activity.buildSpecialModeResponseAndSetResult(
         entryInfo: EntryInfo,
         extras: Bundle? = null
@@ -148,16 +142,12 @@ object EntrySelectionHelper {
         this.buildSpecialModeResponseAndSetResult(listOf(entryInfo), extras)
     }
 
-    /**
-     * Build the special mode response for internal entry selection for multiple entries
-     */
     fun Activity.buildSpecialModeResponseAndSetResult(
         entriesInfo: List<EntryInfo>,
         extras: Bundle? = null
     ) {
         try {
             val mReplyIntent = Intent()
-            NoOpLog.d(javaClass.name, "Success special mode manual selection")
             mReplyIntent.addNodesIds(entriesInfo.map { it.nodeId })
             extras?.let {
                 mReplyIntent.putExtras(it)
@@ -254,18 +244,11 @@ object EntrySelectionHelper {
         removeExtra(KEY_TYPE_MODE)
     }
 
-    /**
-     * Add many nodes ids to the intent
-     * TODO Manage Groups
-     */
     fun Intent.addNodesIds(nodesIds: List<EntryId>): Intent {
         this.putParcelableList(EXTRA_NODES_IDS, nodesIds.map { it })
         return this
     }
 
-    /**
-     * Retrieve the nodes ids from the intent
-     */
     fun Intent.retrieveNodesIds(): List<EntryId>? {
         return getParcelableList<EntryId>(EXTRA_NODES_IDS)?.map { it }
     }
@@ -274,19 +257,12 @@ object EntrySelectionHelper {
         removeExtra(EXTRA_NODES_IDS)
     }
 
-    /**
-     * Add the node id to the intent
-     * TODO Manage Group
-     */
     fun Intent.addNodeId(nodeId: EntryId?) {
         nodeId?.let {
             putExtra(EXTRA_NODE_ID, nodeId)
         }
     }
 
-    /**
-     * Retrieve the node id from the intent
-     */
     fun Intent.retrieveNodeId(): EntryId? {
         return getParcelableExtraCompat<EntryId>(EXTRA_NODE_ID)
     }
@@ -295,9 +271,6 @@ object EntrySelectionHelper {
         removeExtra(EXTRA_NODE_ID)
     }
 
-    /**
-     * Retrieve nodes ids from intent and get the corresponding entry info list in [database]
-     */
     fun Intent.retrieveAndRemoveEntries(database: ContextualDatabase): List<EntryInfo> {
         val nodesIds = retrieveNodesIds()
             ?: throw IOException("NodesIds is null")
@@ -305,9 +278,6 @@ object EntrySelectionHelper {
         return nodesIds.mapNotNull { nodeId -> database.getEntryInfoById(nodeId) }
     }
 
-    /**
-     * Intent sender uses special retains data in callback
-     */
     fun isIntentSenderMode(specialMode: SpecialMode, typeMode: TypeMode): Boolean {
         return (specialMode == SpecialMode.SELECTION
                 && (typeMode == TypeMode.MAGIKEYBOARD
@@ -432,9 +402,6 @@ object EntrySelectionHelper {
         }
     }
 
-    /**
-     * Method to assign a drawable to a new icon from a database icon
-     */
     fun EntryInfo.buildIcon(
         context: Context,
         database: ContextualDatabase

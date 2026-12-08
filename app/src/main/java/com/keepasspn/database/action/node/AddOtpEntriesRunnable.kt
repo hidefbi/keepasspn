@@ -119,9 +119,6 @@ class AddOtpEntriesRunnable(
     companion object {
         private val TAG = AddOtpEntriesRunnable::class.simpleName
 
-        /**
-         * Custom data key that marks the group holding the imported codes
-         */
         const val TOTP_GROUP_MARKER_KEY = TotpSummary.IMPORT_GROUP_MARKER_KEY
         private fun buildTotpGroupInfo(title: String): GroupInfo {
             return GroupInfo().apply {

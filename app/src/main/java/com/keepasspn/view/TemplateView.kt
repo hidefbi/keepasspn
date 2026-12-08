@@ -89,7 +89,6 @@ class TemplateView @JvmOverloads constructor(
                 label = templateAttribute.alias
                         ?: TemplateField.getLocalizedName(context, field.name)
                 setMaxChars(templateAttribute.options.getNumberChars())
-                // TODO Linkify
                 value = field.protectedValue.charArrayValue
                 // Here the value is often empty
 

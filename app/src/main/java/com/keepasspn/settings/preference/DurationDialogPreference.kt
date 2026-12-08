@@ -42,9 +42,6 @@ class DurationDialogPreference @JvmOverloads constructor(context: Context,
         return if (mDuration >= 0) mDuration else -1
     }
 
-    /**
-     * Assign [duration] of preference
-     */
     fun setDuration(duration: Long) {
         persistString(duration.toString())
         notifyChanged()

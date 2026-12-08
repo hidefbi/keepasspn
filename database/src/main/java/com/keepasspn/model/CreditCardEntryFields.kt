@@ -30,9 +30,6 @@ object CreditCardEntryFields {
 
     const val CREDIT_CARD_TAG = "Credit Card"
 
-    /**
-     * Parse fields of an entry to retrieve a Passkey
-     */
     fun parseFields(getField: (id: String) -> CharArray?): CreditCard? {
         val cardHolderField = getField(LABEL_HOLDER)
         val cardNumberField = getField(LABEL_NUMBER)

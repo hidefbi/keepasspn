@@ -23,9 +23,6 @@ package com.keepasspn.database.element.node
 import com.keepasspn.database.element.EntryId
 import com.keepasspn.database.element.GroupId
 
-/**
- * Nodes class to easily manage actions
- */
 data class Nodes(
     val listEntriesIds: List<EntryId> = listOf(),
     val listGroupsIds: List<GroupId> = listOf()

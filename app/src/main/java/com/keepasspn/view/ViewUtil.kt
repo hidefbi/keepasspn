@@ -201,11 +201,6 @@ fun View.expand(animate: Boolean = true,
     }.start()
 }
 
-/***
- * This function returns the actual height the layout.
- * The getHeight() function returns the current height which might be zero if
- * the layout's visibility is GONE
- */
 fun ViewGroup.getFullHeight(): Int {
     val initialVisibility = visibility
     visibility = View.VISIBLE
@@ -366,9 +361,6 @@ fun Activity.setTransparentNavigationBar(applyToStatusBar: Boolean = false, appl
     }
 }
 
-/**
- * Apply a margin to a view to fix the window inset
- */
 fun View.applyWindowInsets(positions: EnumSet<WindowInsetPosition>) {
     ViewCompat.setOnApplyWindowInsetsListener(this) { view, windowInsets ->
         var consumed = false

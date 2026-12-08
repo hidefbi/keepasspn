@@ -100,14 +100,6 @@ class TemplateEngineCompatible(database: DatabaseKDBX): TemplateEngine(database)
         val entryCopy = EntryKDBX().apply {
             updateWith(templateEntry)
         }
-        // Remove template version
-        entryCopy.getFieldValue(TEMPLATE_LABEL_VERSION)
-        try {
-            // value.toIntOrNull()
-            // At the moment, only the version 1 is known
-        } catch (e: Exception) {
-            NoOpLog.e(TAG, "Unable to retrieve template version", e)
-        }
         entryCopy.removeField(TEMPLATE_LABEL_VERSION)
         // Dynamic attributes
         templateEntry.doForEachDecodedCustomField { field ->

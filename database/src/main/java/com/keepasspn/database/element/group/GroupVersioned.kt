@@ -68,9 +68,6 @@ abstract class GroupVersioned
         get() = titleGroup
         set(value) { titleGroup = value }
 
-    /**
-     *  To determine the level from the root group (root group level is -1)
-     */
     fun getLevel(): Int {
         var level = -1
         parent?.let { parent ->

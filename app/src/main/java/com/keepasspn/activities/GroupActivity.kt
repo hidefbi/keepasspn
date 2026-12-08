@@ -710,10 +710,8 @@ class GroupActivity : DatabaseLockActivity() {
                                 )
                             }
                             is NodeEditViewModel.NodeEditEvent.OnBackgroundColorSelected -> {
-                                // TODO Group background color
                             }
                             is NodeEditViewModel.NodeEditEvent.OnForegroundColorSelected -> {
-                                // TODO Group foreground color
                             }
                             is NodeEditViewModel.NodeEditEvent.RequestDateTimeSelection -> {
                                 if (event.dateInstant.type == DateInstant.Type.TIME) {
@@ -1073,7 +1071,6 @@ class GroupActivity : DatabaseLockActivity() {
 
     override fun onNewIntent(intent: Intent?) {
         super.onNewIntent(intent)
-        NoOpLog.d(TAG, "setNewIntent: $intent")
         setIntent(intent)
         manageIntent(intent)
     }

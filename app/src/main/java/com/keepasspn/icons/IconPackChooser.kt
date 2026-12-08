@@ -68,9 +68,6 @@ object IconPackChooser {
         }
     }
 
-    /**
-     * Construct dynamically the icon pack provide by the default string resource "resource_id"
-     */
     // Icon packs are resolved by resource name on purpose
     @SuppressLint("DiscouragedApi")
     private fun addDefaultIconPack(context: Context) {
@@ -78,9 +75,6 @@ object IconPackChooser {
         iconPackList.add(IconPack(context.packageName, context.resources, resourceId))
     }
 
-    /**
-     * Utility method to add new icon pack or catch exception if not retrieve
-     */
     @SuppressLint("DiscouragedApi")
     private fun addOrCatchNewIconPack(context: Context, iconPackString: String) {
         try {
@@ -102,12 +96,6 @@ object IconPackChooser {
         iconPackSelected = iconPackList.firstOrNull { it.id == iconPackIdString } ?: iconPackList.firstOrNull()
     }
 
-    /**
-     * Get the current IconPack used
-     *
-     * @param context Context to build the icon pack if not already build
-     * @return IconPack currently in usage
-     */
     fun getSelectedIconPack(context: Context): IconPack? {
         build(context)
         if (iconPackSelected == null) {
@@ -116,12 +104,6 @@ object IconPackChooser {
         return iconPackSelected
     }
 
-    /**
-     * Get the list of IconPack available
-     *
-     * @param context Context to build the icon pack if not already build
-     * @return IconPack available
-     */
     fun getIconPackList(context: Context): List<IconPack> {
         build(context)
         return iconPackList

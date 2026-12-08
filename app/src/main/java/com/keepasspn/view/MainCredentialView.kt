@@ -201,7 +201,6 @@ class MainCredentialView @JvmOverloads constructor(context: Context,
     }
 
     fun conditionToStoreCredential(): Boolean {
-        // TODO HARDWARE_KEY
         return when (mCredentialStorage) {
             CredentialStorage.PASSWORD -> checkboxPasswordView.isChecked
             CredentialStorage.KEY_FILE -> false

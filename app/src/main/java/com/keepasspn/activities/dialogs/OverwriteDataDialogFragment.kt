@@ -27,9 +27,6 @@ import androidx.fragment.app.activityViewModels
 import com.keepasspn.R
 import com.keepasspn.viewmodels.EntryEditViewModel
 
-/**
- * Dialog to warn the user that data will be overwritten.
- */
 class OverwriteDataDialogFragment : DatabaseDialogFragment() {
 
     private val entryEditViewModel: EntryEditViewModel by activityViewModels()

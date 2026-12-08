@@ -108,9 +108,6 @@ abstract class CredentialLauncherViewModel(application: Application): AndroidVie
         }
     }
 
-    /**
-     * Launch the main action
-     */
     protected abstract suspend fun launchAction(
         intent: Intent,
         specialMode: SpecialMode,

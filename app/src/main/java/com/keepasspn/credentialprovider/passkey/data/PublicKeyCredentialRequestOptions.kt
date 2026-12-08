@@ -46,7 +46,6 @@ class PublicKeyCredentialRequestOptions(requestJson: String) {
             json.optString("userVerification", "preferred"))
             ?: UserVerificationRequirement.PREFERRED
 
-    // TODO Hints
     val hints: List<String> = listOf()
 
     val extensions: AuthenticationExtensionsClientInputs =

@@ -345,9 +345,6 @@ class IconPickerActivity : DatabaseLockActivity() {
         }
     }
 
-    /**
-     * Explains the limits of an uploaded icon before the file chooser opens.
-     */
     private fun showUploadInfo(longClick: Boolean) {
         AlertDialog.Builder(this)
             .setTitle(R.string.icon_upload_info_title)

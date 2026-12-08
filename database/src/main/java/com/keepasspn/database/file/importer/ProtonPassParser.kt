@@ -150,9 +150,6 @@ internal object ProtonPassParser {
         return null
     }
 
-    /**
-     * Creation or modification time of an item, in seconds or milliseconds, from the item or its metadata.
-     */
     private fun timeOf(item: Map<*, *>, metadata: Map<*, *>?, key: String): Instant? {
         val text = ImportValues.text(item[key]).ifEmpty { ImportValues.text(metadata?.get(key)) }
         return ImportValues.instantOf(text)

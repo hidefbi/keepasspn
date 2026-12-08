@@ -79,9 +79,6 @@ open class OtpTextFieldView @JvmOverloads constructor(
         mExternalOtpUpdatedListener = onOtpUpdated
     }
 
-    /**
-     * Initializes the views and layout rules for the OTP progress indicator.
-     */
     private fun buildViews() {
         otpProgressView.apply {
             id = otpProgressViewId
@@ -134,9 +131,6 @@ open class OtpTextFieldView @JvmOverloads constructor(
         }
     }
 
-    /**
-     * Clears all OTP data and stops progress updates.
-     */
     fun clearData() {
         otpProgressView.clearData()
         mLastToken.clear()

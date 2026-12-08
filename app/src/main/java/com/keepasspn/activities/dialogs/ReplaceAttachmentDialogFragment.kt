@@ -31,9 +31,6 @@ import com.keepasspn.database.element.Attachment
 import com.keepasspn.utils.getParcelableCompat
 import com.keepasspn.viewmodels.AttachmentsViewModel
 
-/**
- * Custom Dialog to confirm big file to upload
- */
 class ReplaceFileDialogFragment : DatabaseDialogFragment() {
 
     private val attachmentsViewModel: AttachmentsViewModel by activityViewModels()

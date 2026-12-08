@@ -29,12 +29,6 @@ import com.keepasspn.database.element.icon.IconImageStandard.Companion.NUMBER_ST
 import com.keepasspn.database.element.icon.IconsManager
 import java.util.UUID
 
-/**
- * Standard and custom icons of the loaded database.
- *
- * The icons belong to the database currently loaded, so they are read through
- * [kdbx] and [binaryCache] at each call, as the database may change.
- */
 internal class DatabaseIcons(
     private val kdbx: () -> DatabaseKDBX?,
     private val binaryCache: () -> BinaryCache,

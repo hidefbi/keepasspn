@@ -96,13 +96,10 @@ object PgpCore {
     private const val S2K_ITERATIONS = 65011712L
     // New keys expire after three years. A renewal flow is still to be done.
     private const val KEY_VALIDITY_SECONDS = 3L * 365 * 24 * 60 * 60
-    /** Largest file or decrypted result the screen handles. */
     const val MAX_DATA_BYTES = 50L * 1024 * 1024
 
-    /** Largest text typed into a box. */
     const val MAX_TEXT_BYTES = 1024 * 1024
 
-    /** Armored keys and signatures are checked for length before the parser sees them. */
     const val MAX_KEY_CHARS = 2 * 1024 * 1024
     const val MAX_SIGNATURE_CHARS = 64 * 1024
 
@@ -129,10 +126,6 @@ object PgpCore {
         CANCELLED
     }
 
-    /**
-     * Hooks for the streaming calls: [onBytes] gets the bytes read from the input so far,
-     * [isCancelled] is checked between chunks.
-     */
     class Control(
         val onBytes: (Long) -> Unit = {},
         val isCancelled: () -> Boolean = { false }
@@ -159,9 +152,6 @@ object PgpCore {
         val signerFingerprint: String?
     )
 
-    /**
-     * Generates a key pair with a signing key and an encryption subkey, protected by the passphrase.
-     */
     fun generate(userId: String, passphrase: CharArray, keyType: KeyType): GeneratedKey {
         if (passphrase.isEmpty()) throw PgpError(Reason.EMPTY_PASSPHRASE)
         try {
@@ -378,10 +368,6 @@ object PgpCore {
         }
     }
 
-    /**
-     * Encrypts to every recipient, each one with its encryption subkey.
-     * Reads [source] and writes an armored message to [sink].
-     */
     @Suppress("DEPRECATION")
     fun encrypt(
         recipientsArmored: List<String>,
@@ -486,9 +472,6 @@ object PgpCore {
         }
     }
 
-    /**
-     * Makes a detached signature of the data, with the signing key. Returns it armored.
-     */
     fun sign(
         secretArmored: String,
         passphrase: CharArray,
@@ -528,9 +511,6 @@ object PgpCore {
         return verify(publicArmored, source, signatureArmored.toByteArray(Charsets.UTF_8), control, now)
     }
 
-    /**
-     * Same check for a signature in bytes, armored or binary. At most [MAX_SIGNATURE_CHARS] bytes.
-     */
     fun verify(
         publicArmored: List<String>,
         source: InputStream,
@@ -597,10 +577,6 @@ object PgpCore {
         }
     }
 
-    /**
-     * Copies from source to sink in chunks. Stops with CANCELLED when the control asks,
-     * and with TOO_LARGE when more than [limit] bytes pass through.
-     */
     fun copy(
         source: InputStream,
         sink: OutputStream,
@@ -624,9 +600,6 @@ object PgpCore {
         }
     }
 
-    /**
-     * Wraps a stream so the control hears about the bytes read, and cancel works while reading.
-     */
     fun countingInput(source: InputStream, control: Control): InputStream {
         return object : InputStream() {
             private var count = 0L
@@ -741,9 +714,6 @@ object PgpCore {
 
     private fun armorPublic(ring: PGPPublicKeyRing): String = armor { ring.encode(it) }
 
-    /**
-     * Writes armored text without the library version header
-     */
     @Suppress("DEPRECATION")
     private fun armor(write: (ArmoredOutputStream) -> Unit): String {
         val out = ByteArrayOutputStream()

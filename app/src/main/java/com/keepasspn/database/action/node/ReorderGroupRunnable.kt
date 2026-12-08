@@ -26,9 +26,6 @@ import com.keepasspn.database.element.Group
 import com.keepasspn.database.element.GroupId
 import com.keepasspn.hardware.HardwareKey
 
-/**
- * Moves a group to a new position among the groups of its parent.
- */
 class ReorderGroupRunnable(
     context: Context,
     database: ContextualDatabase,

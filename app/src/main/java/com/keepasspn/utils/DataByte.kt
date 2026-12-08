@@ -24,16 +24,12 @@ import android.content.Context
 import androidx.annotation.StringRes
 import com.keepasspn.R
 
-// TODO Manage ULong and unit tests
 class DataByte(var number: Long, var format: ByteFormat) {
 
     fun toBetterByteFormat(): DataByte {
         return when (this.format) {
             ByteFormat.BYTE -> {
                 when {
-                    //this.number % GIBIBYTES == 0L -> {
-                    //    DataByte((this.number / GIBIBYTES), ByteFormat.GIBIBYTE)
-                    //}
                     this.number % MEBIBYTES == 0L -> {
                         DataByte((this.number / MEBIBYTES), ByteFormat.MEBIBYTE)
                     }
@@ -51,9 +47,6 @@ class DataByte(var number: Long, var format: ByteFormat) {
         }
     }
 
-    /**
-     * Number of bytes in current DataByte
-     */
     fun toBytes(): Long {
         return when (this.format) {
             ByteFormat.BYTE -> this.number
@@ -75,7 +68,6 @@ class DataByte(var number: Long, var format: ByteFormat) {
         BYTE(R.string.unit_byte),
         KIBIBYTE(R.string.unit_kibibyte),
         MEBIBYTE(R.string.unit_mebibyte)
-        //GIBIBYTE(R.string.unit_gibibyte)
     }
 
     companion object {

@@ -20,13 +20,7 @@
  */
 package com.keepasspn.database.element.node
 
-/**
- * Interface to add natural order to nodes.
- */
 interface NodeNaturalOrderInterface {
 
-    /**
-     * Natural order of the node.
-     */
     var indexInParent: Int
 }

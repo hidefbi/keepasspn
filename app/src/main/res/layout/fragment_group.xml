@@ -138,7 +138,6 @@
 				android:layout_height="wrap_content"
 				style="@style/KeePassPNStyle.TextAppearance.TextNode" />
 
-			<!-- TODO Auto-type -->
 			<androidx.appcompat.widget.AppCompatTextView
 				android:id="@+id/group_auto_type_label"
 				android:layout_width="match_parent"

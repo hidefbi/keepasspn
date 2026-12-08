@@ -34,7 +34,6 @@ class PassphraseGenerator {
         // From eff_large dictionary
         return when (wordCase) {
             WordCase.LOWER_CASE -> {
-                // TODO Ask the lib to directly retrieve a CharArray
                 Generator.generatePassphrase(wordSeparator, wordCount).toCharArray()
             }
             WordCase.UPPER_CASE -> {

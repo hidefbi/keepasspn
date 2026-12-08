@@ -38,9 +38,6 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 
-/**
- * View to display the progress of an OTP.
- */
 class OtpProgressView @JvmOverloads constructor(
     context: Context,
     attrs: AttributeSet? = null,
@@ -50,9 +47,6 @@ class OtpProgressView @JvmOverloads constructor(
     private val otpCircularProgress: CircularProgressIndicator
     private val otpTextProgress: TextView
 
-    /**
-     * Callback when the OTP is updated.
-     */
     var onOtpUpdated: ((OtpElement?) -> Unit)? = null
     var otpElement: OtpElement? = null
         set(value) {
@@ -146,9 +140,6 @@ class OtpProgressView @JvmOverloads constructor(
         viewScope = null
     }
 
-    /**
-     * Clear the data and stop any pending updates.
-     */
     fun clearData() {
         otpElement = null
         stopUpdateJob()

@@ -55,9 +55,6 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 
-/**
- * ViewModel for managing groups.
- */
 class GroupViewModel(application: Application): AndroidViewModel(application) {
 
     private var mDatabase: ContextualDatabase? = null
@@ -250,9 +247,6 @@ class GroupViewModel(application: Application): AndroidViewModel(application) {
         loadMainGroup(GroupState(groupId, firstVisibleItem = 0))
     }
 
-    /**
-     * Sort info of the open database, with the current recycle bin id.
-     */
     fun currentSortDatabaseParameters(): SortNodeEnum.SortDatabaseParameters? {
         return mDatabase?.let { database ->
             SortNodeEnum.SortDatabaseParameters(
@@ -466,9 +460,6 @@ class GroupViewModel(application: Application): AndroidViewModel(application) {
         }
     }
 
-    /**
-     * Requests a new position for a group among its sibling groups.
-     */
     fun onReorderGroup(node: SortedNodeInfo, targetIndex: Int) {
         if (TotpSummary.isSummary(node) || isImportGroupNode(node)) return
         val groupId = (node as? GroupInfo)?.nodeId ?: return
@@ -477,18 +468,11 @@ class GroupViewModel(application: Application): AndroidViewModel(application) {
         }
     }
 
-    /**
-     * Whether a node can take part in a manual reorder. The TOTP Summary folder and its
-     * codes, and the 2FA import group, keep their place.
-     */
     fun isMovable(node: SortedNodeInfo): Boolean {
         if (mainGroup?.nodeId == TotpSummary.NODE_ID) return false
         return !TotpSummary.isSummary(node) && !isImportGroupNode(node)
     }
 
-    /**
-     * Reorder a node among the listed nodes of its kind, saved by the reorder task.
-     */
     fun onReorderNode(node: SortedNodeInfo, targetIndex: Int) {
         if (!isMovable(node)) return
         viewModelScope.launch {
@@ -496,10 +480,6 @@ class GroupViewModel(application: Application): AndroidViewModel(application) {
         }
     }
 
-    /**
-     * Long press on a node shows its actions in a popup.
-     * @param reorderAllowed true when the database is sorted by its own (manual) order
-     */
     fun onNodeLongClick(node: SortedNodeInfo, reorderAllowed: Boolean) {
         if (TotpSummary.isSummary(node)) {
             viewModelScope.launch {
@@ -558,9 +538,6 @@ class GroupViewModel(application: Application): AndroidViewModel(application) {
         }
     }
 
-    /**
-     * Enters selection mode without selecting anything, for the multi-selection menu item.
-     */
     fun startNodeSelection() {
         _nodeActionState.update {
             it.copy(
@@ -571,9 +548,6 @@ class GroupViewModel(application: Application): AndroidViewModel(application) {
         }
     }
 
-    /**
-     * Nodes of the same kind (group or entry) as the given node, in display order.
-     */
     private fun isImportGroupNode(node: SortedNodeInfo): Boolean {
         return mDatabase?.rootGroup?.getChildGroups().orEmpty().any {
             TotpSummary.isImportGroup(it) && it.nodeId == node.nodeId

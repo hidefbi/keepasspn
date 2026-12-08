@@ -38,7 +38,6 @@ import androidx.core.graphics.scale
  */
 object CustomIconImage {
 
-    /** Same size as the brand icons, so both kinds of icon are equally sharp */
     const val STORED_SIZE_PX = 128
 
     /**

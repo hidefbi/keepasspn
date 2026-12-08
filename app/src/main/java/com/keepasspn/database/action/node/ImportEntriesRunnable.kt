@@ -203,16 +203,10 @@ class ImportEntriesRunnable(
         }
     }
 
-    /**
-     * Date of the entry in the database format, which keeps Joda-Time instants.
-     */
     private fun dateInstantOf(instant: java.time.Instant): DateInstant {
         return DateInstant(org.joda.time.Instant(instant.toEpochMilli()))
     }
 
-    /**
-     * Removes what this action created, entries first, then groups from the deepest one.
-     */
     private fun rollback() {
         mNewEntries.asReversed().forEach { (entry, parent) ->
             database.removeEntryFrom(entry, parent)

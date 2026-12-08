@@ -23,9 +23,6 @@ object PasskeyEntryFields {
     const val PASSKEY_FIELD = "Passkey"
     const val PASSKEY_TAG = "Passkey"
 
-    /**
-     * Parse fields of an entry to retrieve a Passkey
-     */
     fun parseFields(getField: (id: String) -> CharArray?): Passkey? {
         val usernameField = getField(FIELD_USERNAME)
         val privateKeyField = getField(FIELD_PRIVATE_KEY)
@@ -65,10 +62,6 @@ object PasskeyEntryFields {
                 || this.containsCustomField(FIELD_PRF)
     }
 
-    /**
-     * Set a passkey in an entry,
-     * return true if data has been overwritten
-     */
     fun EntryInfo.setPasskey(passkey: Passkey?, addTag: Boolean = true): Boolean {
         var overwrite = false
         if (passkey != null) {
@@ -138,10 +131,6 @@ object PasskeyEntryFields {
         return overwrite
     }
 
-    /**
-     * Build new generated fields in a new list from [fieldsToParse] in parameter,
-     * Remove parameters fields use to generate auto fields
-     */
     fun generateAutoFields(fieldsToParse: List<Field>): MutableList<Field> {
         val newCustomFields: MutableList<Field> = fieldsToParse.toMutableList()
         // Remove parameter fields
@@ -172,9 +161,6 @@ object PasskeyEntryFields {
         return newCustomFields
     }
 
-    /**
-     * Detect if the current field is a Passkey
-     */
     fun Field.isPasskey(): Boolean {
         return when(name) {
             PASSKEY_FIELD -> true
@@ -188,16 +174,10 @@ object PasskeyEntryFields {
         }
     }
 
-    /**
-     * Detect if the current field is a Passkey credential id
-     */
     fun Field.isCredentialId(): Boolean {
         return name == FIELD_CREDENTIAL_ID
     }
 
-    /**
-     * Detect if the current field is a Passkey relying party
-     */
     fun Field.isRelyingParty(): Boolean {
         return name == FIELD_RELYING_PARTY
     }

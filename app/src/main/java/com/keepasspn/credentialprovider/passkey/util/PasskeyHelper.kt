@@ -66,42 +66,25 @@ import com.keepasspn.model.Passkey
 import com.keepasspn.utils.getParcelableExtraCompat
 import java.io.IOException
 
-/**
- * Utility class to manage the passkey elements,
- * allows to add and retrieve intent values with preconfigured keys,
- * and makes it easy to create creation and usage requests
- */
 @RequiresApi(Build.VERSION_CODES.UPSIDE_DOWN_CAKE)
 object PasskeyHelper {
 
     private const val EXTRA_PASSKEY = "com.keepasspn.passkey.extra.passkey"
 
-    /**
-     * Add the passkey to the intent
-     */
     fun Intent.addPasskey(passkey: Passkey?) {
         passkey?.let {
             putExtra(EXTRA_PASSKEY, passkey)
         }
     }
 
-    /**
-     * Retrieve the passkey from the intent
-     */
     fun Intent.retrievePasskey(): Passkey? {
         return this.getParcelableExtraCompat(EXTRA_PASSKEY)
     }
 
-    /**
-     * Remove the passkey from the intent
-     */
     fun Intent.removePasskey() {
         return this.removeExtra(EXTRA_PASSKEY)
     }
 
-    /**
-     * Build the Passkey response for one entry
-     */
     fun Activity.buildPasskeyResponseAndSetResult(
         entryInfo: EntryInfo,
         extras: Bundle? = null
@@ -109,7 +92,6 @@ object PasskeyHelper {
         try {
             entryInfo.passkey?.let { passkey ->
                 val mReplyIntent = Intent()
-                NoOpLog.d(javaClass.name, "Success Passkey manual selection")
                 mReplyIntent.addPasskey(passkey)
                 mReplyIntent.addAppOrigin(entryInfo.appOrigin)
                 mReplyIntent.addNodeId(entryInfo.nodeId)
@@ -131,9 +113,6 @@ object PasskeyHelper {
         }
     }
 
-    /**
-     * Retrieve the [com.keepasspn.credentialprovider.passkey.data.PublicKeyCredentialCreationOptions] from the intent
-     */
     private fun ProviderCreateCredentialRequest.retrievePasskeyCreationComponent(): PublicKeyCredentialCreationOptions {
         val request = this
         if (request.callingRequest !is CreatePublicKeyCredentialRequest) {
@@ -146,9 +125,6 @@ object PasskeyHelper {
         )
     }
 
-    /**
-     * Retrieve the [androidx.credentials.GetPublicKeyCredentialOption] from the intent
-     */
     fun ProviderGetCredentialRequest.retrievePasskeyUsageComponent(): GetPublicKeyCredentialOption {
         val request = this
         if (request.credentialOptions.size != 1) {
@@ -353,7 +329,6 @@ object PasskeyHelper {
             authenticatorAttachment = "platform"
         ).json()
         // log only the length to prevent logging sensitive information
-        NoOpLog.d(javaClass.simpleName, "Json response for key creation")
         return CreatePublicKeyCredentialResponse(responseJson)
     }
 
@@ -441,14 +416,10 @@ object PasskeyHelper {
             ),
             authenticatorAttachment = "platform"
         ).json()
-        NoOpLog.d(javaClass.simpleName, "Json response for key usage")
         return PublicKeyCredential(getCredentialResponse)
     }
 
 
-    /**
-     * Verify that the application signature is contained in the [appOrigin]
-     */
     fun getVerifiedGETClientDataResponse(
         usageParameters: PublicKeyCredentialUsageParameters,
         appOrigin: AppOrigin

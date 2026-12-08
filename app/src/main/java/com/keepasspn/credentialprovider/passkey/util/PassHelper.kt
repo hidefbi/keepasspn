@@ -89,16 +89,10 @@ object PassHelper {
         }
     }
 
-    /**
-     * Retrieve the app origin from the intent
-     */
     fun Intent.retrieveAppOrigin(): AppOrigin? {
         return this.getParcelableExtraCompat(EXTRA_APP_ORIGIN)
     }
 
-    /**
-     * Remove the app origin from the intent
-     */
     fun Intent.removeAppOrigin() {
         return this.removeExtra(EXTRA_APP_ORIGIN)
     }
@@ -121,9 +115,6 @@ object PassHelper {
         )
     }
 
-    /**
-     * Verify the authentication code from the encrypted message received from the intent
-     */
     private fun verifyAuthenticationCode(
         valueToCheck: String?,
         authenticationCode: ByteArray
@@ -141,18 +132,12 @@ object PassHelper {
             throw CreateCredentialUnknownException("Authentication code incorrect")
     }
 
-    /**
-     * Generate the authentication code base on the entry [nodeId] and [timestamp]
-     */
     private fun generatedAuthenticationCode(nodeId: UUID?, timestamp: Long): ByteArray {
         return generateAuthenticationCode(
             (nodeId?.toString() ?: PLACEHOLDER_FOR_NEW_NODE_ID) + SEPARATOR + timestamp.toString()
         )
     }
 
-    /**
-     * Generate the authentication code base on the entry [message]
-     */
     private fun generateAuthenticationCode(message: String): ByteArray {
         val keyStore = KeyStore.getInstance(KEYSTORE_TYPE)
         keyStore.load(null)
@@ -184,9 +169,6 @@ object PassHelper {
         return key
     }
 
-    /**
-     * Generate a credential id randomly
-     */
     fun generateCredentialId(): ByteArray {
         // see https://w3c.github.io/webauthn/#credential-id
         return HashManager.generateRandom(16)
@@ -237,7 +219,6 @@ object PassHelper {
             withContext(Dispatchers.Main) {
                 if (callOrigin.isNullOrEmpty().not() && providedClientDataHash != null) {
                     // Origin already defined by the system
-                    NoOpLog.d(javaClass.simpleName, "Origin $callOrigin retrieved from callingAppInfo")
                     onOriginRetrieved(
                         AppOrigin.fromOrigin(callOrigin, androidOrigin, verified = true),
                         providedClientDataHash
@@ -254,14 +235,6 @@ object PassHelper {
         }
     }
 
-    /**
-     * Utility method to retrieve the origin asynchronously,
-     * checks for the presence of the application in the privilege lists
-     *
-     * @param callingAppInfo CallingAppInfo to verify and retrieve the specific Origin
-     * @param context Context for file operations.
-     * call [onOriginRetrieved] in all cases
-     */
     suspend fun getOrigin(
         callingAppInfo: CallingAppInfo?,
         context: Context,
@@ -283,7 +256,6 @@ object PassHelper {
             )
             withContext(Dispatchers.Main) {
                 if (callOrigin.isNullOrEmpty().not()) {
-                    NoOpLog.d(javaClass.simpleName, "Origin $callOrigin retrieved from callingAppInfo")
                     onOriginRetrieved(
                         AppOrigin.fromOrigin(callOrigin, androidOrigin, verified = true),
                     )

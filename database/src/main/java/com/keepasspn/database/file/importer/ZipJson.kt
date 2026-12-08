@@ -100,9 +100,6 @@ internal object ZipJson {
         }
     }
 
-    /**
-     * Keeps the JSON in the stream's own buffer, which is zeroed once the copy has been taken.
-     */
     private class WipingOutputStream : ByteArrayOutputStream() {
         fun wipe() {
             java.util.Arrays.fill(buf, 0, buf.size, 0)
@@ -110,9 +107,6 @@ internal object ZipJson {
         }
     }
 
-    /**
-     * Reads an entry without keeping it. Returns the number of bytes inflated.
-     */
     private fun discardEntry(zip: InputStream): Long {
         val buffer = ByteArray(BUFFER_SIZE)
         try {

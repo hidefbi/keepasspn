@@ -50,9 +50,6 @@ class FieldReferencesEngine(private val mDatabase: DatabaseKDBX) {
         }
     }
 
-    /**
-     * Manage placeholders with {REF:<WantedField>@<SearchIn>:<Text>}
-     */
     private fun fillReferencesPlaceholders(
         currentEntry: EntryKDBX,
         textReference: CharArray,

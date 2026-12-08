@@ -162,9 +162,6 @@ class EntryKDBX : EntryVersioned<UUID, UUID, GroupKDBX, EntryKDBX>, NodeKDBXInte
     override val type: NodeType
         get() = NodeType.ENTRY
 
-    /**
-     * Decode a reference key with the FieldReferencesEngine
-     */
     private fun decodeRefKey(decodeRef: Boolean, key: String, recursionLevel: Int): CharArray {
         return fields[key]?.charArrayValue?.let { charArray ->
             return if (decodeRef) {

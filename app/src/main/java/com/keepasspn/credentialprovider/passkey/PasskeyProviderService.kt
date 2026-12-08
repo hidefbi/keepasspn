@@ -115,7 +115,6 @@ class PasskeyProviderService : CredentialProviderService() {
         cancellationSignal: CancellationSignal,
         callback: OutcomeReceiver<BeginGetCredentialResponse, GetCredentialException>
     ) {
-        NoOpLog.d(javaClass.simpleName, "onBeginGetCredentialRequest called")
         try {
             processGetCredentialsRequest(request) { response ->
                 callback.onResult(response)
@@ -158,7 +157,6 @@ class PasskeyProviderService : CredentialProviderService() {
         cancellationSignal: CancellationSignal,
         callback: OutcomeReceiver<BeginCreateCredentialResponse, CreateCredentialException>,
     ) {
-        NoOpLog.d(javaClass.simpleName, "onBeginCreateCredentialRequest called")
         try {
             processCreateCredentialRequest(request) {
                 callback.onResult(BeginCreateCredentialResponse(it))
@@ -237,7 +235,6 @@ class PasskeyProviderService : CredentialProviderService() {
                 database = mDatabase,
                 searchInfo = searchInfo,
                 onItemsFound = { database, items ->
-                    NoOpLog.d(TAG, "Add pending intent for password selection with found items")
                     for (passwordEntry in items) {
                         PasswordLauncherActivity.getPendingIntent(
                             context = applicationContext,
@@ -270,7 +267,6 @@ class PasskeyProviderService : CredentialProviderService() {
                 },
                 onItemNotFound = { _ ->
                     NoOpLog.w(TAG, "No password found in the database for : $searchInfo")
-                    NoOpLog.d(TAG, "Add pending intent for password selection in opened database")
                     PasswordLauncherActivity.getPendingIntent(
                         context = applicationContext,
                         specialMode = SpecialMode.SELECTION,
@@ -293,7 +289,6 @@ class PasskeyProviderService : CredentialProviderService() {
                     callback(passwordEntries)
                 },
                 onDatabaseClosed = {
-                    NoOpLog.d(TAG, "Add pending intent for password selection in closed database")
                     // Database is locked, a public key credential entry is shown to unlock it
                     PasswordLauncherActivity.getPendingIntent(
                         context = applicationContext,
@@ -324,7 +319,6 @@ class PasskeyProviderService : CredentialProviderService() {
         accountName: String,
         searchInfo: SearchInfo?
     ) {
-        NoOpLog.d(TAG, "Add pending intent for registration in opened database to create new item")
         PasswordLauncherActivity.getPendingIntent(
             context = applicationContext,
             specialMode = SpecialMode.REGISTRATION,
@@ -351,7 +345,6 @@ class PasskeyProviderService : CredentialProviderService() {
         buildPasswordSearchInfo(
             callingAppInfo = appInfo
         ) { searchInfo ->
-            NoOpLog.d(TAG, "Build password search for $searchInfo")
 
             val databaseName = mDatabase?.name
             val accountName =
@@ -385,7 +378,6 @@ class PasskeyProviderService : CredentialProviderService() {
                     callback(createEntries)
                 },
                 onDatabaseClosed = {
-                    NoOpLog.d(TAG, "Add pending intent for password registration in closed database")
                     PasswordLauncherActivity.getPendingIntent(
                         context = applicationContext,
                         specialMode = SpecialMode.REGISTRATION,
@@ -435,7 +427,6 @@ class PasskeyProviderService : CredentialProviderService() {
                     applicationContext
                 ).isNullOrEmpty()
             } catch (_: Exception) {
-                NoOpLog.d(TAG, "Caller not in the privileged allow lists")
                 false
             }
         }
@@ -502,14 +493,11 @@ class PasskeyProviderService : CredentialProviderService() {
                     .map { b64Encode(it.id) }
                 val searchInfo = buildPasskeySearchInfo(relyingPartyId, credentialIdList)
                 val userVerification = publicKeyCredentialRequestOptions.userVerification
-                NoOpLog.d(TAG, "Build passkey search for UV $userVerification, " +
-                        "RP $relyingPartyId and Credential IDs $credentialIdList")
                 SearchHelper.checkAutoSearchInfo(
                     context = this@PasskeyProviderService,
                     database = mDatabase,
                     searchInfo = searchInfo,
                     onItemsFound = { database, items ->
-                        NoOpLog.d(TAG, "Add pending intent for passkey selection with found items")
                         for (passkeyEntry in items) {
                             PasskeyLauncherActivity.getPendingIntent(
                                 context = applicationContext,
@@ -544,7 +532,6 @@ class PasskeyProviderService : CredentialProviderService() {
                     onItemNotFound = { _ ->
                         NoOpLog.w(TAG, "No passkey found in the database with this relying party : $relyingPartyId")
                         if (credentialIdList.isEmpty()) {
-                            NoOpLog.d(TAG, "Add pending intent for passkey selection in opened database")
                             PasskeyLauncherActivity.getPendingIntent(
                                 context = applicationContext,
                                 specialMode = SpecialMode.SELECTION,
@@ -577,7 +564,6 @@ class PasskeyProviderService : CredentialProviderService() {
                         }
                     },
                     onDatabaseClosed = {
-                        NoOpLog.d(TAG, "Add pending intent for passkey selection in closed database")
                         // Database is locked, a public key credential entry is shown to unlock it
                         PasskeyLauncherActivity.getPendingIntent(
                             context = applicationContext,
@@ -614,8 +600,6 @@ class PasskeyProviderService : CredentialProviderService() {
         searchInfo: SearchInfo?,
         userVerification: UserVerificationRequirement
     ) {
-        NoOpLog.d(TAG, "Add pending intent for registration in opened database to create new item")
-        // TODO add a setting to directly store in a specific group
         PasskeyLauncherActivity.getPendingIntent(
             context = applicationContext,
             specialMode = SpecialMode.REGISTRATION,
@@ -668,7 +652,6 @@ class PasskeyProviderService : CredentialProviderService() {
                 }
                 val searchInfo = buildPasskeySearchInfo(relyingPartyId)
                 val userVerification = publicKeyCredentialCreationOptions.authenticatorSelection.userVerification
-                NoOpLog.d(TAG, "Build passkey search for relying party $relyingPartyId")
                 SearchHelper.checkAutoSearchInfo(
                     context = this@PasskeyProviderService,
                     database = mDatabase,
@@ -701,7 +684,6 @@ class PasskeyProviderService : CredentialProviderService() {
                     },
                     onDatabaseClosed = {
                         // Launch the passkey launcher activity to open the database
-                        NoOpLog.d(TAG, "Add pending intent for passkey registration in closed database")
                         PasskeyLauncherActivity.getPendingIntent(
                             context = applicationContext,
                             specialMode = SpecialMode.REGISTRATION,

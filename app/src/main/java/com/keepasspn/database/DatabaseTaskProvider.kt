@@ -752,9 +752,6 @@ class DatabaseTaskProvider(
         }, ACTION_DATABASE_BENCHMARK_KDF)
     }
 
-    /**
-     * Save Database without parameter
-     */
     fun startDatabaseSave(save: Boolean, saveToUri: Uri? = null) {
         start(Bundle().apply {
             putBoolean(DatabaseTaskNotificationService.SAVE_DATABASE_KEY, save)

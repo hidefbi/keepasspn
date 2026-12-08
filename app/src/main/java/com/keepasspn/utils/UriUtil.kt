@@ -75,7 +75,6 @@ object UriUtil {
                 persistedUriPermissions.find { uriPermission ->
                     uriPermission.uri == uri
                 }?.let { uriPermission ->
-                    NoOpLog.d(TAG, "Check URI permission : $uriPermission")
                     if (uriPermission.isReadPermission) {
                         readPermissionAllowed = true
                     }
@@ -87,12 +86,10 @@ object UriUtil {
                 // Release permission
                 if (release) {
                     if (writePermissionAllowed) {
-                        NoOpLog.d(TAG, "Release write permission : $uri")
                         val removeFlags: Int = Intent.FLAG_GRANT_WRITE_URI_PERMISSION
                         releasePersistableUriPermission(uri, removeFlags)
                     }
                     if (readPermissionAllowed) {
-                        NoOpLog.d(TAG, "Release read permission $uri")
                         val takeFlags: Int = Intent.FLAG_GRANT_READ_URI_PERMISSION
                         releasePersistableUriPermission(uri, takeFlags)
                     }
@@ -100,19 +97,16 @@ object UriUtil {
 
                 // Take missing permission
                 if (!readPermissionAllowed) {
-                    NoOpLog.d(TAG, "Take read permission $uri")
                     val takeFlags: Int = Intent.FLAG_GRANT_READ_URI_PERMISSION
                     takePersistableUriPermission(uri, takeFlags)
                 }
                 if (readOnly) {
                     if (writePermissionAllowed) {
-                        NoOpLog.d(TAG, "Release write permission $uri")
                         val removeFlags: Int = Intent.FLAG_GRANT_WRITE_URI_PERMISSION
                         releasePersistableUriPermission(uri, removeFlags)
                     }
                 } else {
                     if (!writePermissionAllowed) {
-                        NoOpLog.d(TAG, "Take write permission $uri")
                         val takeFlags: Int = Intent.FLAG_GRANT_WRITE_URI_PERMISSION
                         takePersistableUriPermission(uri, takeFlags)
                     }

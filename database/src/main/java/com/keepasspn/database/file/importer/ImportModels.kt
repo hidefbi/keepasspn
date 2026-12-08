@@ -79,9 +79,6 @@ class ImportedEntry(
     }
 }
 
-/**
- * Problems that stop the whole import, so nothing is written.
- */
 enum class ImportFileError {
     FILE_TOO_LARGE,
     INVALID_ENCODING,
@@ -96,9 +93,6 @@ enum class ImportFileError {
     ZIP_UNREADABLE
 }
 
-/**
- * Thrown when the whole file is refused. Carries no field values.
- */
 class ImportFileException(val error: ImportFileError) : Exception(error.name)
 
 /**

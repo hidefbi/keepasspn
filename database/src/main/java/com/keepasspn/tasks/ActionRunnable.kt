@@ -24,9 +24,6 @@ import android.os.Bundle
 import com.keepasspn.database.NoOpLog
 import com.keepasspn.database.exception.DatabaseException
 
-/**
- * Callback after a task is completed.
- */
 abstract class ActionRunnable: Runnable {
 
     var result: Result = Result()
@@ -45,9 +42,6 @@ abstract class ActionRunnable: Runnable {
 
     abstract fun onActionRun()
 
-    /**
-     * Method called when the action is finished
-     */
     abstract fun onFinishRun()
 
     protected fun setError(message: String) {
@@ -76,9 +70,6 @@ abstract class ActionRunnable: Runnable {
         NoOpLog.e(TAG, "success=${result.isSuccess}$message", result.exception)
     }
 
-    /**
-     * Class to manage result from ActionRunnable
-     */
     data class Result(
         var isSuccess: Boolean = true,
         var message: String? = null,

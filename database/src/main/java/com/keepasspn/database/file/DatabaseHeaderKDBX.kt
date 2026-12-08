@@ -82,11 +82,6 @@ class DatabaseHeaderKDBX(private val databaseV4: DatabaseKDBX) : DatabaseHeader(
         this.masterSeed = ByteArray(32)
     }
 
-    /** Assumes the input stream is at the beginning of the .kdbx file
-     * @param inputStream
-     * @throws IOException
-     * @throws VersionDatabaseException
-     */
     @Throws(IOException::class, VersionDatabaseException::class)
     fun loadFromFile(inputStream: InputStream): HeaderAndHash {
         val messageDigest: MessageDigest = HashManager.getSha256()
@@ -222,13 +217,6 @@ class DatabaseHeaderKDBX(private val databaseV4: DatabaseKDBX) : DatabaseHeader(
         innerRandomStream = CrsAlgorithm.fromId(id)
     }
 
-    /**
-     * Determines if this is a supported version.
-     *
-     * A long is needed here to represent the unsigned int since we perform arithmetic on it.
-     * @param version Database version
-     * @return true if it's a supported version
-     */
     private fun validVersion(version: UInt): Boolean {
         return version and FILE_VERSION_CRITICAL_MASK <=
                 FILE_VERSION_40 and FILE_VERSION_CRITICAL_MASK

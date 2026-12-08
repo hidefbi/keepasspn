@@ -33,16 +33,10 @@ abstract class BinaryPool<T> {
     private var poolId: Int = abs(javaClass.simpleName.hashCode())
     private var binaryFileIncrement = 0L
 
-    /**
-     * To get a binary by the pool key (ref attribute in entry)
-     */
     operator fun get(key: T): BinaryData? {
         return pool[key]
     }
 
-    /**
-     * Create and return a new binary file not yet linked to a binary
-     */
     fun put(key: T? = null,
             builder: (uniqueBinaryId: String) -> BinaryData): KeyBinary<T> {
         binaryFileIncrement++
@@ -51,9 +45,6 @@ abstract class BinaryPool<T> {
         return KeyBinary(newBinaryFile, newKey)
     }
 
-    /**
-     * To linked a binary with a pool key, if the pool key doesn't exists, create an unused one
-     */
     fun put(key: T?, value: BinaryData): T {
         if (key == null)
             return put(value)
@@ -62,11 +53,6 @@ abstract class BinaryPool<T> {
         return key
     }
 
-    /**
-     * To put a [binaryData] in the pool,
-     * if already exists, replace the current one,
-     * else add it with a new key
-     */
     fun put(binaryData: BinaryData): T {
         var key: T? = findKey(binaryData)
         if (key == null) {
@@ -186,9 +172,6 @@ abstract class BinaryPool<T> {
         return keyBinaryList
     }
 
-    /**
-     * Different from doForEach, provide an ordered index to each binary
-     */
     private fun doForEachBinaryWithoutDuplication(action: (keyBinary: KeyBinary<T>) -> Unit,
                                                   conditionToAdd: (binary: BinaryData) -> Boolean) {
         orderedBinariesWithoutDuplication(conditionToAdd).forEach { keyBinary ->
@@ -200,9 +183,6 @@ abstract class BinaryPool<T> {
         doForEachBinaryWithoutDuplication(action, { true })
     }
 
-    /**
-     * Different from doForEach, provide an ordered index to each binary
-     */
     private fun doForEachOrderedBinaryWithoutDuplication(action: (index: Int, binary: BinaryData) -> Unit,
                                                          conditionToAdd: (binary: BinaryData) -> Boolean) {
         orderedBinariesWithoutDuplication(conditionToAdd).forEachIndexed { index, keyBinary ->

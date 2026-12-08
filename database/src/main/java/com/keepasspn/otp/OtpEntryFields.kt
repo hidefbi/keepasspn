@@ -100,9 +100,6 @@ object OtpEntryFields {
     private const val validKeyValuePair = "$validKeyValue=$validKeyValue"
     private const val validKeyValueRegex = "$validKeyValuePair(&$validKeyValuePair)*"
 
-    /**
-     * Parse fields of an entry to retrieve an OtpElement
-     */
     fun parseFields(getField: (id: String) -> CharArray?): OtpElement? {
         val otpElement = OtpElement()
         // OTP (HOTP/TOTP) from URL and field from KeePassXC
@@ -123,9 +120,6 @@ object OtpEntryFields {
         return null
     }
 
-    /**
-     * Tell if [otpUri] is a valid Otp URI
-     */
     fun isOTPUri(otpUri: String): Boolean {
         return Pattern.matches(REGEX_OTP_AUTH, otpUri)
     }
@@ -433,9 +427,6 @@ object OtpEntryFields {
         return output
     }
 
-    /**
-     * Build Otp field from an OtpElement
-     */
     fun buildOtpField(otpElement: OtpElement, title: String? = null, username: String? = null): Field {
         return Field(
             OTP_FIELD,
@@ -466,10 +457,6 @@ object OtpEntryFields {
         return false
     }
 
-    /**
-     * Build new generated fields in a new list from [fieldsToParse] in parameter,
-     * Remove parameters fields use to generate auto fields
-     */
     fun generateAutoFields(fieldsToParse: List<Field>): MutableList<Field> {
         val newCustomFields: MutableList<Field> = fieldsToParse.toMutableList()
         // Remove parameter fields
@@ -504,9 +491,6 @@ object OtpEntryFields {
         return newCustomFields
     }
 
-    /**
-     * Detect if the current field is an OTP
-     */
     fun Field.isOTP(): Boolean {
         return when(name) {
             OTP_FIELD -> true
@@ -528,9 +512,6 @@ object OtpEntryFields {
         }
     }
 
-    /**
-     * Detect if the current field is an OTP URI
-     */
     fun Field.isOTPURIField(): Boolean {
         return name == OTP_FIELD
     }

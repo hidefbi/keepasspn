@@ -51,10 +51,6 @@ class NodeActionsPopup(private val context: Context) {
     val isShowing: Boolean
         get() = popupWindow?.isShowing == true
 
-    /**
-     * Show the actions below [anchor], or above it when there is no room.
-     * @param onDismiss called once when the popup goes away, for any reason
-     */
     // null root is on purpose here, layout params of the root are not needed
     @SuppressLint("InflateParams")
     fun show(
@@ -101,9 +97,6 @@ class NodeActionsPopup(private val context: Context) {
         }
     }
 
-    /**
-     * Dismiss the popup if it is showing.
-     */
     fun dismiss() {
         popupWindow?.dismiss()
         popupWindow = null

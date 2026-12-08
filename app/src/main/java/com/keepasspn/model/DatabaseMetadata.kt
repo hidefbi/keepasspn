@@ -19,9 +19,6 @@
  */
 package com.keepasspn.model
 
-/**
- * Data class to store database metadata.
- */
 data class DatabaseMetadata(
     val name: String?,
     val path: String?,

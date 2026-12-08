@@ -42,11 +42,6 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-/**
- * Settings dialogs that manage PINs of existing databases.
- * Every dialog uses the activity theme and the app's text-field style, so it follows
- * all KeePassPN themes and fonts.
- */
 object PinManagementDialogs {
 
     fun showDatabaseList(context: Context, scope: LifecycleCoroutineScope) {

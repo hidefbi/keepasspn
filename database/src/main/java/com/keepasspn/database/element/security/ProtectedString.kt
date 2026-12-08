@@ -40,7 +40,6 @@ class ProtectedString : Parcelable {
         this.charArrayValue = toCopy.charArrayValue.copyOf()
     }
 
-    // TODO Remove
     constructor(enableProtection: Boolean = false, value: String) {
         this.isProtected = enableProtection
         this.charArrayValue = value.toCharArray()

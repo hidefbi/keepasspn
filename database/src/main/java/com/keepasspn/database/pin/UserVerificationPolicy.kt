@@ -20,7 +20,6 @@
  */
 package com.keepasspn.database.pin
 
-/** How a user verification prompt is answered. */
 enum class VerificationMethod {
     /** The database PIN, when one is set for this database */
     PIN,
@@ -28,14 +27,9 @@ enum class VerificationMethod {
     DEVICE_CREDENTIAL,
     /** The first characters of the master password */
     DATABASE_CREDENTIAL,
-    /** Nothing can verify the user */
     NONE
 }
 
-/**
- * Chooses the verification method for user verification prompts.
- * Pure logic, no Android types, so it can be unit-tested on the JVM.
- */
 object UserVerificationPolicy {
 
     /**

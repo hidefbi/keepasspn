@@ -24,9 +24,6 @@ import android.os.Parcelable
 import kotlinx.parcelize.Parcelize
 import java.io.Serializable
 
-/**
- * Data model for KDF benchmark results.
- */
 @Parcelize
 data class KdfBenchmark(
     val iterations: ULong? = null,

@@ -46,9 +46,6 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 
-/**
- * ViewModel for managing entry data and state.
- */
 class EntryViewModel(application: Application): AndroidViewModel(application) {
 
     private var mDatabase: ContextualDatabase? = null
@@ -231,9 +228,6 @@ class EntryViewModel(application: Application): AndroidViewModel(application) {
         }
     }
 
-    /**
-     * Populate entry in Magikeyboard and launch keyboard notification if allowed
-     */
     fun sendToMagikeyboard() {
         viewModelScope.launch {
             mEntryInfo?.let { entryInfo ->
@@ -254,9 +248,6 @@ class EntryViewModel(application: Application): AndroidViewModel(application) {
     fun mergeDatabaseActionAllowed(): Boolean = !entryIsHistory && saveDatabaseActionAllowed() && mDatabase?.isMergeDataAllowed() == true
     fun reloadDatabaseActionAllowed(): Boolean = !entryIsHistory
 
-            /**
-     * Sealed class for entry events.
-     */
     sealed class EntryEvent {
         data class EntryLoaded(
             val entryInfo: EntryInfo,
@@ -290,18 +281,12 @@ class EntryViewModel(application: Application): AndroidViewModel(application) {
         object Close : EntryEvent()
     }
 
-    /**
-     * Custom data class to manage entry history.
-     */
     data class EntryHistory(
         var nodeId: EntryId,
         var entryInfo: EntryInfo,
         var historyPosition: Int = -1
     )
 
-    /**
-     * Enum for entry sections.
-     */
     enum class EntrySection(var position: Int) {
         MAIN(0), ADVANCED(1);
 
@@ -312,9 +297,6 @@ class EntryViewModel(application: Application): AndroidViewModel(application) {
         }
     }
 
-    /**
-     * Data class for entry view state.
-     */
     data class EntryViewState(
         val loaded: Boolean = false,
         val entryInfo: EntryInfo? = null,

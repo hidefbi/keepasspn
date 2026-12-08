@@ -31,16 +31,10 @@ import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 
-/**
- * ViewModel for generating keys.
- */
 class KeyGeneratorViewModel : ViewModel() {
 
     private val _keyGenerated = MutableStateFlow<CharArray?>(null)
 
-    /**
-     * StateFlow representing the generated key.
-     */
     val keyGenerated: StateFlow<CharArray?> = _keyGenerated.asStateFlow()
 
     private val _keyGeneratedValidated = MutableSharedFlow<Unit>()
@@ -73,42 +67,24 @@ class KeyGeneratorViewModel : ViewModel() {
 
     private val _passphraseGeneratedValidated = MutableSharedFlow<Unit>()
 
-    /**
-     * SharedFlow triggered when the generated passphrase is validated.
-     */
     val passphraseGeneratedValidated: SharedFlow<Unit> = _passphraseGeneratedValidated.asSharedFlow()
 
     private val _requirePassphraseGeneration = MutableSharedFlow<Unit>()
 
-    /**
-     * SharedFlow triggered when a passphrase generation is required.
-     */
     val requirePassphraseGeneration: SharedFlow<Unit> = _requirePassphraseGeneration.asSharedFlow()
 
     private val _usernameGeneratedValidated = MutableSharedFlow<Unit>()
-    /**
-     * SharedFlow triggered when the generated username is validated.
-     */
     val usernameGeneratedValidated: SharedFlow<Unit> = _usernameGeneratedValidated.asSharedFlow()
 
     private val _requireUsernameGeneration = MutableSharedFlow<Unit>()
-    /**
-     * SharedFlow triggered when a username generation is required.
-     */
     val requireUsernameGeneration: SharedFlow<Unit> = _requireUsernameGeneration.asSharedFlow()
 
-    /**
-     * True when the generator page is opened from the add menu, without an entry to return to.
-     */
     var isStandalone: Boolean = false
 
     fun setKeyGenerated(value: CharArray?) {
         _keyGenerated.value = value?.copyOf()
     }
 
-    /**
-     * Validate the generated key.
-     */
     fun validateKeyGenerated() {
         viewModelScope.launch {
             _keyGeneratedValidated.emit(Unit)
@@ -124,18 +100,12 @@ class KeyGeneratorViewModel : ViewModel() {
         }
     }
 
-    /**
-     * Validate the generated passphrase.
-     */
     fun validatePassphraseGenerated() {
         viewModelScope.launch {
             _passphraseGeneratedValidated.emit(Unit)
         }
     }
 
-    /**
-     * Require a key generation.
-     */
     fun requireKeyGeneration() {
         viewModelScope.launch {
             _requireKeyGeneration.emit(Unit)
@@ -151,27 +121,18 @@ class KeyGeneratorViewModel : ViewModel() {
         }
     }
 
-    /**
-     * Require a passphrase generation.
-     */
     fun requirePassphraseGeneration() {
         viewModelScope.launch {
             _requirePassphraseGeneration.emit(Unit)
         }
     }
 
-    /**
-     * Validate the generated username.
-     */
     fun validateUsernameGenerated() {
         viewModelScope.launch {
             _usernameGeneratedValidated.emit(Unit)
         }
     }
 
-    /**
-     * Require a username generation.
-     */
     fun requireUsernameGeneration() {
         viewModelScope.launch {
             _requireUsernameGeneration.emit(Unit)

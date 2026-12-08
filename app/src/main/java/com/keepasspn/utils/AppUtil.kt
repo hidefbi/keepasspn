@@ -28,10 +28,6 @@ object AppUtil {
 
     private val secureRandom = SecureRandom()
 
-    /**
-     * Packages whose windows may supply a web domain to autofill: built-in and user-confirmed
-     * browsers, each verified by signature. See [TrustedBrowsers].
-     */
     fun trustedBrowserPackages(context: Context): Set<String> {
         return try {
             TrustedBrowsers.verifiedPackages(context)
@@ -161,9 +157,6 @@ object AppUtil {
         }
     }
 
-    /**
-     * Indicates whether the [element] is allowed according to the [blockList]
-     */
     fun isElementAllowed(element: String?, blockList: Set<String>?): Boolean {
         element?.let { elementNotNull ->
             if (blockList?.any { blocked ->
@@ -176,9 +169,6 @@ object AppUtil {
         return true
     }
 
-    /**
-     * Create a new SearchInfo according to the browser package and blocklists
-     */
     fun SearchInfo.withoutBrowserOrAppBlocked(context: Context): SearchInfo? {
         val searchInfo = SearchInfo(this)
         val applicationId = searchInfo.applicationId

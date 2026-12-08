@@ -32,38 +32,19 @@ import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 
-/**
- * View model for nodes.
- */
 class NodesViewModel : ViewModel() {
 
-    /**
-     * Nodes to delete.
-     */
     private val _nodesToDelete = MutableStateFlow(Nodes())
 
     val nodesToDelete: StateFlow<Nodes> = _nodesToDelete.asStateFlow()
 
-    /**
-     * Nodes to permanently delete.
-     */
     private val _nodesToPermanentlyDelete = MutableSharedFlow<Nodes>()
     val nodesToPermanentlyDelete: SharedFlow<Nodes> = _nodesToPermanentlyDelete.asSharedFlow()
 
 
-    /**
-     * Shared flow for requesting to show the delete dialog.
-     */
     private val _shouldShowDeleteDialog = MutableSharedFlow<Pair<Boolean, Boolean>>()
     val shouldShowDeleteDialog: SharedFlow<Pair<Boolean, Boolean>> = _shouldShowDeleteDialog.asSharedFlow()
 
-    /**
-     * Start the deletion process of nodes.
-     * @param database The database where nodes are located.
-     * @param nodes Nodes to delete.
-     * @param recycleBinName The name of the recycle bin to ensure it exists.
-     * @param recycleBin Boolean to indicate if it's a recycle bin action.
-     */
     fun requestNodesDeletion(
         database: ContextualDatabase,
         nodes: Nodes,
@@ -81,10 +62,6 @@ class NodesViewModel : ViewModel() {
         }
     }
 
-    /**
-     * Permanently delete nodes.
-     * @param nodes Nodes to permanently delete.
-     */
     fun permanentlyDeleteNodes(nodes: Nodes) {
         _nodesToDelete.value = Nodes()
         viewModelScope.launch {

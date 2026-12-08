@@ -31,9 +31,6 @@ import com.keepasspn.utils.readBooleanCompat
 import com.keepasspn.utils.readParcelableCompat
 import com.keepasspn.utils.writeBooleanCompat
 
-/**
- * Abstract class who manage Groups and Entries
- */
 abstract class NodeVersioned<IdType, Parent : GroupVersionedInterface<Parent, Entry>, Entry : EntryVersionedInterface<Parent>>
     : NodeVersionedInterface<Parent>, NodeTimeInterface, NodeNaturalOrderInterface, Parcelable {
 
@@ -106,9 +103,6 @@ abstract class NodeVersioned<IdType, Parent : GroupVersionedInterface<Parent, En
     final override val isCurrentlyExpires: Boolean
         get() = expires && expiryTime.isCurrentlyExpire()
 
-    /**
-     * @return true if parent is present (false if not present, can be a root or a detach element)
-     */
     override fun containsParent(): Boolean {
         return parent != null
     }

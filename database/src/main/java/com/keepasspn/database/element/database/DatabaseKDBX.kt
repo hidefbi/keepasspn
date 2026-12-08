@@ -562,9 +562,6 @@ class DatabaseKDBX : DatabaseVersioned<UUID, UUID, GroupKDBX, EntryKDBX> {
         }
     }
 
-    /**
-     * Retrieve the value of a field reference
-     */
     fun getFieldReferenceValue(entry: EntryKDBX, textReference: CharArray, recursionLevel: Int): CharArray {
         return mFieldReferenceEngine.compile(entry, textReference, recursionLevel)
     }
@@ -803,7 +800,6 @@ class DatabaseKDBX : DatabaseVersioned<UUID, UUID, GroupKDBX, EntryKDBX> {
     }
 
     private fun removeUnlinkedAttachments(binaries: List<BinaryData>, clearCache: Boolean) {
-        // TODO check in icon pool
         // Build binaries to remove with all binaries known
         val binariesToRemove = mutableListOf<BinaryData>()
         if (binaries.isEmpty()) {

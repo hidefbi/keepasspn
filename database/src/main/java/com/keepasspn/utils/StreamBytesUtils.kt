@@ -30,9 +30,6 @@ import java.nio.ByteBuffer
 import java.nio.charset.Charset
 import java.util.UUID
 
-/**
- * Read all data of stream and invoke [readBytes] each time the buffer is full or no more data to read.
- */
 @Throws(IOException::class)
 fun InputStream.readAllBytes(bufferSize: Int = DEFAULT_BUFFER_SIZE,
                              cancelCondition: ()-> Boolean = { false },
@@ -52,9 +49,6 @@ fun InputStream.readAllBytes(bufferSize: Int = DEFAULT_BUFFER_SIZE,
     }
 }
 
-/**
- * Read number of bytes defined by [length] and invoke [readBytes] each time the buffer is full or no more data to read.
- */
 @Throws(IOException::class)
 fun InputStream.readBytes(length: Int, bufferSize: Int = DEFAULT_BUFFER_SIZE,
                           readBytes: (bytesRead: ByteArray) -> Unit) {
@@ -83,10 +77,6 @@ fun InputStream.readBytes(length: Int, bufferSize: Int = DEFAULT_BUFFER_SIZE,
     }
 }
 
-/**
- *  Read a 32-bit value and return it as a long, so that it can
- *  be interpreted as an unsigned integer.
- */
 @Throws(IOException::class)
 fun InputStream.readBytes4ToUInt(): UInt {
     return bytes4ToUInt(readBytesLength(4))
@@ -157,17 +147,11 @@ fun OutputStream.write2BytesUShort(value: Int) {
     this.write(uShortTo2Bytes(value))
 }
 
-/**
- * Read an unsigned 16-bit value.
- */
 fun bytes2ToUShort(buf: ByteArray): Int {
     return ((buf[0].toInt() and 0xFF)
             + (buf[1].toInt() and 0xFF shl 8))
 }
 
-/**
- * Read a 64 bit to unsigned long
- */
 fun bytes64ToULong(buf: ByteArray): ULong {
     return (buf[0].toLong() and 0xFF
             or (buf[1].toLong() and 0xFF shl 8)
@@ -179,9 +163,6 @@ fun bytes64ToULong(buf: ByteArray): ULong {
             or (buf[7].toLong() and 0xFF shl 56)).toULong()
 }
 
-/**
- * Read a 64 bit long
- */
 fun bytes64ToLong(buf: ByteArray): Long {
     return ((buf[0].toLong() and 0xFF)
             + (buf[1].toLong() and 0xFF shl 8)
@@ -193,9 +174,6 @@ fun bytes64ToLong(buf: ByteArray): Long {
             + (buf[7].toLong() and 0xFF shl 56))
 }
 
-/**
- * Read a 32-bit value.
- */
 fun bytes4ToUInt(buf: ByteArray): UInt {
     return (buf[0].toInt() and 0xFF
             or (buf[1].toInt() and 0xFF shl 8)
@@ -217,10 +195,6 @@ fun bytes16ToUuid(buf: ByteArray): UUID {
     return UUID(msb, lsb)
 }
 
-/**
- * Unpack date from 5 byte format. The five bytes at 'offset' are unpacked
- * to a java.util.Date instance.
- */
 fun bytes5ToDate(buf: ByteArray): DateInstant {
     val dateSize = 5
     val cDate = ByteArray(dateSize)
@@ -253,9 +227,6 @@ fun bytes5ToDate(buf: ByteArray): DateInstant {
 }
 
 
-/**
- * Write an unsigned 16-bit value
- */
 fun uShortTo2Bytes(value: Int): ByteArray {
     val buf = ByteArray(2)
     buf[0] = (value and 0x00FF).toByte()
@@ -263,9 +234,6 @@ fun uShortTo2Bytes(value: Int): ByteArray {
     return buf
 }
 
-/**
- * Write a 32-bit Int value.
- */
 fun uIntTo4Bytes(value: UInt): ByteArray {
     val buf = ByteArray(4)
     for (i in 0 until 4) {

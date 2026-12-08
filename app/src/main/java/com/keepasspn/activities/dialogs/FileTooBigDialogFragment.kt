@@ -31,9 +31,6 @@ import com.keepasspn.R
 import com.keepasspn.utils.getParcelableCompat
 import com.keepasspn.viewmodels.AttachmentsViewModel
 
-/**
- * Custom Dialog to confirm big file to upload
- */
 class FileTooBigDialogFragment : DialogFragment() {
 
     private val attachmentsViewModel: AttachmentsViewModel by activityViewModels()
@@ -52,7 +49,7 @@ class FileTooBigDialogFragment : DialogFragment() {
                 val fileName = arguments?.getString(KEY_FILE_NAME)
                 if (uri != null && fileName != null) {
                     attachmentsViewModel.buildNewAttachment(uri, fileName)
-                } // TODO Error
+                }
             }
             builder.setNegativeButton(android.R.string.cancel) { _, _ ->
                 dismiss()

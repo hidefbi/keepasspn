@@ -36,11 +36,6 @@ class DatabaseKDBXMerger(private var database: DatabaseKDBX) {
 
     var isRAMSufficient: (memoryWanted: ULong) -> Boolean = { true }
 
-    /**
-     * Merge a KDBX database in a KDBX database,
-     * Try to take into account the modification date of each element
-     * To make a merge as accurate as possible
-     */
     fun merge(databaseToMerge: DatabaseKDBX) {
 
         // Merge settings
@@ -165,9 +160,6 @@ class DatabaseKDBXMerger(private var database: DatabaseKDBX) {
         }
     }
 
-    /**
-     * Delete an entry from the database with the [deletedEntry] id
-     */
     private fun deleteEntry(deletedEntry: DeletedObject) {
         val databaseEntry = database.getEntryById(deletedEntry.uuid)
         if (databaseEntry != null
@@ -176,9 +168,6 @@ class DatabaseKDBXMerger(private var database: DatabaseKDBX) {
         }
     }
 
-    /**
-     * Check whether a node is in the list of deleted objects
-     */
     private fun Set<DeletedObject>.containsNode(node: NodeVersioned<UUID, GroupKDBX, EntryKDBX>): Boolean {
         return this.any { it.uuid == node.nodeId.id }
     }
@@ -190,9 +179,6 @@ class DatabaseKDBXMerger(private var database: DatabaseKDBX) {
         return !this.containsNode(node)
     }
 
-    /**
-     * Get the first parent not deleted
-     */
     private fun firstNotDeletedParent(
         node: NodeVersioned<UUID, GroupKDBX, EntryKDBX>,
         deletedObjects: Set<DeletedObject>
@@ -204,11 +190,6 @@ class DatabaseKDBXMerger(private var database: DatabaseKDBX) {
         return parent
     }
 
-    /**
-     * Delete a group from the database with the [deletedGroup] id
-     * Recursively check whether a group to be deleted contains a node not to be deleted with [deletedObjects]
-     * and move it to the first parent that has not been deleted.
-     */
     private fun deleteGroup(deletedGroup: DeletedObject, deletedObjects: Set<DeletedObject>) {
         val databaseGroup = database.getGroupById(deletedGroup.uuid)
         if (databaseGroup != null
@@ -248,9 +229,6 @@ class DatabaseKDBXMerger(private var database: DatabaseKDBX) {
         }
     }
 
-    /**
-     * Delete an icon from the database with the [deletedIcon] id
-     */
     private fun deleteIcon(deletedIcon: DeletedObject) {
         val deletedObjectId = deletedIcon.uuid
         val databaseIcon = database.iconsManager.getIcon(deletedObjectId)
@@ -263,9 +241,6 @@ class DatabaseKDBXMerger(private var database: DatabaseKDBX) {
         }
     }
 
-    /**
-     * Merge [customDataToMerge] in [customData]
-     */
     private fun mergeCustomData(customData: CustomData, customDataToMerge: CustomData) {
         customDataToMerge.doForEachItems { customDataItemToMerge ->
             val customDataItem = customData.get(customDataItemToMerge.key)
@@ -380,9 +355,6 @@ class DatabaseKDBXMerger(private var database: DatabaseKDBX) {
         }
     }
 
-    /**
-     * Whether two entries have the same content, ignoring their location and history.
-     */
     private fun EntryKDBX.hasSameContentAs(entryA: EntryKDBX): Boolean {
         val fields = getFields()
         val otherFields = entryA.getFields()

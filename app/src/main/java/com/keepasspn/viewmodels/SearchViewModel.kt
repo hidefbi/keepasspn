@@ -49,9 +49,6 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 
-/**
- * ViewModel for managing search.
- */
 class SearchViewModel(application: Application): AndroidViewModel(application) {
 
     private var mDatabase: ContextualDatabase? = null

@@ -29,9 +29,6 @@ class AttachmentPool : BinaryPool<Int>() {
         return unusedKey
     }
 
-    /**
-     * To register a binary with a ref corresponding to an ordered index
-     */
     fun getBinaryIndexFromKey(key: Int): Int? {
         val index = orderedBinariesWithoutDuplication().indexOfFirst { it.keys.contains(key) }
         return if (index < 0)

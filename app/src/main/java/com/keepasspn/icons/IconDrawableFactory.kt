@@ -51,9 +51,6 @@ import kotlinx.coroutines.withContext
 import java.lang.ref.WeakReference
 import java.util.UUID
 
-/**
- * Factory class who build database icons dynamically, can assign an icon of IconPack, or a custom icon to an ImageView with a tint
- */
 class IconDrawableFactory(
     private val retrieveBinaryCache: () -> BinaryCache?,
     private val retrieveCustomIconBinary: (iconId: UUID) -> BinaryData?,
@@ -106,9 +103,6 @@ class IconDrawableFactory(
         }
     }
 
-    /**
-     * Build a custom [Drawable] from custom [icon]
-     */
     private fun getIconDrawable(
         resources: Resources,
         icon: IconImageCustom,
@@ -173,12 +167,6 @@ class IconDrawableFactory(
         return draw
     }
 
-    /**
-     * Resize the custom icon to match the built in icons
-     *
-     * @param bitmap Bitmap to resize
-     * @return Bitmap resized
-     */
     private fun resize(bitmap: Bitmap, dimensionPattern: PatternIcon): Bitmap {
         val width = bitmap.width
         val height = bitmap.height
@@ -189,9 +177,6 @@ class IconDrawableFactory(
 
     }
 
-    /**
-     * Assign a database [icon] to an ImageView and tint it with [tintColor] if needed
-     */
     fun assignDatabaseIcon(
         imageView: ImageView,
         icon: IconImageDraw,
@@ -216,9 +201,6 @@ class IconDrawableFactory(
         }
     }
 
-    /**
-     * Build a bitmap from a database [icon]
-     */
     fun getBitmapFromIcon(
         context: Context,
         icon: IconImageDraw,
@@ -271,10 +253,6 @@ class IconDrawableFactory(
         customIconMap.clear()
     }
 
-    /**
-     * Build a blankDrawable drawable
-     * @param res Resource to build the drawable
-     */
     private class PatternIcon(defaultIconSize : Int) {
 
         var blankDrawable: Drawable = Color.TRANSPARENT.toDrawable()

@@ -621,7 +621,6 @@ class MainCredentialActivity : DatabaseModeActivity() {
                 tempMainCredential.password = password
             }
             CredentialStorage.KEY_FILE -> {
-                // TODO advanced unlock key file
             }
             CredentialStorage.HARDWARE_KEY -> {
                 // TODO advanced unlock hardware key
@@ -666,7 +665,6 @@ class MainCredentialActivity : DatabaseModeActivity() {
 
     private fun refreshPinUnlockButtonVisibility() {
         val uri = mMainCredentialViewModel.databaseFileUri ?: run {
-            NoOpLog.d(TAG, "refreshPinUnlockButtonVisibility: no databaseFileUri yet, hiding PIN button")
             pinUnlockButton?.isVisible = false
             return
         }
@@ -677,7 +675,6 @@ class MainCredentialActivity : DatabaseModeActivity() {
                 NoOpLog.e(TAG, "Unable to check PIN status", e)
                 false
             }
-            NoOpLog.d(TAG, "refreshPinUnlockButtonVisibility: uri=$uri isPinSet=$isSet")
             pinUnlockButton?.isVisible = isSet
         }
     }
@@ -742,7 +739,6 @@ class MainCredentialActivity : DatabaseModeActivity() {
             return false
         }
 
-        NoOpLog.d(TAG, "Auto-starting PIN unlock for $uri")
         showPinUnlockDialog()
         return true
     }
@@ -954,7 +950,6 @@ class MainCredentialActivity : DatabaseModeActivity() {
                         PinCryptoHelper.setPin(
                             this@MainCredentialActivity, uri, firstPin, passwordBytes
                         )
-                        NoOpLog.d(TAG, "PIN set successfully for $uri")
                         refreshPinUnlockButtonVisibility()
                     } catch (e: Exception) {
                         NoOpLog.e(TAG, "Unable to set PIN", e)

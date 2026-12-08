@@ -143,10 +143,6 @@ internal object CsvImportParser {
         return collector.result()
     }
 
-    /**
-     * The "name: value" lines of a Bitwarden "fields" cell. A line without a name continues the
-     * value of the line before it, so a value written on several lines is kept whole.
-     */
     private fun bitwardenFields(text: String): List<Pair<String, String>> {
         val pairs = ArrayList<Pair<String, String>>()
         for (line in text.lines()) {
@@ -199,10 +195,6 @@ internal object CsvImportParser {
         return if (index >= 0 && index < record.cells.size) record.cells[index] else ""
     }
 
-    /**
-     * Splits the text into records. Handles quoted fields, doubled quotes, quoted line breaks,
-     * and LF, CRLF or CR line endings. Blank lines are ignored.
-     */
     private fun readRecords(text: String, delimiter: Char): List<Record> {
         val records = ArrayList<Record>()
         val cells = ArrayList<String>()

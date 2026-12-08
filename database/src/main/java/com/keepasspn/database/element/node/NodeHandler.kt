@@ -21,10 +21,6 @@
 package com.keepasspn.database.element.node
 
 
-/** "Delegate" class for operating on each group when traversing all of
- * them
- * @author bpellin
- */
 abstract class NodeHandler<T> {
     abstract fun operate(node: T): Boolean
 }

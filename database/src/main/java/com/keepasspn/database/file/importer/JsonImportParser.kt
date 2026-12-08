@@ -49,7 +49,6 @@ internal object JsonImportParser {
     private val MODIFIED_KEYS = listOf("revisionDate", "modified", "modifiedAt", "lastModified", "updated", "updatedAt", "updated_at")
     private val FIELD_LIST_KEY = "fields"
 
-    /** Keys read into a known place, so they are not repeated as custom fields. */
     private val MAPPED_KEYS = setOf(
         "title", "name", "username", "password", "url", "uri", "notes", "note",
         "group", "folder", "folderId", "login", "totp", FIELD_LIST_KEY
@@ -57,7 +56,6 @@ internal object JsonImportParser {
 
     private val LOGIN_MAPPED_KEYS = setOf("username", "password", "uris", "totp")
 
-    /** Bitwarden's own item keys: identifiers, flags, types and times, which are not imported. */
     private val BITWARDEN_ITEM_KEYS = setOf(
         "id", "organizationId", "collections", "favorite", "reprompt", "type", "deletedDate",
         "revisionDate", "creationDate", "secureNote", "card", "identity"
@@ -99,9 +97,6 @@ internal object JsonImportParser {
         return collector.result()
     }
 
-    /**
-     * Folder names by identifier, from a "folders" list of objects with "id" and "name".
-     */
     private fun folderNames(root: Map<*, *>?): Map<String, String> {
         val folders = root?.get("folders") as? List<*> ?: return emptyMap()
         val names = HashMap<String, String>()
@@ -244,9 +239,6 @@ internal object JsonImportParser {
         }
     }
 
-    /**
-     * A custom field of a Bitwarden "fields" list: name, value and type. Type 1 is a hidden field.
-     */
     private fun addCustomField(custom: Map<*, *>?, fields: MutableList<ImportedField>) {
         if (custom == null) return
         val name = pick(listOf("name"), custom) ?: "field"

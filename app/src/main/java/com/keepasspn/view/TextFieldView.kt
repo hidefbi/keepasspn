@@ -288,11 +288,9 @@ open class TextFieldView @JvmOverloads constructor(
         when {
             labelView.text.contains(APPLICATION_ID_FIELD_NAME) -> {
                 val packageName = valueView.text.toString()
-                // TODO #996 if (UriUtil.isExternalAppInstalled(context, packageName)) {
                     valueView.customLink {
                         context.openExternalApp(packageName)
                     }
-                //}
             }
             else -> {
                 LinkifyCompat.addLinks(valueView, Linkify.WEB_URLS or Linkify.EMAIL_ADDRESSES)

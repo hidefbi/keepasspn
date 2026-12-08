@@ -42,7 +42,6 @@ object TrustedBrowsers {
         "com.yandex.browser" to setOf("AC:A4:05:DE:D8:B2:5C:B2:E8:C6:DA:69:42:5D:2B:43:07:D0:87:C1:27:6F:C0:6A:D5:94:27:31:CC:C5:1D:BA"),
     )
 
-    /** Packages of the built-in browsers, excluded from the user list */
     val builtinPackages: Set<String>
         get() = BUILTIN_BROWSERS.keys
 
@@ -77,7 +76,6 @@ object TrustedBrowsers {
             }
     }
 
-    /** Browsers added by the user, with the fingerprints pinned when they were confirmed */
     fun userBrowsers(context: Context): Map<String, Set<String>> {
         return prefs(context).all.mapNotNull { (packageName, value) ->
             // Built-in browsers keep only their own fingerprints
@@ -102,10 +100,6 @@ object TrustedBrowsers {
         prefs(context).edit { remove(packageName) }
     }
 
-    /**
-     * Packages allowed to supply web domains right now: installed, and signed with one of the
-     * fingerprints expected for that package.
-     */
     fun verifiedPackages(context: Context): Set<String> {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.P) return emptySet()
         val expected = HashMap<String, Set<String>>()

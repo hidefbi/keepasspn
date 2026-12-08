@@ -29,9 +29,6 @@ import com.keepasspn.utils.getEnum
 import com.keepasspn.utils.putEnum
 import com.keepasspn.viewmodels.EntryEditViewModel
 
-/**
- * Dialog to ask the user if they want to discard changes.
- */
 class DiscardChangesDialogFragment : DatabaseDialogFragment() {
 
     private val entryEditViewModel: EntryEditViewModel by activityViewModels()

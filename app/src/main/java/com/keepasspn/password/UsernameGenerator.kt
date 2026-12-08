@@ -22,9 +22,6 @@ package com.keepasspn.password
 
 import java.security.SecureRandom
 
-/**
- * Builds a random username from letters and digits.
- */
 object UsernameGenerator {
 
     const val MIN_LENGTH = 8

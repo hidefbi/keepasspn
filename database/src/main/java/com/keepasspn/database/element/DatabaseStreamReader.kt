@@ -28,10 +28,6 @@ import java.io.BufferedInputStream
 import java.io.FileNotFoundException
 import java.io.InputStream
 
-/**
- * Detects the format of a database stream from its signature, then hands the stream
- * to the KDBX opener. Fails with [SignatureDatabaseException] when the format is unknown.
- */
 internal fun readDatabaseStream(
     databaseStream: InputStream,
     openDatabaseKDBX: (InputStream) -> Unit

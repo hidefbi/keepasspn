@@ -58,9 +58,6 @@ enum class EncryptionAlgorithm {
 
     companion object {
 
-        /**
-         * Generate appropriate cipher based on KeePass 2.x UUID's
-         */
         @Throws(NoSuchAlgorithmException::class)
         fun getFrom(uuid: UUID): EncryptionAlgorithm {
             return when (uuid) {

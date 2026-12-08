@@ -68,10 +68,6 @@ class HashedBlockInputStream(private val baseStream: InputStream) : InputStream(
         return length
     }
 
-    /**
-     * @return false, when the end of the source stream is reached
-     * @throws IOException
-     */
     @Throws(IOException::class)
     private fun readHashedBlock(): Boolean {
         if (atEnd) return false

@@ -31,9 +31,6 @@ import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.launch
 
-/**
- * ViewModel for the User Verification.
- */
 class UserVerificationViewModel: ViewModel() {
 
     private val _onUserVerificationSucceeded = MutableSharedFlow<UserVerificationData>(replay = 0)
@@ -56,21 +53,12 @@ class UserVerificationViewModel: ViewModel() {
         checkCharArray.clear()
     }
 
-    /**
-     * Notify that user verification succeeded.
-     * @param dataToVerify The verification data.
-     */
     fun onUserVerificationSucceeded(dataToVerify: UserVerificationData) {
         viewModelScope.launch {
             _onUserVerificationSucceeded.emit(dataToVerify)
         }
     }
 
-    /**
-     * Notify that user verification failed or was canceled.
-     * @param dataToVerify The verification data.
-     * @param error The error that caused the failure.
-     */
     fun onUserVerificationFailed(
         dataToVerify: UserVerificationData? = null,
         error: Throwable? = null
@@ -81,9 +69,6 @@ class UserVerificationViewModel: ViewModel() {
         }
     }
 
-    /**
-     * Data class for verification cancellation.
-     */
     data class VerificationCanceled(
         val dataToVerify: UserVerificationData?,
         val error: Throwable?

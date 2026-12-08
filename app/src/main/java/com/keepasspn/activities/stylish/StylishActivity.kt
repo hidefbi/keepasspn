@@ -27,7 +27,6 @@ import android.os.Build
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
-import com.keepasspn.utils.NoOpLog
 import android.view.View
 import android.view.View.GONE
 import android.view.View.VISIBLE
@@ -122,7 +121,6 @@ abstract class StylishActivity : AppCompatActivity() {
         if ((customStyle && Stylish.getThemeId(this) != this.themeId)
             || DATABASE_PREFERENCE_CHANGED) {
             DATABASE_PREFERENCE_CHANGED = false
-            NoOpLog.d(this.javaClass.name, "Theme change detected, restarting activity")
             // To prevent KitKat bugs
             Handler(Looper.getMainLooper()).post { reloadActivity() }
         }

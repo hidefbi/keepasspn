@@ -199,8 +199,6 @@ class PasskeyLauncherViewModel(application: Application): CredentialLauncherView
                 )
             }
             SpecialMode.REGISTRATION -> {
-                // TODO Registration in predefined group
-                // launchRegistration(database, nodeId, mSearchInfo)
                 launchRegistration(
                     intent = intent,
                     database = database,
@@ -226,7 +224,6 @@ class PasskeyLauncherViewModel(application: Application): CredentialLauncherView
         appOrigin: AppOrigin
     ) {
         withContext(Dispatchers.IO) {
-            NoOpLog.d(TAG, "Launch passkey selection")
             retrievePasskeyUsageRequestParameters(
                 intent = intent,
                 context = getApplication()
@@ -249,10 +246,6 @@ class PasskeyLauncherViewModel(application: Application): CredentialLauncherView
                             cancelResult()
                         },
                         onItemNotFound = { openedDatabase ->
-                            NoOpLog.d(
-                                TAG, "No Passkey found for selection," +
-                                        "launch manual selection in opened database"
-                            )
                             mCredentialUiState.value =
                                 CredentialState.LaunchGroupActivityForSelection(
                                     database = openedDatabase,
@@ -261,7 +254,6 @@ class PasskeyLauncherViewModel(application: Application): CredentialLauncherView
                                 )
                         },
                         onDatabaseClosed = {
-                            NoOpLog.d(TAG, "Manual passkey selection in closed database")
                             mCredentialUiState.value =
                                 CredentialState.LaunchFileDatabaseSelectActivityForSelection(
                                     searchInfo = searchInfo,
@@ -358,7 +350,6 @@ class PasskeyLauncherViewModel(application: Application): CredentialLauncherView
             when (activityResult.resultCode) {
                 RESULT_OK -> {
                     withContext(Dispatchers.IO) {
-                        NoOpLog.d(TAG, "Passkey selection result")
                         if (intent == null)
                             throw IOException("Intent is null")
                         val passkey = intent.retrievePasskey()
@@ -412,7 +403,6 @@ class PasskeyLauncherViewModel(application: Application): CredentialLauncherView
         searchInfo: SearchInfo
     ) {
         withContext(Dispatchers.IO) {
-            NoOpLog.d(TAG, "Launch passkey registration")
             retrievePasskeyCreationRequestParameters(
                 intent = intent,
                 context = getApplication(),
@@ -449,7 +439,6 @@ class PasskeyLauncherViewModel(application: Application): CredentialLauncherView
                                     )
                             },
                             onItemNotFound = { openedDatabase ->
-                                NoOpLog.d(TAG, "Launch new manual registration in opened database")
                                 mCredentialUiState.value =
                                     CredentialState.LaunchGroupActivityForRegistration(
                                         database = openedDatabase,
@@ -458,7 +447,6 @@ class PasskeyLauncherViewModel(application: Application): CredentialLauncherView
                                     )
                             },
                             onDatabaseClosed = {
-                                NoOpLog.d(TAG, "Manual passkey registration in closed database")
                                 mCredentialUiState.value =
                                     CredentialState.LaunchFileDatabaseSelectActivityForRegistration(
                                         registerInfo = registerInfo,
@@ -480,7 +468,6 @@ class PasskeyLauncherViewModel(application: Application): CredentialLauncherView
         withContext(Dispatchers.IO) {
             mCreationParameters?.let { creationParameters ->
                 // To set the passkey to the database
-                // TODO Overwrite and Register in a predefined group
                 withContext(Dispatchers.Main) {
                     setResult(Intent())
                 }
@@ -510,7 +497,6 @@ class PasskeyLauncherViewModel(application: Application): CredentialLauncherView
             when (activityResult.resultCode) {
                 RESULT_OK -> {
                     withContext(Dispatchers.IO) {
-                        NoOpLog.d(TAG, "Passkey registration result")
                         val passkey = intent?.retrievePasskey()
                         intent?.removePasskey()
                         intent?.removeAppOrigin()

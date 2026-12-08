@@ -128,7 +128,6 @@ class PasswordLauncherViewModel(application: Application): CredentialLauncherVie
         searchInfo: SearchInfo
     ) {
         withContext(Dispatchers.IO) {
-            NoOpLog.d(TAG, "Launch password selection")
             retrievePasswordUsageRequestParameters(
                 intent = intent,
                 context = getApplication()
@@ -149,10 +148,6 @@ class PasswordLauncherViewModel(application: Application): CredentialLauncherVie
                             cancelResult()
                         },
                         onItemNotFound = { openedDatabase ->
-                            NoOpLog.d(
-                                TAG, "No password found for selection," +
-                                        "launch manual selection in opened database"
-                            )
                             mCredentialUiState.value =
                                 CredentialState.LaunchGroupActivityForSelection(
                                     database = openedDatabase,
@@ -161,7 +156,6 @@ class PasswordLauncherViewModel(application: Application): CredentialLauncherVie
                                 )
                         },
                         onDatabaseClosed = {
-                            NoOpLog.d(TAG, "Manual password selection in closed database")
                             mCredentialUiState.value =
                                 CredentialState.LaunchFileDatabaseSelectActivityForSelection(
                                     searchInfo = searchInfo,
@@ -232,7 +226,6 @@ class PasswordLauncherViewModel(application: Application): CredentialLauncherVie
             when (activityResult.resultCode) {
                 RESULT_OK -> {
                     withContext(Dispatchers.IO) {
-                        NoOpLog.d(TAG, "Password selection result")
                         if (intent == null)
                             throw IOException("Intent is null")
                         val passwordInfo = intent.retrievePasswordInfo()
@@ -260,7 +253,6 @@ class PasswordLauncherViewModel(application: Application): CredentialLauncherVie
         searchInfo: SearchInfo
     ) {
         withContext(Dispatchers.IO) {
-            NoOpLog.d(TAG, "Launch password registration")
             retrievePasswordCreationRequestParameters(
                 intent = intent,
                 context = getApplication()
@@ -291,7 +283,6 @@ class PasswordLauncherViewModel(application: Application): CredentialLauncherVie
                             )
                     },
                     onItemNotFound = { openedDatabase ->
-                        NoOpLog.d(TAG, "Launch new manual registration in opened database")
                         mCredentialUiState.value =
                             CredentialState.LaunchGroupActivityForRegistration(
                                 database = openedDatabase,
@@ -300,7 +291,6 @@ class PasswordLauncherViewModel(application: Application): CredentialLauncherVie
                             )
                     },
                     onDatabaseClosed = {
-                        NoOpLog.d(TAG, "Manual password registration in closed database")
                         mCredentialUiState.value =
                             CredentialState.LaunchFileDatabaseSelectActivityForRegistration(
                                 registerInfo = registerInfo,
@@ -322,7 +312,6 @@ class PasswordLauncherViewModel(application: Application): CredentialLauncherVie
             when (activityResult.resultCode) {
                 RESULT_OK -> {
                     withContext(Dispatchers.IO) {
-                        NoOpLog.d(TAG, "Password registration result")
                         val passwordInfo = intent?.retrievePasswordInfo()
                         intent?.removePasswordInfo()
                         val responseIntent = Intent()

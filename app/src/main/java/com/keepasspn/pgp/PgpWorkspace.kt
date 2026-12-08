@@ -65,9 +65,6 @@ object PgpWorkspace {
         }
     }
 
-    /**
-     * Wipes every file in the PGP folder, then removes the folder.
-     */
     fun clearAll(context: Context) {
         val dir = File(context.cacheDir, DIR_NAME)
         dir.walkBottomUp().forEach { if (it.isFile) wipe(it) }

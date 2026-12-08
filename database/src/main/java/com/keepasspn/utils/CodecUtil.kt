@@ -31,9 +31,6 @@ object CodecUtil {
         }
     }
 
-    /**
-     * Decode a hex string (case insensitive) to a byte array.
-     */
     fun decodeHex(hex: CharArray): ByteArray {
         if (hex.size % 2 != 0) {
             throw IllegalArgumentException("Hex string must have an even number of characters")
@@ -47,16 +44,10 @@ object CodecUtil {
         return result
     }
 
-    /**
-     * Decode a hex string (case insensitive) to a byte array.
-     */
     fun decodeHex(hex: String): ByteArray {
         return decodeHex(hex.toCharArray())
     }
 
-    /**
-     * Decode a Base32 string (case insensitive, padding ignored) to a byte array.
-     */
     fun decodeBase32(base32: CharArray): ByteArray {
         var cleanBase32 = base32.filter { it != '=' }.map { it.uppercaseChar() }
         if (cleanBase32.isEmpty()) return byteArrayOf()
@@ -81,9 +72,6 @@ object CodecUtil {
         return result
     }
 
-    /**
-     * Encode a byte array to a Base32 CharArray (uppercase, no padding).
-     */
     fun encodeBase32(data: ByteArray): CharArray {
         if (data.isEmpty()) return charArrayOf()
         val result = CharArray((data.size * 8 + 4) / 5)

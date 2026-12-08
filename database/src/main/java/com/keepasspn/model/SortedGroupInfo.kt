@@ -26,38 +26,18 @@ import com.keepasspn.utils.readBooleanCompat
 import com.keepasspn.utils.writeBooleanCompat
 
 
-/**
- * Data model for a group with sorting information.
- * Extends [GroupInfo] and implements [SortedNodeInfo] to include child counts and positioning.
- */
 class SortedGroupInfo : GroupInfo, SortedNodeInfo {
 
-    /**
-     * The number of entries contained directly within this group.
-     */
     var numberOfChildEntries: Int = 0
         private set
 
-    /**
-     * The full path of the group in the database hierarchy.
-     */
     override var path: String? = null
         private set
 
-    /**
-     * The index of this group within its parent group.
-     */
     override var indexInParent: Int = -1
 
     override var isReferenced: Boolean = false
 
-    /**
-     * Primary constructor.
-     * @param groupToCopy The [GroupInfo] to copy.
-     * @param numberChildrenEntries The number of child entries.
-     * @param indexInParent The position of the group in its parent.
-     * @param path The path of the group.
-     */
     constructor(
         groupToCopy: GroupInfo,
         numberChildrenEntries: Int = 0,
@@ -71,10 +51,6 @@ class SortedGroupInfo : GroupInfo, SortedNodeInfo {
         this.isReferenced = isReferenced
     }
 
-    /**
-     * Parcelable constructor.
-     * @param parcel The parcel to read from.
-     */
     constructor(parcel: Parcel): super(parcel) {
         numberOfChildEntries = parcel.readInt()
         indexInParent = parcel.readInt()

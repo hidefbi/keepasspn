@@ -33,17 +33,8 @@ import java.security.SecureRandom
 import javax.crypto.Mac
 import javax.crypto.spec.SecretKeySpec
 
-/**
- * Manager for hash and HMAC operations.
- */
 object HashManager {
 
-    /**
-     * Generate random bytes using SecureRandom.
-     *
-     * @param size Number of random bytes to generate
-     * @return Generated random bytes
-     */
     fun generateRandom(size: Int): ByteArray {
         val random = SecureRandom()
         val bytes = ByteArray(size)
@@ -137,13 +128,6 @@ object HashManager {
         return messageDigest
     }
 
-    /**
-     * Calculate a SHA-512 hash of the provided data.
-     * Also used for deriving KDBX HMAC block keys.
-     *
-     * @param data Variable number of ByteArrays to hash
-     * @return SHA-512 hash result
-     */
     fun sha512(vararg data: ByteArray?): ByteArray {
         val hash: MessageDigest = getSha512()
         for (byteArray in data) {

@@ -39,9 +39,6 @@ import com.keepasspn.otp.OtpEntryFields
 import com.keepasspn.otp.OtpEntryFields.setOtp
 import com.keepasspn.otp.TotpSummary
 
-/**
- * Database utility class to manage database information and conversion between elements and info objects.
- */
 open class DatabaseInfo: Database() {
 
     private var mSearchHelper: SearchHelper = SearchHelper()
@@ -138,9 +135,6 @@ open class DatabaseInfo: Database() {
         return entryInfos
     }
 
-    /**
-     * Whether the group is the recycle bin or is inside it, at any depth.
-     */
     private fun isInRecycleBin(group: Group?): Boolean {
         val bin = recycleBin ?: return false
         var current: Group? = group
@@ -198,13 +192,6 @@ open class DatabaseInfo: Database() {
       ------------
      */
 
-    /**
-     * Retrieve generated entry info.
-     * If are not [raw] data, remove parameter fields and add auto generated elements in auto custom fields.
-     * @param entry The entry to convert.
-     * @param raw Whether to retrieve raw data or processed data.
-     * @return The converted entry info.
-     */
     fun getEntryInfoFrom(entry: Entry, raw: Boolean = false): EntryInfo {
         val entryInfo = EntryInfo()
         // Fetch template and remove unwanted template fields
@@ -269,11 +256,6 @@ open class DatabaseInfo: Database() {
         return entry.apply { saveEntryInfo(this@DatabaseInfo, entryInfo) }
     }
 
-    /**
-     * Convert a group to group info.
-     * @param group The group to convert.
-     * @return The converted group info.
-     */
     fun getGroupInfoFrom(group: Group): GroupInfo {
         val groupInfo = GroupInfo()
         group.apply {
@@ -318,11 +300,6 @@ open class DatabaseInfo: Database() {
         }
     }
 
-    /**
-     * Get history of an entry by the EntryId, as a list of entry info.
-     * @param entryId The entryId to get history from.
-     * @return List of entry info representing the history.
-     */
     fun getHistoryEntryInfoFrom(entryId: EntryId): List<EntryInfo>? {
         return getEntryById(entryId)?.let { mainEntry ->
             getHistoryEntryInfoFrom(mainEntry)
@@ -518,13 +495,6 @@ open class DatabaseInfo: Database() {
         return true
     }
 
-    /**
-     * Create search group info with results based on search parameters.
-     * @param searchParameters Parameters for the search.
-     * @param fromGroup Optional node ID to start search from.
-     * @param max Maximum number of results.
-     * @return Search group info containing the results.
-     */
     fun createSearchGroupInfo(
         searchParameters: SearchParameters,
         fromGroup: GroupId? = null,

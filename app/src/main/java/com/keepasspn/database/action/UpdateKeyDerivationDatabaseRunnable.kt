@@ -27,9 +27,6 @@ import com.keepasspn.hardware.HardwareKey
 import com.keepasspn.tasks.ProgressTaskUpdater
 import com.keepasspn.utils.AppUtil.getKdfLimits
 
-/**
- * Runnable to update KDF engine and perform benchmark if default parameters are used.
- */
 class UpdateKeyDerivationDatabaseRunnable(
     context: Context,
     database: ContextualDatabase,

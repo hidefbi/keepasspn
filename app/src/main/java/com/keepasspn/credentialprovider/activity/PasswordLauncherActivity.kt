@@ -157,7 +157,6 @@ class PasswordLauncherActivity : AuthenticationLauncherActivity() {
         when (actionTask) {
             ACTION_DATABASE_UPDATE_ENTRY_TASK -> {
                 // TODO When auto save is enabled, WARNING filter by the calling activity
-                // passkeyLauncherViewModel.autoSelectPasskey(result, database)
             }
         }
     }

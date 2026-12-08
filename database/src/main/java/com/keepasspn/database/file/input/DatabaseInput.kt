@@ -20,7 +20,6 @@
  */
 package com.keepasspn.database.file.input
 
-import com.keepasspn.database.NoOpLog
 import com.keepasspn.database.element.database.DatabaseVersioned
 import com.keepasspn.database.exception.DatabaseInputException
 import com.keepasspn.tasks.ProgressTaskUpdater
@@ -41,25 +40,20 @@ abstract class DatabaseInput<D : DatabaseVersioned<*, *, *, *>> (protected var m
 
     protected fun startKeyTimer(progressTaskUpdater: ProgressTaskUpdater?) {
         progressTaskUpdater?.retrievingDatabaseKey()
-        NoOpLog.d(TAG, "Start retrieving database key...")
         startTimeKey = System.currentTimeMillis()
     }
 
     protected fun stopKeyTimer() {
-        NoOpLog.d(TAG, "Stop retrieving database key... ${System.currentTimeMillis() - startTimeKey} ms")
     }
 
     protected fun startContentTimer(progressTaskUpdater: ProgressTaskUpdater?) {
         progressTaskUpdater?.decryptingDatabase()
-        NoOpLog.d(TAG, "Start decrypting database content...")
         startTimeContent = System.currentTimeMillis()
     }
 
     protected fun stopContentTimer() {
-        NoOpLog.d(TAG, "Stop retrieving database content... ${System.currentTimeMillis() - startTimeContent} ms")
     }
 
     companion object {
-        private val TAG = DatabaseInput::class.java.name
     }
 }

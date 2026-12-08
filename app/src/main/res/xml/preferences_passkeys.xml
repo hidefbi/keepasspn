@@ -55,21 +55,4 @@
             android:summary="@string/passkeys_backup_state_summary"
             android:defaultValue="@bool/passkeys_backup_state_default"/>
     </PreferenceCategory>
-    <!--
-    // TODO Passkeys default group #2123
-    <PreferenceCategory
-        android:title="@string/save">
-        <SwitchPreferenceCompat
-            android:key="@string/passkeys_default_group_creation_key"
-            android:persistent="false"
-            android:title="@string/passkeys_default_group_creation_title"
-            android:summary="@string/passkeys_default_group_creation_summary"
-            android:enabled="false"/>
-        <com.keepasspn.settings.preference.DialogListExplanationPreference
-            android:key="@string/passkeys_group_creation_key"
-            android:persistent="false"
-            android:title="@string/passkeys_default_group_creation_title"
-            android:enabled="false"/>
-    </PreferenceCategory>
-    -->
 </PreferenceScreen>

@@ -30,17 +30,11 @@ class DatabaseFilesViewModel(application: Application) : AndroidViewModel(applic
         mFileDatabaseHistoryAction = FileDatabaseHistoryAction.getInstance(application.applicationContext)
     }
 
-    /**
-     * StateFlow representing the loaded database files and associated actions.
-     */
     private val _databaseFilesLoaded = MutableStateFlow(DatabaseFileData())
     val databaseFilesLoaded: StateFlow<DatabaseFileData> = _databaseFilesLoaded.asStateFlow()
 
     private var mDefaultDatabaseAlreadyChecked : Boolean = false
 
-    /**
-     * StateFlow representing the URI of the default database.
-     */
     private val _defaultDatabase = MutableStateFlow<Uri?>(null)
     val defaultDatabase: StateFlow<Uri?> = _defaultDatabase.asStateFlow()
 
@@ -59,7 +53,6 @@ class DatabaseFilesViewModel(application: Application) : AndroidViewModel(applic
                     NoOpLog.e(TAG, "Unable to automatically load a non-accessible file")
                 }
             } ?: run {
-                NoOpLog.i(TAG, "No default database to prepare")
             }
         }
     }
@@ -165,13 +158,6 @@ class DatabaseFilesViewModel(application: Application) : AndroidViewModel(applic
         }
     }
 
-    /**
-     * Data representing the state of database files.
-     *
-     * @property databaseFileList The list of known database files.
-     * @property databaseFileToActivate The database file currently targeted by an action.
-     * @property databaseFileAction The type of action performed on the database files.
-     */
     data class DatabaseFileData(
         val databaseFileList: List<DatabaseFile> = listOf(),
         val databaseFileToActivate: DatabaseFile? = null,

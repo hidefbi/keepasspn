@@ -11,9 +11,6 @@ import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.launch
 
-/**
- * Abstract ViewModel for node editing common properties (icon, color, date).
- */
 abstract class NodeEditViewModel : ViewModel() {
 
     private val _nodeEditEvents = MutableSharedFlow<NodeEditEvent>(replay = 0)

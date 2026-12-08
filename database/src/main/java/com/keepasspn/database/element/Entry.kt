@@ -270,10 +270,6 @@ class Entry : Node, EntryVersionedInterface<Group> {
         }
     }
 
-    /**
-     * Retrieve extra fields to show, key is the label, value is the value of field (protected or not)
-     * @return Map of label/value
-     */
     fun getExtraFields(): List<Field> {
         val extraFields = mutableListOf<Field>()
         entryKDBX?.let {

@@ -43,10 +43,6 @@ import com.keepasspn.model.SearchInfo
 import com.keepasspn.view.toastError
 import kotlinx.coroutines.launch
 
-/**
- * Activity to search or select entry in database,
- * Commonly used with Magikeyboard
- */
 class EntrySelectionLauncherActivity : DatabaseModeActivity() {
 
     private val entrySelectionViewModel: EntrySelectionViewModel by viewModels()
@@ -56,7 +52,6 @@ class EntrySelectionLauncherActivity : DatabaseModeActivity() {
             entrySelectionViewModel.manageSelectionResult(it)
         }
 
-    /** The app that started this screen, from its referrer, when Android gives it */
     private fun referrerPackage(): String? {
         return referrer?.host
     }

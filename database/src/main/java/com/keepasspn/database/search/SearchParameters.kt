@@ -25,9 +25,6 @@ import android.os.Parcelable
 import com.keepasspn.utils.readListCompat
 import com.keepasspn.utils.writeListCompat
 
-/**
- * Parameters for searching strings in the database.
- */
 class SearchParameters() : Parcelable{
     var searchQuery: String = ""
     var allowEmptyQuery = true

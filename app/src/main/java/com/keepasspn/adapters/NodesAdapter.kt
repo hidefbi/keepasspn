@@ -179,10 +179,6 @@ class NodesAdapter(
         mCalculateViewTypeTextSize.forEachIndexed { index, _ -> mCalculateViewTypeTextSize[index] = true }
     }
 
-    /**
-     * Rebuild the list by clear and build children from the list of [nodes]
-     * @param isSearch If the list is a search list
-     */
     fun rebuildList(
         nodes: List<SortedNodeInfo>,
         isSearch: Boolean = false
@@ -273,9 +269,6 @@ class NodesAdapter(
         )
     }
 
-    /**
-     * Notify a change sort of the list
-     */
     fun notifyChangeSort(
         sortNodeEnum: SortNodeEnum? = null,
         sortDatabaseParameters: SortNodeEnum.SortDatabaseParameters? = null,
@@ -326,7 +319,6 @@ class NodesAdapter(
         return brandIconPreview.bitmapFor(webDomain)
     }
 
-    /** Refreshes the entries with [url] once their brand has been looked up */
     private fun notifyEntriesWithUrl(url: String) {
         for (position in 0 until displayedSize()) {
             val node = displayedAt(position)
@@ -527,9 +519,6 @@ class NodesAdapter(
         }
     }
 
-    /**
-     * Called with the view holder of a group when its drag handle is touched, to start a drag
-     */
     var onDragHandleStart: ((RecyclerView.ViewHolder) -> Unit)? = null
 
     /**
@@ -551,9 +540,6 @@ class NodesAdapter(
         return mDisplayOrder?.get(position) ?: mNodeSortedList.get(position)
     }
 
-    /**
-     * Start showing a drag order: rows are moved in it without touching the database order.
-     */
     fun beginDisplayOrder() {
         if (mDisplayOrder == null) {
             mDisplayOrder = ArrayList<SortedNodeInfo>(mNodeSortedList.size()).also { order ->
@@ -565,9 +551,6 @@ class NodesAdapter(
         }
     }
 
-    /**
-     * Move a row to another position of the drag order.
-     */
     fun moveDisplayed(fromPosition: Int, toPosition: Int) {
         val order = mDisplayOrder ?: return
         if (fromPosition == toPosition) return
@@ -583,9 +566,6 @@ class NodesAdapter(
         // The order is replaced by rebuildList once the reorder is saved
     }
 
-    /**
-     * Drop the drag order and show the sorted list again.
-     */
 // Full list reload, a range update would need the old and new positions
     @SuppressLint("NotifyDataSetChanged")
     fun cancelDisplayOrder() {
@@ -596,9 +576,6 @@ class NodesAdapter(
         if (moved) notifyDataSetChanged()
     }
 
-    /**
-     * Index of the node at [position] among the listed nodes of the same kind (groups or entries).
-     */
     fun listedIndexAt(position: Int): Int {
         val kind = kindOf(displayedAt(position))
         var index = 0
@@ -654,9 +631,6 @@ class NodesAdapter(
         return displayedAt(position)
     }
 
-    /**
-     * Number of groups among the listed nodes
-     */
     fun groupCount(): Int {
         var count = 0
         for (position in 0 until displayedSize()) {
@@ -716,22 +690,13 @@ class NodesAdapter(
         return displayedSize()
     }
 
-    /**
-     * Assign a listener when a node is clicked
-     */
     fun setOnNodeClickListener(nodeClickCallback: NodeClickCallback?) {
         this.mNodeClickCallback = nodeClickCallback
     }
 
-    /**
-     * Callback listener to redefine to do an action when a node is clicked
-     */
     interface NodeClickCallback {
         fun onNodeClick(node: SortedNodeInfo)
         fun onNodeLongClick(node: SortedNodeInfo): Boolean
-        /**
-         * Called when a group is moved to another position among its sibling groups
-         */
         fun onGroupReorder(node: SortedNodeInfo, targetIndex: Int) {}
     }
 

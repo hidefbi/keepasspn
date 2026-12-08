@@ -32,10 +32,8 @@ import com.keepasspn.tasks.BinaryDatabaseManager
  */
 object BrandIconStore {
 
-    /** A custom icon of the database; [created] tells whether it was stored by this call */
     class StoredBrandIcon(val icon: IconImageCustom, val created: Boolean)
 
-    /** Colors for a brand drawn without a theme, such as during an import */
     val DEFAULT_BACKGROUND: Int = Color.WHITE
     val DEFAULT_FOREGROUND: Int = Color.BLACK
 

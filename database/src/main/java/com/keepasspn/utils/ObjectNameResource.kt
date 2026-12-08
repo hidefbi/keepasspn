@@ -22,9 +22,6 @@ package com.keepasspn.utils
 
 import android.content.res.Resources
 
-/**
- * Interface to generify items with a name resource, that can be (for example) visible in a list
- */
 interface ObjectNameResource {
     fun getName(resources: Resources): String
 }

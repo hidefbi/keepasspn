@@ -164,9 +164,6 @@ class KeyGeneratorActivity : DatabaseLockActivity() {
             )
         }
 
-        /**
-         * Open the generator on its own, from the add menu. Nothing is returned to the caller.
-         */
         fun launchStandalone(context: Context) {
             context.startActivity(
                 Intent(context, KeyGeneratorActivity::class.java).apply {

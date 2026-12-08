@@ -32,7 +32,6 @@ import androidx.core.graphics.toColorInt
 
 object BrandIconRenderer {
 
-    /** Simple Icons paths use a 24 x 24 viewBox */
     private const val VIEW_BOX = 24f
 
     /** Below this contrast the brand color is hard to see, so the fallback color is used */

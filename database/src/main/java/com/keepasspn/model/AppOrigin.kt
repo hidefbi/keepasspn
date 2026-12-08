@@ -26,14 +26,6 @@ import com.keepasspn.encrypt.Signature.fingerprintToUrlSafeBase64
 import com.keepasspn.model.WebOrigin.Companion.WEB_ORIGIN_DEFAULT_SCHEME
 import kotlinx.parcelize.Parcelize
 
-/**
- * Represents an Android app origin by a list of [AndroidOrigin] and a list of [WebOrigin].
- * If at least one [AndroidOrigin] is verified, the [verified] flag is set to true.
- *
- * @property verified True if the origin is verified.
- * @property androidOrigins List of associated Android origins.
- * @property webOrigins List of associated web origins.
- */
 @Parcelize
 data class AppOrigin(
     val verified: Boolean,
@@ -41,10 +33,6 @@ data class AppOrigin(
     val webOrigins: MutableList<WebOrigin> = mutableListOf(),
 ) : Parcelable {
 
-    /**
-     * Copy constructor for [AppOrigin].
-     * @param appOrigin The [AppOrigin] to copy.
-     */
     constructor(appOrigin: AppOrigin) : this(
         appOrigin.verified,
         appOrigin.androidOrigins.toMutableList(),
@@ -69,10 +57,6 @@ data class AppOrigin(
             this.webOrigins.add(webOrigin)
     }
 
-    /**
-     * Determine whether at least one signature is present in the Android origins.
-     * @return True if at least one [AndroidOrigin] has a non-empty fingerprint.
-     */
     fun containsAndroidOriginSignature(): Boolean {
         return androidOrigins.any { !it.fingerprint.isNullOrEmpty() }
     }
@@ -143,9 +127,6 @@ data class AppOrigin(
             ?: throw SecurityException("Wrong signature for ${toName()}")
     }
 
-    /**
-     * Clears all origins.
-     */
     fun clear() {
         androidOrigins.clear()
         webOrigins.clear()
@@ -198,13 +179,6 @@ data class AppOrigin(
 
         private val TAG = AppOrigin::class.java.simpleName
 
-        /**
-         * Creates an [AppOrigin] from a string origin and an [AndroidOrigin].
-         * @param origin The string origin (e.g. starting with https for web origin).
-         * @param androidOrigin The [AndroidOrigin] to use if it's not a web origin.
-         * @param verified The verified status.
-         * @return A new [AppOrigin] instance.
-         */
         fun fromOrigin(origin: String, androidOrigin: AndroidOrigin, verified: Boolean): AppOrigin {
             val appOrigin = AppOrigin(verified)
             if (origin.startsWith(WEB_ORIGIN_DEFAULT_SCHEME)) {
@@ -222,19 +196,11 @@ data class AppOrigin(
     }
 }
 
-/**
- * Exception indicating that no signature is present for the Android origin
- */
 class SignatureNotFoundException(
     val temptingApp: AppOrigin,
     message: String
 ) : Exception(message)
 
-/**
- * Represents an Android app origin.
- * @property packageName The applicationId of the app.
- * @property fingerprint The SHA-256 hash of the app's signing certificate (colon-separated hex string).
- */
 @Parcelize
 data class AndroidOrigin(
     val packageName: String,
@@ -262,10 +228,6 @@ data class AndroidOrigin(
     }
 }
 
-/**
- * Represents a web origin.
- * @property origin The full origin string (e.g., "https://example.com").
- */
 @Parcelize
 data class WebOrigin(
     val origin: String
@@ -284,14 +246,8 @@ data class WebOrigin(
     }
 
     companion object {
-        /**
-         * The default scheme for web origins if none is provided.
-         */
         const val WEB_ORIGIN_DEFAULT_SCHEME = "https"
 
-        /**
-         * The separator between scheme and domain.
-         */
         const val WEB_ORIGIN_SCHEME_SEPARATOR = "://"
 
         /**

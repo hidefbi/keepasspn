@@ -257,7 +257,6 @@ data class OtpElement(var otpModel: OtpModel = OtpModel()) {
         }
 
         fun isValidBase64(secret: CharArray): Boolean {
-            // TODO replace base 64 chars
             val charBuffer = CharBuffer.wrap(secret)
             return secret.isNotEmpty()
                     && (Pattern.matches("^(?:[A-Za-z0-9+/]{4})*(?:[A-Za-z0-9+/]{2}=*|[A-Za-z0-9+/]{3}=*)?$", charBuffer))

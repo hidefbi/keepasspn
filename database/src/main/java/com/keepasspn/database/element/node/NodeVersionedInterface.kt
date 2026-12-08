@@ -23,30 +23,14 @@ package com.keepasspn.database.element.node
 import android.os.Parcelable
 import com.keepasspn.database.element.icon.IconImage
 
-/**
- * Interface representing a versioned node in the database hierarchy.
- * @param ParentGroup The type of the parent group.
- */
 interface NodeVersionedInterface<ParentGroup> : NodeTimeInterface,  Parcelable {
 
-    /**
-     * The title of the node.
-     */
     var title: String
 
-    /**
-     * The icon associated with the node.
-     */
     var icon: IconImage
 
-    /**
-     * The type of the node.
-     */
     val type: NodeType
 
-    /**
-     * The parent node of this versioned node.
-     */
     var parent: ParentGroup?
 
     /**
@@ -55,9 +39,6 @@ interface NodeVersionedInterface<ParentGroup> : NodeTimeInterface,  Parcelable {
      */
     fun containsParent(): Boolean
 
-    /**
-     * Callback method called after a new parent has been assigned to the node.
-     */
     fun afterAssignNewParent()
 
     /**
@@ -67,11 +48,6 @@ interface NodeVersionedInterface<ParentGroup> : NodeTimeInterface,  Parcelable {
      */
     fun isContainedIn(container: ParentGroup): Boolean
 
-    /**
-     * Retrieves the index of this node within its parent group.
-     * Groups are always before in natural order (DB order).
-     * @return The index in the parent.
-     */
     fun indexInParent(): Int
 
     fun touch(

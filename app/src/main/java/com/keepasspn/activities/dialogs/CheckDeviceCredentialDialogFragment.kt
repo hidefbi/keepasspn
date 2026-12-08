@@ -21,7 +21,6 @@
 package com.keepasspn.activities.dialogs
 
 import android.os.Bundle
-import com.keepasspn.utils.NoOpLog
 import androidx.biometric.BiometricPrompt
 import androidx.core.content.ContextCompat
 import androidx.fragment.app.activityViewModels
@@ -62,7 +61,6 @@ class CheckDeviceCredentialDialogFragment : DatabaseDialogFragment() {
                         BiometricPrompt.ERROR_NEGATIVE_BUTTON,
                         BiometricPrompt.ERROR_USER_CANCELED -> {
                             // No operation
-                            NoOpLog.i("UserVerification", "$errString")
                         }
                         else -> {
                             requireContext().toastError(SecurityException("$errString"))

@@ -54,9 +54,6 @@ internal class SafeJsonParser(private val text: String, private val maxDepth: In
         }
     }
 
-    /**
-     * [depth] is the number of enclosing containers.
-     */
     private fun parseValue(depth: Int): Any? {
         if (pos >= text.length) fail()
         return when (text[pos]) {

@@ -41,9 +41,6 @@ abstract class ActionNodeDatabaseRunnable(
     dataModified = dataModified
 ) {
 
-    /**
-     * Function do to a node action
-     */
     abstract fun nodeAction()
 
     override fun onStartRun() {
@@ -55,9 +52,6 @@ abstract class ActionNodeDatabaseRunnable(
         super.onStartRun()
     }
 
-    /**
-     * Function do get the finish node action
-     */
     abstract fun nodeFinish(): ActionNodesValues
 
     override fun onFinishRun() {

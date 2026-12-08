@@ -46,10 +46,6 @@ import com.keepasspn.utils.readParcelableCompat
 import com.keepasspn.utils.writeCharArrayCompat
 import java.util.Locale
 
-/**
- * Data class representing information about an entry in the database.
- * This class is used for UI representation and data transfer.
- */
 open class EntryInfo : NodeInfo {
 
     override var nodeId: EntryId = NodeIdUUID()
@@ -68,15 +64,8 @@ open class EntryInfo : NodeInfo {
     var appOrigin: AppOrigin? = null
     var template: Template = Template.STANDARD
 
-    /**
-     * Default constructor.
-     */
     constructor() : super()
 
-    /**
-     * Copy constructor.
-     * @param entryToCopy The entry info to copy.
-     */
     constructor(entryToCopy: EntryInfo) : super(entryToCopy) {
         this.nodeId = entryToCopy.nodeId
         this.username = entryToCopy.username
@@ -95,10 +84,6 @@ open class EntryInfo : NodeInfo {
         this.template = entryToCopy.template
     }
 
-    /**
-     * Parcel constructor.
-     * @param parcel The parcel to read from.
-     */
     constructor(parcel: Parcel) : super(parcel) {
         nodeId = parcel.readParcelableCompat<EntryId>() ?: nodeId
         username = parcel.readString() ?: username
@@ -171,10 +156,6 @@ open class EntryInfo : NodeInfo {
         }
     }
 
-    /**
-     * Get custom fields suitable for auto-filling.
-     * @return List of fields excluding OTP and Passkey fields.
-     */
     fun getCustomFieldsForFilling(): List<Field> {
         return customFields.filter {
             !it.isOTP() && !it.isPasskey()
@@ -202,10 +183,6 @@ open class EntryInfo : NodeInfo {
         return customFields.lastOrNull { it.name == label }?.protectedValue?.charArrayValue
     }
 
-    /**
-     * Add a field to the custom fields list, replace if name already exists.
-     * @param field The field to add or replace.
-     */
     fun addOrReplaceField(field: Field) {
         customFields.lastOrNull { it.name == field.name }?.let {
             it.apply {
@@ -214,11 +191,6 @@ open class EntryInfo : NodeInfo {
         } ?: customFields.add(field)
     }
 
-    /**
-     * Add a field to the custom fields list with a suffix position, replace if name already exists.
-     * @param field The field to add.
-     * @param position The position to use for the suffix.
-     */
     fun addOrReplaceFieldWithSuffix(field: Field, position: Int) {
         addOrReplaceField(Field(
             field.name + suffixFieldNamePosition(position),
@@ -252,11 +224,6 @@ open class EntryInfo : NodeInfo {
         }
     }
 
-    /**
-     * Capitalize and remove suffix of a title.
-     * @receiver The string to format.
-     * @return The formatted title string.
-     */
     fun String.toTitle(): String {
         return this.replaceFirstChar {
             if (it.isLowerCase()) it.titlecase(Locale.getDefault()) else it.toString()

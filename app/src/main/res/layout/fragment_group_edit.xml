@@ -77,7 +77,6 @@
 				android:layout_height="wrap_content"
 				android:inputType="none" />
 		</com.google.android.material.textfield.TextInputLayout>
-		<!-- TODO Auto-type -->
 		<LinearLayout
 			android:id="@+id/group_edit_auto_type_container"
 			android:layout_width="match_parent"

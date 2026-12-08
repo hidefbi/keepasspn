@@ -233,8 +233,6 @@ open class DatabaseTaskNotificationService : LockNotificationService(), Progress
                     // Indicate a change in the database
                     mDatabase?.indicateNotSavedData()
                     // Show the dialog only if it's real new info and not a delay after a save
-                    NoOpLog.i(TAG, "Database file modified " +
-                            "$previousDatabaseInfo != $lastFileDatabaseInfo ")
                     // Call listener to indicate a change in database info
                     if (!mSaveState) {
                         mDatabaseInfoListeners.forEach { listener ->
@@ -256,10 +254,6 @@ open class DatabaseTaskNotificationService : LockNotificationService(), Progress
         mDatabase?.saveDatabaseInfo(applicationContext)
     }
 
-    /**
-     * Force to call [ActionTaskListener.onActionStarted] if the action is still running
-     * or [ActionTaskListener.onActionStopped] if the action is no longer running
-     */
     fun checkAction() {
         mDatabase?.let { database ->
             // Check if action / sub-action is running
@@ -653,9 +647,6 @@ open class DatabaseTaskNotificationService : LockNotificationService(), Progress
         intent?.removeExtra(NEW_ELEMENT_KEY)
     }
 
-    /**
-     * Execute action with a coroutine
-     */
     private suspend fun executeAction(
         progressTaskUpdater: ProgressTaskUpdater,
         onPreExecute: () -> Unit,
@@ -1577,9 +1568,6 @@ open class DatabaseTaskNotificationService : LockNotificationService(), Progress
         }
     }
 
-    /**
-     * Save database without parameter
-     */
     private fun buildDatabaseSaveActionTask(
         intent: Intent,
         database: ContextualDatabase

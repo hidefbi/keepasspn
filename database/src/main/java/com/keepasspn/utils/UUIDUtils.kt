@@ -25,9 +25,6 @@ import java.util.UUID
 
 object UUIDUtils {
 
-    /**
-     * Specific UUID CharArray format for KeePass database
-     */
     fun UUID.asHexCharArray(): CharArray? {
         try {
             val buf = uuidTo16Bytes(this)
@@ -56,9 +53,6 @@ object UUIDUtils {
         }
     }
 
-    /**
-     * Specific UUID string format for KeePass database
-     */
     fun UUID.asHexString(): String? {
         return asHexCharArray()?.let { String(it) }
     }

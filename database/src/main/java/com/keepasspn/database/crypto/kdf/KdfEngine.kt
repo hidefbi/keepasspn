@@ -134,9 +134,6 @@ abstract class KdfEngine : Serializable {
                 getParallelism() == defaultParallelism
     }
 
-    /**
-     * Randomize the internal parameters.
-     */
     open fun randomize() {
         isParametersRandomized = true
     }

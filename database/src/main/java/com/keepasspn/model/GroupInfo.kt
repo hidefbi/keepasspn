@@ -29,10 +29,6 @@ import com.keepasspn.database.element.icon.IconImageStandard.Companion.FOLDER_ID
 import com.keepasspn.database.element.node.NodeIdUUID
 import com.keepasspn.utils.readParcelableCompat
 
-/**
- * Data class representing information about a group in the database.
- * This class is used for UI representation and data transfer.
- */
 open class GroupInfo : NodeInfo {
 
     override var nodeId: GroupId = NodeIdUUID()
@@ -41,17 +37,10 @@ open class GroupInfo : NodeInfo {
     var enableAutoType: Boolean? = null
     var defaultAutoTypeSequence: String = ""
 
-    /**
-     * Default constructor.
-     */
     constructor(): super() {
         icon.standard = IconImageStandard(FOLDER_ID)
     }
 
-    /**
-     * Copy constructor.
-     * @param groupToCopy The group info to copy.
-     */
     constructor(groupToCopy: GroupInfo): super(groupToCopy) {
         this.nodeId = groupToCopy.nodeId
         this.notes = groupToCopy.notes
@@ -60,10 +49,6 @@ open class GroupInfo : NodeInfo {
         this.defaultAutoTypeSequence = groupToCopy.defaultAutoTypeSequence
     }
 
-    /**
-     * Parcel constructor.
-     * @param parcel The parcel to read from.
-     */
     constructor(parcel: Parcel): super(parcel) {
         nodeId = parcel.readParcelableCompat<GroupId>() ?: nodeId
         notes = parcel.readString()

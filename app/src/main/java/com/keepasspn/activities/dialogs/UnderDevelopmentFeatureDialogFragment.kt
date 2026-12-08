@@ -29,9 +29,6 @@ import androidx.fragment.app.DialogFragment
 import com.keepasspn.R
 import com.keepasspn.utils.UriUtil.openUrl
 
-/**
- * Custom Dialog that asks the user to download the pro version or make a donation.
- */
 class UnderDevelopmentFeatureDialogFragment : DialogFragment() {
 
     override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {

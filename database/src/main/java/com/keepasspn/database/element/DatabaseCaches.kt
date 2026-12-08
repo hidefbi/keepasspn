@@ -24,10 +24,6 @@ import com.keepasspn.database.element.database.DatabaseKDBX
 import com.keepasspn.database.NoOpLog
 import java.io.File
 
-/**
- * Removes the indexes, icons, attachments and binaries cached for the loaded database,
- * and the files of its temporary directory.
- */
 internal class DatabaseCaches(
     private val kdbx: () -> DatabaseKDBX?,
 ) {

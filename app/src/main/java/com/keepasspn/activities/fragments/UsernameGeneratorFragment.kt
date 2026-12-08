@@ -116,10 +116,6 @@ class UsernameGeneratorFragment : DatabaseFragment() {
         resetAppTimeoutWhenViewFocusedOrChanged(view)
     }
 
-    /**
-     * Replace the result with a new random username built from the current settings.
-     * Any manual edit in the result field is discarded by this.
-     */
     private fun generateUsername() {
         if (!::usernameView.isInitialized) return
         usernameView.setText(

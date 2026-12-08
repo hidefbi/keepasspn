@@ -335,10 +335,6 @@ object Signature {
 
     const val SIGNATURE_DELIMITER = "##SIG##"
 
-    /**
-     * Converts a Signature object into its SHA-256 fingerprint string.
-     * The fingerprint is typically represented as uppercase hex characters separated by colons.
-     */
     private fun signatureToSha256Fingerprint(signature: android.content.pm.Signature): String? {
         return try {
             val certificateFactory = CertificateFactory.getInstance("X.509")

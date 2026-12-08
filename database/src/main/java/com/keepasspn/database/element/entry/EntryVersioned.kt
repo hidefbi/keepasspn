@@ -24,9 +24,6 @@ import android.os.Parcel
 import com.keepasspn.database.element.group.GroupVersioned
 import com.keepasspn.database.element.node.NodeVersioned
 
-/**
- * Interface for entry versioned.
- */
 abstract class EntryVersioned
         <
         GroupId,

@@ -22,14 +22,8 @@ package com.keepasspn.database.file
 
 abstract class DatabaseHeader {
 
-    /**
-     * Seed that gets hashed with the userkey to form the final key
-     */
     lateinit var masterSeed: ByteArray
 
-    /**
-     * IV used for content encryption
-     */
     var encryptionIV = ByteArray(16)
 
 }

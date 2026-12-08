@@ -121,9 +121,7 @@ class KeeAutofillService : AutofillService() {
         cancellationSignal.setOnCancelListener { NoOpLog.w(TAG, "Cancel autofill.") }
 
         if (request.flags and FillRequest.FLAG_COMPATIBILITY_MODE_REQUEST != 0) {
-            NoOpLog.d(TAG, "Autofill requested in compatibility mode")
         } else {
-            NoOpLog.d(TAG, "Autofill requested in native mode")
         }
 
         // Check user's settings for authenticating Responses and Datasets.
@@ -258,14 +256,10 @@ class KeeAutofillService : AutofillService() {
         return try {
             responseBuilder.build()
         } catch (e: Exception) {
-            NoOpLog.d(TAG, "Nothing to answer to the autofill request")
             null
         }
     }
 
-    /**
-     * Tell the autofill framework the interest to save credentials
-     */
     private fun addSaveInfo(
         responseBuilder: FillResponse.Builder,
         parseResult: StructureParser.Result
@@ -289,7 +283,6 @@ class KeeAutofillService : AutofillService() {
                 parseResult.creditCardNumberId?.let { numberId ->
                     types = types or SaveInfo.SAVE_DATA_TYPE_CREDIT_CARD
                     requiredIds.add(numberId)
-                    NoOpLog.d(TAG, "Asking to save credit card number")
                 }
                 parseResult.creditCardExpirationDateId?.let { id -> optionalIds.add(id) }
                 parseResult.creditCardExpirationYearId?.let { id -> optionalIds.add(id) }
@@ -484,7 +477,6 @@ class KeeAutofillService : AutofillService() {
                         webDomain = parseResult.webDomain,
                         webDomainBlocklist = webDomainBlocklist)
                     ) {
-                    NoOpLog.d(TAG, "autofill onSaveRequest password")
 
                     // Build expiration from date or from year and month
                     var expiration: DateTime? = parseResult.creditCardExpirationValue
@@ -534,12 +526,10 @@ class KeeAutofillService : AutofillService() {
     }
 
     override fun onConnected() {
-        NoOpLog.d(TAG, "onConnected")
         getPreferences()
     }
 
     override fun onDisconnected() {
-        NoOpLog.d(TAG, "onDisconnected")
     }
 
     companion object {
@@ -579,7 +569,6 @@ class KeeAutofillService : AutofillService() {
                             elementNotNull.contains(appIdBlocked)
                         } == true
                 ) {
-                    NoOpLog.d(TAG, "Autofill not allowed for $elementNotNull")
                     return false
                 }
             }

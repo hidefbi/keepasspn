@@ -29,14 +29,8 @@ import com.keepasspn.timeout.TimeoutHelper
 
 object SearchHelper {
 
-    /** Maximum number of search entries to process. */
     const val MAX_SEARCH_ENTRY = 1000
 
-    /**
-     * Formats the number of search results for display.
-     * @param number The number of results.
-     * @return A string representation, appended with "+" if the max is reached.
-     */
     fun showNumberOfSearchResults(number: Int): String {
         return if (number >= MAX_SEARCH_ENTRY) {
             (MAX_SEARCH_ENTRY -1).toString() + "+"
@@ -87,15 +81,6 @@ object SearchHelper {
         )
     }
 
-    /**
-     * Performs an automatic search based on [SearchInfo] and triggers callbacks based on results.
-     * @param context The application context.
-     * @param database The database to search in.
-     * @param searchInfo Information defining the search.
-     * @param onItemsFound Callback triggered when matches are found.
-     * @param onItemNotFound Callback triggered when no matches are found.
-     * @param onDatabaseClosed Callback triggered if the database is closed or unavailable.
-     */
     fun checkAutoSearchInfo(
         context: Context,
         database: ContextualDatabase?,

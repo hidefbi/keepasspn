@@ -313,9 +313,6 @@ class SetOTPDialogFragment : DatabaseDialogFragment() {
         dismiss()
     }
 
-    /**
-     * Show the code picked by the scanner, the user still checks it before saving
-     */
     private fun applyScannedOtp(otpModel: OtpModel) {
         mFromScan = true
         mOtpElement.clear()

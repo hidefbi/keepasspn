@@ -28,7 +28,6 @@ import java.io.PrintWriter
 abstract class LocalizedException : Exception {
     constructor() : super()
     constructor(message: String) : super(message)
-    // TODO
     // open fun getLocalizedMessage(resources: Resources): String? = localizedMessage
 }
 

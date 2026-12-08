@@ -23,12 +23,6 @@ package com.keepasspn.database.element.node
 import com.keepasspn.database.element.Database
 import com.keepasspn.database.element.Group
 
-/**
- * Node filter by default.
- * @param database The database to filter.
- * @param showExpired Whether to show expired entries.
- * @param showTemplates Whether to show templates.
- */
 class DefaultNodeFilter(
     var database: Database? = null,
     var showExpired: Boolean = true,

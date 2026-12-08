@@ -179,49 +179,21 @@ class TemplateAttributeOption() : Parcelable {
             return arrayOfNulls(size)
         }
 
-        /**
-         * Applicable to each type
-         * Define a text replacement for a label,
-         * Useful to keep compatibility with old keepass apps by replacing standard field label
-         */
         private const val ALIAS_ATTR = "alias"
 
-        /**
-         * Applicable to each type
-         * Define a default string element representation
-         * For a type LIST, represents a single string element representation
-         */
         private const val DEFAULT_ATTR = "default"
         private const val DEFAULT_VALUE = ""
 
-        /**
-         * Applicable to type TEXT
-         * Define a number of chars
-         * Integer, can be "many" or "-1" to infinite value
-         * "1" if not defined
-         */
         private const val TEXT_NUMBER_CHARS_ATTR = "chars"
         private const val TEXT_NUMBER_CHARS_VALUE_MANY = -1
         private const val TEXT_NUMBER_CHARS_VALUE_MANY_STRING = "many"
         private const val TEXT_NUMBER_CHARS_VALUE_DEFAULT = -1
 
-        /**
-         * Applicable to type TEXT
-         * Define a number of lines
-         * Integer, can be "-1" to infinite value
-         * "1" if not defined
-         */
         private const val TEXT_NUMBER_LINES_ATTR = "lines"
         private const val TEXT_NUMBER_LINES_VALUE_MANY = -1
         private const val TEXT_NUMBER_LINES_VALUE_MANY_STRING = "many"
         private const val TEXT_NUMBER_LINES_VALUE_DEFAULT = 1
 
-        /**
-         * Applicable to type TEXT
-         * Define if a text is a link
-         * Boolean ("true" or "false")
-         * "true" if not defined
-         */
         private const val TEXT_LINK_ATTR = "link"
         private const val TEXT_LINK_VALUE_DEFAULT = false
 
@@ -234,30 +206,13 @@ class TemplateAttributeOption() : Parcelable {
         private const val PASSWORD_GENERATOR_ATTR = "generator"
         private const val PASSWORD_GENERATOR_VALUE_DEFAULT = false
 
-        /**
-         * Applicable to type LIST
-         * Define items of a list
-         * List of items, separator is '|'
-         */
         private const val LIST_ITEMS = "items"
         private const val LIST_ITEMS_SEPARATOR = "|"
 
-        /**
-         * Applicable to type DATETIME
-         * Define the type of date
-         * String ("date" or "time" or "datetime" or based on https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html)
-         * "datetime" if not defined
-         */
         private const val DATETIME_FORMAT_ATTR = "format"
         private const val DATETIME_FORMAT_VALUE_DATE = "date"
         private const val DATETIME_FORMAT_VALUE_TIME = "time"
 
-        /**
-         * Applicable to type DATETIME
-         * Define if a datetime is expirable
-         * Boolean ("true" or "false")
-         * "false" if not defined
-         */
         private const val DATETIME_EXPIRABLE_ATTR = "expirable"
         private const val DATETIME_EXPIRABLE_VALUE_DEFAULT = false
 

@@ -27,9 +27,6 @@ import com.keepasspn.database.element.EntryId
 import com.keepasspn.database.element.Group
 import com.keepasspn.hardware.HardwareKey
 
-/**
- * Moves an entry to a new position among the entries of its parent.
- */
 class ReorderEntryRunnable(
     context: Context,
     database: ContextualDatabase,

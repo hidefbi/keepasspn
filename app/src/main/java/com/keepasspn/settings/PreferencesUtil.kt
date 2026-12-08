@@ -216,9 +216,6 @@ object PreferencesUtil {
             context.getString(R.string.list_style_brightness_follow_system))
     }
 
-    /**
-     * Retrieve the text size in % (1 for 100%)
-     */
     fun getListTextSize(context: Context): Float {
         val index = try {
             val prefs = PreferenceManager.getDefaultSharedPreferences(context)
@@ -434,9 +431,6 @@ object PreferencesUtil {
         }
     }
 
-    /**
-     * Save current time, can be retrieved with `getTimeSaved()`
-     */
     fun saveCurrentTime(context: Context) {
         PreferenceManager.getDefaultSharedPreferences(context).edit().apply {
             putLong(context.getString(R.string.timeout_backup_key), System.currentTimeMillis())
@@ -595,10 +589,6 @@ object PreferencesUtil {
             context.resources.getBoolean(R.bool.allow_copy_password_first_time_default))
     }
 
-    /**
-     * When enabled (default), copying a protected field asks for user verification first.
-     * When disabled, the field is copied directly.
-     */
     fun isCopyProtectedFieldVerificationEnable(context: Context): Boolean {
         val prefs = PreferenceManager.getDefaultSharedPreferences(context)
         return prefs.getBoolean(context.getString(R.string.copy_protected_verification_key),
@@ -785,9 +775,6 @@ object PreferencesUtil {
         }
     }
 
-    /**
-     * Not in UI, corresponds to the last time the UV setting was changed in a database
-     */
     fun isUserVerificationModeEnabledByDefault(context: Context): Boolean {
         val prefs = PreferenceManager.getDefaultSharedPreferences(context)
         return prefs.getBoolean(context.getString(R.string.user_verification_mode_key),
@@ -886,9 +873,6 @@ object PreferencesUtil {
             context.resources.getBoolean(R.bool.autofill_suggestions_default))
     }
 
-    /**
-     * Retrieve the default Blocklist for application ID, including the current app
-     */
     fun getDefaultApplicationIdBlocklist(resources: Resources?): Set<String> {
         return resources?.getStringArray(R.array.autofill_application_id_blocklist_default)
             ?.toMutableSet()?.apply {
@@ -903,9 +887,6 @@ object PreferencesUtil {
             ?: emptySet()
     }
 
-    /**
-     * Retrieve the default Blocklist for web domain, including localhost
-     */
     fun getDefaultWebDomainBlocklist(resources: Resources?): Set<String> {
         return resources?.getStringArray(R.array.autofill_web_domain_blocklist_default)
             ?.toMutableSet() ?: emptySet()

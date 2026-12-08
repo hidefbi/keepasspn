@@ -76,7 +76,6 @@ object LocalDatabaseBackupManager {
             it.isFile && it.canRead() && it.length() > 0L
         }
 
-    /** Deletes the private recovery copy, its sync state and its conflict copies. */
     fun deleteBackup(context: Context, logicalUri: Uri): Boolean = synchronized(lock) {
         val target = backupFile(context, logicalUri)
         val deleted = !target.exists() || target.delete()
@@ -161,7 +160,6 @@ object LocalDatabaseBackupManager {
                 return false
             }
             writeLastSyncedHash(context, logicalUri, sourceHash)
-            NoOpLog.d(TAG, "Private KDBX backup synchronized for $logicalUri")
             return true
         } catch (e: Exception) {
             NoOpLog.e(TAG, "Unable to synchronize private KDBX backup for $logicalUri", e)
@@ -264,7 +262,6 @@ object LocalDatabaseBackupManager {
             ?.takeIf { it.second > 0L }
             ?.first
     } catch (e: Exception) {
-        NoOpLog.d(TAG, "Database URI is not readable: $uri", e)
         null
     }
 
@@ -277,7 +274,6 @@ object LocalDatabaseBackupManager {
         null
     }
 
-    /** Streams [input] (optionally into [output]) and returns (sha256 hex, byte count). */
     private fun copyAndDigest(input: InputStream, output: OutputStream?): Pair<String, Long> {
         val digest = MessageDigest.getInstance("SHA-256")
         val buffer = ByteArray(COPY_BUFFER_SIZE)

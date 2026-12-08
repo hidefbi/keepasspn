@@ -117,7 +117,6 @@ class EntryFragment: DatabaseFragment() {
         creationDateView = view.findViewById(R.id.entry_created)
         modificationDateView = view.findViewById(R.id.entry_modified)
 
-        // TODO Custom data
         // customDataView = view.findViewById(R.id.entry_custom_data)
 
         uuidContainerView = view.findViewById(R.id.entry_UUID_container)

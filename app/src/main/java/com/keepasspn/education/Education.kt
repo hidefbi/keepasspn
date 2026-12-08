@@ -74,19 +74,10 @@ open class Education(val activity: Activity) {
         return doEducation
     }
 
-    /**
-     * Define if educations screens are enabled
-     */
     private fun isEducationScreensEnabled(): Boolean {
         return isEducationScreensEnabled(activity)
     }
 
-    /**
-     * Register education preferences as true in EDUCATION_PREFERENCE SharedPreferences
-     *
-     * @param context The context to retrieve the key string in XML
-     * @param educationKeys Keys to save as boolean 'true'
-     */
     private fun saveEducationPreference(context: Context, vararg educationKeys: Int) {
         val sharedPreferences = getEducationSharedPreferences(context)
         sharedPreferences.edit {
@@ -118,9 +109,6 @@ open class Education(val activity: Activity) {
 
         private const val EDUCATION_PREFERENCE = "kdbxeducation"
 
-        /**
-         * All preference keys associated with education
-         */
         val educationResourcesKeys = intArrayOf(
                 R.string.education_create_db_key,
                 R.string.education_select_db_key,
@@ -169,33 +157,18 @@ open class Education(val activity: Activity) {
                     Context.MODE_PRIVATE)
         }
 
-        /**
-         * Define if educations screens are enabled
-         */
         fun isEducationScreensEnabled(context: Context): Boolean {
             val sharedPreferences = PreferenceManager.getDefaultSharedPreferences(context)
             return sharedPreferences.getBoolean(context.getString(R.string.enable_education_screens_key),
                     context.resources.getBoolean(R.bool.enable_education_screens_default))
         }
 
-        /**
-         * Determines whether the explanatory view of the database creation has already been displayed.
-         *
-         * @param context The context to open the SharedPreferences
-         * @return boolean value of education_create_db_key key
-         */
         fun isEducationCreateDatabasePerformed(context: Context): Boolean {
             val prefs = getEducationSharedPreferences(context)
             return prefs.getBoolean(context.getString(R.string.education_create_db_key),
                     context.resources.getBoolean(R.bool.education_create_db_default))
         }
 
-        /**
-         * Determines whether the explanatory view of the database selection has already been displayed.
-         *
-         * @param context The context to open the SharedPreferences
-         * @return boolean value of education_select_db_key key
-         */
         fun isEducationSelectDatabasePerformed(context: Context): Boolean {
             val prefs = getEducationSharedPreferences(context)
             return prefs.getBoolean(context.getString(R.string.education_select_db_key),
@@ -226,12 +199,6 @@ open class Education(val activity: Activity) {
                     context.resources.getBoolean(R.bool.education_read_only_default))
         }
 
-        /**
-         * Determines whether the explanatory view of the user verification has already been displayed.
-         *
-         * @param context The context to open the SharedPreferences
-         * @return boolean value of education_read_only_key key
-         */
         fun isEducationUserVerificationPerformed(context: Context): Boolean {
             val prefs = getEducationSharedPreferences(context)
             return prefs.getBoolean(context.getString(R.string.education_user_verification_key),
@@ -250,36 +217,18 @@ open class Education(val activity: Activity) {
                     context.resources.getBoolean(R.bool.education_biometric_default))
         }
 
-        /**
-         * Determines whether the explanatory view of search has already been displayed.
-         *
-         * @param context The context to open the SharedPreferences
-         * @return boolean value of education_search_key key
-         */
         fun isEducationSearchPerformed(context: Context): Boolean {
             val prefs = getEducationSharedPreferences(context)
             return prefs.getBoolean(context.getString(R.string.education_search_key),
                     context.resources.getBoolean(R.bool.education_search_default))
         }
 
-        /**
-         * Determines whether the explanatory view of add new node has already been displayed.
-         *
-         * @param context The context to open the SharedPreferences
-         * @return boolean value of education_new_node_key key
-         */
         fun isEducationNewNodePerformed(context: Context): Boolean {
             val prefs = getEducationSharedPreferences(context)
             return prefs.getBoolean(context.getString(R.string.education_new_node_key),
                     context.resources.getBoolean(R.bool.education_new_node_default))
         }
 
-        /**
-         * Determines whether the explanatory view of the sort has already been displayed.
-         *
-         * @param context The context to open the SharedPreferences
-         * @return boolean value of education_sort_key key
-         */
         fun isEducationSortPerformed(context: Context): Boolean {
             val prefs = getEducationSharedPreferences(context)
             return prefs.getBoolean(context.getString(R.string.education_sort_key),
@@ -298,24 +247,12 @@ open class Education(val activity: Activity) {
                     context.resources.getBoolean(R.bool.education_lock_default))
         }
 
-        /**
-         * Determines whether the explanatory view of the username copy has already been displayed.
-         *
-         * @param context The context to open the SharedPreferences
-         * @return boolean value of education_copy_username_key key
-         */
         fun isEducationCopyUsernamePerformed(context: Context): Boolean {
             val prefs = getEducationSharedPreferences(context)
             return prefs.getBoolean(context.getString(R.string.education_copy_username_key),
                     context.resources.getBoolean(R.bool.education_copy_username_key))
         }
 
-        /**
-         * Determines whether the explanatory view of the entry edition has already been displayed.
-         *
-         * @param context The context to open the SharedPreferences
-         * @return boolean value of education_entry_edit_key key
-         */
         fun isEducationEntryEditPerformed(context: Context): Boolean {
             val prefs = getEducationSharedPreferences(context)
             return prefs.getBoolean(context.getString(R.string.education_entry_edit_key),
@@ -334,48 +271,24 @@ open class Education(val activity: Activity) {
                     context.resources.getBoolean(R.bool.education_password_generator_default))
         }
 
-        /**
-         * Determines whether the explanatory view of the new fields button in an entry has already been displayed.
-         *
-         * @param context The context to open the SharedPreferences
-         * @return boolean value of education_entry_new_field_key key
-         */
         fun isEducationEntryNewFieldPerformed(context: Context): Boolean {
             val prefs = getEducationSharedPreferences(context)
             return prefs.getBoolean(context.getString(R.string.education_entry_new_field_key),
                     context.resources.getBoolean(R.bool.education_entry_new_field_default))
         }
 
-        /**
-         * Determines whether the explanatory view of the new attachment button in an entry has already been displayed.
-         *
-         * @param context The context to open the SharedPreferences
-         * @return boolean value of education_add_attachment_key key
-         */
         fun isEducationAddAttachmentPerformed(context: Context): Boolean {
             val prefs = getEducationSharedPreferences(context)
             return prefs.getBoolean(context.getString(R.string.education_add_attachment_key),
                     context.resources.getBoolean(R.bool.education_add_attachment_default))
         }
 
-        /**
-         * Determines whether the explanatory view to setup OTP has already been displayed.
-         *
-         * @param context The context to open the SharedPreferences
-         * @return boolean value of education_setup_OTP_key key
-         */
         fun isEducationSetupOTPPerformed(context: Context): Boolean {
             val prefs = getEducationSharedPreferences(context)
             return prefs.getBoolean(context.getString(R.string.education_setup_OTP_key),
                     context.resources.getBoolean(R.bool.education_setup_OTP_default))
         }
 
-        /**
-         * Determines whether the explanatory view of the validate entry has already been displayed.
-         *
-         * @param context The context to open the SharedPreferences
-         * @return boolean value of education_validate_entry_key key
-         */
         fun isEducationValidateEntryPerformed(context: Context): Boolean {
             val prefs = getEducationSharedPreferences(context)
             return prefs.getBoolean(context.getString(R.string.education_validate_entry_key),

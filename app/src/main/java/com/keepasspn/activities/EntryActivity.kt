@@ -634,9 +634,6 @@ class EntryActivity : DatabaseLockActivity() {
 
         const val ENTRY_FRAGMENT_TAG = "ENTRY_FRAGMENT_TAG"
 
-        /**
-         * Open standard or history Entry activity
-         */
         fun launch(
             activity: Activity,
             database: ContextualDatabase,

@@ -20,9 +20,6 @@ import com.keepasspn.settings.PreferencesUtil
 import com.keepasspn.view.ToolbarSpecial
 
 
-/**
- * Activity to manage database special mode (ie: selection mode)
- */
 abstract class DatabaseModeActivity : DatabaseActivity() {
 
     protected var mSpecialMode: SpecialMode = SpecialMode.DEFAULT
@@ -37,18 +34,12 @@ abstract class DatabaseModeActivity : DatabaseActivity() {
             onRegularBackPressed()
     }
 
-    /**
-     * To call the regular onBackPressed() method in special mode
-     */
     protected fun onRegularBackPressed() {
         // Do not call onBackPressedDispatcher.onBackPressed() to avoid loop
         // Calling onBackPressed() is now deprecated, directly finish the activity
         finish()
     }
 
-    /**
-     * Intent sender uses special retains data in callback
-     */
     protected fun isIntentSender(): Boolean {
         return isIntentSenderMode(mSpecialMode, mTypeMode)
     }

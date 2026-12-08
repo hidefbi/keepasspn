@@ -78,9 +78,6 @@ inline fun <T> ByteArray.useAndWipe(block: (ByteArray) -> T): T {
     }
 }
 
-/**
- * Copy the characters of a text into a new CharArray, without a String.
- */
 fun CharSequence?.toCharArrayCopy(): CharArray {
     if (this == null) return CharArray(0)
     val chars = CharArray(length)

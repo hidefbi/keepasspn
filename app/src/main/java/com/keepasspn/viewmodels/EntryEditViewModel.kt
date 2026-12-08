@@ -44,9 +44,6 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 
-/**
- * ViewModel for editing an entry.
- */
 class EntryEditViewModel: NodeEditViewModel() {
 
     private var mDatabase: ContextualDatabase? = null

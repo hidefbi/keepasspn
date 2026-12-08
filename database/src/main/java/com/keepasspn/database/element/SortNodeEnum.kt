@@ -25,21 +25,12 @@ import com.keepasspn.model.EntryInfo
 import com.keepasspn.model.GroupInfo
 import com.keepasspn.model.SortedNodeInfo
 
-/**
- * Enumeration of available sorting methods for database nodes.
- */
 enum class SortNodeEnum {
-    /** Sort by natural database order. */
     DB,
-    /** Sort by title alphabetically. */
     TITLE,
-    /** Sort by username alphabetically. */
     USERNAME,
-    /** Sort by creation time. */
     CREATION_TIME,
-    /** Sort by last modification time. */
     LAST_MODIFY_TIME,
-    /** Sort by last access time. */
     LAST_ACCESS_TIME;
 
     fun getNodeComparator(
@@ -56,33 +47,17 @@ enum class SortNodeEnum {
         }
     }
 
-    /**
-     * Configuration parameters for node sorting.
-     * @property ascending Whether to sort in ascending order.
-     * @property groupsBefore Whether groups should appear before entries.
-     * @property recycleBinBottom Whether the recycle bin should be at the bottom of the list.
-     */
     data class SortNodeParameters(
         var ascending: Boolean = true,
         var groupsBefore: Boolean = true,
         var recycleBinBottom: Boolean = true
     )
 
-    /**
-     * Database parameters for node sorting.
-     * @param recycleBinId The id of the recycle bin.
-     * @param recycleBinEnabled Whether the recycle bin is enabled.
-     */
     data class SortDatabaseParameters(
         var recycleBinEnabled: Boolean = true,
         var recycleBinId: GroupId? = null
     )
 
-    /**
-     * Abstract base class for node comparators.
-     * @param T The type of node info.
-     * @property sortNodeParameters The sorting parameters.
-     */
     abstract class NodeComparator
             <T: SortedNodeInfo>(
         var sortDatabaseParameters: SortDatabaseParameters,
@@ -143,9 +118,6 @@ enum class SortNodeEnum {
         }
     }
 
-    /**
-     * Comparator of node by natural database placement
-     */
     class NodeNaturalComparator<T: SortedNodeInfo>(
         sortDatabaseParameters: SortDatabaseParameters,
         sortNodeParameters: SortNodeParameters
@@ -157,9 +129,6 @@ enum class SortNodeEnum {
         }
     }
 
-    /**
-     * Comparator of Node by Title
-     */
     class NodeTitleComparator<T: SortedNodeInfo>(
         sortDatabaseParameters: SortDatabaseParameters,
         sortNodeParameters: SortNodeParameters
@@ -175,9 +144,6 @@ enum class SortNodeEnum {
         }
     }
 
-    /**
-     * Comparator of Node by Username, Groups by title
-     */
     class NodeUsernameComparator<T: SortedNodeInfo>(
         sortDatabaseParameters: SortDatabaseParameters,
         sortNodeParameters: SortNodeParameters
@@ -200,9 +166,6 @@ enum class SortNodeEnum {
         }
     }
 
-    /**
-     * Comparator of node by creation
-     */
     class NodeCreationComparator<T: SortedNodeInfo>(
         sortDatabaseParameters: SortDatabaseParameters,
         sortNodeParameters: SortNodeParameters
@@ -219,9 +182,6 @@ enum class SortNodeEnum {
         }
     }
 
-    /**
-     * Comparator of node by last modification
-     */
     class NodeLastModificationComparator<T: SortedNodeInfo>(
         sortDatabaseParameters: SortDatabaseParameters,
         sortNodeParameters: SortNodeParameters
@@ -238,9 +198,6 @@ enum class SortNodeEnum {
         }
     }
 
-    /**
-     * Comparator of node by last access
-     */
     class NodeLastAccessComparator<T: SortedNodeInfo>(
         sortDatabaseParameters: SortDatabaseParameters,
         sortNodeParameters: SortNodeParameters

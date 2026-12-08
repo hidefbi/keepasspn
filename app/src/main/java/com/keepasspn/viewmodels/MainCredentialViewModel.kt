@@ -27,9 +27,6 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-/**
- * ViewModel for managing a main credential with a single database file.
- */
 class MainCredentialViewModel(application: Application) : AndroidViewModel(application) {
 
     var databaseFileUri: Uri? = null
@@ -237,9 +234,6 @@ class MainCredentialViewModel(application: Application) : AndroidViewModel(appli
         }
     }
 
-    /**
-     * Removes the default database path from preferences.
-     */
     fun removeDefaultDatabase() {
         viewModelScope.launch {
             if (mIsDefaultDatabase) {

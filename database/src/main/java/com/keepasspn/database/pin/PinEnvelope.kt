@@ -104,7 +104,6 @@ class PinEnvelope(
                 .array()
         }
 
-        /** Parses and validates a binary envelope. Throws [PinEnvelopeException] on any malformed input. */
         fun fromBinary(data: ByteArray): PinEnvelope {
             // Minimum: header + inner IV + inner tag + at least one byte + outer tag
             if (data.size < HEADER_LENGTH + IV_LENGTH + TAG_LENGTH + 1 + TAG_LENGTH) {

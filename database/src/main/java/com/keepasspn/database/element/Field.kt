@@ -89,9 +89,6 @@ class Field : Parcelable {
     }
 }
 
-/**
- * Remove the first field with the [name]
- */
 fun MutableList<Field>.removeFirstWhen(name: String) {
     this.firstOrNull { it.name == name }?.let {
         this.remove(it)

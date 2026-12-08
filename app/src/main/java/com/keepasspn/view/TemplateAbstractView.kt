@@ -212,9 +212,6 @@ abstract class TemplateAbstractView<
 
     abstract fun preProcessTemplate()
 
-    /**
-     * Not referenced fields are standard fields with content but not in template
-     */
     private fun buildViewForNotReferencedField(field: Field, templateAttribute: TemplateAttribute): View? {
         val fieldTag: String = getTagFromStandardTemplateAttribute(templateAttribute)
         return buildViewForTemplateField(templateAttribute, field, fieldTag)
@@ -623,9 +620,6 @@ abstract class TemplateAbstractView<
         return null
     }
 
-    /**
-     * Update a custom field or create a new one if it doesn't exist; the old value will be lost
-     */
     private fun putCustomField(customField: Field, focus: Boolean): Boolean {
         if (mTemplate == TemplateEngine.CREATION
             && !TemplateEngine.containsTemplateDecorator(customField.name)) {
@@ -804,7 +798,6 @@ abstract class TemplateAbstractView<
         var template: Template? = null
         var entryInfo: EntryInfo? = null
         var revealFields = setOf<String>()
-        // TODO Move
         var tempDateTimeViewId: Int? = null
 
         constructor(superState: Parcelable?) : super(superState)

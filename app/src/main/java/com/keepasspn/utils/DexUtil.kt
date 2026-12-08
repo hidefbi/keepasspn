@@ -1,10 +1,8 @@
 package com.keepasspn.utils
 
 import android.content.res.Configuration
-import com.keepasspn.utils.NoOpLog
 
 object DexUtil {
-    private val TAG = DexUtil::class.java.name
 
     // Determine if the current environment is in DeX mode. Always returns false on non-Samsung
     // devices.
@@ -16,11 +14,9 @@ object DexUtil {
             val enabledField = configClass.getField("semDesktopModeEnabled").getInt(config)
             val isEnabled = enabledConstant == enabledField
 
-            NoOpLog.d(TAG, "DeX currently enabled: $isEnabled")
 
             isEnabled
         } catch (e: Exception) {
-            NoOpLog.d(TAG, "Failed to check for DeX mode; likely not Samsung device: $e")
             false
         }
     }

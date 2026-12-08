@@ -157,7 +157,6 @@ class AutofillLauncherViewModel(application: Application): CredentialLauncherVie
             when (activityResult.resultCode) {
                 RESULT_OK -> {
                     withContext(Dispatchers.IO) {
-                        NoOpLog.d(TAG, "Autofill selection result")
                         if (intent == null)
                             throw IOException("Intent is null")
                         val entries = intent.retrieveAndRemoveEntries(database)
@@ -269,7 +268,6 @@ class AutofillLauncherViewModel(application: Application): CredentialLauncherVie
             val responseIntent = Intent()
             when (activityResult.resultCode) {
                 RESULT_OK -> {
-                    NoOpLog.d(TAG, "Autofill registration result")
                     withContext(Dispatchers.Main) {
                         setResult(responseIntent)
                     }

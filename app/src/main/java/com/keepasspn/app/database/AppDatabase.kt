@@ -53,10 +53,6 @@ abstract class AppDatabase : RoomDatabase() {
         @Volatile
         private var instance: AppDatabase? = null
 
-        /**
-         * Single shared instance. Building a new Room database on every call
-         * opened a new connection pool each time, which is wasteful and risky.
-         */
         fun getDatabase(applicationContext: Context): AppDatabase {
             return instance ?: synchronized(this) {
                 instance ?: Room.databaseBuilder(

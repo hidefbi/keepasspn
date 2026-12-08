@@ -218,9 +218,6 @@ class Group : Node, GroupVersionedInterface<Group, Entry> {
         } ?: listOf()
     }
 
-    /**
-     * @return the cumulative number of entries in the current group and its children
-     */
     private fun getNumberOfChildEntriesInGroups(filter: (Node) -> Boolean): Int {
         var counter = 0
         getChildGroups().filter(filter).forEach { childGroup ->
@@ -238,10 +235,6 @@ class Group : Node, GroupVersionedInterface<Group, Entry> {
         return if (recursive) recursiveNumberOfChildEntries else numberOfChildEntries
     }
 
-    /**
-     * Filter entries and return children
-     * @return List of direct children (one level below) as NodeVersioned
-     */
     fun getChildren(filter: ((Node) -> Boolean) = { true }): List<Node> {
         return getChildGroups().filter(filter) + getChildEntries().filter(filter)
     }

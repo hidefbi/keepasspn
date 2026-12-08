@@ -328,7 +328,6 @@ data class MasterCredential(
                                         val versionText = versionChildNode.textContent.removeSpaceChars()
                                         try {
                                             xmlKeyFileVersion = versionText.toFloat()
-                                            NoOpLog.i(TAG, "Reading XML KeyFile version : $xmlKeyFileVersion")
                                         } catch (e: Exception) {
                                             NoOpLog.e(TAG, "XML Keyfile version cannot be read : $versionText", e)
                                         }
@@ -364,7 +363,6 @@ data class MasterCredential(
                                                 return if (hashString != null
                                                     && checkKeyFileHash(dataString, hashString)
                                                 ) {
-                                                    NoOpLog.i(TAG, "Successful key file hash check.")
                                                     CodecUtil.decodeHex(dataString)
                                                 } else {
                                                     NoOpLog.e(TAG, "Unable to check the hash of the key file.")
@@ -444,21 +442,11 @@ data class MasterCredential(
             }
         }
 
-        /**
-         * Supported formats for KeePass key files.
-         * @property defaultFileExtension The default file extension for this format
-         */
         enum class KeyFileFormat(
             val defaultFileExtension: String,
         ) {
-            /**
-             * Raw random bytes.
-             */
             RANDOM_BYTES("bin"),
 
-            /**
-             * KeePass v2 XML format.
-             */
             XML_2_0("key")
         }
 

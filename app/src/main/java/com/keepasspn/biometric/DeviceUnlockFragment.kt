@@ -330,7 +330,6 @@ class DeviceUnlockFragment: Fragment() {
             BiometricPrompt.ERROR_NEGATIVE_BUTTON,
             BiometricPrompt.ERROR_USER_CANCELED -> {
                 // No operation
-                NoOpLog.i(TAG, "$errString")
             }
             else -> {
                 NoOpLog.e(TAG, "Biometric authentication error. Code : $errorCode Error : $errString")

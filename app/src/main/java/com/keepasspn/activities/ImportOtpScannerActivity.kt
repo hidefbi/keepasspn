@@ -307,10 +307,6 @@ class ImportOtpScannerActivity : DatabaseLockActivity(), SurfaceHolder.Callback 
         return -1
     }
 
-    /**
-     * Prefer a frame size up to [MAX_FRAME_WIDTH] wide, big enough to read a QR code and
-     * small enough to decode quickly on old devices.
-     */
     private fun chooseFrameSize(sizes: List<Camera.Size>?): Camera.Size? {
         if (sizes.isNullOrEmpty()) return null
         return sizes.filter { it.width <= MAX_FRAME_WIDTH }.maxByOrNull { it.width * it.height }

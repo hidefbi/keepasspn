@@ -31,9 +31,6 @@ object AppOriginEntryField {
     const val APPLICATION_ID_FIELD_NAME = "AndroidApp"
     const val APPLICATION_SIGNATURE_FIELD_NAME = "AndroidApp Signature"
 
-    /**
-     * Parse the fields of an entry to retrieve an AppOrigin
-     */
     fun parseFields(url: String?, getField: (id: String) -> CharArray?): AppOrigin {
         val appOrigin = AppOrigin(verified = true)
         generateSequence(0) { it + 1 }
@@ -73,9 +70,6 @@ object AppOriginEntryField {
         return appOrigin
     }
 
-    /**
-     * Useful for checking whether another KeePass-compatible app has already added a website or an app ID
-     */
     fun EntryInfo.containsDomainOrApplicationId(search: String): Boolean {
         if (url.contains(search))
             return true
@@ -105,9 +99,6 @@ object AppOriginEntryField {
         }
     }
 
-    /**
-     * Save application id in custom field and the application signature if provided
-     */
     fun EntryInfo.setApplicationId(applicationId: String?, signature: String? = null) {
         // Save application id in custom field
         applicationId?.let {
@@ -145,23 +136,14 @@ object AppOriginEntryField {
         }
     }
 
-    /**
-     * Detect if the current field is an application id
-     */
     fun Field.isAppId(): Boolean {
         return this.name.startsWith(APPLICATION_ID_FIELD_NAME)
     }
 
-    /**
-     * Detect if the current field is an application id signature
-     */
     fun Field.isAppIdSignature(): Boolean {
         return this.name.startsWith(APPLICATION_SIGNATURE_FIELD_NAME)
     }
 
-    /**
-     * Detect if the current field is a web domain
-     */
     fun Field.isWebDomain(): Boolean {
         return this.name.startsWith(WEB_DOMAIN_FIELD_NAME)
                 || this.name.contains("_$WEB_DOMAIN_FIELD_NAME")

@@ -28,15 +28,11 @@ import com.google.android.material.color.DynamicColors
 import com.keepasspn.R
 import com.keepasspn.settings.PreferencesUtil
 
-/**
- * Class that provides functions to retrieve and assign a theme to a module
- */
 object Stylish {
 
     private var themeString: String? = null
 
     fun load(context: Context) {
-        NoOpLog.d(Stylish::class.java.name, "Attaching to " + context.packageName)
         try {
             themeString = PreferencesUtil.getStyle(context)
         } catch (e: Exception) {
@@ -102,10 +98,6 @@ object Stylish {
         return context.getString(R.string.list_style_name_light)
     }
 
-    /**
-     * Assign the style to the class attribute
-     * @param styleString Style id String
-     */
     fun assignStyle(context: Context, styleString: String) {
         PreferencesUtil.setStyle(context, styleString)
     }
@@ -117,11 +109,6 @@ object Stylish {
                 )
     }
 
-    /**
-     * Function that returns the current id of the style selected in the preference
-     * @param context Context to retrieve the id
-     * @return Id of the style
-     */
     @StyleRes
     fun getThemeId(context: Context): Int {
         return when (retrieveEquivalentSystemStyle(context, themeString)) {

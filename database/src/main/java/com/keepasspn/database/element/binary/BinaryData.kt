@@ -143,9 +143,6 @@ abstract class BinaryData : Parcelable {
     }
 
 
-    /**
-     * Custom OutputStream to calculate the size and hash of binary file
-     */
     protected inner class BinaryCountingOutputStream(out: OutputStream): CountingOutputStream(out) {
 
         private val mMessageDigest: MessageDigest
@@ -184,9 +181,6 @@ abstract class BinaryData : Parcelable {
 
     companion object {
         private val TAG = BinaryData::class.java.name
-        /**
-         * Maximum size of a binary data that can be stored in RAM (10 MB).
-         */
         const val MAX_BINARY_BYTE: ULong = 10485760u // 10 MB
         const val BASE64_FLAG = Base64.NO_WRAP
     }

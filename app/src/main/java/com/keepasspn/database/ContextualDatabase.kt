@@ -71,15 +71,11 @@ class ContextualDatabase: DatabaseInfo() {
     var snapFileDatabaseInfo: SnapFileDatabaseInfo? = null
         private set
 
-    /**
-     * Save the database file info
-     */
     fun saveDatabaseInfo(context: Context) {
         try {
             fileUri?.let {
                 snapFileDatabaseInfo = SnapFileDatabaseInfo.fromFileDatabaseInfo(
                     FileDatabaseInfo(context, it))
-                NoOpLog.i(TAG, "Database file saved $snapFileDatabaseInfo")
             }
         } catch (e: Exception) {
             NoOpLog.e(TAG, "Unable to save database info", e)
@@ -94,9 +90,6 @@ class ContextualDatabase: DatabaseInfo() {
         mDataModifiedSinceLastLoading.value = true
     }
 
-    /**
-     * Indicate that data in the database is up to date
-     */
     fun indicateUpToDateData() {
         mDataModifiedSinceLastLoading.value = false
     }
@@ -141,12 +134,6 @@ class ContextualDatabase: DatabaseInfo() {
         return null
     }
 
-    /**
-     * Build entry info to update.
-     * @param entryId The entry ID to update.
-     * @param registerInfo The registration info to use.
-     * @param actionDataOverwrite The action to perform when data is overwritten.
-     */
     suspend fun buildEntryInfoFrom(
         entryId: EntryId,
         registerInfo: RegisterInfo? = null,

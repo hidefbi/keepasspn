@@ -49,7 +49,6 @@ class BrandIconIndex(icons: List<BrandIcon>) {
     }
 
     companion object {
-        /** Known brand names that differ from the domain label */
         internal val MANUAL_ALIASES: Map<String, String> = mapOf(
             "twitter" to "x"
         )

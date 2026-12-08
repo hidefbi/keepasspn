@@ -20,9 +20,6 @@
  */
 package com.keepasspn.database.element.node
 
-/**
- * Type of available Nodes
- */
 enum class NodeType {
     GROUP, ENTRY
 }

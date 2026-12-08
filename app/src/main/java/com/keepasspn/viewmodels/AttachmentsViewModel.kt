@@ -38,9 +38,6 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
-/**
- * ViewModel to handle the attachments of an entry
- */
 class AttachmentsViewModel : ViewModel() {
 
     private val binaries = mutableListOf<BinaryData>()
@@ -62,9 +59,6 @@ class AttachmentsViewModel : ViewModel() {
         return tempAttachments.map { it.attachment }
     }
 
-    /**
-     * Assign attachments
-     */
     fun setAttachments(
         attachments: List<Attachment>,
         direction: StreamDirection

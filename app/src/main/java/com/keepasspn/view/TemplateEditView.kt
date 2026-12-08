@@ -190,7 +190,6 @@ class TemplateEditView @JvmOverloads constructor(
                 templateAttribute.default.toCharArray()
             else
                 fieldValue
-            // TODO edition and password generator at same time
             when (templateAttribute.action) {
                 TemplateAttributeAction.NONE -> {
                     setOnActionClickListener(null)

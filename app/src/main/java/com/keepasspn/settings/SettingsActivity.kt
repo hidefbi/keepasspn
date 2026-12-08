@@ -76,16 +76,6 @@ open class SettingsActivity
         lockView = findViewById(R.id.lock_button)
         footer = findViewById(R.id.screenshot_mode_banner)
 
-        // To apply navigation bar with background color
-        /* TODO Settings nav bar
-        setTransparentNavigationBar {
-            coordinatorLayout?.applyWindowInsets(EnumSet.of(
-                WindowInsetPosition.TOP_MARGINS,
-                WindowInsetPosition.BOTTOM_MARGINS,
-                WindowInsetPosition.START_MARGINS,
-                WindowInsetPosition.END_MARGINS,
-            ))
-        }*/
 
         mExternalFileHelper = ExternalFileHelper(this)
         mExternalFileHelper?.buildOpenDocument { selectedFileUri ->
@@ -177,10 +167,6 @@ open class SettingsActivity
         }
     }
 
-    /**
-     * Retrieve the main fragment to show in first
-     * @return The main fragment
-     */
     protected open fun retrieveMainFragment(): Fragment {
         return MainPreferenceFragment()
     }

@@ -20,9 +20,7 @@
 package com.keepasspn.database.backup
 
 enum class BackupDecision {
-    /** Neither the original document nor the private copy can be read. */
     UNAVAILABLE,
-    /** Load the original document. The private copy is refreshed from it afterwards. */
     USE_ORIGINAL,
     /** Load the private copy: it holds edits that have not been pushed to the original yet. */
     USE_BACKUP,

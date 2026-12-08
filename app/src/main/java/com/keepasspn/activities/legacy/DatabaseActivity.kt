@@ -73,9 +73,6 @@ abstract class DatabaseActivity : StylishActivity(), DatabaseRetrieval {
             }
         )
 
-    /**
-     * Custom ActivityResultLauncher to manage the database action
-     */
     protected inner class CredentialActivityResultLauncher(
         val builder: ActivityResultLauncher<Intent>
     ) : ActivityResultLauncher<Intent>() {
@@ -209,9 +206,6 @@ abstract class DatabaseActivity : StylishActivity(), DatabaseRetrieval {
         super.onSaveInstanceState(outState)
     }
 
-    /**
-     * Nullable function to retrieve a database
-     */
     open fun onUnknownDatabaseRetrieved(database: ContextualDatabase?) {
         // optional method implementation
     }

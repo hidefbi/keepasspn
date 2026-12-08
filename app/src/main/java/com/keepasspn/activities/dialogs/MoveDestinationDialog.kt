@@ -35,10 +35,6 @@ import androidx.appcompat.app.AlertDialog
 import com.keepasspn.R
 import com.keepasspn.database.element.GroupId
 
-/**
- * Lets the user choose the destination folder of a node, with a search field.
- * The user confirms the move before it happens.
- */
 object MoveDestinationDialog {
 
     class Destination(

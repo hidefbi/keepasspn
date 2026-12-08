@@ -23,12 +23,6 @@ package com.keepasspn.database.element
 import com.keepasspn.database.element.database.DatabaseKDBX
 import com.keepasspn.database.element.node.NodeIdUUID
 
-/**
- * Creation, lookup and placement of the entries and groups of the loaded database.
- *
- * The nodes belong to the database currently loaded, so they are read through
- * [kdbx] at each call, as the database may change.
- */
 internal class DatabaseNodes(
     private val kdbx: () -> DatabaseKDBX?,
 ) {

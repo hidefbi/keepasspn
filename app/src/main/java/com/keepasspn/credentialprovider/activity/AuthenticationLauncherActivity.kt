@@ -41,10 +41,6 @@ import com.keepasspn.view.toastError
 import com.keepasspn.viewmodels.UserVerificationViewModel
 import kotlinx.coroutines.launch
 
-/**
- * Abstract class to easily manage credential provider for authentication launcher,
- * Allow to retrieve User Verification in the ceremony
- */
 abstract class AuthenticationLauncherActivity: DatabaseLockActivity() {
 
     protected val userVerificationViewModel: UserVerificationViewModel by viewModels()

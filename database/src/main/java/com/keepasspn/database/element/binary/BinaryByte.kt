@@ -117,9 +117,6 @@ class BinaryByte : BinaryData {
         return result
     }
 
-    /**
-     * Custom OutputStream to calculate the size and hash of binary file
-     */
     private inner class ByteOutputStream(private val binaryCache: BinaryCache) : ByteArrayOutputStream() {
         override fun close() {
             binaryCache.setByteArray(mDataByteId, this.toByteArray())

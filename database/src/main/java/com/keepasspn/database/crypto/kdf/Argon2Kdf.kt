@@ -81,9 +81,6 @@ class Argon2Kdf(private val type: Type) : KdfEngine() {
             || version > MAX_VERSION.toInt())
             throw SecurityException("Version not in valid range")
 
-        // Not used
-        // val secretKey = parameters.getByteArray(PARAM_SECRET_KEY)
-        // val assocData = parameters.getByteArray(PARAM_ASSOC_DATA)
 
         val argonType = if (type == Type.ARGON2_ID) Argon2Type.ARGON2_ID else Argon2Type.ARGON2_D
 

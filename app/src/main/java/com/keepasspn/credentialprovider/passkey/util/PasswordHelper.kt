@@ -57,7 +57,6 @@ object PasswordHelper {
     ) {
         try {
             val mReplyIntent = Intent()
-            NoOpLog.d(javaClass.name, "Success Passkey manual selection")
             mReplyIntent.addPasswordInfo(
                 PasswordInfo(
                     username = entryInfo.username,
@@ -106,9 +105,6 @@ object PasswordHelper {
         )
     }
 
-    /**
-     * Retrieve the [androidx.credentials.CreatePasswordRequest] from the intent
-     */
     fun ProviderCreateCredentialRequest.retrievePasswordCreationComponent(): CreatePasswordRequest {
         val request = this
         if (request.callingRequest !is CreatePasswordRequest) {
@@ -117,9 +113,6 @@ object PasswordHelper {
         return request.callingRequest as CreatePasswordRequest
     }
 
-    /**
-     * Retrieve the [androidx.credentials.GetPasswordOption] from the intent
-     */
     fun ProviderGetCredentialRequest.retrievePasswordUsageComponent(): GetPasswordOption {
         val request = this
         if (request.credentialOptions.size != 1) {
@@ -147,7 +140,6 @@ object PasswordHelper {
                 ?: throw CreateCredentialUnknownException("could not retrieve request from intent")
         val callingAppInfo = getCredentialRequest.callingAppInfo
         val credentialOption = getCredentialRequest.retrievePasswordUsageComponent()
-        // TODO Get options
         getOrigin(
             callingAppInfo = callingAppInfo,
             context = context,

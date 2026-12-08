@@ -2,7 +2,6 @@ package com.keepasspn.viewmodels
 
 import android.app.Application
 import android.net.Uri
-import com.keepasspn.utils.NoOpLog
 import androidx.biometric.BiometricManager
 import androidx.biometric.BiometricPrompt
 import androidx.lifecycle.AndroidViewModel
@@ -54,7 +53,6 @@ class DeviceUnlockViewModel(application: Application): AndroidViewModel(applicat
     // Emits when the automatically opened biometric prompt is cancelled or fails
     val autoPromptFailed: SharedFlow<Unit> = _autoPromptFailed.asSharedFlow()
 
-    // TODO Retrieve credential storage from app database
     var credentialDatabaseStorage: CredentialStorage = CredentialStorage.DEFAULT
 
     val cipherDatabaseAction = CipherDatabaseAction.getInstance(getApplication())
@@ -124,9 +122,6 @@ class DeviceUnlockViewModel(application: Application): AndroidViewModel(applicat
         checkUnlockAvailability()
     }
 
-    /**
-     * Check unlock availability and change the current mode depending on device's state
-     */
     fun checkUnlockAvailability() {
         if (PreferencesUtil.isBiometricUnlockEnable(getApplication())) {
             // biometric not supported (by API level or hardware) so keep option hidden
@@ -214,7 +209,6 @@ class DeviceUnlockViewModel(application: Application): AndroidViewModel(applicat
     }
 
     fun connect(databaseUri: Uri?) {
-        NoOpLog.d(TAG, "Connect to device unlock")
         // To get device credential unlock result, only if same database uri
         if (databaseUri != null
             && PreferencesUtil.isDeviceUnlockEnable(getApplication())) {
@@ -227,7 +221,6 @@ class DeviceUnlockViewModel(application: Application): AndroidViewModel(applicat
     }
 
     fun disconnect() {
-        NoOpLog.d(TAG, "Disconnect from device unlock")
         showPendingIfNecessary()
         disconnectDatabase()
     }
@@ -485,7 +478,6 @@ class DeviceUnlockViewModel(application: Application): AndroidViewModel(applicat
     }
 
     companion object {
-        private val TAG = DeviceUnlockViewModel::class.java.simpleName
     }
 }
 

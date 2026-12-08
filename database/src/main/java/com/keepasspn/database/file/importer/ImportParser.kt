@@ -53,9 +53,6 @@ object ImportParser {
         }
     }
 
-    /**
-     * JSON files start with an object or an array, after an optional byte order mark and whitespace.
-     */
     fun detectFormat(bytes: ByteArray): ImportFormat {
         var i = 0
         if (bytes.size >= 3
@@ -73,9 +70,6 @@ object ImportParser {
         return if (first == 0x7B || first == 0x5B) ImportFormat.JSON else ImportFormat.CSV
     }
 
-    /**
-     * ZIP archives start with the local file header signature.
-     */
     private fun isZip(bytes: ByteArray): Boolean {
         return bytes.size >= 4
             && bytes[0] == 'P'.code.toByte()

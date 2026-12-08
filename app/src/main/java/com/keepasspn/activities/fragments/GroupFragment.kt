@@ -90,9 +90,6 @@ class GroupFragment : DatabaseFragment() {
         }
     }
 
-    /**
-     * Show the actions of [node] next to its row, after a long press.
-     */
     fun showNodeActions(
         node: SortedNodeInfo,
         title: String,
@@ -119,10 +116,6 @@ class GroupFragment : DatabaseFragment() {
         )
     }
 
-    /**
-     * Drags a node among the nodes of its kind. The rows make room while the dragged row moves
-     * and the new order is saved when the row is released.
-     */
     private inner class NodeTouchCallback : ItemTouchHelper.SimpleCallback(0, 0) {
 
         private var mDragStartPosition = RecyclerView.NO_POSITION
@@ -198,9 +191,6 @@ class GroupFragment : DatabaseFragment() {
         }
     }
 
-    /**
-     * Whether the node can be dragged to another position right now.
-     */
     private fun canReorder(node: SortedNodeInfo): Boolean {
         val adapter = mAdapter ?: return false
         val allowed = if (node is GroupInfo && !TotpSummary.isSummary(node)) {
@@ -211,10 +201,6 @@ class GroupFragment : DatabaseFragment() {
         return allowed && mGroupViewModel.isMovable(node)
     }
 
-    /**
-     * Watches the touch stream after a long press. Once the popup is open, a move beyond the
-     * touch slop closes it and starts dragging the row under the finger.
-     */
     private val mLongPressTouchListener = object : RecyclerView.OnItemTouchListener {
         override fun onInterceptTouchEvent(recyclerView: RecyclerView, event: MotionEvent): Boolean {
             when (event.actionMasked) {

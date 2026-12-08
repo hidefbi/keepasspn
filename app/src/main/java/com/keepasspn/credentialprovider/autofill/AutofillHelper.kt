@@ -168,7 +168,6 @@ object AutofillHelper {
             @Suppress("DEPRECATION")
             setValue(id, autofillValue)
         }
-        NoOpLog.d(TAG, "Set Autofill value $autofillValue for id $id")
         return this
     }
 
@@ -349,7 +348,6 @@ object AutofillHelper {
         }
 
         val dataset = datasetBuilder.build()
-        NoOpLog.d(TAG, "Autofill Dataset $dataset created")
         return dataset
     }
 
@@ -362,10 +360,6 @@ object AutofillHelper {
         return entryInfo.otpModel?.takeIf { it.type == OtpType.TOTP }
     }
 
-    /**
-     * Wraps the filled dataset behind an authentication step, which copies the TOTP code
-     * in the foreground and then returns [filledDataset] to the autofill framework.
-     */
     private fun buildTotpCopyDataset(
         context: Context,
         database: ContextualDatabase,
@@ -394,10 +388,6 @@ object AutofillHelper {
         )
     }
 
-    /**
-     * Dataset that requires an authentication before filling.
-     * The fields are left empty, the authentication result provides the dataset to fill.
-     */
     private fun buildAuthDatasetForEntry(
         context: Context,
         database: ContextualDatabase,
@@ -628,7 +618,6 @@ object AutofillHelper {
                         datasetBuilder.setAuthentication(pendingIntent.intentSender)
                     }
                     val dataset = datasetBuilder.build()
-                    NoOpLog.d(TAG, "Autofill Dataset for manual selection $dataset created")
                     responseBuilder.addDataset(dataset)
                 }
             }
@@ -642,9 +631,6 @@ object AutofillHelper {
         }
     }
 
-    /**
-     * Build the Autofill response
-     */
     fun buildResponse(
         context: Context,
         autofillComponent: AutofillComponent,

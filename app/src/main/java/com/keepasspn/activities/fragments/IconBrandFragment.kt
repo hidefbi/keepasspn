@@ -40,10 +40,6 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-/**
- * Shows the brand icon matching the web address of the entry being edited.
- * Selecting it stores the drawn brand as a custom icon of the database.
- */
 class IconBrandFragment : DatabaseFragment() {
 
     private val iconPickerViewModel: IconPickerViewModel by activityViewModels()
@@ -97,7 +93,6 @@ class IconBrandFragment : DatabaseFragment() {
         cardView.visibility = View.GONE
     }
 
-    /** Card background and text color of the current theme, used when a brand color is too dark */
     private fun themeColors(): Pair<Int?, Int?> {
         val view = view ?: return Pair(null, null)
         return Pair(

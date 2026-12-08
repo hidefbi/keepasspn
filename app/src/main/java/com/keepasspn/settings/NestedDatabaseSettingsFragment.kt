@@ -145,7 +145,6 @@ class NestedDatabaseSettingsFragment : NestedSettingsFragment(), DatabaseRetriev
                 }
                 R.id.menu_app_settings -> {
                     // Check the time lock before launching settings
-                    // TODO activity menu
                     (activity as SettingsActivity?)?.let {
                         SettingsActivity.launch(it, true)
                     }
@@ -208,7 +207,6 @@ class NestedDatabaseSettingsFragment : NestedSettingsFragment(), DatabaseRetriev
                                         }
                                         else -> {}
                                     }
-                                    // TODO Settings in compose
                                     @Suppress("DEPRECATION")
                                     mSettingsViewModel.dialogFragment?.let { dialogFragment ->
                                         dialogFragment.setTargetFragment(
@@ -369,7 +367,6 @@ class NestedDatabaseSettingsFragment : NestedSettingsFragment(), DatabaseRetriev
                 isChecked = database.isRecycleBinEnabled
                 isEnabled = if (!mDatabaseReadOnly) {
                     setOnPreferenceChangeListener { _, newValue ->
-                        // TODO In ViewModel
                         val recycleBinEnabled = newValue as Boolean
                         database.enableRecycleBin(recycleBinEnabled, resources.getString(R.string.recycle_bin))
                         refreshRecycleBinGroup(database)
@@ -402,7 +399,6 @@ class NestedDatabaseSettingsFragment : NestedSettingsFragment(), DatabaseRetriev
                 isChecked = database.isTemplatesEnabled
                 isEnabled = if (!mDatabaseReadOnly) {
                     setOnPreferenceChangeListener { _, newValue ->
-                        // TODO In ViewModel
                         val templatesEnabled = newValue as Boolean
                         database.enableTemplates(templatesEnabled,
                             resources.getString(R.string.templates)
@@ -562,7 +558,6 @@ class NestedDatabaseSettingsFragment : NestedSettingsFragment(), DatabaseRetriev
         return view
     }
 
-    // TODO check error
     override fun onDatabaseActionFinished(
         database: ContextualDatabase,
         actionTask: String,

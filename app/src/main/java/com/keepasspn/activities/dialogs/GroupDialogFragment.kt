@@ -77,7 +77,6 @@ class GroupDialogFragment : DatabaseDialogFragment() {
             searchableView.visibility = View.GONE
         }
 
-        // TODO Auto-Type
         /*
         if (database?.allowAutoType() == true) {
             autoTypeLabelView.visibility = View.VISIBLE

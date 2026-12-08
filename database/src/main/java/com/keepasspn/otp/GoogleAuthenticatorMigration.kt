@@ -57,14 +57,6 @@ object GoogleAuthenticatorMigration {
     private const val WIRE_LENGTH_DELIMITED = 2
     private const val WIRE_FIXED32 = 5
 
-    /**
-     * Accounts read from one QR code.
-     * @param accounts The OTP models that could be read.
-     * @param skipped The number of accounts that use an unsupported setting (e.g. MD5).
-     * @param batchIndex The position of this QR code in the export, starting at 0.
-     * @param batchSize The number of QR codes in the export.
-     * @param batchId Identifier shared by all the QR codes of one export.
-     */
     class MigrationBatch(
         val accounts: List<OtpModel>,
         val skipped: Int,
@@ -73,17 +65,10 @@ object GoogleAuthenticatorMigration {
         val batchId: Int
     )
 
-    /**
-     * Tell if [text] looks like a Google Authenticator migration link.
-     */
     fun isMigrationUri(text: String): Boolean {
         return text.trim().startsWith(MIGRATION_SCHEME, ignoreCase = true)
     }
 
-    /**
-     * Parse one migration link.
-     * @throws IllegalArgumentException if the link or its payload is malformed.
-     */
     @Throws(IllegalArgumentException::class)
     fun parse(uri: String): MigrationBatch {
         val query = uri.trim().substringAfter('?', missingDelimiterValue = "")
@@ -219,9 +204,6 @@ object GoogleAuthenticatorMigration {
         return output.toByteArray()
     }
 
-    /**
-     * Minimal protobuf reader, enough for the MigrationPayload message.
-     */
     private class ProtoReader(private val bytes: ByteArray) {
         private var position = 0
 

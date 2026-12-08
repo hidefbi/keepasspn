@@ -102,9 +102,6 @@ internal object ImportValues {
         }
     }
 
-    /**
-     * Compact JSON text of a value read by [SafeJsonParser].
-     */
     fun json(value: Any?): String {
         val out = StringBuilder()
         write(value, out)

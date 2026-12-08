@@ -24,12 +24,6 @@ import com.keepasspn.database.element.binary.AttachmentPool
 import com.keepasspn.database.element.binary.BinaryData
 import com.keepasspn.database.element.database.DatabaseKDBX
 
-/**
- * Binary attachments of the loaded database.
- *
- * The attachments belong to the database currently loaded, so they are read through
- * [kdbx] at each call, as the database may change.
- */
 internal class DatabaseAttachments(
     private val kdbx: () -> DatabaseKDBX?,
     private val compressionForNewEntry: () -> Boolean,

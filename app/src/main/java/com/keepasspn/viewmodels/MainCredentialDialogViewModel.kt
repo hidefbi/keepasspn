@@ -9,10 +9,6 @@ import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.launch
 
-/**
- * ViewModel for the Main Credential Dialog
- * Easily retrieves main credential from the database identified by its URI
- */
 class MainCredentialDialogViewModel: ViewModel() {
 
     private val mMainCredentialMainCredentialEvent = MutableSharedFlow<MainCredentialEvent>()

@@ -40,9 +40,6 @@ object ImportTempFile {
     private const val PREFIX = "import-"
     private const val SUFFIX = ".tmp"
 
-    /**
-     * Copies [input] into a new private file. Throws if the input is larger than the import limit.
-     */
     fun copyFrom(context: Context, input: InputStream): File {
         val file = File(context.noBackupFilesDir, PREFIX + UUID.randomUUID().toString() + SUFFIX)
         try {
@@ -70,9 +67,6 @@ object ImportTempFile {
         }
     }
 
-    /**
-     * Deletes [file] if it exists. Returns true when nothing is left on disk.
-     */
     fun delete(file: File?): Boolean {
         if (file == null || !file.exists()) return true
         return file.delete()

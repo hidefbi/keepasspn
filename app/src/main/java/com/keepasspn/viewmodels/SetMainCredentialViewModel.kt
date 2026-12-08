@@ -34,10 +34,6 @@ import kotlinx.coroutines.flow.asSharedFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 
-/**
- * ViewModel for the Set Main Credential Dialog
- * Manages the UI state and confirmation dialogs to survive orientation changes.
- */
 class SetMainCredentialViewModel : ViewModel() {
 
     private var masterPassword: CharArray? = null
@@ -61,9 +57,6 @@ class SetMainCredentialViewModel : ViewModel() {
         _confirmationState.value = ConfirmationState.Showing(ConfirmationType.KEYFILE_LENGTH, length)
     }
 
-    /**
-     * Dismiss the current confirmation dialog.
-     */
     fun dismissConfirmation() {
         _confirmationState.value = ConfirmationState.None
     }
@@ -84,9 +77,6 @@ class SetMainCredentialViewModel : ViewModel() {
         this.hardwareKey = hardwareKey
     }
 
-    /**
-     * Validate and approve the main credential.
-     */
     fun validateAndApprove(
         passwordChecked: Boolean,
         keyFileChecked: Boolean,
@@ -146,9 +136,6 @@ class SetMainCredentialViewModel : ViewModel() {
         }
     }
 
-    /**
-     * Confirm the main credential after successful validation or user confirmation.
-     */
     fun confirmMainCredential() {
         viewModelScope.launch {
             _onMainCredentialAssigned.emit(MainCredential(
@@ -160,9 +147,6 @@ class SetMainCredentialViewModel : ViewModel() {
         }
     }
 
-    /**
-     * Clear all credentials.
-     */
     fun clearCredentials() {
         masterPassword?.clear()
         masterPassword = null
@@ -174,35 +158,18 @@ class SetMainCredentialViewModel : ViewModel() {
         clearCredentials()
     }
 
-    /**
-     * Represents the state of the confirmation dialog.
-     */
     sealed class ConfirmationState {
-        /**
-         * No confirmation is currently showing.
-         */
         object None : ConfirmationState()
 
-        /**
-         * A confirmation dialog is currently showing.
-         * @property type The type of confirmation.
-         * @property data Optional data associated with the confirmation (e.g., file length).
-         */
         data class Showing(val type: ConfirmationType, val data: Long? = null) : ConfirmationState()
     }
 
-    /**
-     * Types of confirmation dialogs.
-     */
     enum class ConfirmationType {
         EMPTY_PASSWORD,
         NO_KEY,
         KEYFILE_LENGTH
     }
 
-    /**
-     * Types of validation errors.
-     */
     sealed class ValidationError {
         object PasswordsDoNotMatch : ValidationError()
         object NoKeyFileSelected : ValidationError()

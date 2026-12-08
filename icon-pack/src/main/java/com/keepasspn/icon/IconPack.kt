@@ -54,9 +54,6 @@ class IconPack(packageName: String, resources: Resources, resourceId: Int) {
 
     private val tintable: Boolean
 
-    /**
-     * @return int Get the default icon resource id
-     */
     val defaultIconId: Int
         get() = iconToResId(0)
 
@@ -92,11 +89,6 @@ class IconPack(packageName: String, resources: Resources, resourceId: Int) {
         )
     }
 
-    /**
-     * Determine if each icon in the pack can be tint
-     *
-     * @return true if icons are tintable
-     */
     fun tintable(): Boolean {
         return tintable
     }
@@ -105,12 +97,6 @@ class IconPack(packageName: String, resources: Resources, resourceId: Int) {
         return icons.size()
     }
 
-    /**
-     * Icon as a resourceId
-     *
-     * @param iconId Icon database Id of the icon to retrieve
-     * @return int resourceId
-     */
     fun iconToResId(iconId: Int): Int {
         return icons.get(iconId, R.drawable.ic_blank_32dp)
     }

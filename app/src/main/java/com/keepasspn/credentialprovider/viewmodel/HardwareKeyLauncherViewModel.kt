@@ -56,7 +56,6 @@ class HardwareKeyLauncherViewModel(application: Application): CredentialLauncher
             challenge.fill(32, 32, 64)
         }
         mUiState.value = UIState.LaunchChallengeActivityForResponse(challenge)
-        NoOpLog.d(TAG, "Challenge sent")
     }
 
     override fun manageSelectionResult(
@@ -68,7 +67,6 @@ class HardwareKeyLauncherViewModel(application: Application): CredentialLauncher
         if (activityResult.resultCode == RESULT_OK) {
             val challengeResponse: ByteArray? =
                 activityResult.data?.getByteArrayExtra(HARDWARE_KEY_RESPONSE_KEY)
-            NoOpLog.d(TAG, "Response form challenge")
             mUiState.value = UIState.OnChallengeResponded(challengeResponse)
         } else {
             NoOpLog.e(TAG, "Response from challenge error")

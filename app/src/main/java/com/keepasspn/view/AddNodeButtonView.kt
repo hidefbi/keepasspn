@@ -169,28 +169,18 @@ class AddNodeButtonView @JvmOverloads constructor(context: Context,
             addButtonView?.hide(onAddButtonVisibilityChangedListener)
     }
 
-    /**
-     * Start the animation to close the button
-     */
     fun openButtonIfClose() {
         if (state == State.CLOSE) {
             startGlobalAnimation()
         }
     }
 
-    /**
-     * Start the animation to close the button
-     */
     fun closeButtonIfOpen() {
         if (state == State.OPEN) {
             startGlobalAnimation()
         }
     }
 
-    /**
-     * Enable or not the possibility to add an entry by pressing a button
-     * @param enable true to enable
-     */
     fun enableAddEntry(enable: Boolean) {
         this.addEntryEnable = enable
         if (enable && addEntryView.visibility != View.VISIBLE)
@@ -198,10 +188,6 @@ class AddNodeButtonView @JvmOverloads constructor(context: Context,
         disableViewIfNoAddAvailable()
     }
 
-    /**
-     * Enable or not the possibility to add a group by pressing a button
-     * @param enable true to enable
-     */
     fun enableAddGroup(enable: Boolean) {
         this.addGroupEnable = enable
         if (enable && addGroupView.visibility != View.VISIBLE)
@@ -209,10 +195,6 @@ class AddNodeButtonView @JvmOverloads constructor(context: Context,
         disableViewIfNoAddAvailable()
     }
 
-    /**
-     * Enable or not the possibility to open the credentials generator by pressing a button
-     * @param enable true to enable
-     */
     fun enableAddCredentials(enable: Boolean) {
         this.addCredentialsEnable = enable
         if (enable && addCredentialsView.visibility != View.VISIBLE)
@@ -220,10 +202,6 @@ class AddNodeButtonView @JvmOverloads constructor(context: Context,
         disableViewIfNoAddAvailable()
     }
 
-    /**
-     * Enable or not the PGP tools shortcut
-     * @param enable true to enable
-     */
     fun enableAddPgp(enable: Boolean) {
         this.addPgpEnable = enable
         if (enable && addPgpView.visibility != View.VISIBLE)

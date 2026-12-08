@@ -216,9 +216,6 @@ class EntrySelectionViewModel(application: Application): CredentialLauncherViewM
         )
     }
 
-    /**
-     * A search or an OTP sent by another app waits for the user to say yes. Nothing is searched before that.
-     */
     private fun requestExternalSearch(database: ContextualDatabase?, webDomain: String?, otpString: String?) {
         if (webDomain == null && otpString == null) {
             launchSelection(database, null, null)
@@ -267,7 +264,6 @@ class EntrySelectionViewModel(application: Application): CredentialLauncherViewM
             when (activityResult.resultCode) {
                 RESULT_OK -> {
                     withContext(Dispatchers.IO) {
-                        NoOpLog.d(TAG, "Magikeyboard selection result")
                         if (intent == null)
                             throw IOException("Intent is null")
                         val entries = intent.retrieveAndRemoveEntries(database)
@@ -295,7 +291,6 @@ class EntrySelectionViewModel(application: Application): CredentialLauncherViewM
             when (activityResult.resultCode) {
                 RESULT_OK -> {
                     // Empty data result
-                    // TODO Show Toast indicating value is saved
                     withContext(Dispatchers.Main) {
                         setResult(Intent(), lockDatabase = false)
                     }

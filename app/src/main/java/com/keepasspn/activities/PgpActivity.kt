@@ -455,7 +455,6 @@ class PgpActivity : DatabaseLockActivity() {
         dropPgpFiles()
     }
 
-    /** Cancels a run and removes the files and session keys of this screen. */
     private fun dropPgpFiles() {
         cancelRequested = true
         releaseFiles()
@@ -857,10 +856,6 @@ class PgpActivity : DatabaseLockActivity() {
         }
     }
 
-    /**
-     * The passphrase is in hand, so old protection can be fixed before the action runs. A wrong
-     * passphrase fails the fix quietly and the action reports it.
-     */
     private fun useWithPassphrase(
         info: EntryInfo,
         secret: String,
@@ -985,7 +980,6 @@ class PgpActivity : DatabaseLockActivity() {
         )
     }
 
-    /** The tab bar is a light green gradient. */
     private fun styleTabs() {
         val density = resources.displayMetrics.density
         tabBar.background = GradientDrawable(
@@ -999,10 +993,6 @@ class PgpActivity : DatabaseLockActivity() {
         }
     }
 
-    /**
-     * The selected tab is a filled pill with white text, the others are plain text. The text is centred
-     * in code too, the screen style can override the gravity set in the layout.
-     */
     private fun styleTab(view: TextView, selected: Boolean) {
         val density = resources.displayMetrics.density
         view.gravity = Gravity.CENTER
@@ -1021,7 +1011,6 @@ class PgpActivity : DatabaseLockActivity() {
         }
     }
 
-    /** The button under the input does what the tab says. */
     private fun runAction() {
         when (currentTab) {
             Tab.ENCRYPT -> showRecipientsDialog()
@@ -1262,10 +1251,6 @@ class PgpActivity : DatabaseLockActivity() {
         if (input.isText) PgpWorkspace.wipe(input.file)
     }
 
-    /**
-     * Clears what is on this page: text boxes, picked files and the result.
-     * Keys stay in the database.
-     */
     private fun clearPage() {
         releaseFiles()
         inputText.setText("")
@@ -1275,9 +1260,6 @@ class PgpActivity : DatabaseLockActivity() {
         statusView.text = ""
     }
 
-    /**
-     * Deletes the picked files, the temp text and the result, and hides them. The text boxes stay.
-     */
     private fun releaseFiles() {
         toolsFile?.file?.let { PgpWorkspace.wipe(it) }
         toolsFile = null
@@ -1318,7 +1300,6 @@ class PgpActivity : DatabaseLockActivity() {
         statusView.text = ""
     }
 
-    /** Reads a result file as text. The bytes are cleared once they are decoded. */
     private fun decodeFile(file: File): String? {
         val bytes = file.readBytes()
         return try {

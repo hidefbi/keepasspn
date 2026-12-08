@@ -45,12 +45,6 @@ object PrivilegedAllowLists {
         }
     }
 
-    /**
-     * Get the origin from a predefined privileged allow list
-     *
-     * @param callingAppInfo CallingAppInfo to verify and retrieve the specific Origin
-     * @param inputStream File input stream containing the origin list as JSON
-     */
     private fun getOriginFromPrivilegedAllowListStream(
         callingAppInfo: CallingAppInfo,
         inputStream: InputStream
@@ -106,11 +100,6 @@ object PrivilegedAllowLists {
         )
     }
 
-    /**
-     * Retrieves a list of predefined AndroidPrivilegedApp objects from an asset JSON file.
-     *
-     * @param inputStream File input stream containing the origin list as JSON
-     */
     private fun retrievePrivilegedApps(
         inputStream: InputStream
     ): List<AndroidPrivilegedApp> {
@@ -118,11 +107,6 @@ object PrivilegedAllowLists {
         return AndroidPrivilegedApp.extractPrivilegedApps(jsonObject)
     }
 
-    /**
-     * Retrieves a list of predefined AndroidPrivilegedApp objects from a context
-     *
-     * @param context Context for file operations.
-     */
     fun retrievePredefinedPrivilegedApps(
         context: Context
     ): List<AndroidPrivilegedApp> {
@@ -137,18 +121,12 @@ object PrivilegedAllowLists {
         }
     }
 
-    /**
-     * Retrieves a list of AndroidPrivilegedApp objects from the custom JSON file.
-     *
-     * @param context Context for file operations.
-     */
     fun retrieveCustomPrivilegedApps(
         context: Context
     ): List<AndroidPrivilegedApp> {
         return try {
             retrievePrivilegedApps(File(context.filesDir, FILE_NAME_PRIVILEGED_APPS_CUSTOM).inputStream())
         } catch (e: Exception) {
-            NoOpLog.i(PrivilegedAllowLists::class.simpleName, "No custom privileged apps", e)
             emptyList()
         }
     }

@@ -27,39 +27,17 @@ import com.keepasspn.database.element.node.NodeNaturalOrderInterface
 import com.keepasspn.database.element.node.NodeTimeInterface
 import com.keepasspn.database.element.node.Nodes
 
-/**
- * Interface for node information that includes sorting and hierarchy data.
- * Combines time tracking and natural ordering capabilities.
- */
 interface SortedNodeInfo : NodeTimeInterface, NodeNaturalOrderInterface {
-    /**
-     * Unique identifier for the node.
-     */
     val nodeId: NodeId<*>
 
-    /**
-     * The title of the node.
-     */
     val title: String
 
-    /**
-     * The icon associated with the node.
-     */
     val icon: IconImage
 
-    /**
-     * Tags associated with the node.
-     */
     val tags: Tags
 
-    /**
-     * The path of the node in the database.
-     */
     val path: String?
 
-    /**
-     * Whether the node is currently references in another node or defined as recyclerBin or templates group
-     */
     val isReferenced: Boolean
 }
 

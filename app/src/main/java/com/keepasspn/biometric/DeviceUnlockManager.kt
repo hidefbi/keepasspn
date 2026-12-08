@@ -167,7 +167,6 @@ class DeviceUnlockManager(private var appContext: Context) {
                 } catch (e: Exception) {
                     if (isUserNotAuthenticatedException(deviceCredentialUnlockEnable, e)) {
                         // Show the prompt without initialized cipher device credential legacy
-                        NoOpLog.i(TAG, "User not authenticated, will initialize cipher after prompt")
                     } else {
                         throw e
                     }
@@ -250,7 +249,6 @@ class DeviceUnlockManager(private var appContext: Context) {
                     cipher.init(Cipher.DECRYPT_MODE, secretKey, decryptParameterSpec(ivSpecValue))
                 } catch (e: Exception) {
                     if (isUserNotAuthenticatedException(deviceCredentialUnlockEnable, e)) {
-                        NoOpLog.i(TAG, "User not authenticated, will initialize cipher after prompt")
                     } else {
                         throw e
                     }

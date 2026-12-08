@@ -41,9 +41,6 @@ object ImportOtpPrompt {
             .show()
     }
 
-    /**
-     * Same prompt, used when the scanner is opened from an OTP entry.
-     */
     fun showForEntry(context: Context, onStart: () -> Unit) {
         AlertDialog.Builder(context)
             .setTitle(R.string.import_otp_prompt_title)

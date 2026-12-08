@@ -25,32 +25,17 @@ import android.os.Parcelable
 import com.keepasspn.utils.readListCompat
 import com.keepasspn.utils.writeListCompat
 
-/**
- * Data model for a group containing search results.
- * This class inherits from [GroupInfo] and specifically manages a list of [SortedEntryInfo] matching a search query.
- */
 class SearchGroupInfo : GroupInfo {
 
     private val entriesResult = mutableListOf<SortedEntryInfo>()
 
-    /**
-     * Default constructor.
-     */
     constructor(): super()
 
-    /**
-     * Copy constructor.
-     * @param groupToCopy The [SearchGroupInfo] instance to copy.
-     */
     constructor(groupToCopy: SearchGroupInfo): super(groupToCopy) {
         this.entriesResult.clear()
         this.entriesResult.addAll(groupToCopy.entriesResult)
     }
 
-    /**
-     * Parcelable constructor.
-     * @param parcel The parcel to read from.
-     */
     constructor(parcel: Parcel): super(parcel) {
         parcel.readListCompat(entriesResult)
     }
@@ -64,16 +49,8 @@ class SearchGroupInfo : GroupInfo {
         this.entriesResult.add(result)
     }
 
-    /**
-     * Retrieves the list of search results.
-     * @return A list of [SortedEntryInfo].
-     */
     fun getSearchResults(): List<SortedEntryInfo> = this.entriesResult
 
-    /**
-     * Retrieves the number of search results.
-     * @return The size of the search results list.
-     */
     fun numberOfSearchResults(): Int = this.entriesResult.size
 
     override fun equals(other: Any?): Boolean {

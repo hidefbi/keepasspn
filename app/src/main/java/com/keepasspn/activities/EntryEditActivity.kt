@@ -639,9 +639,6 @@ class EntryEditActivity : DatabaseLockActivity() {
         mEntryEditViewModel.setupOtp()
     }
 
-    /**
-     * Validate the new entry or update an existing entry in the database
-     */
     private fun requestEntryValidation() {
         mAttachmentFileBinderManager?.stopUploadAllAttachments()
         mEntryEditViewModel.requestEntryValidation()
@@ -829,9 +826,6 @@ class EntryEditActivity : DatabaseLockActivity() {
             }
         }
 
-        /**
-         * Launch EntryEditActivity to update an existing entry or to add a new entry in an existing group
-         */
         fun launch(
             activity: Activity,
             database: ContextualDatabase,
@@ -851,9 +845,6 @@ class EntryEditActivity : DatabaseLockActivity() {
             }
         }
 
-        /**
-         * Launch EntryEditActivity to add a new entry in special selection
-         */
         fun launchForSelection(
             context: Context,
             database: ContextualDatabase,
@@ -877,9 +868,6 @@ class EntryEditActivity : DatabaseLockActivity() {
             }
         }
 
-        /**
-         * Launch EntryEditActivity to update an updated entry or register a new entry (from autofill)
-         */
         fun launchForRegistration(
             context: Context,
             database: ContextualDatabase,

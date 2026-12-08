@@ -25,10 +25,6 @@ import kotlinx.coroutines.withContext
 import mozilla.components.lib.publicsuffixlist.PublicSuffixList
 import org.json.JSONObject
 
-/**
- * Returns the host of a web address, with or without scheme, path, port or user.
- * For example "https://www.GitHub.com/login" gives "github.com".
- */
 internal fun hostOf(address: String): String? {
     var rest = address.trim()
     if (rest.contains("://")) rest = rest.substringAfter("://")

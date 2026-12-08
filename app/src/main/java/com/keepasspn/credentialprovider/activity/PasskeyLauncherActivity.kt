@@ -191,14 +191,10 @@ class PasskeyLauncherActivity : AuthenticationLauncherActivity() {
         when (actionTask) {
             ACTION_DATABASE_UPDATE_ENTRY_TASK -> {
                 // TODO When auto save is enabled, WARNING filter by the calling activity
-                // passkeyLauncherViewModel.autoSelectPasskey(result, database)
             }
         }
     }
 
-    /**
-     * Display a dialog that asks the user to add an app to the list of privileged apps.
-     */
     private fun showAppPrivilegedDialog(
         temptingApp: AndroidPrivilegedApp
     ) {
@@ -233,9 +229,6 @@ class PasskeyLauncherActivity : AuthenticationLauncherActivity() {
         }.create().show()
     }
 
-    /**
-     * Display a dialog that asks the user to add an app signature in an existing passkey
-     */
     private fun showAppSignatureDialog(
         temptingApp: AppOrigin,
         nodeId: EntryId

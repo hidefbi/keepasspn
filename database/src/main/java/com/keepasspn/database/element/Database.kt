@@ -114,9 +114,6 @@ open class Database {
         icons.buildNewCustomIcon(result)
     }
 
-    /**
-     * Same as [buildNewCustomIcon], with the icon given a [name]
-     */
     fun buildNewCustomIcon(name: String, result: (IconImageCustom?, BinaryData?) -> Unit) {
         icons.buildNewCustomIcon(name, result)
     }
@@ -405,10 +402,6 @@ open class Database {
         mDatabaseKDBX?.notifySettingsChange()
     }
 
-    /**
-     * Determine if a configurable RecycleBin is available or not for this version of database
-     * @return true if a configurable RecycleBin available
-     */
     val allowConfigurableRecycleBin: Boolean
         get() = mDatabaseKDBX != null
 
@@ -436,10 +429,6 @@ open class Database {
         kdbx = { mDatabaseKDBX }
     )
 
-    /**
-     * Determine if a configurable templates group is available or not for this version of database
-     * @return true if a configurable templates group available
-     */
     val allowTemplatesGroup: Boolean
         get() = templatesSettings.allowTemplatesGroup
 
@@ -785,20 +774,10 @@ open class Database {
         ensureRecycleBinExists = { title -> ensureRecycleBinExists(title) }
     )
 
-    /**
-     * @return A duplicate entry with the same values, a new random UUID and a new parent
-     * @param entryToCopy
-     * @param newParent
-     */
     fun copyEntryTo(entryToCopy: Entry, newParent: Group): Entry {
         return nodeActions.copyEntryTo(entryToCopy, newParent)
     }
 
-    /**
-     * @return A duplicate group with the same values, a new random UUID and a new parent
-     * @param groupToCopy
-     * @param newParent
-     */
     fun copyGroupTo(groupToCopy: Group, newParent: Group): Group {
         return nodeActions.copyGroupTo(groupToCopy, newParent)
     }
@@ -859,9 +838,6 @@ open class Database {
         }
     }
 
-    /**
-     * @return true if database allows custom field
-     */
     fun allowEntryCustomFields(): Boolean {
         return mDatabaseKDBX != null
     }
