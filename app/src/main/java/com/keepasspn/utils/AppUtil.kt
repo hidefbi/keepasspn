@@ -124,7 +124,7 @@ object AppUtil {
             }
         }
 
-        return browserList.distinctBy { it.packageName } // Ensure uniqueness just in case
+        return browserList.distinctBy { it.packageName }
     }
 
     @RequiresApi(Build.VERSION_CODES.P)
@@ -193,14 +193,6 @@ object AppUtil {
         else searchInfo
     }
 
-    /**
-     * Get a safe memory limit for the device in bytes.
-     * The limit is calculated based on available RAM and a ratio.
-     *
-     * @param maxMemory Optional manual maximum memory limit.
-     * @param maxRatio Ratio of available RAM to allow (0.0 to 1.0).
-     * @return Safe memory limit in bytes.
-     */
     fun Context.getSafeMemoryLimit(
         maxMemory: ULong? = null,
         maxRatio: Float = 1.0f,
@@ -216,12 +208,6 @@ object AppUtil {
         return min(maxMemory, deviceSafeLimit)
     }
 
-    /**
-     * Get a safe memory limit for the device in bytes based on an operation type.
-     *
-     * @param type The type of operation requiring memory (KDF, BINARY, etc.).
-     * @return Safe memory limit in bytes.
-     */
     fun Context.getSafeMemoryLimit(type: Limits.LimitOperationType): ULong {
         return applicationContext.getSafeMemoryLimit(type.maxMemory, type.ratioAvailableMemory)
     }
@@ -230,14 +216,6 @@ object AppUtil {
         return Runtime.getRuntime().availableProcessors().toLong()
     }
 
-    /**
-     * Determine if a memory allocation for a binary element is safe given current resources.
-     *
-     * @param memoryWanted Memory wanted in bytes.
-     * @param maxMemory Manual memory limit.
-     * @param maxRatio Ratio of memory deemed secure to the device's available memory.
-     * @return true if memory can be allocated in RAM, false otherwise.
-     */
     fun Context.isMemorySufficient(
         memoryWanted: ULong,
         maxMemory: ULong,
@@ -248,13 +226,6 @@ object AppUtil {
         return memoryWanted <= applicationContext.getSafeMemoryLimit(maxMemory, maxRatio)
     }
 
-    /**
-     * Determine if a memory allocation for a binary element is safe given an operation type.
-     *
-     * @param memoryWanted Memory wanted in bytes.
-     * @param operationType The type of operation requiring memory.
-     * @return true if memory can be allocated in RAM, false otherwise.
-     */
     fun Context.isMemorySufficient(
         memoryWanted: ULong,
         operationType: Limits.LimitOperationType,

@@ -1,3 +1,7 @@
+/*
+ * Copyright 2026 hidefbi
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 package com.keepasspn.settings.preferencedialogfragment.viewmodel
 
 import android.app.Application
@@ -26,7 +30,6 @@ class PasskeysPrivilegedAppsViewModel(application: Application): AndroidViewMode
         viewModelScope.launch {
             val predefinedPrivilegedApps = retrievePredefinedPrivilegedApps(getApplication())
             val customPrivilegedApps = retrieveCustomPrivilegedApps(getApplication())
-            // Only retrieve browser apps that are not already in the predefined list
             val browserApps = getInstalledBrowsersWithSignatures(getApplication()).filter {
                 predefinedPrivilegedApps.none { privilegedApp ->
                     privilegedApp.packageName == it.packageName

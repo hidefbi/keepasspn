@@ -94,13 +94,6 @@ data class MasterCredential(
         return getCheckKey(password, encoding)
     }
 
-    /**
-     * Build the master key from the master credential parts.
-     * @param encoding The character encoding for the password.
-     * @param transformSeed The transform seed for the hardware key challenge.
-     * @param challengeResponseRetriever The hardware key challenge retriever.
-     * @return The SHA-256 hash of all key parts.
-     */
     fun toMasterKey(
         encoding: Charset,
         transformSeed: ByteArray?,
@@ -190,13 +183,6 @@ data class MasterCredential(
             return res
         }
 
-        /**
-         * Retrieve the key from a password.
-         * @param key The password to hash.
-         * @param encoding The character encoding to use.
-         * @return The SHA-256 hash of the password.
-         * @throws IOException If the encoding or hashing fails.
-         */
         @Throws(IOException::class)
         fun retrievePasswordKey(
             key: CharArray,
@@ -251,23 +237,11 @@ data class MasterCredential(
             }
         }
 
-        /**
-         * Retrieve the key from hardware key data.
-         * @param keyData The data provided by the hardware key.
-         * @return The SHA-256 hash of the key data.
-         */
         @Throws(IOException::class)
         fun retrieveHardwareKey(keyData: ByteArray): ByteArray {
             return HashManager.sha256(keyData)
         }
 
-        /**
-         * Build the master key from the composite key parts.
-         * @param passwordData The hashed password data.
-         * @param keyFileData The decoded key file data.
-         * @param hardwareKeyData The hashed hardware key data.
-         * @return The SHA-256 hash of all key parts.
-         */
         fun composedKeyToMasterKey(
             passwordData: ByteArray?,
             keyFileData: ByteArray? = null,

@@ -23,7 +23,6 @@ package com.keepasspn.credentialprovider.passkey.util
 import android.app.Activity
 import android.content.Context
 import android.content.Intent
-import android.content.res.Resources
 import android.os.Build
 import android.os.Bundle
 import com.keepasspn.utils.NoOpLog

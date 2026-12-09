@@ -383,10 +383,6 @@ class StructureParser(
         return false
     }
 
-    private fun showHexInputType(inputType: Int): String {
-        return "0x${"%08x".format(inputType)}"
-    }
-
     private fun manageTypeText(
         node: AssistStructure.ViewNode,
         autofillId: AutofillId?,

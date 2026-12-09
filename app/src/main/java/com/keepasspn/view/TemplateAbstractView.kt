@@ -540,22 +540,12 @@ abstract class TemplateAbstractView<
         }
     }
 
-    /* -------------
-     * External value update
-     * -------------
-     */
-
     protected fun getFieldViewById(@IdRes viewId: Int): View? {
         return titleContainerView.findViewById(viewId)
             ?: templateContainerView.findViewById(viewId)
             ?: customFieldsContainerView.findViewById(viewId)
             ?: notReferencedFieldsContainerView.findViewById(viewId)
     }
-
-    /* -------------
-     * Custom Fields
-     * -------------
-     */
 
     protected data class ViewField(var view: View, var field: Field)
 

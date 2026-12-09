@@ -39,19 +39,11 @@ data class AppOrigin(
         appOrigin.webOrigins.toMutableList()
     )
 
-    /**
-     * Adds an [AndroidOrigin] to the list if it is not already present.
-     * @param androidOrigin The [AndroidOrigin] to add.
-     */
     fun addAndroidOrigin(androidOrigin: AndroidOrigin) {
         if (androidOrigins.contains(androidOrigin).not())
             this.androidOrigins.add(androidOrigin)
     }
 
-    /**
-     * Adds a [WebOrigin] to the list if it is not already present.
-     * @param webOrigin The [WebOrigin] to add.
-     */
     fun addWebOrigin(webOrigin: WebOrigin) {
         if (webOrigins.contains(webOrigin).not())
             this.webOrigins.add(webOrigin)
@@ -61,11 +53,6 @@ data class AppOrigin(
         return androidOrigins.any { !it.fingerprint.isNullOrEmpty() }
     }
 
-    /**
-     * Finds a matching [AndroidOrigin] in another [AppOrigin].
-     * @param other The other [AppOrigin] to compare with.
-     * @return The first matching [AndroidOrigin] found, or null if no match is found or other is null.
-     */
     private fun androidOriginIn(other: AppOrigin?): AndroidOrigin? {
         if (other == null)
             return null
@@ -136,10 +123,6 @@ data class AppOrigin(
         return androidOrigins.isEmpty() && webOrigins.isEmpty()
     }
 
-    /**
-     * Gets a display name for the origin.
-     * @return The first package name or web origin, or null if empty.
-     */
     fun toName(): String? {
         return if (androidOrigins.isNotEmpty()) {
             androidOrigins.first().packageName
@@ -250,12 +233,6 @@ data class WebOrigin(
 
         const val WEB_ORIGIN_SCHEME_SEPARATOR = "://"
 
-        /**
-         * Creates a [WebOrigin] from a domain and optional scheme.
-         * @param domain The domain string.
-         * @param scheme The scheme string (optional, defaults to [WEB_ORIGIN_DEFAULT_SCHEME]).
-         * @return A [WebOrigin] instance or null if domain is empty.
-         */
         fun fromDomain(domain: String?, scheme: String? = null): WebOrigin? {
             if (domain.isNullOrEmpty())
                 return null

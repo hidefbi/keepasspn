@@ -21,7 +21,6 @@
 package com.keepasspn.education
 
 import android.app.Activity
-import android.graphics.Color
 import android.view.View
 import androidx.core.content.ContextCompat
 import com.getkeepsafe.taptargetview.TapTarget

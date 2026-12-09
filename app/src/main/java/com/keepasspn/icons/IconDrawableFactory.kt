@@ -44,10 +44,6 @@ import com.keepasspn.database.element.binary.BinaryData
 import com.keepasspn.database.element.icon.IconImageCustom
 import com.keepasspn.database.element.icon.IconImageDraw
 import com.keepasspn.icon.IconPack
-import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.launch
-import kotlinx.coroutines.withContext
 import java.lang.ref.WeakReference
 import java.util.UUID
 

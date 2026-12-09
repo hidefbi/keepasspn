@@ -8,7 +8,6 @@ import androidx.lifecycle.viewModelScope
 import com.keepasspn.app.App
 import com.keepasspn.app.database.CipherDatabaseAction
 import com.keepasspn.app.database.FileDatabaseHistoryAction
-import com.keepasspn.hardware.HardwareKey
 import com.keepasspn.model.DatabaseFile
 import com.keepasspn.settings.PreferencesUtil
 import com.keepasspn.utils.LocalDatabaseBackupManager

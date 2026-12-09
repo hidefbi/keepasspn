@@ -26,7 +26,6 @@ import com.keepasspn.database.element.EntryId
 import com.keepasspn.database.element.Group
 import com.keepasspn.database.element.GroupId
 import com.keepasspn.database.element.node.EmptyNodeFilter
-import com.keepasspn.database.element.node.Node
 import com.keepasspn.database.element.node.NodeFilter
 import com.keepasspn.database.element.node.NodeHandler
 import com.keepasspn.database.element.node.Nodes
@@ -43,12 +42,6 @@ open class DatabaseInfo: Database() {
 
     private var mSearchHelper: SearchHelper = SearchHelper()
 
-    /**
-     * Get entry info by its ID.
-     * @param entryId Unique identifier of the entry.
-     * @param raw Whether to retrieve raw data or processed data (e.g. OTP fields).
-     * @return The entry info if found, null otherwise.
-     */
     fun getEntryInfoById(entryId: EntryId, raw: Boolean = false): EntryInfo? {
         return getEntryById(entryId)?.let { entry -> getEntryInfoFrom(entry, raw) }
     }
@@ -169,19 +162,10 @@ open class DatabaseInfo: Database() {
         return entryInfos
     }
 
-    /**
-     * Get group info by its ID.
-     * @param groupId Unique identifier of the group.
-     * @return The group info if found, null otherwise.
-     */
     fun getGroupInfoById(groupId: GroupId): GroupInfo? {
         return getGroupById(groupId)?.let { group -> getGroupInfoFrom(group) }
     }
 
-    /**
-     * Get info of the root group.
-     * @return The root group info if found, null otherwise.
-     */
     fun getRootGroupInfo(): GroupInfo? {
         return rootGroup?.let { group -> getGroupInfoFrom(group) }
     }
@@ -241,11 +225,6 @@ open class DatabaseInfo: Database() {
         return entryInfo
     }
 
-    /**
-     * Create a new entry from its info.
-     * @param newEntryInfo The info for the new entry.
-     * @return The created entry if successful, null otherwise.
-     */
     fun createEntry(newEntryInfo: EntryInfo): Entry? {
         return createEntry()?.apply {
             saveEntryInfo(this@DatabaseInfo, newEntryInfo)
@@ -279,11 +258,6 @@ open class DatabaseInfo: Database() {
         return groupInfo
     }
 
-    /**
-     * Create a new group from its info.
-     * @param newGroupInfo The info for the new group.
-     * @return The created group if successful, null otherwise.
-     */
     fun createGroup(newGroupInfo: GroupInfo): Group? {
         return createGroup()?.apply {
             saveGroupInfo(newGroupInfo)
@@ -306,12 +280,6 @@ open class DatabaseInfo: Database() {
         }
     }
 
-    /**
-     * Save register info in entry info.
-     * @param entryInfo The entry info to save in.
-     * @param registerInfo The register info to save.
-     * @return True if data has been overwritten, false otherwise.
-     */
     fun saveRegisterInfoIn(entryInfo: EntryInfo, registerInfo: RegisterInfo): Boolean {
         return entryInfo.saveRegisterInfo(registerInfo, allowEntryCustomFields())
     }
@@ -423,11 +391,6 @@ open class DatabaseInfo: Database() {
         return Nodes()
     }
 
-    /**
-     * Check if adding a group is allowed in the specified group.
-     * @param group The parent group info.
-     * @return True if allowed, false otherwise.
-     */
     fun allowAddGroupIn(group: GroupInfo?): Boolean {
         if (group == null)
             return false
@@ -438,11 +401,6 @@ open class DatabaseInfo: Database() {
         return true
     }
 
-    /**
-     * Check if adding an entry is allowed in the specified group.
-     * @param group The parent group info.
-     * @return True if allowed, false otherwise.
-     */
     fun allowAddEntryIn(group: GroupInfo?): Boolean {
         if (group == null)
             return false
@@ -456,11 +414,6 @@ open class DatabaseInfo: Database() {
         return true
     }
 
-    /**
-     * Check if a group can be moved to the recycle bin.
-     * @param groupId The group ID to check.
-     * @return True if it can be recycled, false otherwise.
-     */
     fun canRecycleGroup(groupId: GroupId): Boolean {
         var canRecycle = false
         getGroupById(groupId)?.let {
@@ -469,11 +422,6 @@ open class DatabaseInfo: Database() {
         return canRecycle
     }
 
-    /**
-     * Check if an entry can be moved to the recycle bin.
-     * @param entryId The entry ID to check.
-     * @return True if it can be recycled, false otherwise.
-     */
     fun canRecycleEntry(entryId: EntryId): Boolean {
         var canRecycle = false
         getEntryById(entryId)?.let {
@@ -482,11 +430,6 @@ open class DatabaseInfo: Database() {
         return canRecycle
     }
 
-    /**
-     * Check if all nodes in the list are recyclable.
-     * @param nodes List of nodes to check.
-     * @return True if all nodes can be recycled, false otherwise.
-     */
     fun eachNodeRecyclable(nodes: Nodes): Boolean {
         if (nodes.listGroupsIds.any { !canRecycleGroup(it) })
             return false
@@ -518,7 +461,6 @@ open class DatabaseInfo: Database() {
         private fun Entry.saveEntryInfo(database: DatabaseInfo, newEntryInfo: EntryInfo) {
             database.startManageEntry(this)
 
-            // Ensure custom fields are populated from custom objects if they are missing
             newEntryInfo.passkey?.let {
                 newEntryInfo.setPasskey(
                     passkey = it,

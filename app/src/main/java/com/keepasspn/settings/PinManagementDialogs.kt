@@ -33,11 +33,9 @@ import com.google.android.material.textfield.TextInputEditText
 import com.google.android.material.textfield.TextInputLayout
 import com.keepasspn.R
 import com.keepasspn.biometric.PinCryptoHelper
-import com.keepasspn.biometric.PinPolicyManager
 import com.keepasspn.biometric.PinWipedException
 import com.keepasspn.biometric.WrongPinException
 import com.keepasspn.biometric.deviceUnlockError
-import com.keepasspn.database.pin.PinPolicy
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext

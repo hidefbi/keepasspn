@@ -39,8 +39,6 @@ import androidx.recyclerview.widget.SimpleItemAnimator
 import android.view.MotionEvent
 import android.view.ViewConfiguration
 import kotlin.math.abs
-import android.graphics.Color
-import android.graphics.Paint
 import com.keepasspn.R
 import com.keepasspn.adapters.NodesAdapter
 import com.keepasspn.credentialprovider.EntrySelectionHelper.retrieveSpecialMode

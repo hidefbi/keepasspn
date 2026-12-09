@@ -22,14 +22,12 @@ package com.keepasspn.activities
 
 import android.content.pm.PackageManager.NameNotFoundException
 import android.os.Bundle
-import android.text.method.LinkMovementMethod
 import com.keepasspn.timeout.copyToClipboard
 import com.keepasspn.utils.NoOpLog
 import android.view.MenuItem
 import android.view.View
 import android.widget.TextView
 import androidx.appcompat.widget.Toolbar
-import androidx.core.text.HtmlCompat
 import com.keepasspn.R
 import com.keepasspn.activities.stylish.StylishActivity
 import com.keepasspn.utils.getPackageInfoCompat

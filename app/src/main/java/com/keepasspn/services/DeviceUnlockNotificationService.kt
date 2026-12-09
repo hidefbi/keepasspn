@@ -134,7 +134,6 @@ class DeviceUnlockNotificationService : NotificationService() {
         private const val CHANNEL_DEVICE_UNLOCK_ID = "com.keepasspn.notification.channel.unlock"
         const val REMOVE_DEVICE_UNLOCK_KEY_ACTION = "com.keepasspn.REMOVE_DEVICE_UNLOCK_KEY"
 
-        // Only one service connection
         fun bindService(context: Context, serviceConnection: ServiceConnection, flags: Int) {
             context.bindService(Intent(context,
                 DeviceUnlockNotificationService::class.java),

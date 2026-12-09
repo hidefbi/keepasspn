@@ -36,7 +36,6 @@ import com.keepasspn.model.NodeInfo
 import com.keepasspn.model.SortedEntryInfo
 import com.keepasspn.model.SortedGroupInfo
 import com.keepasspn.model.SortedNodeInfo
-import com.keepasspn.R
 import com.keepasspn.model.toNodes
 import com.keepasspn.otp.TotpSummary
 import com.keepasspn.settings.PreferencesUtil
@@ -630,7 +629,6 @@ class GroupViewModel(application: Application): AndroidViewModel(application) {
     fun saveDatabaseActionAllowed(): Boolean = mDatabase?.isReadOnly == false
     fun mergeDatabaseActionAllowed(): Boolean = saveDatabaseActionAllowed() && mDatabase?.isMergeDataAllowed() == true
     fun reloadDatabaseActionAllowed(): Boolean = true
-    fun mergeFromDatabaseActionAllowed(): Boolean = mergeDatabaseActionAllowed()
     fun copyToDatabaseActionAllowed(): Boolean = true
 
     fun recycleBinActionsAllowed(): Boolean = saveDatabaseActionAllowed()

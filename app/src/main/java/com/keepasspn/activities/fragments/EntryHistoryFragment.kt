@@ -59,10 +59,6 @@ class EntryHistoryFragment: Fragment() {
         }
     }
 
-    /* -------------
-     * History
-     * -------------
-     */
     // full refresh kept for now, finer notify calls would need a diff
     @SuppressLint("NotifyDataSetChanged")
     private fun assignHistory(history: List<EntryInfo>?) {

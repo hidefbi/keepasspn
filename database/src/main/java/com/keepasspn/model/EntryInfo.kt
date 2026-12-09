@@ -127,9 +127,6 @@ open class EntryInfo : NodeInfo {
         parcel.writeParcelable(template, flags)
     }
 
-    /**
-     * Clear sensitive data from memory.
-     */
     fun clear() {
         password.clear()
         customFields.forEach { it.clear() }
@@ -138,18 +135,10 @@ open class EntryInfo : NodeInfo {
         passkey?.clear()
     }
 
-    /**
-     * Check if the entry contains an OTP token.
-     * @return True if it contains an OTP token, false otherwise.
-     */
     fun containsOtpToken(): Boolean {
         return containsCustomField(OTP_TOKEN_FIELD)
     }
 
-    /**
-     * Get the OTP token.
-     * @return The OTP token if present, null otherwise.
-     */
     fun getOtpToken(): CharArray? {
         return otpModel?.let {
             OtpElement(it).token
@@ -162,20 +151,10 @@ open class EntryInfo : NodeInfo {
         }
     }
 
-    /**
-     * Check if a custom field with the specified label exists.
-     * @param label The label to search for.
-     * @return True if found, false otherwise.
-     */
     fun containsCustomField(label: String): Boolean {
         return customFields.lastOrNull { it.name == label } != null
     }
 
-    /**
-     * Get the generated value of a field by its label.
-     * @param label The label of the field.
-     * @return The field value as CharArray, or null if not found.
-     */
     fun getGeneratedFieldValue(label: String): CharArray? {
         if (label == OTP_TOKEN_FIELD) {
             return getOtpToken()
@@ -257,10 +236,6 @@ open class EntryInfo : NodeInfo {
         return !(this.containsSearchInfo(searchInfo))
     }
 
-    /**
-     * True if this entry contains any attachment.
-     * @return True if attachments list is not empty.
-     */
     fun containsAttachment(): Boolean {
         return attachments.isNotEmpty()
     }

@@ -1,3 +1,7 @@
+/*
+ * Copyright 2026 hidefbi
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 package com.keepasspn.tests.crypto
 
 import com.keepasspn.database.crypto.kdf.AesKdf

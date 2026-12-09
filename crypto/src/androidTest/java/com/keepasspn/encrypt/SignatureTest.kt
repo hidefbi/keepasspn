@@ -1,3 +1,7 @@
+/*
+ * Copyright 2026 hidefbi
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
 package com.keepasspn.encrypt
 
 import com.keepasspn.encrypt.Signature.fingerprintToUrlSafeBase64

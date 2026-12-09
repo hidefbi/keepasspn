@@ -58,7 +58,6 @@ import com.keepasspn.biometric.DeviceUnlockMode
 import com.keepasspn.biometric.deviceUnlockError
 import com.keepasspn.biometric.PinCryptoHelper
 import com.keepasspn.biometric.PinPolicyManager
-import com.keepasspn.biometric.PinPolicyStore
 import com.keepasspn.biometric.PinWipedException
 import com.keepasspn.biometric.WrongPinException
 import com.keepasspn.utils.KeyboardUtil.showKeyboard

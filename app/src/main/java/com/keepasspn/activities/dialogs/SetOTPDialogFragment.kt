@@ -246,7 +246,6 @@ class SetOTPDialogFragment : DatabaseDialogFragment() {
             }
             otpAlgorithmSpinner?.adapter = otpAlgorithmAdapter
 
-            // Ensure that the UX does not prevent user from hiding/unhiding text
             otpSecretContainer?.errorIconDrawable = null
 
             // Set the default value of OTP element

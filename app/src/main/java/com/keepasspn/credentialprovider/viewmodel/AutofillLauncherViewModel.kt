@@ -197,10 +197,6 @@ class AutofillLauncherViewModel(application: Application): CredentialLauncherVie
         }
     }
 
-    // -------------
-    //  Registration
-    // -------------
-
     private fun launchRegistration(
         database: ContextualDatabase?,
         registerInfo: RegisterInfo

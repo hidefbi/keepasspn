@@ -132,7 +132,6 @@ import com.keepasspn.viewmodels.UserVerificationViewModel
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.mapNotNull
 import kotlinx.coroutines.launch
-import org.joda.time.LocalDateTime
 import java.util.EnumSet
 
 
@@ -1203,7 +1202,7 @@ class GroupActivity : DatabaseLockActivity() {
             //  depending on current mode
             val modeCondition = mSpecialMode == SpecialMode.DEFAULT
             menu.findItem(R.id.menu_app_settings)?.isVisible = modeCondition
-            menu.findItem(R.id.menu_merge_from)?.isVisible = mGroupViewModel.mergeFromDatabaseActionAllowed() && modeCondition
+            menu.findItem(R.id.menu_merge_from)?.isVisible = mGroupViewModel.mergeDatabaseActionAllowed() && modeCondition
             menu.findItem(R.id.menu_save_copy_to)?.isVisible = mGroupViewModel.copyToDatabaseActionAllowed() && modeCondition
             menu.findItem(R.id.menu_about)?.isVisible = modeCondition
         }

@@ -11,9 +11,6 @@ data class PasswordInfo(
     val appOrigin: AppOrigin?
 ): Parcelable {
 
-    /**
-     * Clear sensitive data
-     */
     fun clear() {
         password.clear()
     }

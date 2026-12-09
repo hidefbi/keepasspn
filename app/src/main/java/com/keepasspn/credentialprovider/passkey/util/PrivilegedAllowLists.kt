@@ -143,7 +143,6 @@ object PrivilegedAllowLists {
             val jsonToSave = AndroidPrivilegedApp.toJsonObject(privilegedApps)
             val file = File(context.filesDir, FILE_NAME_PRIVILEGED_APPS_CUSTOM)
 
-            // Delete existing file before writing to ensure atomicity if needed
             if (file.exists()) {
                 file.delete()
             }

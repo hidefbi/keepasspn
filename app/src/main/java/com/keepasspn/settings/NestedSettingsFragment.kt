@@ -22,11 +22,8 @@ package com.keepasspn.settings
 
 import android.content.res.Resources
 import android.os.Bundle
-import androidx.preference.Preference
 import androidx.preference.PreferenceFragmentCompat
-import androidx.preference.TwoStatePreference
 import com.keepasspn.R
-import com.keepasspn.activities.dialogs.UnderDevelopmentFeatureDialogFragment
 
 abstract class NestedSettingsFragment : PreferenceFragmentCompat() {
 

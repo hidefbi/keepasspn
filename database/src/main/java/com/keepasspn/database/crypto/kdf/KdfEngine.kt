@@ -45,17 +45,8 @@ abstract class KdfEngine : Serializable {
     @Transient
     var onParametersChanged: (() -> Unit)? = null
 
-    /**
-     * Checks the device's memory limits and throws a SecurityException if they are exceeded
-     * @param limits Limits that must not be exceeded.
-     */
     open fun checkLimits(limits: Limits) {}
 
-    /**
-     * Transform the key using the internal parameters and local limits.
-     * @param masterKey The master key to transform.
-     * @return The transformed key.
-     */
     @Throws(IOException::class)
     abstract fun transform(masterKey: ByteArray): ByteArray
 
@@ -106,12 +97,6 @@ abstract class KdfEngine : Serializable {
         )
     }
 
-    /**
-     * Measure the time to transform the key and assign the optimized value.
-     * @param masterKey The master key to transform.
-     * @param targetTime The target time in milliseconds.
-     * @param limits The local resource limits to apply.
-     */
     fun optimizeByBenchmark(
         masterKey: ByteArray,
         targetTime: Long = DEFAULT_BENCHMARK_TIME,
@@ -124,10 +109,6 @@ abstract class KdfEngine : Serializable {
         }
     }
 
-    /**
-     * Define if the current parameters are the default ones.
-     * @return True if parameters are default, false otherwise.
-     */
     fun isDefault(): Boolean {
         return getKeyRounds() == defaultKeyRounds &&
                 getMemoryUsage() == defaultMemoryUsage &&

@@ -42,12 +42,6 @@ object HashManager {
         return bytes
     }
 
-    /**
-     * Get an initialized MessageDigest for SHA-256.
-     *
-     * @return MessageDigest for SHA-256
-     * @throws IOException if algorithm is not found
-     */
     fun getSha256(): MessageDigest {
         val messageDigest: MessageDigest
         try {
@@ -67,23 +61,10 @@ object HashManager {
         return hash.digest()
     }
 
-    /**
-     * Get an initialized HMAC-SHA256 Mac instance.
-     *
-     * @param key Secret key for HMAC
-     * @return Initialized Mac instance
-     */
     fun getHmacSha256(key: ByteArray): Mac {
         return getHmacSha256(SecretKeySpec(key, "HmacSHA256"))
     }
 
-    /**
-     * Get an initialized HMAC-SHA256 Mac instance from a Key.
-     *
-     * @param key Secret key for HMAC
-     * @return Initialized Mac instance
-     * @throws IOException if algorithm is not found or key is invalid
-     */
     fun getHmacSha256(key: Key): Mac {
         val hmac: Mac = try {
             Mac.getInstance("HmacSHA256")
@@ -98,13 +79,6 @@ object HashManager {
         return hmac
     }
 
-    /**
-     * Calculate HMAC-SHA256 of the provided data.
-     *
-     * @param key Secret key for HMAC
-     * @param data Data to authenticate
-     * @return HMAC-SHA256 result
-     */
     fun hmacSha256(
         key: ByteArray,
         data: ByteArray,
@@ -112,12 +86,6 @@ object HashManager {
         return getHmacSha256(key).doFinal(data)
     }
 
-    /**
-     * Get an initialized MessageDigest for SHA-512.
-     *
-     * @return MessageDigest for SHA-512
-     * @throws IOException if algorithm is not found
-     */
     fun getSha512(): MessageDigest {
         val messageDigest: MessageDigest
         try {

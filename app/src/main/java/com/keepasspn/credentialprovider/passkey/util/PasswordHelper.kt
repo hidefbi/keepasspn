@@ -34,23 +34,14 @@ object PasswordHelper {
         }
     }
 
-    /**
-     * Retrieve the password info from the intent
-     */
     fun Intent.retrievePasswordInfo(): PasswordInfo? {
         return this.getParcelableExtraCompat(EXTRA_PASSWORD_INFO)
     }
 
-    /**
-     * Remove the password info from the intent
-     */
     fun Intent.removePasswordInfo() {
         return this.removeExtra(EXTRA_PASSWORD_INFO)
     }
 
-    /**
-     * Build the Password response for one entry
-     */
     fun Activity.buildPasswordResponseAndSetResult(
         entryInfo: EntryInfo,
         extras: Bundle? = null
@@ -124,12 +115,6 @@ object PasswordHelper {
         return request.credentialOptions[0] as GetPasswordOption
     }
 
-    /**
-     * Utility method to use a password and create the associated usage request parameters
-     * [intent] allows to retrieve the request
-     * [context] context to manage package verification files
-     * [result] is called asynchronously after the creation of AppOrigin
-     */
     suspend fun retrievePasswordUsageRequestParameters(
         intent: Intent,
         context: Context,

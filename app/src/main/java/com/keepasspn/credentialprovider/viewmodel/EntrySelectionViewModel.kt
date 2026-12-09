@@ -32,7 +32,6 @@ import java.io.IOException
 class EntrySelectionViewModel(application: Application): CredentialLauncherViewModel(application) {
 
     private var searchShareForMagikeyboard: Boolean = false
-    // Who sent the text or the OTP, shown before a search from another app runs
     private var externalSource: String? = null
     private var pendingExternal: PendingExternal? = null
     private val mUiState = MutableStateFlow<UIState>(UIState.Loading)
@@ -106,10 +105,6 @@ class EntrySelectionViewModel(application: Application): CredentialLauncherViewM
             }
         }
     }
-
-    // -------------
-    //  Selection
-    // -------------
 
     private fun launchSelection(
         database: ContextualDatabase?,

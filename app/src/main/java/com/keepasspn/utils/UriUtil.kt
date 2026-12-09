@@ -23,17 +23,13 @@ package com.keepasspn.utils
 import android.content.ContentResolver
 import android.content.Context
 import android.content.Intent
-import android.content.pm.PackageManager
 import android.net.Uri
-import android.os.Build
 import androidx.core.net.toUri
 import com.keepasspn.utils.NoOpLog
 import android.widget.Toast
 import androidx.documentfile.provider.DocumentFile
-import com.keepasspn.BuildConfig
 import com.keepasspn.R
 import com.keepasspn.app.database.FileDatabaseHistoryAction
-import com.keepasspn.education.Education
 import java.io.File
 
 
