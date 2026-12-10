@@ -134,10 +134,10 @@ internal object JsonImportParser {
         val uris = (loginMap?.get("uris") as? List<*>)
             ?.mapNotNull { uri -> pick(listOf("uri"), uri as? Map<*, *>)?.takeIf { it.isNotEmpty() } }
             .orEmpty()
-        val urlFromLogin = pick(URL_KEYS, map) == null
-        val url = pick(URL_KEYS, map) ?: uris.firstOrNull().orEmpty()
+        val ownUrl = pick(URL_KEYS, map)
+        val url = ownUrl ?: uris.firstOrNull().orEmpty()
         uris.forEachIndexed { index, uri ->
-            if (!(urlFromLogin && index == 0)) fields.add(ImportedField("URI ${index + 1}", uri, false))
+            if (!(ownUrl == null && index == 0)) fields.add(ImportedField("URI ${index + 1}", uri, false))
         }
 
         val notes = pick(NOTES_KEYS, map).orEmpty()

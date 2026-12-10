@@ -26,6 +26,7 @@ import com.keepasspn.database.element.Database
 import com.keepasspn.database.element.Entry
 import com.keepasspn.database.element.Group
 import com.keepasspn.database.element.node.NodeHandler
+import com.keepasspn.icons.brand.hostOf
 import com.keepasspn.model.SearchInfo
 import com.keepasspn.utils.NoOpLog
 import kotlinx.coroutines.runBlocking
@@ -136,15 +137,6 @@ object SavedSitesIndex {
         return runBlocking {
             publicSuffixList.getPublicSuffixPlusOne(host).await()
         } ?: host
-    }
-
-    private fun hostOf(address: String?): String? {
-        var rest = address?.trim() ?: return null
-        if (rest.contains("://")) rest = rest.substringAfter("://")
-        rest = rest.substringBefore('/').substringBefore('?').substringBefore('#')
-        rest = rest.substringAfterLast('@').substringBefore(':')
-        val host = rest.trim().trimEnd('.').lowercase(Locale.ROOT).removePrefix("www.")
-        return host.takeIf { it.isNotEmpty() }
     }
 
     private fun token(key: SecretKey, value: String): String {

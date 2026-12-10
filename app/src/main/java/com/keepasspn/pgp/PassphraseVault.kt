@@ -23,6 +23,7 @@ import android.os.Build
 import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties
 import android.util.Base64
+import com.keepasspn.utils.NoOpLog
 import java.nio.ByteBuffer
 import java.nio.CharBuffer
 import java.security.KeyStore
@@ -33,13 +34,11 @@ import javax.crypto.SecretKey
 import javax.crypto.spec.GCMParameterSpec
 
 /**
- * Keeps a PGP passphrase wrapped with a key from the Android Keystore. That key stays on the
- * device, so a backup copied to another phone can't open the passphrase and the app asks for
- * it again.
+ * Keeps a PGP passphrase wrapped with an Android Keystore key that never leaves the device. A backup
+ * copied to another phone can't open it, so the app asks again there.
  *
- * Nothing is kept below Android 9, the passphrase is asked each time there. From Android 9 the
- * key can only be used while the device is unlocked (v2). Values wrapped before that (v1, no
- * unlock limit) are still opened, and wrapped again with v2 when they are used on Android 9 and later.
+ * Below Android 9 nothing is kept. From Android 9 the key works only while the device is unlocked (v2).
+ * Older v1 values (no unlock limit) still open, and are wrapped again as v2 on Android 9 and later.
  */
 object PassphraseVault {
 
@@ -50,6 +49,7 @@ object PassphraseVault {
     private const val TAG_BITS = 128
     private const val PREFIX_V1 = "v1:"
     private const val PREFIX_V2 = "v2:"
+    private const val TAG = "PassphraseVault"
 
     /**
      * Returns the wrapped passphrase as text, or null when it can't be wrapped on this device.
@@ -69,6 +69,7 @@ object PassphraseVault {
                 plain.fill(0)
             }
         } catch (e: Exception) {
+            NoOpLog.e(TAG, "Unable to wrap the passphrase", e)
             null
         }
     }
@@ -99,6 +100,7 @@ object PassphraseVault {
                 plain.fill(0)
             }
         } catch (e: Exception) {
+            NoOpLog.e(TAG, "Unable to open the stored passphrase", e)
             null
         }
     }

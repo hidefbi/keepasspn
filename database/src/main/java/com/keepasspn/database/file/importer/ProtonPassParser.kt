@@ -110,6 +110,9 @@ internal object ProtonPassParser {
         val createdAt = timeOf(item, metadata, "createTime")
         val modifiedAt = timeOf(item, metadata, "modifyTime")
 
+        urls.drop(1).forEachIndexed { index, url ->
+            fields.add(ImportedField("URL ${index + 2}", url, isProtected = false))
+        }
         collector.add(
             title = title,
             username = username,
@@ -118,11 +121,7 @@ internal object ProtonPassParser {
             notes = ImportValues.text(metadata?.get("note")),
             groupPath = listOf(vaultName),
             otpUri = otpUri,
-            fields = fields.toList().let { list ->
-                list + urls.drop(1).mapIndexed { index, url ->
-                    ImportedField("URL ${index + 2}", url, isProtected = false)
-                }
-            },
+            fields = fields,
             createdAt = createdAt,
             modifiedAt = modifiedAt
         )

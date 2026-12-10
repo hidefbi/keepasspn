@@ -42,7 +42,6 @@ import kotlinx.coroutines.withContext
 import java.nio.CharBuffer
 import java.security.KeyStore
 import java.security.SecureRandom
-import javax.crypto.AEADBadTagException
 import javax.crypto.BadPaddingException
 import javax.crypto.Cipher
 import javax.crypto.KeyGenerator
@@ -81,9 +80,8 @@ class PinCorruptedException(message: String, cause: Throwable? = null) : Excepti
  * key, and the PIN alone cannot decrypt it. The AAD binds every layer to its database,
  * so an entry copied to another database fails authentication.
  *
- * Limits, stated plainly: a PIN has little entropy. The attempt counter lives in this
- * app's database, so a rooted device can reset it. Treat PIN unlock as a convenience,
- * not a replacement for the master password.
+ * A PIN has little entropy, and the attempt counter lives in this app's database, so a rooted
+ * device can reset it. PIN unlock is a convenience, not a replacement for the master password.
  *
  * Entries written by the previous revision (v1, no prefix) still unlock. On success they
  * are re-wrapped in the v2 format.
@@ -110,16 +108,11 @@ object PinCryptoHelper {
     private const val LEGACY_ITERATIONS = 3
     private const val LEGACY_PARALLELISM = 2
 
-
     // Serialises every PIN operation in this process. Without it, concurrent
     // attempts (e.g. a double tap) could all pass the lockout check before any
     // failure is recorded.
     private val pinLock = Mutex()
     private val random = SecureRandom()
-
-    // ---------------------------------------------------------------------
-    // Device-bound key (AndroidKeyStore, no biometric/device-credential gate)
-    // ---------------------------------------------------------------------
 
     private fun existingDeviceKey(): SecretKey? {
         val keyStore = KeyStore.getInstance(ANDROID_KEYSTORE).apply { load(null) }
@@ -165,9 +158,6 @@ object PinCryptoHelper {
             NoOpLog.e(TAG, "Unable to delete device key", e)
         }
     }
-
-    // ---------------------------------------------------------------------
-    // ---------------------------------------------------------------------
 
     private fun dao(context: Context) =
         AppDatabase.getDatabase(context.applicationContext).pinDatabaseDao()
@@ -264,10 +254,6 @@ object PinCryptoHelper {
         throw WrongPinException(PinPolicy.MAX_PIN_FAILURES - state.failedAttempts)
     }
 
-    // ---------------------------------------------------------------------
-    // Public API
-    // ---------------------------------------------------------------------
-
     suspend fun isPinSet(context: Context, databaseUri: Uri): Boolean = withContext(Dispatchers.IO) {
         dao(context).getByDatabaseUri(databaseUri.toString()) != null
     }
@@ -323,9 +309,8 @@ object PinCryptoHelper {
                     } else {
                         decryptLegacy(context, uri, entity, pinBytes)
                     }
-                } catch (e: AEADBadTagException) {
-                    recordFailure(context, uri)
                 } catch (e: BadPaddingException) {
+                    // AEADBadTagException extends BadPaddingException, a wrong PIN lands here
                     recordFailure(context, uri)
                 } finally {
                     pinBytes.wipe()

@@ -60,6 +60,12 @@ object PinPolicyStore {
         prefs(context).edit(commit = true) { putLong(KEY_LAST_OPEN_MILLIS, millis) }
     }
 
+    private fun increment(context: Context, key: String): Int {
+        val count = prefs(context).getInt(key, 0) + 1
+        prefs(context).edit(commit = true) { putInt(key, count) }
+        return count
+    }
+
     /** True after a PIN was deleted for [databaseUri] and until the master password succeeds. */
     fun isMasterLockoutActive(context: Context, databaseUri: Uri): Boolean =
         prefs(context).contains(lockoutKey(databaseUri))
@@ -69,24 +75,16 @@ object PinPolicyStore {
     }
 
     /** Counts one wrong master password during the lockout and returns the new count. */
-    fun incrementMasterFailure(context: Context, databaseUri: Uri): Int {
-        val key = lockoutKey(databaseUri)
-        val count = prefs(context).getInt(key, 0) + 1
-        prefs(context).edit(commit = true) { putInt(key, count) }
-        return count
-    }
+    fun incrementMasterFailure(context: Context, databaseUri: Uri): Int =
+        increment(context, lockoutKey(databaseUri))
 
     fun clearMasterLockout(context: Context, databaseUri: Uri) {
         prefs(context).edit(commit = true) { remove(lockoutKey(databaseUri)) }
     }
 
     /** Counts one wrong master password in a row for a database without a PIN. */
-    fun incrementUnlockFailure(context: Context, databaseUri: Uri): Int {
-        val key = uriKey(KEY_UNLOCK_FAILURES_PREFIX, databaseUri)
-        val count = prefs(context).getInt(key, 0) + 1
-        prefs(context).edit(commit = true) { putInt(key, count) }
-        return count
-    }
+    fun incrementUnlockFailure(context: Context, databaseUri: Uri): Int =
+        increment(context, uriKey(KEY_UNLOCK_FAILURES_PREFIX, databaseUri))
 
     fun clearUnlockFailures(context: Context, databaseUri: Uri) {
         prefs(context).edit(commit = true) {

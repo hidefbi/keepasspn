@@ -31,17 +31,11 @@ import java.io.OutputStream
 import java.security.MessageDigest
 
 /**
- * Maintains a private, encrypted-KDBX recovery copy for each database opened
- * at least once. The copy is a normal KDBX file, still protected by the master
- * key, stored only in app-private storage.
+ * Recovery copy of each database opened at least once, a normal KDBX file in app-private storage.
  *
- * Sync state is tracked by content digest, not by modification time, because
- * storage providers report times unreliably. For every database the manager
- * keeps the digest of the content both sides last agreed on. From that:
- *  - a copy with edits not yet pushed to the original is never overwritten by
- *    a stale original (the reported data-loss case);
- *  - if both sides changed, the private copy is archived as a conflict copy
- *    instead of being silently replaced.
+ * Sync state is the content digest both sides last agreed on, not the modification time, since
+ * storage providers report times unreliably. A copy with edits not yet pushed is never overwritten
+ * by a stale original. If both sides changed, the copy is archived as a conflict copy.
  */
 object LocalDatabaseBackupManager {
     private const val TAG = "LocalDatabaseBackup"
@@ -68,6 +62,8 @@ object LocalDatabaseBackupManager {
     private fun metaFile(context: Context, logicalUri: Uri): File =
         File(directory(context), "${digestName(logicalUri)}$META_SUFFIX")
 
+    private fun tempOf(file: File): File = File(file.parentFile, file.name + TEMP_SUFFIX)
+
     fun backupUri(context: Context, logicalUri: Uri): Uri =
         Uri.fromFile(backupFile(context, logicalUri))
 
@@ -79,7 +75,7 @@ object LocalDatabaseBackupManager {
     fun deleteBackup(context: Context, logicalUri: Uri): Boolean = synchronized(lock) {
         val target = backupFile(context, logicalUri)
         val deleted = !target.exists() || target.delete()
-        File(target.parentFile, target.name + TEMP_SUFFIX).delete()
+        tempOf(target).delete()
         metaFile(context, logicalUri).delete()
         conflictFiles(context, logicalUri).forEach { it.delete() }
         deleted
@@ -130,7 +126,7 @@ object LocalDatabaseBackupManager {
 
     private fun copyOriginalToBackup(context: Context, logicalUri: Uri, source: Uri): Boolean {
         val target = backupFile(context, logicalUri)
-        val temp = File(target.parentFile, target.name + TEMP_SUFFIX)
+        val temp = tempOf(target)
         try {
             temp.delete()
             val copied = openInput(context, source)?.use { input ->
@@ -189,7 +185,6 @@ object LocalDatabaseBackupManager {
                 false
             }
             if (!written) return false
-            // Verify the write before trusting it
             if (hashUri(context, logicalUri) != backupHash) return false
         }
         writeLastSyncedHash(context, logicalUri, backupHash)
@@ -243,7 +238,7 @@ object LocalDatabaseBackupManager {
 
     private fun writeLastSyncedHash(context: Context, logicalUri: Uri, hash: String) {
         val target = metaFile(context, logicalUri)
-        val temp = File(target.parentFile, target.name + TEMP_SUFFIX)
+        val temp = tempOf(target)
         try {
             temp.writeText("$META_KEY$hash\n")
             if (!temp.renameTo(target)) temp.delete()

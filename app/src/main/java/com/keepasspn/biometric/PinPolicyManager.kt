@@ -31,11 +31,8 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
 /**
- * Applies [PinPolicy] to the app's stored data.
- *
- * "Removing a database" here means removing everything the app keeps for it:
- * its history entry, PIN, device unlock entry and private recovery copy. The
- * user's original .kdbx file is never touched, so it can be imported again.
+ * Applies [PinPolicy] to what the app keeps per database. Removing a database clears its
+ * history, PIN, device unlock and recovery copy, but never the original .kdbx.
  */
 object PinPolicyManager {
 
@@ -67,13 +64,7 @@ object PinPolicyManager {
     ): PinPolicy.MasterFailureOutcome? = withContext(Dispatchers.IO) {
         if (!PinPolicyStore.isMasterLockoutActive(context, databaseUri)) return@withContext null
         val failures = PinPolicyStore.incrementMasterFailure(context, databaseUri)
-        when (val outcome = PinPolicy.onMasterFailureAfterPinWipe(failures)) {
-            is PinPolicy.MasterFailureOutcome.DeleteDatabase -> {
-                purgeDatabase(context, databaseUri)
-                outcome
-            }
-            else -> outcome
-        }
+        purgeIfDeleted(context, databaseUri, PinPolicy.onMasterFailureAfterPinWipe(failures))
     }
 
     /**
@@ -85,13 +76,16 @@ object PinPolicyManager {
         databaseUri: Uri
     ): PinPolicy.MasterFailureOutcome = withContext(Dispatchers.IO) {
         val failures = PinPolicyStore.incrementUnlockFailure(context, databaseUri)
-        when (val outcome = PinPolicy.onMasterFailureWithoutPin(failures)) {
-            is PinPolicy.MasterFailureOutcome.DeleteDatabase -> {
-                purgeDatabase(context, databaseUri)
-                outcome
-            }
-            else -> outcome
-        }
+        purgeIfDeleted(context, databaseUri, PinPolicy.onMasterFailureWithoutPin(failures))
+    }
+
+    private suspend fun purgeIfDeleted(
+        context: Context,
+        databaseUri: Uri,
+        outcome: PinPolicy.MasterFailureOutcome
+    ): PinPolicy.MasterFailureOutcome {
+        if (outcome is PinPolicy.MasterFailureOutcome.DeleteDatabase) purgeDatabase(context, databaseUri)
+        return outcome
     }
 
     /** A successful master-password unlock ends the lockout and the count of wrong passwords. */

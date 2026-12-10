@@ -24,13 +24,14 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import mozilla.components.lib.publicsuffixlist.PublicSuffixList
 import org.json.JSONObject
+import java.util.Locale
 
-internal fun hostOf(address: String): String? {
-    var rest = address.trim()
+internal fun hostOf(address: String?): String? {
+    var rest = address?.trim() ?: return null
     if (rest.contains("://")) rest = rest.substringAfter("://")
     rest = rest.substringBefore('/').substringBefore('?').substringBefore('#')
     rest = rest.substringAfterLast('@').substringBefore(':')
-    val host = rest.trim().trimEnd('.').lowercase().removePrefix("www.")
+    val host = rest.trim().trimEnd('.').lowercase(Locale.ROOT).removePrefix("www.")
     return host.takeIf { it.isNotEmpty() }
 }
 

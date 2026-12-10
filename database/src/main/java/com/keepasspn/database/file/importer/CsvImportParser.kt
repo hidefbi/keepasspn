@@ -52,8 +52,6 @@ internal object CsvImportParser {
         "last updated", "updated", "updated at", "revision date", "modify time"
     )
 
-    private class Record(val line: Int, val cells: List<String>)
-
     fun parse(bytes: ByteArray): ImportResult {
         val text = ImportText.decodeUtf8(bytes)
         val records = readRecords(text, detectDelimiter(text))
@@ -61,7 +59,7 @@ internal object CsvImportParser {
             throw ImportFileException(ImportFileError.EMPTY_FILE)
         }
 
-        val rawHeaders = records[0].cells.map { it.trim() }
+        val rawHeaders = records[0].map { it.trim() }
         val headers = rawHeaders.map { it.lowercase() }
         val titleIndex = indexOf(headers, TITLE_COLUMNS)
         val usernameIndex = indexOf(headers, USERNAME_COLUMNS)
@@ -122,7 +120,7 @@ internal object CsvImportParser {
             for (index in customIndexes) {
                 val value = cell(record, index)
                 if (value.isEmpty()) continue
-                val name = rawHeaders.getOrNull(index)?.ifEmpty { null } ?: "column ${index + 1}"
+                val name = columnName(rawHeaders, index)
                 fields.add(ImportedField(name, value, ImportValues.isSecretName(name)))
             }
 
@@ -165,7 +163,7 @@ internal object CsvImportParser {
      * Date of a column. A value that is not a date is kept as a custom field under its header.
      */
     private fun dateOf(
-        record: Record,
+        record: List<String>,
         index: Int,
         rawHeaders: List<String>,
         fields: MutableList<ImportedField>
@@ -174,7 +172,7 @@ internal object CsvImportParser {
         if (value.isEmpty()) return null
         val date = ImportValues.instantOf(value)
         if (date == null) {
-            val name = rawHeaders.getOrNull(index)?.ifEmpty { null } ?: "column ${index + 1}"
+            val name = columnName(rawHeaders, index)
             fields.add(ImportedField(name, value, isProtected = false))
         }
         return date
@@ -191,17 +189,19 @@ internal object CsvImportParser {
         return headers.indexOfFirst { it in names }
     }
 
-    private fun cell(record: Record, index: Int): String {
-        return if (index >= 0 && index < record.cells.size) record.cells[index] else ""
+    private fun cell(record: List<String>, index: Int): String {
+        return record.getOrNull(index) ?: ""
     }
 
-    private fun readRecords(text: String, delimiter: Char): List<Record> {
-        val records = ArrayList<Record>()
+    private fun columnName(rawHeaders: List<String>, index: Int): String {
+        return rawHeaders.getOrNull(index)?.ifEmpty { null } ?: "column ${index + 1}"
+    }
+
+    private fun readRecords(text: String, delimiter: Char): List<List<String>> {
+        val records = ArrayList<List<String>>()
         val cells = ArrayList<String>()
         val cell = StringBuilder()
         var inQuotes = false
-        var line = 1
-        var recordLine = 1
 
         fun endRecord() {
             cells.add(cell.toString())
@@ -210,7 +210,7 @@ internal object CsvImportParser {
                 if (records.size > ImportLimits.MAX_ENTRIES) {
                     throw ImportFileException(ImportFileError.TOO_MANY_ENTRIES)
                 }
-                records.add(Record(recordLine, ArrayList(cells)))
+                records.add(ArrayList(cells))
             }
             cells.clear()
         }
@@ -227,7 +227,6 @@ internal object CsvImportParser {
                         inQuotes = false
                     }
                 } else {
-                    if (c == '\n') line++
                     cell.append(c)
                 }
             } else if (c == '"' && cell.isEmpty()) {
@@ -238,8 +237,6 @@ internal object CsvImportParser {
             } else if (c == '\n' || c == '\r') {
                 if (c == '\r' && i + 1 < text.length && text[i + 1] == '\n') i++
                 endRecord()
-                line++
-                recordLine = line
             } else {
                 cell.append(c)
             }

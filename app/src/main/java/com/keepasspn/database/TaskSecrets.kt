@@ -89,7 +89,6 @@ object TaskSecrets {
         take(token)?.let { wipe(it) }
     }
 
-    // on lock
     fun clear() {
         synchronized(lock) {
             secrets.values.forEach { wipe(it) }

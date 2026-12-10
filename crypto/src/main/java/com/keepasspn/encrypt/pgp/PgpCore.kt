@@ -78,11 +78,8 @@ import java.security.Security
 import java.util.Date
 
 /**
- * OpenPGP operations for the PGP screen: keys, encryption, decryption, signing and verification.
- *
- * Defaults are picked for compatibility with older OpenPGP software: v4 keys with Curve25519,
- * AES-256 with an integrity check (SEIPD v1). Output is ASCII armored.
- * Keys and data are kept by the caller, this object only holds the BouncyCastle provider.
+ * OpenPGP operations for the PGP screen. Defaults suit older OpenPGP software: v4 keys with
+ * Curve25519, AES-256 with an integrity check (SEIPD v1), ASCII armored output.
  */
 object PgpCore {
 
@@ -94,7 +91,6 @@ object PgpCore {
     private const val S2K_COUNT = 0xFF
     // What S2K_COUNT decodes to, older secret keys have less
     private const val S2K_ITERATIONS = 65011712L
-    // New keys expire after three years. A renewal flow is still to be done.
     private const val KEY_VALIDITY_SECONDS = 3L * 365 * 24 * 60 * 60
     const val MAX_DATA_BYTES = 50L * 1024 * 1024
 
@@ -153,7 +149,7 @@ object PgpCore {
     )
 
     fun generate(userId: String, passphrase: CharArray, keyType: KeyType): GeneratedKey {
-        if (passphrase.isEmpty()) throw PgpError(Reason.EMPTY_PASSPHRASE)
+        requirePassphrase(passphrase)
         try {
             val now = Date()
             val (signPair, encPair) = newKeyPairs(keyType, now)
@@ -192,12 +188,16 @@ object PgpCore {
         }
     }
 
+    private fun requirePassphrase(passphrase: CharArray) {
+        if (passphrase.isEmpty()) throw PgpError(Reason.EMPTY_PASSPHRASE)
+    }
+
     /**
      * Moves the expiry of a key to three years from now. The fingerprint stays the same and the
      * secret key is re-protected with the current S2K count. The passphrase is checked first.
      */
     fun renew(secretArmored: String, passphrase: CharArray, now: Date = Date()): GeneratedKey {
-        if (passphrase.isEmpty()) throw PgpError(Reason.EMPTY_PASSPHRASE)
+        requirePassphrase(passphrase)
         try {
             val ring = readSecretRing(secretArmored)
             val master = ring.secretKey
@@ -261,7 +261,7 @@ object PgpCore {
      * in the armored secret key already has it.
      */
     fun reprotect(secretArmored: String, passphrase: CharArray): String? {
-        if (passphrase.isEmpty()) throw PgpError(Reason.EMPTY_PASSPHRASE)
+        requirePassphrase(passphrase)
         try {
             val ring = readSecretRing(secretArmored)
             if (ring.secretKeys.asSequence().none { isOlderS2k(it) }) return null
@@ -326,9 +326,6 @@ object PgpCore {
         return subpackets.generate()
     }
 
-    /**
-     * Reads the first key of an armored public key and tells if it can encrypt.
-     */
     fun inspect(publicArmored: String, now: Date = Date()): KeyInfo {
         try {
             val ring = readPublicRings(publicArmored).firstOrNull() ?: throw PgpError(Reason.INVALID_DATA)
@@ -419,13 +416,10 @@ object PgpCore {
     }
 
     /**
-     * Decrypts a message with the matching secret key and writes the plain data to [sink].
-     * Stops with TOO_LARGE when the data is over [MAX_DATA_BYTES].
-     * Plain data reaches [sink] only after the integrity check passed. [scratch] holds it until then,
-     * and is removed either way.
-     *
-     * The plain data is written before the integrity check runs at the end of the stream.
-     * When this throws, the sink may already hold unverified data, so the caller must drop it.
+     * Decrypts with the matching secret key. Stops with TOO_LARGE past [MAX_DATA_BYTES].
+     * Plain data reaches [sink] only after the integrity check passed, [scratch] holds it until
+     * then and is removed either way. The check runs at the end of the stream, so when this throws
+     * [sink] may already hold unverified data and the caller must drop it.
      */
     fun decrypt(
         secretArmored: String,
@@ -725,10 +719,6 @@ object PgpCore {
     }
 
     /**
-     * A key can be used when nothing revokes it, it has not expired and, for a subkey, the
-     * binding signature from the primary key checks out. When in doubt it is not usable.
-     */
-    /**
      * Flags for an encryption subkey that has none. Only algorithms that can't sign get them.
      */
     private fun defaultEncryptionFlags(algorithm: Int): Int? {
@@ -752,6 +742,10 @@ object PgpCore {
         return (flags and KeyFlags.SIGN_DATA) != 0
     }
 
+    /**
+     * A key can be used when nothing revokes it, it has not expired and, for a subkey, the
+     * binding signature from the primary key checks out. When in doubt it is not usable.
+     */
     private fun usable(primary: PGPPublicKey, key: PGPPublicKey, now: Date): Boolean {
         if (hasValidRevocation(primary, null)) return false
         if (expired(primary, now)) return false
