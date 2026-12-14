@@ -1,5 +1,5 @@
 KeePassPN
- * Change: unlock screen has three cards for password, key file and hardware key, they follow your theme color
+ * Change: unlock screen gets a card each for password, key file and hardware key, colored by your theme
  * Change: database drawer icons use your theme color, same as settings
  * Change: settings sub-pages get simple icons on each row
  * Change: autofill settings rows get simple icons that follow your theme
