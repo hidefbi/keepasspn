@@ -719,17 +719,11 @@ Es werden keine Benutzerdaten erfasst, die App verbindet sich mit keinem Server,
 Um unsere Freiheit zu bewahren, Fehler zu beheben, neue Funktionen hinzuzufügen und das Projekt aktiv zu halten, zählen wir auf Ihre Unterstützung.</string>
 
     <string name="lower_case">Kleinbuchstaben</string>
-    <string name="style_name_classic">Klassisch</string>
     <string name="style_name_dark">Dunkel</string>
     <string name="style_name_divine">Göttlich</string>
     <string name="style_name_follow_system">System folgen</string>
     <string name="style_name_forest">Wald</string>
-    <string name="style_name_kunzite">Kunzit</string>
     <string name="style_name_light">Hell</string>
-    <string name="style_name_moon">Mond</string>
-    <string name="style_name_reply">Antwort</string>
-    <string name="style_name_simple">Einfach</string>
-    <string name="style_name_sun">Sonne</string>
     <string name="title_case">Große Anfangsbuchstaben</string>
     <string name="upper_case">GROẞBUCHSTABEN</string>
     <string name="verification_codes">Bestätigungscodes</string>

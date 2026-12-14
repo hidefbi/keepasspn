@@ -648,17 +648,11 @@ No recull dades dels usuaris, no es connecta a cap servidor, funciona només en 
 Per mantenir la nostra llibertat, corregir errors, afegir funcions i mantenir el projecte actiu, comptem amb la vostra contribució.</string>
 
     <string name="lower_case">minúscula</string>
-    <string name="style_name_classic">Clàssic</string>
     <string name="style_name_dark">Obscur</string>
     <string name="style_name_divine">Divina</string>
     <string name="style_name_follow_system">Seguiu el sistema</string>
     <string name="style_name_forest">Bosc</string>
-    <string name="style_name_kunzite">Kunzite</string>
     <string name="style_name_light">Clar</string>
-    <string name="style_name_moon">Lluna</string>
-    <string name="style_name_reply">Respondre</string>
-    <string name="style_name_simple">Simple</string>
-    <string name="style_name_sun">Sol</string>
     <string name="title_case">Primera Majúscula</string>
     <string name="upper_case">MAJÚSCULA</string>
     <string name="verification_codes">Codis de verificació</string>

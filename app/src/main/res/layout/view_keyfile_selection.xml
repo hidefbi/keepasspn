@@ -4,7 +4,6 @@
     xmlns:tools="http://schemas.android.com/tools"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/container_key_file"
-    android:layout_marginBottom="@dimen/default_margin"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:filterTouchesWhenObscured="true"
@@ -12,6 +11,9 @@
     tools:ignore="UnusedAttribute">
 
     <com.google.android.material.textfield.TextInputLayout
+        style="@style/KeePassPNStyle.TextInputLayout.Field"
+        app:startIconDrawable="@drawable/prefs_file_24dp"
+        app:startIconTint="?attr/colorPrimary"
         android:id="@+id/input_entry_keyfile"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
@@ -25,7 +27,7 @@
             android:id="@+id/keyfile_name"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="48dp"
+            android:minHeight="56dp"
             android:hint="@string/entry_keyfile"
             android:inputType="textPassword"
             android:focusable="false"

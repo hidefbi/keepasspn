@@ -27,14 +27,13 @@ import android.widget.Toast
 import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.DialogFragment
 import androidx.preference.Preference
-import androidx.preference.PreferenceFragmentCompat
 import androidx.preference.TwoStatePreference
 import com.keepasspn.R
 import com.keepasspn.credentialprovider.autofill.TrustedBrowsers
 import com.keepasspn.settings.preferencedialogfragment.AutofillBlocklistAppIdPreferenceDialogFragmentCompat
 import com.keepasspn.settings.preferencedialogfragment.AutofillBlocklistWebDomainPreferenceDialogFragmentCompat
 
-class AutofillSettingsFragment : PreferenceFragmentCompat() {
+class AutofillSettingsFragment : SettingsPreferenceFragment() {
 
     override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
         // Load the preferences from an XML resource

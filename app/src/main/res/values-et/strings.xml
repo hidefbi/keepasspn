@@ -679,17 +679,11 @@ Rakendus ei kogu kasutajaandmeid, ei ühenda ühegi serveriga, töötab ainult k
 Meie vabaduse säilitamiseks, vigade parandamiseks, uute funktsioonide lisamiseks ja projekti aktiivsena hoidmiseks ootame teie panust.</string>
 
     <string name="lower_case">väiketähed</string>
-    <string name="style_name_classic">Klassikaline</string>
     <string name="style_name_dark">Tume kujundus</string>
     <string name="style_name_divine">Jumalik</string>
     <string name="style_name_follow_system">Kasuta süsteemi kujundust</string>
     <string name="style_name_forest">Mets</string>
-    <string name="style_name_kunzite">Kunzite</string>
     <string name="style_name_light">Hele kujundus</string>
-    <string name="style_name_moon">Kuu</string>
-    <string name="style_name_reply">Vastus</string>
-    <string name="style_name_simple">Lihtne</string>
-    <string name="style_name_sun">Päike</string>
     <string name="title_case">Esimesed Suurtähed</string>
     <string name="upper_case">SUURTÄHED</string>
     <string name="verification_codes">Kinnituskoodid</string>

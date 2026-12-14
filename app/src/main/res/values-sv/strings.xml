@@ -691,17 +691,11 @@ Appen samlar inte in någon användardata, ansluter inte till någon server, fun
 För att bevara vår frihet, rätta buggar, lägga till funktioner och hålla projektet aktivt ser vi fram emot ditt bidrag.</string>
 
     <string name="lower_case">gemener</string>
-    <string name="style_name_classic">Klassisk</string>
     <string name="style_name_dark">Mörkt</string>
     <string name="style_name_divine">Gudomlig</string>
     <string name="style_name_follow_system">Följ systemet</string>
     <string name="style_name_forest">Skog</string>
-    <string name="style_name_kunzite">Kunzit</string>
     <string name="style_name_light">Ljust</string>
-    <string name="style_name_moon">Måne</string>
-    <string name="style_name_reply">Svara</string>
-    <string name="style_name_simple">Enkel</string>
-    <string name="style_name_sun">Sol</string>
     <string name="title_case">Inledande versal i varje ord</string>
     <string name="upper_case">VERSALER</string>
     <string name="verification_codes">Verifieringskoder</string>

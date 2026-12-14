@@ -24,12 +24,11 @@ import android.os.Bundle
 import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.DialogFragment
 import androidx.preference.Preference
-import androidx.preference.PreferenceFragmentCompat
 import androidx.preference.TwoStatePreference
 import com.keepasspn.R
 import com.keepasspn.settings.preferencedialogfragment.DurationDialogFragmentCompat
 
-class MagikeyboardSettingsFragment : PreferenceFragmentCompat() {
+class MagikeyboardSettingsFragment : SettingsPreferenceFragment() {
 
     override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
         // Load the preferences from an XML resource

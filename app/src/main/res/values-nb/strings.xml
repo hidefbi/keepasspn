@@ -705,17 +705,11 @@ Appen samler ikke inn brukerdata, kobler ikke til noen server, fungerer kun loka
 For å bevare friheten vår, rette feil, legge til funksjoner og holde prosjektet aktivt, ser vi frem til ditt bidrag.</string>
 
     <string name="lower_case">små bokstaver</string>
-    <string name="style_name_classic">Classic</string>
     <string name="style_name_dark">Mørkt</string>
     <string name="style_name_divine">Gudommelig</string>
     <string name="style_name_follow_system">Følg systemet</string>
     <string name="style_name_forest">Forest</string>
-    <string name="style_name_kunzite">Kunzite</string>
     <string name="style_name_light">Lyst</string>
-    <string name="style_name_moon">Moon</string>
-    <string name="style_name_reply">Svar</string>
-    <string name="style_name_simple">Enkel</string>
-    <string name="style_name_sun">Sun</string>
     <string name="title_case">Tittelsak</string>
     <string name="upper_case">STORE BOKSTAVER</string>
     <string name="verification_codes">Bekreftelseskoder</string>

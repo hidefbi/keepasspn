@@ -69,6 +69,7 @@ class HardwareKeySelectionView @JvmOverloads constructor(context: Context,
         inflater?.inflate(R.layout.view_hardware_key_selection, this)
 
         hardwareKeyLayout = findViewById(R.id.input_entry_hardware_key_layout)
+        hardwareKeyLayout.background = UnlockSkin.field(context)
         hardwareKeyCompletion = findViewById(R.id.input_entry_hardware_key_completion)
 
         hardwareKeyCompletion.isFocusable = false

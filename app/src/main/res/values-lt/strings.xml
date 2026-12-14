@@ -659,17 +659,11 @@ Programa nerenka naudotojų duomenų, neprisijungia prie jokio serverio, veikia 
 Siekdami išsaugoti laisvę, taisyti klaidas, pridėti funkcijų ir palaikyti projektą aktyvų, tikimės jūsų indėlio.</string>
 
     <string name="lower_case">mažosios raidės</string>
-    <string name="style_name_classic">Klasikinis</string>
     <string name="style_name_dark">Tamsi</string>
     <string name="style_name_divine">Dieviškas</string>
     <string name="style_name_follow_system">Sistemos numatytoji</string>
     <string name="style_name_forest">Miškas</string>
-    <string name="style_name_kunzite">Kunzitas</string>
     <string name="style_name_light">Šviesi</string>
-    <string name="style_name_moon">Mėnulis</string>
-    <string name="style_name_reply">Atsakymas</string>
-    <string name="style_name_simple">Paprastas</string>
-    <string name="style_name_sun">Saulė</string>
     <string name="title_case">Pavadinimo rašyba</string>
     <string name="upper_case">DIDŽIOSIOS RAIDĖS</string>
     <string name="verification_codes">Patvirtinimo kodai</string>

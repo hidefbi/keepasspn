@@ -722,17 +722,11 @@ Er worden geen gebruikersgegevens verzameld, de app maakt geen verbinding met se
 Om onze vrijheid te behouden, bugs te verhelpen, functies toe te voegen en het project actief te houden, rekenen we op jouw bijdrage.</string>
 
     <string name="lower_case">kleine letters</string>
-    <string name="style_name_classic">Klassiek</string>
     <string name="style_name_dark">Donker</string>
     <string name="style_name_divine">Goddelijk</string>
     <string name="style_name_follow_system">Systeem volgen</string>
     <string name="style_name_forest">Bos</string>
-    <string name="style_name_kunzite">Kunziet</string>
     <string name="style_name_light">Licht</string>
-    <string name="style_name_moon">Maan</string>
-    <string name="style_name_reply">Amtwoord</string>
-    <string name="style_name_simple">Eenvoudig</string>
-    <string name="style_name_sun">Zon</string>
     <string name="title_case">Woordhoofdletters</string>
     <string name="upper_case">GROTE LETTERS</string>
     <string name="verification_codes">Verificatiecodes</string>

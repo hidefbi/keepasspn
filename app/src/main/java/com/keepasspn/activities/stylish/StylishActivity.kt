@@ -33,7 +33,6 @@ import android.view.View.VISIBLE
 import androidx.annotation.StyleRes
 import androidx.appcompat.app.AppCompatActivity
 import androidx.preference.PreferenceManager
-import com.google.android.material.color.DynamicColors
 import com.keepasspn.R
 import com.keepasspn.settings.NestedAppSettingsFragment.Companion.DATABASE_PREFERENCE_CHANGED
 import com.keepasspn.settings.PreferencesUtil
@@ -95,10 +94,6 @@ abstract class StylishActivity : AppCompatActivity() {
             // Preconfigured themes
             this.themeId = Stylish.getThemeId(this)
             setTheme(themeId)
-            if (Stylish.isDynamic(this)) {
-                // Material You theme
-                DynamicColors.applyToActivityIfAvailable(this)
-            }
         }
 
         PreferenceManager.getDefaultSharedPreferences(this)

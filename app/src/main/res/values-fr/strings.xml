@@ -718,17 +718,11 @@ Aucune donnée utilisateur n\'est collectée, l\'application ne se connecte à a
 Pour préserver notre liberté, corriger les bugs, ajouter des fonctionnalités et maintenir le projet actif, nous comptons sur votre contribution.</string>
 
     <string name="lower_case">minuscule</string>
-    <string name="style_name_classic">Classique</string>
     <string name="style_name_dark">Ombre</string>
     <string name="style_name_divine">Divin</string>
     <string name="style_name_follow_system">Suivre le système</string>
     <string name="style_name_forest">Forêt</string>
-    <string name="style_name_kunzite">Kunzite</string>
     <string name="style_name_light">Lumière</string>
-    <string name="style_name_moon">Lune</string>
-    <string name="style_name_reply">Réponse</string>
-    <string name="style_name_simple">Simple</string>
-    <string name="style_name_sun">Soleil</string>
     <string name="title_case">1ère Lettre Majuscule</string>
     <string name="upper_case">MAJUSCULE</string>
     <string name="verification_codes">Codes de vérification</string>

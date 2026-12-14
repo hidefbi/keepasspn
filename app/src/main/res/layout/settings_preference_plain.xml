@@ -16,23 +16,35 @@
   -->
 
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:minHeight="?android:attr/listPreferredItemHeightSmall"
+    android:minHeight="60dp"
     android:gravity="center_vertical"
-    android:paddingHorizontal="32dp"
+    android:paddingHorizontal="20dp"
     android:background="?android:attr/selectableItemBackground"
     android:clipToPadding="false"
     android:baselineAligned="false">
 
-    <include
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        layout="@layout/image_frame"/>
+    <FrameLayout
+        android:id="@android:id/icon_frame"
+        android:layout_width="24dp"
+        android:layout_height="24dp">
+
+        <ImageView
+            android:id="@android:id/icon"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter"
+            android:contentDescription="@null"
+            app:tint="?attr/colorPrimary" />
+
+    </FrameLayout>
 
     <RelativeLayout
         android:layout_width="0dp"
         android:layout_height="wrap_content"
+        android:layout_marginStart="18dp"
         android:layout_weight="1"
         android:paddingTop="16dp"
         android:paddingBottom="16dp">
@@ -42,8 +54,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:singleLine="true"
-            style="@style/KeePassPNStyle.SubTitle"
-            android:textColor="?attr/colorSecondary"
+            style="@style/KeePassPNStyle.Text.Large.OnSurface"
             android:ellipsize="marquee"/>
 
         <TextView
@@ -56,11 +67,10 @@
             android:textAlignment="viewStart"
             android:textColor="?android:attr/textColorSecondary"
             android:maxLines="10"
-            style="@style/PreferenceSummaryTextStyle"/>
+            android:textSize="13sp"/>
 
     </RelativeLayout>
 
-    <!-- Preference should place its actual preference widget here. -->
     <LinearLayout
         android:id="@android:id/widget_frame"
         android:layout_width="wrap_content"

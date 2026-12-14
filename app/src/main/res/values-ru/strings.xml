@@ -720,17 +720,11 @@
 Чтобы сохранить нашу свободу, исправлять ошибки, добавлять новые функции и поддерживать проект в активном состоянии, мы рассчитываем на ваш вклад.</string>
 
     <string name="lower_case">нижний регистр</string>
-    <string name="style_name_classic">Классическая</string>
     <string name="style_name_dark">Тёмная</string>
     <string name="style_name_divine">Божественная</string>
     <string name="style_name_follow_system">Как в системе</string>
     <string name="style_name_forest">Лесная</string>
-    <string name="style_name_kunzite">Авторская</string>
     <string name="style_name_light">Светлая</string>
-    <string name="style_name_moon">Лунная</string>
-    <string name="style_name_reply">Ответная</string>
-    <string name="style_name_simple">Простая</string>
-    <string name="style_name_sun">Солнечная</string>
     <string name="title_case">С Заглавных</string>
     <string name="upper_case">ВЕРХНИЙ РЕГИСТР</string>
     <string name="verification_codes">Коды подтверждения</string>

@@ -22,11 +22,12 @@ package com.keepasspn.activities.stylish
 
 import android.content.Context
 import android.content.res.Configuration
-import com.keepasspn.utils.NoOpLog
+import android.util.TypedValue
+import android.view.ContextThemeWrapper
 import androidx.annotation.StyleRes
-import com.google.android.material.color.DynamicColors
 import com.keepasspn.R
 import com.keepasspn.settings.PreferencesUtil
+import com.keepasspn.utils.NoOpLog
 
 object Stylish {
 
@@ -66,32 +67,25 @@ object Stylish {
 
     fun retrieveEquivalentLightStyle(context: Context, styleString: String): String {
         return when (styleString) {
-            context.getString(R.string.list_style_name_dynamic_night) -> context.getString(R.string.list_style_name_dynamic_light)
-            context.getString(R.string.list_style_name_night) -> context.getString(R.string.list_style_name_light)
+            context.getString(R.string.list_style_name_white),
             context.getString(R.string.list_style_name_black) -> context.getString(R.string.list_style_name_white)
-            context.getString(R.string.list_style_name_dark) -> context.getString(R.string.list_style_name_clear)
-            context.getString(R.string.list_style_name_simple_night) -> context.getString(R.string.list_style_name_simple)
-            context.getString(R.string.list_style_name_blue_night) -> context.getString(R.string.list_style_name_blue)
-            context.getString(R.string.list_style_name_red_night) -> context.getString(R.string.list_style_name_red)
-            context.getString(R.string.list_style_name_reply_night) -> context.getString(R.string.list_style_name_reply)
-            context.getString(R.string.list_style_name_purple_dark) -> context.getString(R.string.list_style_name_purple)
-            else -> styleString
+            else -> context.getString(R.string.list_style_name_light)
         }
     }
 
     private fun retrieveEquivalentNightStyle(context: Context, styleString: String): String {
         return when (styleString) {
-            context.getString(R.string.list_style_name_dynamic_light) -> context.getString(R.string.list_style_name_dynamic_night)
-            context.getString(R.string.list_style_name_light) -> context.getString(R.string.list_style_name_night)
-            context.getString(R.string.list_style_name_white) -> context.getString(R.string.list_style_name_black)
-            context.getString(R.string.list_style_name_clear) -> context.getString(R.string.list_style_name_dark)
-            context.getString(R.string.list_style_name_simple) -> context.getString(R.string.list_style_name_simple_night)
-            context.getString(R.string.list_style_name_blue) -> context.getString(R.string.list_style_name_blue_night)
-            context.getString(R.string.list_style_name_red) -> context.getString(R.string.list_style_name_red_night)
-            context.getString(R.string.list_style_name_reply) -> context.getString(R.string.list_style_name_reply_night)
-            context.getString(R.string.list_style_name_purple) -> context.getString(R.string.list_style_name_purple_dark)
-            else -> styleString
+            context.getString(R.string.list_style_name_white),
+            context.getString(R.string.list_style_name_black) -> context.getString(R.string.list_style_name_black)
+            else -> context.getString(R.string.list_style_name_night)
         }
+    }
+
+    fun colorOf(context: Context, attr: Int): Int {
+        val themed = ContextThemeWrapper(context, getThemeId(context))
+        val tv = TypedValue()
+        themed.theme.resolveAttribute(attr, tv, true)
+        return tv.data
     }
 
     fun defaultStyle(context: Context): String {
@@ -102,33 +96,12 @@ object Stylish {
         PreferencesUtil.setStyle(context, styleString)
     }
 
-    fun isDynamic(context: Context): Boolean {
-        return DynamicColors.isDynamicColorAvailable() && (
-                themeString == context.getString(R.string.list_style_name_dynamic_night)
-                        || themeString == context.getString(R.string.list_style_name_dynamic_light)
-                )
-    }
-
     @StyleRes
     fun getThemeId(context: Context): Int {
         return when (retrieveEquivalentSystemStyle(context, themeString)) {
             context.getString(R.string.list_style_name_night) -> R.style.KeePassPNStyle_Night
             context.getString(R.string.list_style_name_white) -> R.style.KeePassPNStyle_White
             context.getString(R.string.list_style_name_black) -> R.style.KeePassPNStyle_Black
-            context.getString(R.string.list_style_name_clear) -> R.style.KeePassPNStyle_Clear
-            context.getString(R.string.list_style_name_dark) -> R.style.KeePassPNStyle_Dark
-            context.getString(R.string.list_style_name_simple) -> R.style.KeePassPNStyle_Simple
-            context.getString(R.string.list_style_name_simple_night) -> R.style.KeePassPNStyle_Simple_Night
-            context.getString(R.string.list_style_name_blue) -> R.style.KeePassPNStyle_Blue
-            context.getString(R.string.list_style_name_blue_night) -> R.style.KeePassPNStyle_Blue_Night
-            context.getString(R.string.list_style_name_red) -> R.style.KeePassPNStyle_Red
-            context.getString(R.string.list_style_name_red_night) -> R.style.KeePassPNStyle_Red_Night
-            context.getString(R.string.list_style_name_reply) -> R.style.KeePassPNStyle_Reply
-            context.getString(R.string.list_style_name_reply_night) -> R.style.KeePassPNStyle_Reply_Night
-            context.getString(R.string.list_style_name_purple) -> R.style.KeePassPNStyle_Purple
-            context.getString(R.string.list_style_name_purple_dark) -> R.style.KeePassPNStyle_Purple_Dark
-            context.getString(R.string.list_style_name_dynamic_light) -> R.style.KeePassPNStyle_Light_Dynamic
-            context.getString(R.string.list_style_name_dynamic_night) -> R.style.KeePassPNStyle_Night_Dynamic
             else -> R.style.KeePassPNStyle_Light
         }
     }

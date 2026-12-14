@@ -25,12 +25,11 @@ import android.os.Bundle
 import androidx.annotation.RequiresApi
 import androidx.fragment.app.DialogFragment
 import androidx.preference.Preference
-import androidx.preference.PreferenceFragmentCompat
 import com.keepasspn.R
 import com.keepasspn.settings.preferencedialogfragment.PasskeysPrivilegedAppsPreferenceDialogFragmentCompat
 
 @RequiresApi(Build.VERSION_CODES.UPSIDE_DOWN_CAKE)
-class PasskeysSettingsFragment : PreferenceFragmentCompat() {
+class PasskeysSettingsFragment : SettingsPreferenceFragment() {
 
     override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
         // Load the preferences from an XML resource

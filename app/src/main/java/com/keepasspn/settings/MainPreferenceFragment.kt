@@ -34,13 +34,12 @@ import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
-import androidx.preference.PreferenceFragmentCompat
 import com.keepasspn.R
 import com.keepasspn.database.ContextualDatabase
 import com.keepasspn.viewmodels.DatabaseViewModel
 import kotlinx.coroutines.launch
 
-class MainPreferenceFragment : PreferenceFragmentCompat() {
+class MainPreferenceFragment : SettingsPreferenceFragment() {
 
     private var mCallback: Callback? = null
 

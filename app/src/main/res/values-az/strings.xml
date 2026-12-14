@@ -593,17 +593,11 @@ Tətbiq istifadəçi məlumatlarını toplamır, heç bir serverə qoşulmur, ya
 Azadlığımızı qorumaq, səhvləri düzəltmək, yeni funksiyalar əlavə etmək və layihəni aktiv saxlamaq üçün töhfələrinizi gözləyirik.</string>
 
     <string name="lower_case">kiçik hərf</string>
-    <string name="style_name_classic">Klassik</string>
     <string name="style_name_dark">Tünd</string>
     <string name="style_name_divine">Müqəddəs</string>
     <string name="style_name_follow_system">Sistemi izle</string>
     <string name="style_name_forest">Meşə</string>
-    <string name="style_name_kunzite">Kunzit</string>
     <string name="style_name_light">Açıq</string>
-    <string name="style_name_moon">Ay</string>
-    <string name="style_name_reply">Cavab ver</string>
-    <string name="style_name_simple">Sadə</string>
-    <string name="style_name_sun">Günəş</string>
     <string name="title_case">İlk hərflər böyük</string>
     <string name="upper_case">BÖYÜK HƏRF</string>
     <string name="verification_codes">Doğrulama kodları</string>

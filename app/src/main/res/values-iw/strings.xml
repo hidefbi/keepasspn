@@ -691,17 +691,11 @@
 כדי לשמור על החופש שלנו, לתקן באגים, להוסיף תכונות ולשמור על הפרויקט פעיל, אנו מצפים לתרומתכם.</string>
 
     <string name="lower_case">אותיות קטנות</string>
-    <string name="style_name_classic">קלאסי</string>
     <string name="style_name_dark">כהה</string>
     <string name="style_name_divine">שמיימי</string>
     <string name="style_name_follow_system">עקוב אחרי המערכת</string>
     <string name="style_name_forest">יער</string>
-    <string name="style_name_kunzite">Kunzite</string>
     <string name="style_name_light">בהיר</string>
-    <string name="style_name_moon">ירח</string>
-    <string name="style_name_reply">מענה</string>
-    <string name="style_name_simple">פשוט</string>
-    <string name="style_name_sun">שמש</string>
     <string name="title_case">אותיות כותרת רישיות</string>
     <string name="upper_case">אותיות רישיות</string>
     <string name="verification_codes">קודי אימות</string>

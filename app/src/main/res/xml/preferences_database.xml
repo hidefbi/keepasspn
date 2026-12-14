@@ -27,28 +27,38 @@
 
         <com.keepasspn.settings.preference.InputTextPreference
 			android:key="@string/database_name_key"
+			android:icon="@drawable/prefs_tag_24dp"
+			android:layout="@layout/settings_preference_plain"
 			android:persistent="false"
 			android:title="@string/database_name_title"
             android:positiveButtonText="@string/save"
             android:negativeButtonText="@string/entry_cancel"/>
         <com.keepasspn.settings.preference.InputTextPreference
             android:key="@string/database_description_key"
+            android:icon="@drawable/prefs_info_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:persistent="false"
             android:title="@string/database_description_title"
             android:positiveButtonText="@string/save"
             android:negativeButtonText="@string/entry_cancel"/>
         <com.keepasspn.settings.preference.InputTextPreference
             android:key="@string/database_default_username_key"
+            android:icon="@drawable/prefs_person_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:persistent="false"
             android:title="@string/database_default_username_title"
             android:positiveButtonText="@string/save"
             android:negativeButtonText="@string/entry_cancel"/>
         <com.keepasspn.settings.preference.DialogColorPreference
             android:key="@string/database_custom_color_key"
+            android:icon="@drawable/prefs_palette_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:persistent="false"
             android:title="@string/database_custom_color_title" />
         <Preference
             android:key="@string/database_version_key"
+            android:icon="@drawable/prefs_info_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:persistent="false"
             android:title="@string/database_version_title"/>
 
@@ -60,11 +70,15 @@
 
         <com.keepasspn.settings.preference.DialogListExplanationPreference
             android:key="@string/database_data_compression_key"
+            android:icon="@drawable/prefs_data_usage_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:persistent="false"
             android:title="@string/database_data_compression_title"/>
 
         <com.keepasspn.settings.preference.TextPreference
             android:key="@string/database_data_remove_unlinked_attachments_key"
+            android:icon="@drawable/prefs_block_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:persistent="false"
             android:title="@string/database_data_remove_unlinked_attachments_title"
             android:summary="@string/database_data_remove_unlinked_attachments_summary"/>
@@ -76,12 +90,16 @@
 
         <SwitchPreferenceCompat
             android:key="@string/recycle_bin_enable_key"
+            android:icon="@drawable/prefs_block_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:persistent="false"
             android:title="@string/recycle_bin_title"
             android:summary="@string/recycle_bin_summary"
             android:checked="false"/>
         <com.keepasspn.settings.preference.DialogListExplanationPreference
             android:key="@string/recycle_bin_group_key"
+            android:icon="@drawable/prefs_list_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:persistent="false"
             android:title="@string/recycle_bin_group_title"/>
 
@@ -93,12 +111,16 @@
 
         <SwitchPreferenceCompat
             android:key="@string/templates_group_enable_key"
+            android:icon="@drawable/prefs_list_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:persistent="false"
             android:title="@string/templates_group_enable_title"
             android:summary="@string/templates_group_enable_summary"
             android:checked="false"/>
         <com.keepasspn.settings.preference.DialogListExplanationPreference
             android:key="@string/templates_group_uuid_key"
+            android:icon="@drawable/prefs_info_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:persistent="false"
             android:title="@string/templates_group_uuid_title"/>
 
@@ -110,12 +132,16 @@
 
         <com.keepasspn.settings.preference.InputNumberPreference
             android:key="@string/max_history_items_key"
+            android:icon="@drawable/prefs_autorenew_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:persistent="false"
             android:title="@string/max_history_items_title"
             android:positiveButtonText="@string/save"
             android:negativeButtonText="@string/entry_cancel"/>
         <com.keepasspn.settings.preference.InputSizePreference
             android:key="@string/max_history_size_key"
+            android:icon="@drawable/prefs_data_usage_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:persistent="false"
             android:title="@string/max_history_size_title"
             android:summary="@string/max_history_size_summary"
@@ -130,6 +156,8 @@
 
         <Preference
             android:key="@string/import_entries_key"
+            android:icon="@drawable/prefs_content_paste_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:persistent="false"
             android:title="@string/import_entries_title"
             android:summary="@string/import_entries_summary" />

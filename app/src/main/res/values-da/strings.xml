@@ -634,17 +634,11 @@ Appen indsamler ingen brugerdata, opretter ingen forbindelse til servere, funger
 For at bevare vores frihed, rette fejl, tilføje funktioner og holde projektet aktivt, ser vi frem til dit bidrag.</string>
 
     <string name="lower_case">små bogstaver</string>
-    <string name="style_name_classic">Klassisk</string>
     <string name="style_name_dark">Mørk</string>
     <string name="style_name_divine">Guddommelig</string>
     <string name="style_name_follow_system">Følg systemets tilstand</string>
     <string name="style_name_forest">Skov</string>
-    <string name="style_name_kunzite">Kunzite</string>
     <string name="style_name_light">Lys</string>
-    <string name="style_name_moon">Måne</string>
-    <string name="style_name_reply">Besvar</string>
-    <string name="style_name_simple">Simpel</string>
-    <string name="style_name_sun">Sol</string>
     <string name="title_case">Overskriftstørrelse</string>
     <string name="upper_case">STORE BOGSTAVER</string>
     <string name="verification_codes">Bekræftelseskoder</string>

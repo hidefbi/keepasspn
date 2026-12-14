@@ -194,9 +194,13 @@ object PreferencesUtil {
 
     fun getStyle(context: Context): String {
         val defaultStyleString = Stylish.defaultStyle(context)
-        val styleString = PreferenceManager.getDefaultSharedPreferences(context)
-            .getString(context.getString(R.string.setting_style_key), defaultStyleString)
-            ?: defaultStyleString
+        val prefs = PreferenceManager.getDefaultSharedPreferences(context)
+        val styleKey = context.getString(R.string.setting_style_key)
+        val storedStyle = prefs.getString(styleKey, null)
+        val styleString = Stylish.retrieveEquivalentLightStyle(context, storedStyle ?: defaultStyleString)
+        if (storedStyle != null && storedStyle != styleString) {
+            prefs.edit { putString(styleKey, styleString) }
+        }
         return Stylish.retrieveEquivalentSystemStyle(context, styleString)
     }
 

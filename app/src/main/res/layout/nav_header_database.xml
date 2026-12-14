@@ -37,6 +37,7 @@
             android:layout_marginBottom="12dp"
             app:srcCompat="@drawable/ic_database_white_36dp"
             style="@style/KeePassPNStyle.Icon"
+            android:background="@null"
             app:tint="?attr/colorSecondary" />
 
         <ImageView

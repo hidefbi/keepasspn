@@ -567,13 +567,6 @@
     <string-array name="list_style_names">
         <item>@string/style_name_forest</item>
         <item>@string/style_name_divine</item>
-        <item>@string/style_name_classic</item>
-        <item>@string/style_name_simple</item>
-        <item>@string/style_name_moon</item>
-        <item>@string/style_name_sun</item>
-        <item>@string/style_name_reply</item>
-        <item>@string/style_name_kunzite</item>
-        <item>@string/style_name_follow_system</item>
     </string-array>
     <string name="style_brightness_title">Độ sáng của chủ đề</string>
     <string name="style_brightness_summary">Chọn chủ đề sáng hoặc tối</string>
@@ -702,17 +695,11 @@
 Để giữ gìn tự do, sửa lỗi, bổ sung tính năng và giữ cho dự án luôn hoạt động, chúng tôi mong nhận được đóng góp của bạn.</string>
 
     <string name="lower_case">chữ thường</string>
-    <string name="style_name_classic">Cổ điển</string>
     <string name="style_name_dark">Tối</string>
     <string name="style_name_divine">Thần thánh</string>
     <string name="style_name_follow_system">Theo hệ thống</string>
     <string name="style_name_forest">Rừng</string>
-    <string name="style_name_kunzite">Kunzite</string>
     <string name="style_name_light">Sáng</string>
-    <string name="style_name_moon">Mặt trăng</string>
-    <string name="style_name_reply">Trả lời</string>
-    <string name="style_name_simple">Đơn giản</string>
-    <string name="style_name_sun">Mặt trời</string>
     <string name="title_case">Chữ Hoa đầu từ</string>
     <string name="upper_case">CHỮ HOA</string>
     <string name="verification_codes">Mã xác minh</string>

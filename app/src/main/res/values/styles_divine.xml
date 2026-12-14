@@ -20,6 +20,16 @@
 <resources>
     <!-- White Style -->
     <style name="KeePassPNStyle.White" parent="KeePassPNStyle.Light">
+        <item name="settingsIconStart">#FFB74D</item>
+        <item name="settingsIconMid">#FB8C00</item>
+        <item name="settingsIconEnd">#E65100</item>
+        <item name="settingsGloss">#E6FFFFFF</item>
+        <item name="settingsGlyph">#FFFFFFFF</item>
+        <item name="settingsCardFill">#F2FFFFFF</item>
+        <item name="settingsCardStroke">#CCFFFFFF</item>
+        <item name="settingsDivider">#1A000000</item>
+        <item name="settingsBarStart">#FFB74D</item>
+        <item name="settingsBarEnd">#FB8C00</item>
         <item name="colorPrimary">@color/divine_theme_light_primary</item>
         <item name="colorPrimaryDark">@color/divine_theme_light_primaryDark</item>
         <item name="colorOnPrimary">@color/divine_theme_light_onPrimary</item>
@@ -60,6 +70,16 @@
 
     <!-- Black Style -->
     <style name="KeePassPNStyle.Black" parent="KeePassPNStyle.Night" >
+        <item name="settingsIconStart">#FFD180</item>
+        <item name="settingsIconMid">#FFA726</item>
+        <item name="settingsIconEnd">#FB8C00</item>
+        <item name="settingsGloss">#59FFFFFF</item>
+        <item name="settingsGlyph">#FF1A1A1A</item>
+        <item name="settingsCardFill">#CC1E1E1E</item>
+        <item name="settingsCardStroke">#1FFFFFFF</item>
+        <item name="settingsDivider">#1AFFFFFF</item>
+        <item name="settingsBarStart">#FFCC80</item>
+        <item name="settingsBarEnd">#FFA726</item>
         <item name="colorPrimary">@color/divine_theme_night_primary</item>
         <item name="colorPrimaryDark">@color/divine_theme_night_primaryDark</item>
         <item name="colorOnPrimary">@color/divine_theme_night_onPrimary</item>

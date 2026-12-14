@@ -662,17 +662,11 @@
 เพื่อรักษาอิสรภาพของเรา แก้ไขข้อบกพร่อง เพิ่มฟีเจอร์ และให้โครงการยังคงมีชีวิตชีวา เราหวังการมีส่วนร่วมของคุณ</string>
 
     <string name="lower_case">ตัวพิมพ์เล็ก</string>
-    <string name="style_name_classic">คลาสสิก</string>
     <string name="style_name_dark">มืด</string>
     <string name="style_name_divine">ศักดิ์สิทธิ์</string>
     <string name="style_name_follow_system">ตามสีของระบบ</string>
     <string name="style_name_forest">ป่าไม้</string>
-    <string name="style_name_kunzite">คุนไซต์</string>
     <string name="style_name_light">สว่าง</string>
-    <string name="style_name_moon">พระจันทร์</string>
-    <string name="style_name_reply">ตอบกลับ</string>
-    <string name="style_name_simple">เรียบง่าย</string>
-    <string name="style_name_sun">พระอาทิตย์</string>
     <string name="title_case">ชื่อเรื่อง</string>
     <string name="upper_case">ตัวพิมพ์ใหญ่</string>
     <string name="verification_codes">รหัสยืนยัน</string>

@@ -637,17 +637,11 @@ Aplikacija ne prikuplja korisničke podatke, ne povezuje se ni na jedan posluži
 Kako bismo očuvali slobodu, ispravljali greške, dodavali značajke i održavali projekt aktivnim, računamo na vaš doprinos.</string>
 
     <string name="lower_case">mala slova</string>
-    <string name="style_name_classic">Klasično</string>
     <string name="style_name_dark">Tamna</string>
     <string name="style_name_divine">Božanstveno</string>
     <string name="style_name_follow_system">Prati stil sustava</string>
     <string name="style_name_forest">Šuma</string>
-    <string name="style_name_kunzite">Spodumen</string>
     <string name="style_name_light">Svijetla</string>
-    <string name="style_name_moon">Mjesec</string>
-    <string name="style_name_reply">Odgovor</string>
-    <string name="style_name_simple">Jednostavno</string>
-    <string name="style_name_sun">Sunce</string>
     <string name="title_case">Velika Početna Slova</string>
     <string name="upper_case">VELIKA SLOVA</string>
     <string name="verification_codes">Kodovi za provjeru</string>

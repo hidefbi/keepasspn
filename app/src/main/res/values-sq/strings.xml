@@ -650,17 +650,11 @@ Aplikacioni nuk mbledh të dhëna të përdoruesve, nuk lidhet me asnjë server,
 Për të ruajtur lirinë tonë, për të rregulluar gabimet, për të shtuar funksione dhe për ta mbajtur projektin aktiv, presim kontributin tuaj.</string>
 
     <string name="lower_case">të vogla</string>
-    <string name="style_name_classic">Klasik</string>
     <string name="style_name_dark">E errët</string>
     <string name="style_name_divine">Hyjnor</string>
     <string name="style_name_follow_system">Ndiq sistemin</string>
     <string name="style_name_forest">Pyll</string>
-    <string name="style_name_kunzite">Kuncit</string>
     <string name="style_name_light">E çelët</string>
-    <string name="style_name_moon">Hënë</string>
-    <string name="style_name_reply">Përgjigju</string>
-    <string name="style_name_simple">E thjeshtë</string>
-    <string name="style_name_sun">Diell</string>
     <string name="upper_case">TË MËDHA</string>
     <string name="verification_codes">Kodet e verifikimit</string>
     <string name="verification_codes_empty">Ende nuk ka kode një-përdorimi. Shto një TOTP te një hyrje për të parë kodin e saj këtu.</string>

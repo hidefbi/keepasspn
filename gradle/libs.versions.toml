@@ -1,5 +1,5 @@
 [versions]
-agp = "9.1.1"
+agp = "9.5.3"
 kotlin = "2.3.21"
 desugar-jdk-libs = "2.1.5"
 ksp = "2.3.13"
@@ -10,14 +10,14 @@ android-appcompat = "1.8.0"
 android-material = "1.12.0"
 android-test = "1.7.0"
 commons-io = "2.22.0"
-joda-time = "2.15.1"
+joda-time = "2.15.2"
 room = "2.8.5"
 preference-ktx = "1.2.1"
 cardview = "1.0.0"
 constraintlayout = "2.2.2"
 viewpager2 = "1.1.0"
 documentfile = "1.1.0"
-biometric = "1.1.0"
+biometric = "1.4.0"
 media = "1.8.0"
 fragment-ktx = "1.9.1"
 tokenautocomplete = "4.0.0-beta05"
@@ -70,5 +70,4 @@ android-application = { id = "com.android.application", version.ref = "agp" }
 android-library = { id = "com.android.library", version.ref = "agp" }
 kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 kotlin-parcelize = { id = "org.jetbrains.kotlin.plugin.parcelize", version.ref = "kotlin" }
-kotlin-kapt = { id = "org.jetbrains.kotlin.kapt", version.ref = "kotlin" }
 ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }

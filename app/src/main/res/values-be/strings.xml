@@ -662,17 +662,11 @@
 Каб захаваць нашу свабоду, выпраўляць памылкі, дадаваць новыя функцыі і падтрымліваць праект актыўным, мы чакаем вашых унёскаў.</string>
 
     <string name="lower_case">ніжні рэгістр</string>
-    <string name="style_name_classic">Класічны</string>
     <string name="style_name_dark">Цёмная</string>
     <string name="style_name_divine">Боскі</string>
     <string name="style_name_follow_system">Па сістэме</string>
     <string name="style_name_forest">Лес</string>
-    <string name="style_name_kunzite">Кунцыт</string>
     <string name="style_name_light">Светлая</string>
-    <string name="style_name_moon">Месяц</string>
-    <string name="style_name_reply">Адказ</string>
-    <string name="style_name_simple">Просты</string>
-    <string name="style_name_sun">Сонца</string>
     <string name="title_case">Рэгістр загалоўкаў</string>
     <string name="upper_case">ВЕРХНІ РЭГІСТР</string>
     <string name="verification_codes">Коды праверкі</string>

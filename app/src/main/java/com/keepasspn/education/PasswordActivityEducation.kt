@@ -39,7 +39,6 @@ class PasswordActivityEducation(activity: Activity)
                         activity.getString(R.string.education_unlock_summary))
                         .outerCircleColorInt(getCircleColor())
                         .outerCircleAlpha(getCircleAlpha())
-                        .icon(ContextCompat.getDrawable(activity, R.drawable.ic_lock_open_white_24dp))
                         .textColorInt(getTextColor())
                         .tintTarget(true)
                         .cancelable(true),

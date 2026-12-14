@@ -26,18 +26,26 @@
         android:title="@string/credential_provider">
         <SwitchPreferenceCompat
             android:key="@string/settings_credential_provider_enable_key"
+            android:icon="@drawable/prefs_security_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/set_credential_provider_service_title"
             android:defaultValue="@bool/settings_credential_provider_enable_default"/>
         <Preference
             android:key="@string/settings_passkeys_key"
+            android:icon="@drawable/prefs_key_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:dependency="@string/settings_credential_provider_enable_key"
             android:title="@string/passkeys_preference_title"/>
         <Preference
             android:key="@string/settings_autofill_key"
+            android:icon="@drawable/prefs_list_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:dependency="@string/settings_credential_provider_enable_key"
             android:title="@string/autofill_preference_title"/>
         <SwitchPreferenceCompat
             android:key="@string/subdomain_search_key"
+            android:icon="@drawable/prefs_search_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/subdomain_search_title"
             android:summary="@string/subdomain_search_summary"
             android:defaultValue="@bool/subdomain_search_default"/>
@@ -48,13 +56,19 @@
         android:title="@string/keyboard">
         <SwitchPreferenceCompat
             android:key="@string/magic_keyboard_key"
+            android:icon="@drawable/prefs_keyboard_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/device_keyboard_setting_title"/>
         <Preference
             android:key="@string/magic_keyboard_preference_key"
+            android:icon="@drawable/prefs_tune_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:dependency="@string/magic_keyboard_key"
             android:title="@string/keyboard_setting_label"/>
         <SwitchPreferenceCompat
             android:key="@string/autofill_share_magikeyboard_key"
+            android:icon="@drawable/prefs_keyboard_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/autofill_share_magikeyboard_title"
             android:summary="@string/autofill_share_magikeyboard_summary"
             android:defaultValue="@bool/autofill_share_magikeyboard_default"/>
@@ -65,17 +79,23 @@
         android:title="@string/clipboard">
         <com.keepasspn.settings.preference.DurationDialogPreference
             android:key="@string/clipboard_timeout_key"
+            android:icon="@drawable/prefs_timer_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/clipboard_timeout"
             android:summary="@string/clipboard_timeout_summary"
             android:dialogTitle="@string/clipboard_timeout"
             android:defaultValue="@string/clipboard_timeout_default"/>
         <SwitchPreferenceCompat
             android:key="@string/clipboard_otp_notifications_key"
+            android:icon="@drawable/prefs_info_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/clipboard_otp_notifications_title"
             android:summary="@string/clipboard_otp_notifications_summary"
             android:defaultValue="@bool/clipboard_otp_notifications_default"/>
         <SwitchPreferenceCompat
             android:key="@string/allow_copy_password_key"
+            android:icon="@drawable/prefs_content_paste_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/allow_copy_password_title"
             android:summary="@string/allow_copy_password_summary"
             android:defaultValue="@bool/allow_copy_password_default"/>

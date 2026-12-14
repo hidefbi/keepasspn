@@ -10,6 +10,7 @@ import android.graphics.drawable.GradientDrawable
 import android.util.AttributeSet
 import android.view.View
 import android.widget.GridLayout
+import androidx.core.graphics.toColorInt
 import com.google.android.material.color.MaterialColors
 
 class ColorPaletteView @JvmOverloads constructor(context: Context,
@@ -78,6 +79,6 @@ class ColorPaletteView @JvmOverloads constructor(context: Context,
             "#00BCD4", "#03A9F4", "#2196F3", "#3F51B5",
             "#673AB7", "#9C27B0", "#E91E63", "#795548",
             "#9E9E9E", "#607D8B", "#000000", "#FFFFFF"
-        ).map { Color.parseColor(it) }
+        ).map { it.toColorInt() }
     }
 }

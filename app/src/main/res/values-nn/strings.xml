@@ -317,16 +317,11 @@ Appen samlar ikkje inn brukardata, koplar seg ikkje til nokon server, fungerer b
 For å halde fridomen vår, rette feil, leggje til funksjonar og halde prosjektet aktivt, ser vi fram til bidraget ditt.</string>
 
     <string name="lower_case">små bokstavar</string>
-    <string name="style_name_classic">Klassisk</string>
     <string name="style_name_dark">Mørkt</string>
     <string name="style_name_divine">Guddommeleg</string>
     <string name="style_name_follow_system">Følg systemet</string>
     <string name="style_name_forest">Skog</string>
     <string name="style_name_light">Lyst</string>
-    <string name="style_name_moon">Måne</string>
-    <string name="style_name_reply">Svar</string>
-    <string name="style_name_simple">Enkel</string>
-    <string name="style_name_sun">Sol</string>
     <string name="upper_case">STORE BOKSTAVAR</string>
 
     <string name="database_category_import_key">database_category_import</string>

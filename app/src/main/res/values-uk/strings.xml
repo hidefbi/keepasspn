@@ -701,17 +701,11 @@
 Щоб зберегти нашу свободу, виправляти помилки, додавати функції та підтримувати проєкт активним, ми розраховуємо на ваш внесок.</string>
 
     <string name="lower_case">нижній регістр</string>
-    <string name="style_name_classic">Класична</string>
     <string name="style_name_dark">Темна</string>
     <string name="style_name_divine">Божественна</string>
     <string name="style_name_follow_system">Як у системі</string>
     <string name="style_name_forest">Ліс</string>
-    <string name="style_name_kunzite">Кунцит</string>
     <string name="style_name_light">Світла</string>
-    <string name="style_name_moon">Місяць</string>
-    <string name="style_name_reply">Reply</string>
-    <string name="style_name_simple">Проста</string>
-    <string name="style_name_sun">Сонце</string>
     <string name="title_case">Кожне Слово З Великої</string>
     <string name="upper_case">ВЕРХНІЙ РЕГІСТР</string>
     <string name="verification_codes">Коди підтвердження</string>

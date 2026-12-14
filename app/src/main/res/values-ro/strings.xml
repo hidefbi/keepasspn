@@ -707,17 +707,11 @@ Aplicația nu colectează date ale utilizatorilor, nu se conectează la niciun s
 Pentru a ne menține libertatea, a repara erori, a adăuga funcționalități și a păstra proiectul activ, contăm pe contribuția ta.</string>
 
     <string name="lower_case">litere mici</string>
-    <string name="style_name_classic">Clasic</string>
     <string name="style_name_dark">Întunecat</string>
     <string name="style_name_divine">Divin</string>
     <string name="style_name_follow_system">Urmează sistemul</string>
     <string name="style_name_forest">Pădure</string>
-    <string name="style_name_kunzite">Kunzită</string>
     <string name="style_name_light">Luminos</string>
-    <string name="style_name_moon">Lună</string>
-    <string name="style_name_reply">Răspunde</string>
-    <string name="style_name_simple">Simplu</string>
-    <string name="style_name_sun">Soare</string>
     <string name="title_case">Litere Mari de Titlu</string>
     <string name="upper_case">LITERE MARI</string>
     <string name="verification_codes">Coduri de verificare</string>

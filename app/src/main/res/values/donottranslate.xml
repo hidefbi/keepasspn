@@ -413,30 +413,9 @@
     <string name="list_style_name_night" translatable="false">KeePassPNStyle_Night</string>
     <string name="list_style_name_white" translatable="false">KeePassPNStyle_White</string>
     <string name="list_style_name_black" translatable="false">KeePassPNStyle_Black</string>
-    <string name="list_style_name_clear" translatable="false">KeePassPNStyle_Clear</string>
-    <string name="list_style_name_dark" translatable="false">KeePassPNStyle_Dark</string>
-    <string name="list_style_name_simple" translatable="false">KeePassPNStyle_Simple</string>
-    <string name="list_style_name_simple_night" translatable="false">KeePassPNStyle_Simple_Night</string>
-    <string name="list_style_name_blue" translatable="false">KeePassPNStyle_Blue</string>
-    <string name="list_style_name_blue_night" translatable="false">KeePassPNStyle_Blue_Night</string>
-    <string name="list_style_name_red" translatable="false">KeePassPNStyle_Red</string>
-    <string name="list_style_name_red_night" translatable="false">KeePassPNStyle_Red_Night</string>
-    <string name="list_style_name_reply" translatable="false">KeePassPNStyle_Reply</string>
-    <string name="list_style_name_reply_night" translatable="false">KeePassPNStyle_Reply_Night</string>
-    <string name="list_style_name_purple" translatable="false">KeePassPNStyle_Purple</string>
-    <string name="list_style_name_purple_dark" translatable="false">KeePassPNStyle_Purple_Dark</string>
-    <string name="list_style_name_dynamic_light" translatable="false">KeePassPNStyle_Dynamic_Light</string>
-    <string name="list_style_name_dynamic_night" translatable="false">KeePassPNStyle_Dynamic_Night</string>
     <string-array name="list_style_values_light">
         <item translatable="false">@string/list_style_name_light</item>
         <item translatable="false">@string/list_style_name_white</item>
-        <item translatable="false">@string/list_style_name_clear</item>
-        <item translatable="false">@string/list_style_name_simple</item>
-        <item translatable="false">@string/list_style_name_blue</item>
-        <item translatable="false">@string/list_style_name_red</item>
-        <item translatable="false">@string/list_style_name_reply</item>
-        <item translatable="false">@string/list_style_name_purple</item>
-        <item translatable="false">@string/list_style_name_dynamic_light</item>
     </string-array>
     <string name="list_style_brightness_light" translatable="false">KeePassPNStyle_Brightness_Light</string>
     <string name="list_style_brightness_night" translatable="false">KeePassPNStyle_Brightness_Night</string>

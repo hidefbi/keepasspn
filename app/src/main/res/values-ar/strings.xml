@@ -695,17 +695,11 @@
 من أجل الحفاظ على حريتنا، وإصلاح الأخطاء، وإضافة ميزات جديدة، والحفاظ على نشاط المشروع، نرحب بمساهماتكم.</string>
 
     <string name="lower_case">الأحرف الصغيرة</string>
-    <string name="style_name_classic">كلاسيكي</string>
     <string name="style_name_dark">داكن</string>
     <string name="style_name_divine">فائق</string>
     <string name="style_name_follow_system">اتبع النظام</string>
     <string name="style_name_forest">غابة</string>
-    <string name="style_name_kunzite">الكونزيت</string>
     <string name="style_name_light">فاتح</string>
-    <string name="style_name_moon">قمر</string>
-    <string name="style_name_reply">رد</string>
-    <string name="style_name_simple">بسيط</string>
-    <string name="style_name_sun">شمس</string>
     <string name="title_case">حالة العنوان</string>
     <string name="upper_case">الأحرف الكبيرة</string>
     <string name="verification_codes">رموز التحقق</string>

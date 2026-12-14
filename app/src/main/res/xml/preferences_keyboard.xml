@@ -23,17 +23,23 @@
         android:title="@string/notification">
         <SwitchPreferenceCompat
             android:key="@string/keyboard_notification_entry_key"
+            android:icon="@drawable/prefs_info_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/keyboard_notification_entry_title"
             android:summary="@string/keyboard_notification_entry_summary"
             android:defaultValue="@bool/keyboard_notification_entry_default"/>
         <SwitchPreferenceCompat
             android:key="@string/keyboard_notification_entry_clear_close_key"
+            android:icon="@drawable/prefs_lock_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/keyboard_notification_entry_clear_close_title"
             android:summary="@string/keyboard_notification_entry_clear_close_summary"
             android:dependency="@string/keyboard_notification_entry_key"
             android:defaultValue="@bool/keyboard_notification_entry_clear_close_default"/>
         <com.keepasspn.settings.preference.DurationDialogPreference
             android:key="@string/keyboard_entry_timeout_key"
+            android:icon="@drawable/prefs_timer_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/keyboard_entry_timeout_title"
             android:summary="@string/keyboard_entry_timeout_summary"
             android:dialogTitle="@string/keyboard_entry_timeout_title"
@@ -44,6 +50,8 @@
         android:title="@string/save">
         <SwitchPreferenceCompat
             android:key="@string/keyboard_save_search_info_key"
+            android:icon="@drawable/prefs_search_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/keyboard_save_search_info_title"
             android:summary="@string/keyboard_save_search_info_summary"
             android:defaultValue="@bool/keyboard_save_search_info_default"/>
@@ -52,15 +60,21 @@
         android:title="@string/keyboard_keys_category">
         <SwitchPreferenceCompat
             android:key="@string/keyboard_auto_go_action_key"
+            android:icon="@drawable/prefs_touch_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/keyboard_auto_go_action_title"
             android:summary="@string/keyboard_auto_go_action_summary"
             android:defaultValue="@bool/keyboard_auto_go_action_default"/>
         <SwitchPreferenceCompat
             android:key="@string/keyboard_key_vibrate_key"
+            android:icon="@drawable/prefs_touch_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/keyboard_key_vibrate_title"
             android:defaultValue="@bool/keyboard_key_vibrate_default"/>
         <SwitchPreferenceCompat
             android:key="@string/keyboard_key_sound_key"
+            android:icon="@drawable/prefs_info_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:defaultValue="@bool/keyboard_key_sound_default"
             android:title="@string/keyboard_key_sound_title" />
     </PreferenceCategory>
@@ -68,26 +82,36 @@
         android:title="@string/keyboard_change">
         <SwitchPreferenceCompat
             android:key="@string/keyboard_auto_switch_key"
+            android:icon="@drawable/prefs_keyboard_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/keyboard_auto_switch_title"
             android:summary="@string/keyboard_auto_switch_summary"
             android:defaultValue="@bool/keyboard_auto_switch_default"/>
         <SwitchPreferenceCompat
             android:key="@string/keyboard_previous_database_credentials_key"
+            android:icon="@drawable/prefs_key_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/keyboard_previous_database_credentials_title"
             android:summary="@string/keyboard_previous_database_credentials_summary"
             android:defaultValue="@bool/keyboard_previous_database_credentials_default"/>
         <SwitchPreferenceCompat
             android:key="@string/keyboard_previous_search_key"
+            android:icon="@drawable/prefs_search_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/keyboard_previous_search_title"
             android:summary="@string/keyboard_previous_search_summary"
             android:defaultValue="@bool/keyboard_previous_search_default"/>
         <SwitchPreferenceCompat
             android:key="@string/keyboard_previous_fill_in_key"
+            android:icon="@drawable/prefs_content_paste_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/keyboard_previous_fill_in_title"
             android:summary="@string/keyboard_previous_fill_in_summary"
             android:defaultValue="@bool/keyboard_previous_fill_in_default"/>
         <SwitchPreferenceCompat
             android:key="@string/keyboard_previous_lock_key"
+            android:icon="@drawable/prefs_lock_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/keyboard_previous_lock_title"
             android:summary="@string/keyboard_previous_lock_summary"
             android:defaultValue="@bool/keyboard_previous_lock_default"/>

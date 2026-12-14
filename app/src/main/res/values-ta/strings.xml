@@ -662,17 +662,11 @@
 நமது சுதந்திரத்தைப் பாதுகாக்கவும், பிழைகளைச் சரிசெய்யவும், புதிய அம்சங்களைச் சேர்க்கவும், திட்டத்தைச் செயலில் வைத்திருக்கவும் உங்கள் பங்களிப்பை எதிர்பார்க்கிறோம்.</string>
 
     <string name="lower_case">கீழ் வழக்கு</string>
-    <string name="style_name_classic">கிளாசிக்</string>
     <string name="style_name_dark">இருண்ட</string>
     <string name="style_name_divine">தெய்வீக</string>
     <string name="style_name_follow_system">கணினியைப் பின்பற்றுங்கள்</string>
     <string name="style_name_forest">காடு</string>
-    <string name="style_name_kunzite">குன்சைட்</string>
     <string name="style_name_light">ஒளி</string>
-    <string name="style_name_moon">சந்திரன்</string>
-    <string name="style_name_reply">பதில்</string>
-    <string name="style_name_simple">எளிய</string>
-    <string name="style_name_sun">சூரியன்</string>
     <string name="title_case">தலைப்பு வழக்கு</string>
     <string name="upper_case">மேல் வழக்கு</string>
     <string name="verification_codes">சரிபார்ப்புக் குறியீடுகள்</string>

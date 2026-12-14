@@ -642,17 +642,11 @@
 Για να διατηρήσουμε την ελευθερία μας, να διορθώνουμε σφάλματα, να προσθέτουμε λειτουργίες και να κρατάμε το έργο ενεργό, περιμένουμε τη συνεισφορά σας.</string>
 
     <string name="lower_case">πεζά γράμματα</string>
-    <string name="style_name_classic">Κλασσικό</string>
     <string name="style_name_dark">Σκοτεινό</string>
     <string name="style_name_divine">Θείο</string>
     <string name="style_name_follow_system">Όπως το σύστημα</string>
     <string name="style_name_forest">Δάσος</string>
-    <string name="style_name_kunzite">Κουνζίτης</string>
     <string name="style_name_light">Φωτεινό</string>
-    <string name="style_name_moon">Φεγγάρι</string>
-    <string name="style_name_reply">Απάντηση</string>
-    <string name="style_name_simple">Απλό</string>
-    <string name="style_name_sun">Ήλιος</string>
     <string name="title_case">Γράμματα Τίτλου</string>
     <string name="upper_case">ΚΕΦΑΛΑΙΑ ΓΡΑΜΜΑΤΑ</string>
     <string name="verification_codes">Κωδικοί επαλήθευσης</string>

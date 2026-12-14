@@ -685,13 +685,6 @@
     <string-array name="list_style_names">
         <item>@string/style_name_forest</item>
         <item>@string/style_name_divine</item>
-        <item>@string/style_name_classic</item>
-        <item>@string/style_name_simple</item>
-        <item>@string/style_name_moon</item>
-        <item>@string/style_name_sun</item>
-        <item>@string/style_name_reply</item>
-        <item>@string/style_name_kunzite</item>
-        <item>@string/style_name_follow_system</item>
     </string-array>
     <string name="style_brightness_title">Theme brightness</string>
     <string name="style_brightness_summary">Select light or dark themes</string>
@@ -745,17 +738,11 @@ It does not collect user data. The app does not connect to any server, works onl
 To keep our freedom, fix bugs, add features and keep the project active, we welcome your contributions.</string>
 
     <string name="lower_case">lower case</string>
-    <string name="style_name_classic">Classic</string>
     <string name="style_name_dark">Dark</string>
     <string name="style_name_divine">Divine</string>
     <string name="style_name_follow_system">Follow the system</string>
     <string name="style_name_forest">Forest</string>
-    <string name="style_name_kunzite">Kunzite</string>
     <string name="style_name_light">Light</string>
-    <string name="style_name_moon">Moon</string>
-    <string name="style_name_reply">Reply</string>
-    <string name="style_name_simple">Simple</string>
-    <string name="style_name_sun">Sun</string>
     <string name="title_case">Title Case</string>
     <string name="upper_case">UPPER CASE</string>
     <string name="verification_codes">Verification codes</string>

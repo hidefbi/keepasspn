@@ -711,17 +711,11 @@ Aplikacja nie zbiera danych użytkowników, nie łączy się z żadnym serwerem,
 Aby zachować naszą wolność, naprawiać błędy, dodawać funkcje i utrzymywać projekt przy życiu, liczymy na Twój wkład.</string>
 
     <string name="lower_case">małe litery</string>
-    <string name="style_name_classic">Klasyczny</string>
     <string name="style_name_dark">Ciemny</string>
     <string name="style_name_divine">Boski</string>
     <string name="style_name_follow_system">Systemowy</string>
     <string name="style_name_forest">Leśny</string>
-    <string name="style_name_kunzite">Kunzytowy</string>
     <string name="style_name_light">Jasny</string>
-    <string name="style_name_moon">Księżycowy</string>
-    <string name="style_name_reply">Odpowiedzi</string>
-    <string name="style_name_simple">Prosty</string>
-    <string name="style_name_sun">Słoneczny</string>
     <string name="title_case">Jak Nazwy Własne</string>
     <string name="upper_case">DUŻE LITERY</string>
     <string name="verification_codes">Kody weryfikacyjne</string>

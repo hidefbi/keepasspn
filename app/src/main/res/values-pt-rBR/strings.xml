@@ -720,17 +720,11 @@ Não coleta dados dos usuários, não se conecta a nenhum servidor, funciona ape
 Para manter a nossa liberdade, corrigir bugs, adicionar funcionalidades e manter o projeto ativo, contamos com a sua contribuição.</string>
 
     <string name="lower_case">minúsculas</string>
-    <string name="style_name_classic">Clássico</string>
     <string name="style_name_dark">Escuro</string>
     <string name="style_name_divine">Divino</string>
     <string name="style_name_follow_system">Acompanhar o sistema</string>
     <string name="style_name_forest">Floresta</string>
-    <string name="style_name_kunzite">Kunzite</string>
     <string name="style_name_light">Claro</string>
-    <string name="style_name_moon">Lua</string>
-    <string name="style_name_reply">Resposta</string>
-    <string name="style_name_simple">Simples</string>
-    <string name="style_name_sun">Sol</string>
     <string name="title_case">Capitalização de Título</string>
     <string name="upper_case">MAIÚSCULAS</string>
     <string name="verification_codes">Códigos de verificação</string>

@@ -695,17 +695,11 @@ Aplikasi ini tidak mengumpulkan data pengguna, tidak terhubung ke server mana pu
 Untuk menjaga kebebasan kami, memperbaiki bug, menambah fitur, dan menjaga proyek tetap aktif, kami mengharapkan kontribusi Anda.</string>
 
     <string name="lower_case">huruf kecil</string>
-    <string name="style_name_classic">Klasik</string>
     <string name="style_name_dark">Gelap</string>
     <string name="style_name_divine">Ilahi</string>
     <string name="style_name_follow_system">Ikuti sistem</string>
     <string name="style_name_forest">Hutan</string>
-    <string name="style_name_kunzite">Kunzite</string>
     <string name="style_name_light">Terang</string>
-    <string name="style_name_moon">Bulan</string>
-    <string name="style_name_reply">Balas</string>
-    <string name="style_name_simple">Sederhana</string>
-    <string name="style_name_sun">Matahari</string>
     <string name="title_case">Huruf Judul</string>
     <string name="upper_case">HURUF BESAR</string>
     <string name="verification_codes">Kode verifikasi</string>

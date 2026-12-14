@@ -11,7 +11,6 @@ android {
 
     defaultConfig {
         minSdk = 19
-        multiDexEnabled = true
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 

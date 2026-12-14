@@ -22,10 +22,9 @@ package com.keepasspn.settings
 
 import android.content.res.Resources
 import android.os.Bundle
-import androidx.preference.PreferenceFragmentCompat
 import com.keepasspn.R
 
-abstract class NestedSettingsFragment : PreferenceFragmentCompat() {
+abstract class NestedSettingsFragment : SettingsPreferenceFragment() {
 
     enum class Screen {
         APPLICATION,

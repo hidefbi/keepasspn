@@ -35,7 +35,7 @@
         android:gravity="center"
         android:layout_gravity="center"
         android:minHeight="24dp"
-        android:background="@color/green"
+        android:background="?attr/colorPrimary"
         android:orientation="horizontal">
         <androidx.appcompat.widget.AppCompatImageView
             android:id="@+id/magikeyboard_app_id_icon"
@@ -75,7 +75,7 @@
         android:gravity="center"
         android:layout_gravity="center"
         android:minHeight="24dp"
-        android:background="@color/green"
+        android:background="?attr/colorPrimary"
         android:orientation="horizontal">
         <androidx.appcompat.widget.AppCompatImageView
             android:id="@+id/magikeyboard_share_browser_icon"
@@ -130,7 +130,7 @@
                 tools:text="Database A"
                 android:maxLines="1"
                 android:ellipsize="end"
-                android:textColor="@color/green_white"/>
+                android:textColor="?attr/colorOnPrimary"/>
         </LinearLayout>
         <ProgressBar
             android:id="@+id/magikeyboard_timeout_progress"

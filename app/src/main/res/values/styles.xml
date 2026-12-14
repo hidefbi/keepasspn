@@ -37,6 +37,16 @@
         <item name="preferenceTheme">@style/PreferenceThemeOverlay.v14</item>
     </style>
     <style name="KeePassPNStyle.Light.Base" parent="Theme.Material3.Light">
+        <item name="settingsIconStart">#3EE899</item>
+        <item name="settingsIconMid">#00A957</item>
+        <item name="settingsIconEnd">#00803F</item>
+        <item name="settingsGloss">#E6FFFFFF</item>
+        <item name="settingsGlyph">#FFFFFFFF</item>
+        <item name="settingsCardFill">#EFFFFFFF</item>
+        <item name="settingsCardStroke">#CCFFFFFF</item>
+        <item name="settingsDivider">#1A007846</item>
+        <item name="settingsBarStart">#00D878</item>
+        <item name="settingsBarEnd">#00A94F</item>
 
         <item name="colorPrimary">@color/forest_theme_light_primary</item>
         <item name="colorPrimaryDark">@color/forest_theme_light_primaryDark</item>
@@ -142,6 +152,16 @@
         <item name="preferenceTheme">@style/PreferenceThemeOverlay.v14</item>
     </style>
     <style name="KeePassPNStyle.Night.Base" parent="Theme.Material3.Dark">
+        <item name="settingsIconStart">#8DFFCB</item>
+        <item name="settingsIconMid">#24E08E</item>
+        <item name="settingsIconEnd">#12B872</item>
+        <item name="settingsGloss">#59FFFFFF</item>
+        <item name="settingsGlyph">#FF0E3B28</item>
+        <item name="settingsCardFill">#CC123426</item>
+        <item name="settingsCardStroke">#1F8CFFC8</item>
+        <item name="settingsDivider">#1A8CFFC8</item>
+        <item name="settingsBarStart">#5EF0AE</item>
+        <item name="settingsBarEnd">#12B872</item>
 
         <item name="colorPrimary">@color/forest_theme_night_primary</item>
         <item name="colorPrimaryDark">@color/forest_theme_night_primaryDark</item>
@@ -263,13 +283,33 @@
     <!-- Edit Text -->
     <style name="KeePassPNStyle.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox"/>
     <style name="KeePassPNStyle.TextInputLayout.ExposedMenu" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"/>
+    <style name="KeePassPNStyle.TextInputLayout.Field" parent="Widget.Material3.TextInputLayout.FilledBox">
+        <item name="boxBackgroundColor">@android:color/transparent</item>
+        <item name="boxStrokeWidth">0dp</item>
+        <item name="boxStrokeWidthFocused">0dp</item>
+        <item name="hintEnabled">false</item>
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+    </style>
+    <style name="KeePassPNStyle.TextInputLayout.ExposedMenu.Field" parent="Widget.Material3.TextInputLayout.FilledBox.ExposedDropdownMenu">
+        <item name="boxBackgroundColor">@android:color/transparent</item>
+        <item name="boxStrokeWidth">0dp</item>
+        <item name="boxStrokeWidthFocused">0dp</item>
+        <item name="hintEnabled">false</item>
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+    </style>
 
     <!-- Tab -->
     <style name="KeePassPNStyle.TabLayout" parent="@style/Widget.Material3.TabLayout" />
 
     <!-- Preference -->
     <style name="KeePassPNStyle.Preference.Style" parent="@style/Preference.Material">
-        <item name="android:layout">@layout/preference_material</item>
+        <item name="android:layout">@layout/settings_preference</item>
         <item name="allowDividerAbove">false</item>
         <item name="allowDividerBelow">false</item>
         <item name="iconSpaceReserved">false</item>
@@ -280,7 +320,7 @@
         <item name="iconSpaceReserved">false</item>
     </style>
     <style name="KeePassPNStyle.Preference.Category.Style" parent="@style/Preference.Category.Material">
-        <item name="android:layout">@layout/preference_category_material</item>
+        <item name="android:layout">@layout/settings_preference_category</item>
         <item name="allowDividerAbove">false</item>
         <item name="allowDividerBelow">false</item>
         <item name="iconSpaceReserved">false</item>
@@ -314,16 +354,17 @@
     <!-- Dialog -->
     <style name="KeePassPNStyle.Light.Dialog" parent="ThemeOverlay.Material3.Dialog.Alert">
         <item name="android:colorBackground">?attr/dialogBackgroundColor</item>
+        <item name="android:windowBackground">@drawable/bg_settings_card</item>
         <item name="android:windowSoftInputMode">adjustResize</item>
         <item name="dialogCornerRadius">@dimen/dialog_radius</item>
         <item name="buttonBarNegativeButtonStyle">@style/KeePassPNStyle.Light.Dialog.NegativeButtonStyle</item>
         <item name="buttonBarPositiveButtonStyle">@style/KeePassPNStyle.Light.Dialog.PositiveButtonStyle</item>
     </style>
     <style name="KeePassPNStyle.Light.Dialog.NegativeButtonStyle" parent="Widget.Material3.Button.TextButton.Dialog">
-        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
     </style>
     <style name="KeePassPNStyle.Light.Dialog.PositiveButtonStyle" parent="Widget.Material3.Button.TextButton.Dialog">
-        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
     </style>
 
     <style name="KeePassPNStyle.Night.Dialog" parent="ThemeOverlay.Material3.Dialog.Alert">
@@ -359,9 +400,6 @@
     </style>
     <style name="KeePassPNStyle.Cardview.SurfaceContainer.Small" parent="Widget.Material3.CardView.Filled">
         <item name="cardCornerRadius">@dimen/small_card_radius</item>
-        <item name="cardBackgroundColor">?attr/colorSurfaceContainer</item>
-    </style>
-    <style name="KeePassPNStyle.Cardview.SurfaceContainer" parent="KeePassPNStyle.Cardview">
         <item name="cardBackgroundColor">?attr/colorSurfaceContainer</item>
     </style>
     <style name="KeePassPNStyle.Cardview.SurfaceContainer.High" parent="KeePassPNStyle.Cardview">
@@ -591,8 +629,6 @@
     </style>
 
     <!-- Only to have a specific base to build a dynamic theme properly programmatically -->
-    <style name="KeePassPNStyle.Light.Dynamic" parent="KeePassPNStyle.Light" />
-    <style name="KeePassPNStyle.Night.Dynamic" parent="KeePassPNStyle.Night" />
 
     <!-- Preference Theme -->
     <style name="KeePassPNStyle.Preference.Theme" parent="@style/PreferenceThemeOverlay">

@@ -304,18 +304,11 @@
 Lietotne neapkopo lietotāju datus, nesavienojas ar nevienu serveri, darbojas tikai lokāli un pilnībā respektē lietotāju privātumu.
 
 Lai saglabātu mūsu brīvību, labotu kļūdas, pievienotu funkcijas un uzturētu projektu aktīvu, mēs ceram uz jūsu ieguldījumu.</string>
-
-    <string name="style_name_classic">Klasisks</string>
     <string name="style_name_dark">Tumšs</string>
     <string name="style_name_divine">Dievišķīgs</string>
     <string name="style_name_follow_system">Kā sistēmā iestatīts</string>
     <string name="style_name_forest">Mežs</string>
     <string name="style_name_light">Gaišs</string>
-    <string name="style_name_moon">Mēness</string>
-    <string name="style_name_reply">Atbilde</string>
-    <string name="style_name_simple">Vienkāršs</string>
-    <string name="style_name_sun">Saule</string>
-
     <string name="database_category_import_key">database_category_import</string>
     <string name="import_entries_key">import_entries</string>
     <string name="import_entries_category">Imports</string>

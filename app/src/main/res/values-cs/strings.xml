@@ -721,17 +721,11 @@ Aplikace neshromažďuje žádná uživatelská data, nepřipojuje se k žádné
 Abychom zachovali svobodu, opravovali chyby, přidávali funkce a udrželi projekt aktivní, těšíme se na váš příspěvek.</string>
 
     <string name="lower_case">malá písmena</string>
-    <string name="style_name_classic">Klasický</string>
     <string name="style_name_dark">Tmavý</string>
     <string name="style_name_divine">Božský</string>
     <string name="style_name_follow_system">Podle systému</string>
     <string name="style_name_forest">Les</string>
-    <string name="style_name_kunzite">Kunzit</string>
     <string name="style_name_light">Světlý</string>
-    <string name="style_name_moon">Měsíc</string>
-    <string name="style_name_reply">Reply</string>
-    <string name="style_name_simple">Jednoduchý</string>
-    <string name="style_name_sun">Slunce</string>
     <string name="title_case">Titulové Psaní</string>
     <string name="upper_case">VELKÁ PÍSMENA</string>
     <string name="verification_codes">Ověřovací kódy</string>

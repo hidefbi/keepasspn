@@ -697,17 +697,11 @@
 За да запазим нашата свобода, да отстраняваме грешки, да добавяме функции и проектът да остане активен, разчитаме на вашия принос.</string>
 
     <string name="lower_case">долен регистър</string>
-    <string name="style_name_classic">Класическа</string>
     <string name="style_name_dark">Тъмна</string>
     <string name="style_name_divine">Божествена</string>
     <string name="style_name_follow_system">Като системната</string>
     <string name="style_name_forest">Горска</string>
-    <string name="style_name_kunzite">Авторска</string>
     <string name="style_name_light">Светла</string>
-    <string name="style_name_moon">Лунна</string>
-    <string name="style_name_reply">Отговор</string>
-    <string name="style_name_simple">Обикновена</string>
-    <string name="style_name_sun">Слънчева</string>
     <string name="title_case">Всяка Дума</string>
     <string name="upper_case">ГОРЕН РЕГИСТЪР</string>
     <string name="verification_codes">Кодове за потвърждение</string>

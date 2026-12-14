@@ -720,17 +720,11 @@
 为了维持我们的自由、修复 bug、添加更多功能以及始终保持项目活跃，我们期待您的贡献。</string>
 
     <string name="lower_case">小写</string>
-    <string name="style_name_classic">Classic</string>
     <string name="style_name_dark">深色</string>
     <string name="style_name_divine">Divine</string>
     <string name="style_name_follow_system">跟随系统</string>
     <string name="style_name_forest">Forest</string>
-    <string name="style_name_kunzite">Kunzite</string>
     <string name="style_name_light">浅色</string>
-    <string name="style_name_moon">Moon</string>
-    <string name="style_name_reply">Reply</string>
-    <string name="style_name_simple">Simple</string>
-    <string name="style_name_sun">Sun</string>
     <string name="title_case">标题大小写</string>
     <string name="upper_case">大写</string>
     <string name="verification_codes">验证码</string>

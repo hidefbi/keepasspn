@@ -32,6 +32,7 @@ class KeyFileSelectionView @JvmOverloads constructor(context: Context,
 
         keyFileNameInputLayout = findViewById(R.id.input_entry_keyfile)
         keyFileNameView = findViewById(R.id.keyfile_name)
+        keyFileNameInputLayout.background = UnlockSkin.field(context)
     }
 
     override fun setOnClickListener(l: OnClickListener?) {

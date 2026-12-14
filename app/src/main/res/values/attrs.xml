@@ -122,4 +122,14 @@
              requested keyboard mode, the key will be skipped. -->
         <attr name="keyboardMode" />
     </declare-styleable>
+    <attr name="settingsIconStart" format="color" />
+    <attr name="settingsIconMid" format="color" />
+    <attr name="settingsIconEnd" format="color" />
+    <attr name="settingsGloss" format="color" />
+    <attr name="settingsGlyph" format="color" />
+    <attr name="settingsCardFill" format="color" />
+    <attr name="settingsCardStroke" format="color" />
+    <attr name="settingsDivider" format="color" />
+    <attr name="settingsBarStart" format="color" />
+    <attr name="settingsBarEnd" format="color" />
 </resources>

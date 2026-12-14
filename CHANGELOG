@@ -1,4 +1,11 @@
 KeePassPN
+ * Change: unlock screen puts password, key file and hardware key in their own cards, with a lighter look
+ * Change: database drawer icons use your theme color, same as settings
+ * Change: settings sub-pages get simple icons on each row
+ * Change: autofill settings rows get simple icons that follow your theme
+ * Change: settings and dialogs get cards and round icons that match your theme
+ * Change: only Forest and Divine themes are left, the old ones switch to Forest
+ * Fix: autofill, Divine accents and selection icons use your theme colors, not always green
  * Change: dead code, unused imports and old comments are removed, nothing changes for users
  * Change: classic icon pack is gone, classic users switch to material icons
  * Change: database color is picked from a 20 color palette now, saved colors stay

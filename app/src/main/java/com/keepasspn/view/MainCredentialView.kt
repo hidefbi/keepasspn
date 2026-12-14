@@ -29,6 +29,7 @@ import android.text.TextWatcher
 import android.util.AttributeSet
 import android.view.KeyEvent
 import android.view.LayoutInflater
+import android.view.View
 import android.view.inputmethod.EditorInfo
 import android.widget.CompoundButton
 import android.widget.EditText
@@ -55,6 +56,10 @@ class MainCredentialView @JvmOverloads constructor(context: Context,
     private var keyFileSelectionView: KeyFileSelectionView
     private var checkboxHardwareView: CompoundButton
     private var hardwareKeySelectionView: HardwareKeySelectionView
+    private var passwordLayout: View
+    private var passwordCard: View
+    private var keyFileCard: View
+    private var hardwareCard: View
 
     var onConditionToStoreCredentialChanged: ((CredentialStorage, verified: Boolean) -> Unit)? = null
     var onValidateListener: (() -> Unit)? = null
@@ -71,6 +76,14 @@ class MainCredentialView @JvmOverloads constructor(context: Context,
         keyFileSelectionView = findViewById(R.id.keyfile_selection)
         checkboxHardwareView = findViewById(R.id.hardware_key_checkbox)
         hardwareKeySelectionView = findViewById(R.id.hardware_key_selection)
+        passwordLayout = findViewById(R.id.password_input_layout)
+        passwordCard = findViewById(R.id.password_card)
+        keyFileCard = findViewById(R.id.keyfile_card)
+        hardwareCard = findViewById(R.id.hardware_card)
+        passwordCard.background = UnlockSkin.card(context, 0)
+        keyFileCard.background = UnlockSkin.card(context, 1)
+        hardwareCard.background = UnlockSkin.card(context, 2)
+        passwordLayout.background = UnlockSkin.field(context)
 
         val onEditorActionListener = object : TextView.OnEditorActionListener {
             override fun onEditorAction(v: TextView?, actionId: Int, event: KeyEvent?): Boolean {
@@ -105,6 +118,7 @@ class MainCredentialView @JvmOverloads constructor(context: Context,
         }
 
         checkboxPasswordView.setOnCheckedChangeListener { _, _ ->
+            updateCard(passwordCard, passwordLayout, checkboxPasswordView.isChecked)
             onConditionToStoreCredentialChanged?.invoke(
                 mCredentialStorage,
                 conditionToStoreCredential()
@@ -116,6 +130,7 @@ class MainCredentialView @JvmOverloads constructor(context: Context,
                     checkboxKeyFileView.isChecked = false
                 }
             }
+            updateCard(keyFileCard, keyFileSelectionView, checkboxKeyFileView.isChecked)
             onConditionToStoreCredentialChanged?.invoke(
                 mCredentialStorage,
                 conditionToStoreCredential()
@@ -127,6 +142,7 @@ class MainCredentialView @JvmOverloads constructor(context: Context,
                     checkboxHardwareView.isChecked = false
                 }
             }
+            updateCard(hardwareCard, hardwareKeySelectionView, checkboxHardwareView.isChecked)
             onConditionToStoreCredentialChanged?.invoke(
                 mCredentialStorage,
                 conditionToStoreCredential()
@@ -136,6 +152,14 @@ class MainCredentialView @JvmOverloads constructor(context: Context,
         hardwareKeySelectionView.selectionListener = { _ ->
             checkboxHardwareView.isChecked = true
         }
+        updateCard(passwordCard, passwordLayout, checkboxPasswordView.isChecked)
+        updateCard(keyFileCard, keyFileSelectionView, checkboxKeyFileView.isChecked)
+        updateCard(hardwareCard, hardwareKeySelectionView, checkboxHardwareView.isChecked)
+    }
+
+    private fun updateCard(card: View, body: View, checked: Boolean) {
+        card.isActivated = checked
+        body.alpha = if (checked) 1f else 0.5f
     }
 
     fun validateCredential() {

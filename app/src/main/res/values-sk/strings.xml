@@ -712,17 +712,11 @@ Aplikácia nezhromažďuje údaje používateľov, nepripája sa k žiadnemu ser
 Aby sme zachovali slobodu, opravovali chyby, pridávali funkcie a udržali projekt aktívny, počítame s vaším príspevkom.</string>
 
     <string name="lower_case">malé písmená</string>
-    <string name="style_name_classic">Klasický</string>
     <string name="style_name_dark">Tmavý</string>
     <string name="style_name_divine">Nadprirodzený</string>
     <string name="style_name_follow_system">Podľa systému</string>
     <string name="style_name_forest">Les</string>
-    <string name="style_name_kunzite">Magický kameň</string>
     <string name="style_name_light">Svetlý</string>
-    <string name="style_name_moon">Mesiac</string>
-    <string name="style_name_reply">Odpoveď</string>
-    <string name="style_name_simple">Jednoduchý</string>
-    <string name="style_name_sun">Slnko</string>
     <string name="title_case">Titulové Písanie</string>
     <string name="upper_case">VEĽKÉ PÍSMENÁ</string>
     <string name="verification_codes">Overovacie kódy</string>

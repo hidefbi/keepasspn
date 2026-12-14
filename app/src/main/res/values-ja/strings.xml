@@ -712,17 +712,11 @@
 自由を守り、バグを修正し、機能を追加し、プロジェクトを活発に保つため、皆さんのご貢献をお待ちしています。</string>
 
     <string name="lower_case">すべて小文字</string>
-    <string name="style_name_classic">クラシック</string>
     <string name="style_name_dark">ダーク</string>
     <string name="style_name_divine">神聖な</string>
     <string name="style_name_follow_system">システムに従う</string>
     <string name="style_name_forest">森</string>
-    <string name="style_name_kunzite">クンツァイト</string>
     <string name="style_name_light">ライト</string>
-    <string name="style_name_moon">ムーン</string>
-    <string name="style_name_reply">返事</string>
-    <string name="style_name_simple">シンプル</string>
-    <string name="style_name_sun">サン</string>
     <string name="title_case">語頭を大文字</string>
     <string name="upper_case">すべて大文字</string>
     <string name="verification_codes">確認コード</string>

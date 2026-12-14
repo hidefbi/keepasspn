@@ -696,17 +696,11 @@ Non recolle datos dos usuarios, non se conecta a ningún servidor, funciona só 
 Para manter a nosa liberdade, corrixir erros, engadir funcións e manter o proxecto activo, contamos coa túa contribución.</string>
 
     <string name="lower_case">minúsculas</string>
-    <string name="style_name_classic">Clásico</string>
     <string name="style_name_dark">Escuro</string>
     <string name="style_name_divine">Divino</string>
     <string name="style_name_follow_system">Sigue o sistema</string>
     <string name="style_name_forest">Bosque</string>
-    <string name="style_name_kunzite">Kunzite</string>
     <string name="style_name_light">Luz</string>
-    <string name="style_name_moon">Lúa</string>
-    <string name="style_name_reply">Responder</string>
-    <string name="style_name_simple">Simple</string>
-    <string name="style_name_sun">Sol</string>
     <string name="title_case">Capitalización do Título</string>
     <string name="upper_case">MAIÚSCULAS</string>
     <string name="verification_codes">Códigos de verificación</string>

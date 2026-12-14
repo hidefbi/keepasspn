@@ -44,8 +44,8 @@ import android.widget.inline.InlinePresentationSpec
 import androidx.annotation.RequiresApi
 import androidx.autofill.inline.UiVersions
 import androidx.autofill.inline.v1.InlineSuggestionUi
-import androidx.core.content.ContextCompat
 import com.keepasspn.R
+import com.keepasspn.activities.stylish.Stylish
 import com.keepasspn.credentialprovider.EntrySelectionHelper.buildIcon
 import com.keepasspn.credentialprovider.activity.AutofillLauncherActivity
 import com.keepasspn.database.ContextualDatabase
@@ -139,10 +139,13 @@ object AutofillHelper {
                                remoteViewsIcon: IconImage? = null): RemoteViews {
         val remoteViews = RemoteViews(context.packageName, R.layout.item_autofill_entry)
         remoteViews.setTextViewText(R.id.autofill_entry_text, remoteViewsText)
+        remoteViews.setInt(R.id.autofill_entry_root, "setBackgroundColor",
+                Stylish.colorOf(context, R.attr.colorSurfaceContainerHigh))
+        remoteViews.setTextColor(R.id.autofill_entry_text, Stylish.colorOf(context, R.attr.colorOnSurface))
         if (remoteViewsIcon != null) {
             try {
                 database.iconDrawableFactory.getBitmapFromIcon(context,
-                        remoteViewsIcon, ContextCompat.getColor(context, R.color.green))?.let { bitmap ->
+                        remoteViewsIcon, Stylish.colorOf(context, R.attr.colorPrimary))?.let { bitmap ->
                     remoteViews.setImageViewBitmap(R.id.autofill_entry_icon, bitmap)
                 }
             } catch (e: Exception) {
@@ -489,14 +492,20 @@ object AutofillHelper {
         val responseBuilder = FillResponse.Builder()
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
             val packageName = context.packageName
+            val primary = Stylish.colorOf(context, R.attr.colorPrimary)
+            val onPrimary = Stylish.colorOf(context, R.attr.colorOnPrimary)
             parseResult.webDomain?.let { webDomain ->
                 responseBuilder.setHeader(RemoteViews(packageName, R.layout.item_autofill_web_domain).apply {
                     setTextViewText(R.id.autofill_web_domain_text, webDomain)
+                    setInt(R.id.autofill_web_domain_root, "setBackgroundColor", primary)
+                    setTextColor(R.id.autofill_web_domain_text, onPrimary)
                 })
             } ?: kotlin.run {
                 parseResult.applicationId?.let { applicationId ->
                     responseBuilder.setHeader(RemoteViews(packageName, R.layout.item_autofill_app_id).apply {
                         setTextViewText(R.id.autofill_app_id_text, applicationId)
+                        setInt(R.id.autofill_app_id_root, "setBackgroundColor", primary)
+                        setTextColor(R.id.autofill_app_id_text, onPrimary)
                     })
                 }
             }

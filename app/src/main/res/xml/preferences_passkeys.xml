@@ -23,15 +23,21 @@
         android:title="@string/general">
         <SwitchPreferenceCompat
             android:key="@string/passkeys_close_database_key"
+            android:icon="@drawable/prefs_lock_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/passkeys_close_database_title"
             android:summary="@string/passkeys_close_database_summary"
             android:defaultValue="@bool/passkeys_close_database_default"/>
         <com.keepasspn.settings.preference.DialogListExplanationPreference
             android:key="@string/passkeys_privileged_apps_key"
+            android:icon="@drawable/prefs_apps_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/passkeys_privileged_apps_title"
             android:summary="@string/passkeys_privileged_apps_summary"/>
         <SwitchPreferenceCompat
             android:key="@string/passkeys_auto_select_key"
+            android:icon="@drawable/prefs_touch_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/passkeys_auto_select_title"
             android:summary="@string/passkeys_auto_select_summary"
             android:defaultValue="@bool/passkeys_auto_select_default"/>
@@ -40,16 +46,22 @@
         android:title="@string/database">
         <SwitchPreferenceCompat
             android:key="@string/user_verification_preferred_key"
+            android:icon="@drawable/prefs_fingerprint_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/user_verification_preferred_title"
             android:summary="@string/user_verification_preferred_summary"
             android:defaultValue="@bool/user_verification_preferred_default"/>
         <SwitchPreferenceCompat
             android:key="@string/passkeys_backup_eligibility_key"
+            android:icon="@drawable/prefs_save_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:title="@string/passkeys_backup_eligibility_title"
             android:summary="@string/passkeys_backup_eligibility_summary"
             android:defaultValue="@bool/passkeys_backup_eligibility_default"/>
         <SwitchPreferenceCompat
             android:key="@string/passkeys_backup_state_key"
+            android:icon="@drawable/prefs_shield_24dp"
+            android:layout="@layout/settings_preference_plain"
             android:dependency="@string/passkeys_backup_eligibility_key"
             android:title="@string/passkeys_backup_state_title"
             android:summary="@string/passkeys_backup_state_summary"

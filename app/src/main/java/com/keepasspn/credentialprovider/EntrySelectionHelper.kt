@@ -29,9 +29,9 @@ import android.os.Bundle
 import com.keepasspn.utils.NoOpLog
 import android.widget.RemoteViews
 import androidx.activity.result.ActivityResultLauncher
-import androidx.core.content.ContextCompat
 import androidx.core.graphics.drawable.IconCompat
 import com.keepasspn.R
+import com.keepasspn.activities.stylish.Stylish
 import com.keepasspn.database.ContextualDatabase
 import com.keepasspn.database.TaskSecrets
 import com.keepasspn.database.element.EntryId
@@ -408,7 +408,7 @@ object EntrySelectionHelper {
     ): Icon? {
         try {
             database.iconDrawableFactory.getBitmapFromIcon(context,
-                this.icon, ContextCompat.getColor(context, R.color.green))?.let { bitmap ->
+                this.icon, Stylish.colorOf(context, R.attr.colorPrimary))?.let { bitmap ->
                 return IconCompat.createWithBitmap(bitmap).toIcon(context)
             }
         } catch (e: Exception) {

@@ -723,17 +723,11 @@ Non raccoglie dati degli utenti, non si connette ad alcun server, funziona solo 
 Per mantenere la nostra libertà, correggere i bug, aggiungere funzionalità e mantenere il progetto attivo, contiamo sul tuo contributo.</string>
 
     <string name="lower_case">minuscolo</string>
-    <string name="style_name_classic">Classico</string>
     <string name="style_name_dark">Scuro</string>
     <string name="style_name_divine">Divino</string>
     <string name="style_name_follow_system">Segui il sistema</string>
     <string name="style_name_forest">Foresta</string>
-    <string name="style_name_kunzite">Kunzite</string>
     <string name="style_name_light">Chiaro</string>
-    <string name="style_name_moon">Luna</string>
-    <string name="style_name_reply">Risposta</string>
-    <string name="style_name_simple">Semplice</string>
-    <string name="style_name_sun">Sole</string>
     <string name="title_case">Iniziali maiuscole</string>
     <string name="upper_case">MAIUSCOLO</string>
     <string name="verification_codes">Codici di verifica</string>

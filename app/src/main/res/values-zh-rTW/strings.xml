@@ -700,17 +700,11 @@
 為了維持我們的自由、修正 bug、新增更多功能，以及讓專案持續活躍，我們期待您的貢獻。</string>
 
     <string name="lower_case">小寫</string>
-    <string name="style_name_classic">經典雅緻</string>
     <string name="style_name_dark">黑暗</string>
     <string name="style_name_divine">神秘聖域</string>
     <string name="style_name_follow_system">遵循系統</string>
     <string name="style_name_forest">綠意盎然</string>
-    <string name="style_name_kunzite">紫孔賽</string>
     <string name="style_name_light">淺色</string>
-    <string name="style_name_moon">皎潔月光</string>
-    <string name="style_name_reply">回覆</string>
-    <string name="style_name_simple">簡單純淨</string>
-    <string name="style_name_sun">燦爛陽光</string>
     <string name="title_case">標題大小寫</string>
     <string name="upper_case">大寫</string>
     <string name="verification_codes">驗證碼</string>
