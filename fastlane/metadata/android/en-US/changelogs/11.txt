@@ -1,7 +1,0 @@
-Settings pages have a new look with cards and round icons that follow your theme.
-Popups match the new settings look.
-Settings rows have simple icons now, so they're easier to scan.
-The unlock screen has new cards that follow your theme colors.
-Only Forest and Divine themes are left. Old themes switch to Forest.
-Autofill popup follows your theme colors now.
-Divine uses its orange accent instead of green.

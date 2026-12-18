@@ -1,0 +1,6 @@
+Settings and dialogs get cards and round icons that follow your theme.
+The unlock screen has a card each for password, key file and hardware key.
+Only Forest and Divine themes are left. Old themes switch to Forest.
+The classic icon pack is gone. Database colors come from a 20 color palette now.
+Unlock tries fingerprint or face first, then the PIN, then the master password.
+KeePass 1 (.kdb) files are not opened anymore. Import them in KeePassXC and save as KDBX.
